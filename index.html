@@ -9,13 +9,14 @@
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #f7f4ed;
-      --paper: #fcfbf7;
-      --ink: #161513;
-      --muted: #666159;
-      --rule: #c9c3b8;
-      --accent: #b83227;
-      --highlight: #efeae0;
+      --bg: #111111;
+      --card-bg: #1a1a1a;
+      --text: #f4f4f0;
+      --muted: #a0a09a;
+      --border: #333330;
+      --accent: #e63946;
+      --highlight: #242422;
+      --gold: #f4a261;
     }
 
     * {
@@ -27,144 +28,146 @@
     body {
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
       background-color: var(--bg);
-      color: var(--ink);
+      color: var(--text);
       line-height: 1.45;
-      padding: 16px;
+      padding: 20px;
     }
 
-    .sheet {
-      max-width: 1320px;
+    .container {
+      max-width: 1360px;
       margin: 0 auto;
-      background: var(--paper);
-      border: 1px solid var(--rule);
-      padding: 28px 32px;
-      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
     }
 
     /* Masthead */
     .masthead {
-      border-top: 4px solid var(--ink);
-      border-bottom: 3px double var(--ink);
-      padding: 16px 0;
-      margin-bottom: 18px;
-      text-align: center;
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      padding: 24px 32px;
+      margin-bottom: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.5);
     }
 
-    .masthead-meta {
+    .masthead-top {
       display: flex;
       justify-content: space-between;
-      font-size: 0.75rem;
+      align-items: center;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 12px;
+      margin-bottom: 16px;
+      font-size: 0.8rem;
       font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.12em;
+      letter-spacing: 0.1em;
       color: var(--muted);
-      border-bottom: 1px solid var(--rule);
-      padding-bottom: 8px;
-      margin-bottom: 10px;
+      flex-wrap: wrap;
+      gap: 10px;
     }
 
     .masthead h1 {
       font-family: 'Playfair Display', Georgia, serif;
-      font-size: clamp(2.4rem, 5.5vw, 4.4rem);
+      font-size: clamp(2.5rem, 6vw, 4.2rem);
       font-weight: 900;
       letter-spacing: -0.02em;
       text-transform: uppercase;
-      line-height: 0.98;
+      line-height: 1;
+      margin-bottom: 8px;
     }
 
-    .masthead-tagline {
-      font-family: 'Playfair Display', Georgia, serif;
-      font-style: italic;
-      font-size: 1.05rem;
+    .masthead-sub {
+      font-size: 0.95rem;
       color: var(--muted);
-      margin-top: 8px;
+      font-weight: 500;
     }
 
-    /* Filter Bar */
+    /* Toolbar & Filters */
     .toolbar {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      padding: 16px 24px;
+      margin-bottom: 24px;
       display: flex;
       justify-content: space-between;
       align-items: center;
       flex-wrap: wrap;
-      gap: 12px;
-      padding-bottom: 14px;
-      margin-bottom: 22px;
-      border-bottom: 2px solid var(--ink);
+      gap: 16px;
     }
 
-    .region-tabs {
+    .region-filters {
       display: flex;
-      gap: 6px;
+      gap: 8px;
       flex-wrap: wrap;
     }
 
-    .tab-btn {
+    .filter-btn {
       background: transparent;
-      border: 1px solid var(--rule);
-      color: var(--ink);
-      padding: 6px 12px;
-      font-size: 0.78rem;
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 7px 14px;
+      font-size: 0.8rem;
       font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.06em;
+      letter-spacing: 0.05em;
       cursor: pointer;
-      transition: all 0.15s;
+      border-radius: 4px;
+      transition: all 0.2s;
     }
 
-    .tab-btn:hover, .tab-btn.active {
-      background: var(--ink);
-      color: var(--paper);
-      border-color: var(--ink);
+    .filter-btn:hover, .filter-btn.active {
+      background: var(--text);
+      color: var(--bg);
+      border-color: var(--text);
     }
 
-    .tab-btn.star-tab.active {
+    .filter-btn.star-btn.active {
       background: var(--accent);
       border-color: var(--accent);
       color: #fff;
     }
 
     .search-input {
-      padding: 7px 12px;
-      border: 1px solid var(--rule);
-      background: #fff;
-      font-size: 0.85rem;
-      width: 240px;
-      color: var(--ink);
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 8px 14px;
+      border-radius: 4px;
+      font-size: 0.9rem;
+      width: 260px;
     }
 
-    /* 3-Column Print Magazine Spread */
-    .magazine-columns {
-      column-count: 3;
-      column-gap: 32px;
-      column-rule: 1px solid var(--rule);
+    /* 3-Column Magazine Spread */
+    .magazine-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+      gap: 24px;
     }
 
-    .venue-block {
-      break-inside: avoid;
-      margin-bottom: 28px;
-      padding-bottom: 16px;
-      border-bottom: 2px solid var(--ink);
+    .venue-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
     }
 
     .venue-header {
+      background: #222220;
+      border-bottom: 2px solid var(--border);
+      padding: 14px 18px;
       display: flex;
       justify-content: space-between;
-      align-items: flex-start;
-      gap: 8px;
-      border-top: 2px solid var(--ink);
-      border-bottom: 1px solid var(--ink);
-      padding: 8px 0;
-      margin-bottom: 10px;
+      align-items: center;
     }
 
     .venue-title {
       font-family: 'Playfair Display', Georgia, serif;
-      font-size: 1.32rem;
+      font-size: 1.25rem;
       font-weight: 900;
-      line-height: 1.15;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
     }
 
-    .venue-sub {
+    .venue-location {
       font-size: 0.72rem;
       font-weight: 700;
       text-transform: uppercase;
@@ -173,38 +176,42 @@
       margin-top: 2px;
     }
 
-    .venue-star {
+    .star-venue-btn {
       background: none;
-      border: 1px solid var(--rule);
-      width: 30px;
-      height: 30px;
+      border: 1px solid var(--border);
+      width: 32px;
+      height: 32px;
       border-radius: 50%;
       cursor: pointer;
       font-size: 1rem;
       color: var(--muted);
-      flex-shrink: 0;
       display: flex;
       align-items: center;
       justify-content: center;
+      transition: all 0.2s;
     }
 
-    .venue-star.starred {
+    .star-venue-btn.starred {
       background: var(--accent);
       border-color: var(--accent);
       color: #fff;
     }
 
-    /* Show Rows inside each Venue */
+    .show-list {
+      padding: 6px 18px;
+      display: flex;
+      flex-direction: column;
+    }
+
     .show-row {
       display: flex;
-      align-items: baseline;
+      align-items: center;
       justify-content: space-between;
-      gap: 10px;
-      padding: 7px 4px;
-      border-bottom: 1px dotted var(--rule);
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
       text-decoration: none;
       color: inherit;
-      transition: background-color 0.12s;
+      transition: background 0.15s;
     }
 
     .show-row:last-child {
@@ -213,177 +220,174 @@
 
     .show-row:hover {
       background-color: var(--highlight);
+      padding-left: 6px;
+      padding-right: 6px;
+      margin-left: -6px;
+      margin-right: -6px;
     }
 
-    .show-left {
+    .show-info {
       display: flex;
-      align-items: baseline;
-      gap: 10px;
+      flex-direction: column;
+      gap: 2px;
       min-width: 0;
+      padding-right: 12px;
     }
 
     .show-date {
-      font-size: 0.78rem;
+      font-size: 0.75rem;
       font-weight: 700;
       text-transform: uppercase;
       color: var(--accent);
-      white-space: nowrap;
-      min-width: 72px;
+      letter-spacing: 0.05em;
     }
 
     .show-artist {
-      font-size: 0.92rem;
+      font-size: 0.95rem;
       font-weight: 600;
-      color: var(--ink);
+      color: var(--text);
     }
 
-    .new-pill {
-      display: inline-block;
+    .badge-wrapper {
+      display: flex;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .new-badge {
       background: var(--accent);
       color: #fff;
-      font-size: 0.62rem;
+      font-size: 0.6rem;
       font-weight: 700;
       text-transform: uppercase;
-      padding: 1px 5px;
-      border-radius: 2px;
-      margin-left: 5px;
-      vertical-align: middle;
-      letter-spacing: 0.04em;
-    }
-
-    .tix-tag {
-      font-size: 0.72rem;
-      font-weight: 700;
-      text-transform: uppercase;
+      padding: 2px 5px;
+      border-radius: 3px;
       letter-spacing: 0.05em;
-      color: var(--ink);
-      border: 1px solid var(--ink);
-      padding: 2px 6px;
-      white-space: nowrap;
-      flex-shrink: 0;
     }
 
-    .show-row:hover .tix-tag {
+    .tix-pill {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      border: 1px solid var(--border);
+      padding: 5px 12px;
+      border-radius: 4px;
+      background: var(--bg);
+      color: var(--text);
+      white-space: nowrap;
+      transition: all 0.2s;
+    }
+
+    .show-row:hover .tix-pill {
       background: var(--accent);
       border-color: var(--accent);
       color: #fff;
     }
 
-    .tix-tag.sold-out {
-      border-color: var(--rule);
+    .tix-pill.sold-out {
+      border-color: var(--border);
       color: var(--muted);
+      background: transparent;
     }
 
-    .status-msg {
+    .status-box {
+      grid-column: 1 / -1;
       text-align: center;
-      padding: 48px 16px;
+      padding: 60px 20px;
       color: var(--muted);
+      font-size: 1.1rem;
       font-family: 'Playfair Display', Georgia, serif;
-      font-size: 1.2rem;
     }
 
-    /* Tablet & Mobile Responsive */
-    @media (max-width: 1024px) {
-      .magazine-columns {
-        column-count: 2;
-      }
-    }
-
-    @media (max-width: 680px) {
-      body { padding: 8px; }
-      .sheet { padding: 18px 14px; }
-      .magazine-columns {
-        column-count: 1;
-      }
-      .search-input {
-        width: 100%;
-      }
-      .masthead-meta {
-        flex-direction: column;
-        gap: 4px;
-      }
+    @media (max-width: 768px) {
+      body { padding: 10px; }
+      .masthead { padding: 16px; }
+      .toolbar { flex-direction: column; align-items: stretch; }
+      .search-input { width: 100%; }
+      .magazine-grid { grid-template-columns: 1fr; }
     }
   </style>
 </head>
 <body>
 
-  <div class="sheet">
+  <div class="container">
     <header class="masthead">
-      <div class="masthead-meta">
-        <span>Upstate New York &amp; Regional Road-Trip Edition</span>
-        <span id="updated-stamp">Live Venue Directory</span>
+      <div class="masthead-top">
+        <span id="update-badge">Upstate New York &amp; Regional Road-Trip Edition</span>
+        <span>★ @DAVE_ROC</span>
       </div>
       <h1>Upstate Gig Guide</h1>
-      <div class="masthead-tagline">Rochester • Buffalo • Syracuse • Homer &amp; Finger Lakes • Toronto</div>
+      <div class="masthead-sub">Rochester • Buffalo • Syracuse • Homer &amp; Finger Lakes • Toronto</div>
     </header>
 
     <div class="toolbar">
-      <div class="region-tabs">
-        <button class="tab-btn active" data-region="ALL" onclick="setRegion('ALL')">All Rooms</button>
-        <button class="tab-btn" data-region="ROC" onclick="setRegion('ROC')">Rochester</button>
-        <button class="tab-btn" data-region="BUF" onclick="setRegion('BUF')">Buffalo</button>
-        <button class="tab-btn" data-region="SYR" onclick="setRegion('SYR')">Syracuse</button>
-        <button class="tab-btn" data-region="HOMER / FINGER LAKES" onclick="setRegion('HOMER / FINGER LAKES')">Homer / Finger Lakes</button>
-        <button class="tab-btn" data-region="TORONTO" onclick="setRegion('TORONTO')">Toronto</button>
-        <button class="tab-btn star-tab" id="lineup-btn" onclick="toggleLineupOnly()">★ My Lineup</button>
+      <div class="region-filters">
+        <button class="filter-btn active" data-region="ALL" onclick="setRegion('ALL')">All Markets</button>
+        <button class="filter-btn" data-region="ROC" onclick="setRegion('ROC')">Rochester</button>
+        <button class="filter-btn" data-region="BUF" onclick="setRegion('BUF')">Buffalo</button>
+        <button class="filter-btn" data-region="SYR" onclick="setRegion('SYR')">Syracuse</button>
+        <button class="filter-btn" data-region="HOMER / FINGER LAKES" onclick="setRegion('HOMER / FINGER LAKES')">Finger Lakes</button>
+        <button class="filter-btn" data-region="TORONTO" onclick="setRegion('TORONTO')">Toronto</button>
+        <button class="filter-btn star-btn" id="lineup-btn" onclick="toggleLineup()">★ My Lineup</button>
       </div>
-      <input type="text" class="search-input" id="search-input" placeholder="Filter by band or venue..." oninput="renderSpread()">
+      <input type="text" class="search-input" id="search-input" placeholder="Filter artist or venue..." oninput="renderApp()">
     </div>
 
-    <main id="spread-container">
-      <div class="status-msg">Loading venue calendars...</div>
+    <main class="magazine-grid" id="venues-container">
+      <div class="status-box">Loading venue directories &amp; live calendar feeds...</div>
     </main>
   </div>
 
   <script>
-    let allEvents = [];
+    let eventsData = [];
     let activeRegion = 'ALL';
     let lineupOnly = false;
     let starredVenues = JSON.parse(localStorage.getItem('ugg_starred_venues') || '[]');
 
-    async function init() {
+    async function loadData() {
       try {
         const res = await fetch('events.json?v=' + Date.now());
-        if (!res.ok) throw new Error('Failed to load events.json');
+        if (!res.ok) throw new Error('Failed to fetch events');
         const data = await res.json();
-        allEvents = data.events || [];
+        eventsData = data.events || [];
         if (data.updated_at) {
           const d = new Date(data.updated_at);
-          document.getElementById('updated-stamp').textContent =
+          document.getElementById('update-badge').textContent = 
             'Updated ' + d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
         }
-        renderSpread();
+        renderApp();
       } catch (err) {
-        document.getElementById('spread-container').innerHTML =
-          '<div class="status-msg">No shows loaded yet. Run the Daily Venue Scraper action in GitHub to populate events.json.</div>';
+        document.getElementById('venues-container').innerHTML = 
+          '<div class="status-box">Calendar syncing in progress. Trigger the scraper workflow in GitHub Actions!</div>';
       }
     }
 
     function setRegion(region) {
       activeRegion = region;
-      document.querySelectorAll('.region-tabs .tab-btn[data-region]').forEach(btn => {
-        btn.classList.toggle('active', btn.dataset.region === region);
+      document.querySelectorAll('.region-filters .filter-btn[data-region]').forEach(b => {
+        b.classList.toggle('active', b.dataset.region === region);
       });
-      renderSpread();
+      renderApp();
     }
 
-    function toggleLineupOnly() {
+    function toggleLineup() {
       lineupOnly = !lineupOnly;
       document.getElementById('lineup-btn').classList.toggle('active', lineupOnly);
-      renderSpread();
+      renderApp();
     }
 
-    function toggleVenueStar(venueId) {
+    function toggleStar(venueId) {
       if (starredVenues.includes(venueId)) {
         starredVenues = starredVenues.filter(id => id !== venueId);
       } else {
         starredVenues.push(venueId);
       }
       localStorage.setItem('ugg_starred_venues', JSON.stringify(starredVenues));
-      renderSpread();
+      renderApp();
     }
 
-    function formatShortDate(iso) {
+    function formatDate(iso) {
       const [y, m, d] = iso.split('-');
       const dt = new Date(Number(y), Number(m) - 1, Number(d));
       return dt.toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' });
@@ -393,11 +397,11 @@
       return (str || '').replace(/[&<>'"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', "'": '&#39;', '"': '&quot;' }[c]));
     }
 
-    function renderSpread() {
-      const container = document.getElementById('spread-container');
+    function renderApp() {
+      const container = document.getElementById('venues-container');
       const q = document.getElementById('search-input').value.trim().toLowerCase();
 
-      const filtered = allEvents.filter(ev => {
+      const filtered = eventsData.filter(ev => {
         if (activeRegion !== 'ALL' && ev.region !== activeRegion) return false;
         if (lineupOnly && !starredVenues.includes(ev.venue_id)) return false;
         if (q && !ev.artist.toLowerCase().includes(q) && !ev.venue_name.toLowerCase().includes(q) && !ev.city.toLowerCase().includes(q)) return false;
@@ -405,15 +409,14 @@
       });
 
       if (!filtered.length) {
-        container.innerHTML = '<div class="status-msg">No matching shows found for this filter.</div>';
+        container.innerHTML = '<div class="status-box">No upcoming shows match your current filters.</div>';
         return;
       }
 
-      // Group shows by venue so each room appears as its own editorial block
-      const byVenue = new Map();
+      const venueMap = new Map();
       for (const ev of filtered) {
-        if (!byVenue.has(ev.venue_id)) {
-          byVenue.set(ev.venue_id, {
+        if (!venueMap.has(ev.venue_id)) {
+          venueMap.set(ev.venue_id, {
             venue_id: ev.venue_id,
             venue_name: ev.venue_name,
             city: ev.city,
@@ -421,43 +424,44 @@
             shows: []
           });
         }
-        byVenue.get(ev.venue_id).shows.push(ev);
+        venueMap.get(ev.venue_id).shows.push(ev);
       }
 
-      const blocks = Array.from(byVenue.values()).map(v => {
+      container.innerHTML = Array.from(venueMap.values()).map(v => {
         const isStarred = starredVenues.includes(v.venue_id);
         const rows = v.shows.map(s => `
           <a class="show-row" href="${esc(s.ticket_url)}" target="_blank" rel="noopener">
-            <div class="show-left">
-              <span class="show-date">${formatShortDate(s.date)}</span>
-              <span class="show-artist">${esc(s.artist)}${s.is_new ? '<span class="new-pill">New</span>' : ''}</span>
+            <div class="show-info">
+              <span class="show-date">${formatDate(s.date)}</span>
+              <span class="show-artist">${esc(s.artist)}</span>
             </div>
-            ${s.sold_out
-              ? '<span class="tix-tag sold-out">Sold Out</span>'
-              : '<span class="tix-tag">Tix ↗</span>'}
+            <div class="badge-wrapper">
+              ${s.is_new ? '<span class="new-badge">New</span>' : ''}
+              ${s.sold_out 
+                ? '<span class="tix-pill sold-out">Sold Out</span>'
+                : '<span class="tix-pill">Tix ↗</span>'}
+            </div>
           </a>
         `).join('');
 
         return `
-          <section class="venue-block">
+          <div class="venue-card">
             <div class="venue-header">
               <div>
                 <h2 class="venue-title">${esc(v.venue_name)}</h2>
-                <div class="venue-sub">${esc(v.city)} • ${esc(v.region)}</div>
+                <div class="venue-location">${esc(v.city)} • ${esc(v.region)}</div>
               </div>
-              <button class="venue-star ${isStarred ? 'starred' : ''}" onclick="toggleVenueStar('${esc(v.venue_id)}')" title="Star this venue for My Lineup">
+              <button class="star-venue-btn ${isStarred ? 'starred' : ''}" onclick="toggleStar('${esc(v.venue_id)}')" title="Star venue">
                 ${isStarred ? '★' : '☆'}
               </button>
             </div>
             <div class="show-list">${rows}</div>
-          </section>
+          </div>
         `;
       }).join('');
-
-      container.innerHTML = `<div class="magazine-columns">${blocks}</div>`;
     }
 
-    init();
+    loadData();
   </script>
 </body>
 </html>
