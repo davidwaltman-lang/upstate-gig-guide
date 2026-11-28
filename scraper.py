@@ -1,3 +1,4 @@
+
 import json
 import re
 from datetime import datetime, timezone
@@ -24,6 +25,24 @@ MONTH_MAP = {
     "jul": 7, "july": 7, "aug": 8, "august": 8, "sep": 9, "sept": 9, "september": 9,
     "oct": 10, "october": 10, "nov": 11, "november": 11, "dec": 12, "december": 12
 }
+
+NOISE_TITLES = {
+    "events", "event", "tickets", "buy tickets", "get tickets", "more info",
+    "details", "info", "rsvp", "sold out", "view event", "calendar", "shows",
+    "upcoming events", "learn more", "read more"
+}
+
+def is_valid_title(title: str) -> bool:
+    if not title:
+        return False
+    clean = re.sub(r"\s+", " ", title).strip()
+    if len(clean) < 3 or len(clean) > 140:
+        return False
+    if clean.lower() in NOISE_TITLES:
+        return False
+    if infer_iso_date(clean) and len(clean) < 22:
+        return False
+    return True
 
 def apply_affiliate(url: str) -> str:
     if not url:
@@ -130,7 +149,7 @@ def extract_jsonld_events(soup: BeautifulSoup, venue: dict) -> list[dict]:
             elif isinstance(offers, list) and offers and isinstance(offers[0], dict) and offers[0].get("url"):
                 ticket_url = offers[0]["url"]
 
-            if not title or not start_raw:
+            if not is_valid_title(title) or not start_raw:
                 continue
 
             date_iso = start_raw[:10]
@@ -144,30 +163,88 @@ def extract_jsonld_events(soup: BeautifulSoup, venue: dict) -> list[dict]:
             found.append(build_event(venue, date_iso, title, ticket_url, "SoldOut" in status))
     return found
 
+def extract_eventbrite_org(html: str, soup: BeautifulSoup, venue: dict) -> list[dict]:
+    """Extracts events from Eventbrite organizer pages via embedded JSON or event links."""
+    found = []
+    seen = set()
+
+    # Check embedded Eventbrite event objects in script tags
+    for m in re.finditer(r'"name"\s*:\s*"([^"]{3,120})".*?"start_date"\s*:\s*"(20\d{2}-\d{2}-\d{2})".*?"url"\s*:\s*"(https://www\.eventbrite\.com/e/[^"]+)"', html):
+        title, date_iso, url = m.group(1), m.group(2), m.group(3)
+        if is_valid_title(title) and (date_iso, title.lower()) not in seen:
+            seen.add((date_iso, title.lower()))
+            found.append(build_event(venue, date_iso, title, url))
+
+    if found:
+        return found
+
+    for a in soup.find_all("a", href=re.compile(r"eventbrite\.com/e/")):
+        href = a["href"].split("?")[0]
+        container = a.find_parent(["article", "section", "li", "div"])
+        for _ in range(3):
+            if container and container.parent and len(container.get_text(" ", strip=True)) < 450:
+                container = container.parent
+        blob = container.get_text(" | ", strip=True) if container else a.get_text(" ", strip=True)
+        date_iso = infer_iso_date(blob)
+        heading = container.find(["h1", "h2", "h3", "h4"]) if container else None
+        title = heading.get_text(" ", strip=True) if heading else a.get_text(" ", strip=True)
+        if date_iso and is_valid_title(title) and (date_iso, title.lower()) not in seen:
+            seen.add((date_iso, title.lower()))
+            found.append(build_event(venue, date_iso, title, href, "sold out" in blob.lower()))
+    return found
+
+def extract_webflow_anthology(soup: BeautifulSoup, venue: dict) -> list[dict]:
+    found = []
+    seen = set()
+    for item in soup.select(".w-dyn-item"):
+        full_text = item.get_text(" | ", strip=True)
+        date_iso = infer_iso_date(full_text)
+        if not date_iso:
+            continue
+        segments = [s.strip() for s in full_text.split("|") if s.strip()]
+        title = ""
+        for seg in segments:
+            if not is_valid_title(seg):
+                continue
+            if re.match(r"^\d{1,2}:\d{2}\s*(am|pm)$", seg.lower()):
+                continue
+            title = seg
+            break
+        if not title:
+            continue
+        link = item.find("a", href=re.compile(r"eventbrite|ticketweb|theticketing|dice|tixr|etix|ticket", re.I)) or item.find("a", href=True)
+        ticket_url = link["href"] if link else venue["calendar_url"]
+        key = (date_iso, title.lower())
+        if key not in seen:
+            seen.add(key)
+            found.append(build_event(venue, date_iso, title, ticket_url, "sold out" in full_text.lower()))
+    return found
+
 def extract_generic_cards(soup: BeautifulSoup, venue: dict) -> list[dict]:
     found = []
     seen = set()
-    # Broad selectors covering WordPress events, list items, articles, and cards
     selectors = [
         "article", ".type-tribe_events", ".tribe-events-calendar-list__event",
-        "[class*='event']", "[class*='show']", "[class*='concert']",
-        "li", ".list-item", ".card"
+        ".eventlist-event", "[class*='event-item']", "[class*='event-card']",
+        "[class*='show-item']", "[class*='concert']", ".tw-section", "li"
     ]
     for card in soup.select(", ".join(selectors)):
         text = card.get_text(" | ", strip=True)
-        if len(text) < 10 or len(text) > 1200:
+        if len(text) < 12 or len(text) > 1200:
             continue
         date_iso = infer_iso_date(text)
         if not date_iso:
             continue
 
-        heading = card.find(["h1", "h2", "h3", "h4", "strong", "a"])
-        if not heading:
-            continue
-        title = heading.get_text(" ", strip=True)
-        if not title or len(title) < 3 or len(title) > 140:
-            continue
-        if infer_iso_date(title) and len(title) < 22:
+        # Prefer real semantic headings first, then meaningful links/bold text
+        title = ""
+        for tag in card.find_all(["h1", "h2", "h3", "h4", "strong", "a"]):
+            candidate = tag.get_text(" ", strip=True)
+            if is_valid_title(candidate):
+                title = candidate
+                break
+
+        if not title:
             continue
 
         link = card.find("a", href=re.compile(r"ticket|eventbrite|etix|tixr|ticketmaster|seetickets|dice|show|event", re.I)) or card.find("a", href=True)
@@ -187,6 +264,10 @@ def scrape_venue(venue: dict) -> list[dict]:
         soup = BeautifulSoup(resp.text, "html.parser")
 
         events = extract_jsonld_events(soup, venue)
+        if not events and venue.get("parser") == "eventbrite_org":
+            events = extract_eventbrite_org(resp.text, soup, venue)
+        if not events and venue.get("parser") == "webflow_anthology":
+            events = extract_webflow_anthology(soup, venue)
         if not events:
             events = extract_generic_cards(soup, venue)
         return events
@@ -209,7 +290,7 @@ def main():
 
     merged = {}
     for eid, ev in existing_events.items():
-        if ev.get("date", "") >= today_iso:
+        if ev.get("date", "") >= today_iso and is_valid_title(ev.get("artist", "")):
             merged[eid] = ev
 
     new_count = 0
@@ -219,7 +300,7 @@ def main():
         scraped = scrape_venue(venue)
         print(f"[INFO] {venue['name']}: {len(scraped)} events parsed")
         for ev in scraped:
-            if ev["date"] < today_iso:
+            if ev["date"] < today_iso or not is_valid_title(ev["artist"]):
                 continue
             if ev["id"] not in merged:
                 ev["first_seen"] = today_iso
