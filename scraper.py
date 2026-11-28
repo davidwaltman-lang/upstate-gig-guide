@@ -33,7 +33,7 @@ NOISE_TITLES = {
     "events", "event", "all events", "tickets", "buy tickets", "get tickets",
     "more info", "details", "info", "rsvp", "sold out", "view event",
     "calendar", "shows", "upcoming events", "learn more", "read more",
-    "google calendar", "ics", "map", "view map"
+    "google calendar", "ics", "map", "view map", "free"
 }
 
 def is_valid_title(title: str) -> bool:
@@ -43,7 +43,7 @@ def is_valid_title(title: str) -> bool:
     if len(clean) < 3 or len(clean) > 140:
         return False
     low = clean.lower().strip("•|/-: ")
-    if low in NOISE_TITLES or low.startswith("events"):
+    if low in NOISE_TITLES or low.startswith("events") or low.startswith("door time"):
         return False
     if infer_iso_date(clean) and len(clean) < 22:
         return False
@@ -165,22 +165,26 @@ def extract_jsonld_events(soup: BeautifulSoup, venue: dict) -> list[dict]:
     return found
 
 def extract_etix_events(soup: BeautifulSoup, venue: dict) -> list[dict]:
-    """Dedicated parser for Etix calendar listings (e.g., Town Ballroom, Westcott Theater)."""
+    """Robust parser for Town Ballroom and Etix list widgets."""
     found = []
     seen = set()
-    for item in soup.select(".list-item, .etix-event, [class*='event-item'], [class*='list-view-item']"):
+    for item in soup.select(".list-item, .etix-event, [class*='event-item'], .list-view-item"):
         text = item.get_text(" | ", strip=True)
         date_iso = infer_iso_date(text)
         if not date_iso:
             continue
-        title_el = item.select_one("h2, h3, h4, .list-item-title, .event-title, a[href*='details']")
+        
+        # Look specifically for the bold event title heading inside Etix rows
+        title_el = item.select_one("h2, h3, h4, .list-item-title, .event-title, strong")
         if not title_el:
             continue
         title = title_el.get_text(" ", strip=True)
         if not is_valid_title(title):
             continue
+
         link = item.find("a", href=re.compile(r"etix|ticket|details", re.I)) or item.find("a", href=True)
         ticket_url = link["href"] if link else venue["calendar_url"]
+        
         key = (date_iso, title.lower())
         if key not in seen:
             seen.add(key)
@@ -188,26 +192,34 @@ def extract_etix_events(soup: BeautifulSoup, venue: dict) -> list[dict]:
     return found
 
 def extract_squarespace_events(soup: BeautifulSoup, venue: dict) -> list[dict]:
-    """Dedicated parser for Squarespace event lists (e.g., The Horseshoe Tavern)."""
+    """Dedicated parser for Horseshoe Tavern homepage / event list."""
     found = []
     seen = set()
-    for item in soup.select(".eventlist-event"):
-        title_el = item.select_one(".eventlist-title, .eventlist-title-link, h1, h2, h3")
-        if not title_el:
+    for item in soup.select("ul li, .eventlist-event, div"):
+        text = item.get_text(" | ", strip=True)
+        date_iso = infer_iso_date(text)
+        if not date_iso:
             continue
-        title = title_el.get_text(" ", strip=True)
-        if not is_valid_title(title):
+        
+        # Extract artist/show text before door times or prices
+        parts = text.split("|")
+        title = ""
+        for p in parts:
+            p_clean = p.strip()
+            if is_valid_title(p_clean) and not "door time" in p_clean.lower() and not p_clean.startswith("$"):
+                title = p_clean
+                break
+
+        if not title:
             continue
-        time_el = item.select_one("time[datetime]")
-        date_iso = time_el["datetime"][:10] if time_el and time_el.get("datetime") else infer_iso_date(item.get_text(" ", strip=True))
-        if not date_iso or not re.match(r"^\d{4}-\d{2}-\d{2}$", date_iso):
-            continue
-        link = item.select_one("a[href*='ticket'], a[href*='showclix'], a[href*='eventbrite'], a[href*='dice'], a.eventlist-button, .eventlist-title-link")
-        ticket_url = link["href"] if link and link.get("href") else venue["calendar_url"]
+
+        link = item.find("a", href=re.compile(r"ticket|showclix|eventbrite|dice", re.I)) or item.find("a", href=True)
+        ticket_url = link["href"] if link else venue["calendar_url"]
+
         key = (date_iso, title.lower())
         if key not in seen:
             seen.add(key)
-            found.append(build_event(venue, date_iso, title, ticket_url, "sold out" in item.get_text(" ", strip=True).lower()))
+            found.append(build_event(venue, date_iso, title, ticket_url, "sold out" in text.lower()))
     return found
 
 def extract_generic_cards(soup: BeautifulSoup, venue: dict) -> list[dict]:
@@ -236,10 +248,9 @@ def extract_generic_cards(soup: BeautifulSoup, venue: dict) -> list[dict]:
         ticket_url = link["href"] if link else venue["calendar_url"]
 
         key = (date_iso, title.lower())
-        if key in seen:
-            continue
-        seen.add(key)
-        found.append(build_event(venue, date_iso, title, ticket_url, "sold out" in text.lower()))
+        if key not in seen:
+            seen.add(key)
+            found.append(build_event(venue, date_iso, title, ticket_url, "sold out" in text.lower()))
     return found
 
 def scrape_venue(venue: dict) -> list[dict]:
@@ -249,20 +260,14 @@ def scrape_venue(venue: dict) -> list[dict]:
         resp.raise_for_status()
         soup = BeautifulSoup(resp.text, "html.parser")
 
-        # 1. Check Squarespace (.eventlist-event for Horseshoe Tavern)
-        if soup.select_one(".eventlist-event"):
-            sq = extract_squarespace_events(soup, venue)
-            if sq:
-                return sq
-
-        # 2. Check JSON-LD
-        events = extract_jsonld_events(soup, venue)
-
-        # 3. Check Etix widgets (Town Ballroom, Westcott)
-        if not events and venue.get("parser") == "etix_venue":
+        events = []
+        if venue.get("parser") == "squarespace_events":
+            events = extract_squarespace_events(soup, venue)
+        elif venue.get("parser") == "etix_venue":
             events = extract_etix_events(soup, venue)
 
-        # 4. Fallback to generic cards
+        if not events:
+            events = extract_jsonld_events(soup, venue)
         if not events:
             events = extract_generic_cards(soup, venue)
             
