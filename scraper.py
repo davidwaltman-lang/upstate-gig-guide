@@ -1,14 +1,19 @@
 import json
 import re
+import time
 from datetime import datetime, timezone
 from urllib.parse import urljoin, urlencode, urlparse, parse_qs, urlunparse
 import requests
 from bs4 import BeautifulSoup
 
+# Realistic browser headers to bypass bot blocks and 403s
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
-    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
-    "Accept-Language": "en-US,en;q=0.9"
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8",
+    "Accept-Language": "en-US,en;q=0.5",
+    "Accept-Encoding": "gzip, deflate, br",
+    "Connection": "keep-alive",
+    "Upgrade-Insecure-Requests": "1",
 }
 
 AFFILIATE_PARAMS = {
@@ -176,6 +181,7 @@ def extract_generic_cards(soup: BeautifulSoup, venue: dict) -> list[dict]:
 
 def scrape_venue(venue: dict) -> list[dict]:
     try:
+        time.sleep(1.0) # Polite pause between requests
         resp = requests.get(venue["calendar_url"], headers=HEADERS, timeout=25)
         resp.raise_for_status()
         soup = BeautifulSoup(resp.text, "html.parser")
@@ -201,6 +207,7 @@ def main():
     except FileNotFoundError:
         existing_events = {}
 
+    # Accumulate all existing events that are in the future so we don't accidentally wipe working rooms
     merged = {eid: ev for eid, ev in existing_events.items() if ev.get("date", "") >= today_iso}
     new_count = 0
 
