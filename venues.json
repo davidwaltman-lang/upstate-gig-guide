@@ -4,8 +4,8 @@
     "name": "Water Street Music Hall",
     "city": "Rochester, NY",
     "region": "ROC",
-    "calendar_url": "https://www.eventbrite.com/o/water-street-music-hall-27416025129",
-    "parser": "eventbrite_organizer",
+    "calendar_url": "https://www.eventbrite.com/d/ny--rochester/water-street-music-hall/",
+    "parser": "eventbrite_search",
     "active": true
   },
   {
@@ -14,7 +14,7 @@
     "city": "Rochester, NY",
     "region": "ROC",
     "calendar_url": "https://www.anthologylive.com/shows",
-    "parser": "anthology_web",
+    "parser": "webflow_anthology",
     "active": true
   },
   {
@@ -31,8 +31,8 @@
     "name": "Photo City Music Hall",
     "city": "Rochester, NY",
     "region": "ROC",
-    "calendar_url": "https://www.eventbrite.com/o/photo-city-music-hall-30563847750",
-    "parser": "eventbrite_organizer",
+    "calendar_url": "https://www.eventbrite.com/d/ny--rochester/photo-city-music-hall/",
+    "parser": "eventbrite_search",
     "active": true
   },
   {
