@@ -150,18 +150,25 @@ def scrape_venue(venue: dict) -> list[dict]:
 def main():
     today_iso = datetime.now(timezone.utc).strftime("%Y-%m-%d")
 
+    # Safe loading of venues.json
     try:
         with open("venues.json", "r", encoding="utf-8") as f:
-            venues = json.load(f)
+            content = f.read().strip()
+            venues = json.loads(content) if content else []
     except Exception as e:
         print(f"[ERROR] Could not load venues.json: {e}")
         return
 
+    # Safe loading of events.json (handles empty/corrupt files automatically)
+    existing_events = {}
     try:
         with open("events.json", "r", encoding="utf-8") as f:
-            existing_data = json.load(f)
-            existing_events = {e["id"]: e for e in existing_data.get("events", [])}
-    except FileNotFoundError:
+            content = f.read().strip()
+            if content:
+                existing_data = json.loads(content)
+                existing_events = {e["id"]: e for e in existing_data.get("events", [])}
+    except Exception:
+        print("[INFO] events.json was empty or missing; starting fresh.")
         existing_events = {}
 
     merged = {eid: ev for eid, ev in existing_events.items() if ev.get("date", "") >= today_iso}
