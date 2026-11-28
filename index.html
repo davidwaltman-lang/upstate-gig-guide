@@ -3,31 +3,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Upstate Gig Guide — Live Music Calendar for Upstate New York & Beyond</title>
+  <title>Upstate Gig Guide — Live Music Magazine & Venue Directory</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,900;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg-color: #fcfbf9;
-      --text-color: #1a1917;
-      --accent-color: #b83a2e;
-      --accent-hover: #962e24;
-      --border-color: #d6d3cd;
-      --card-bg: #ffffff;
-      --tag-bg: #f0eee6;
-      --muted-text: #6b6860;
-    }
-
-    [data-theme="dark"] {
-      --bg-color: #141413;
-      --text-color: #f2f0eb;
-      --accent-color: #e05345;
-      --accent-hover: #f06a5c;
-      --border-color: #383632;
-      --card-bg: #1c1b1a;
-      --tag-bg: #282624;
-      --muted-text: #a3a098;
+      --bg: #f7f4ed;
+      --paper: #fcfbf7;
+      --ink: #161513;
+      --muted: #666159;
+      --rule: #c9c3b8;
+      --accent: #b83227;
+      --highlight: #efeae0;
     }
 
     * {
@@ -37,430 +25,439 @@
     }
 
     body {
-      font-family: 'Inter', sans-serif;
-      background-color: var(--bg-color);
-      color: var(--text-color);
-      line-height: 1.5;
-      padding: 20px;
-      transition: background-color 0.3s, color 0.3s;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      line-height: 1.45;
+      padding: 16px;
     }
 
-    .container {
-      max-width: 1200px;
+    .sheet {
+      max-width: 1320px;
       margin: 0 auto;
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      padding: 28px 32px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
     }
 
-    header {
-      border-bottom: 3px double var(--text-color);
-      padding-bottom: 20px;
-      margin-bottom: 24px;
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
+    /* Masthead */
+    .masthead {
+      border-top: 4px solid var(--ink);
+      border-bottom: 3px double var(--ink);
+      padding: 16px 0;
+      margin-bottom: 18px;
+      text-align: center;
     }
 
-    .header-top {
+    .masthead-meta {
       display: flex;
       justify-content: space-between;
-      align-items: flex-start;
-      flex-wrap: wrap;
-      gap: 16px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      border-bottom: 1px solid var(--rule);
+      padding-bottom: 8px;
+      margin-bottom: 10px;
     }
 
-    .masthead-title {
-      font-family: 'Playfair Display', serif;
-      font-size: clamp(2.5rem, 5vw, 4.5rem);
+    .masthead h1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(2.4rem, 5.5vw, 4.4rem);
       font-weight: 900;
       letter-spacing: -0.02em;
       text-transform: uppercase;
-      line-height: 1;
+      line-height: 0.98;
     }
 
-    .masthead-sub {
-      font-size: 0.95rem;
-      font-weight: 500;
-      color: var(--muted-text);
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
+    .masthead-tagline {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-style: italic;
+      font-size: 1.05rem;
+      color: var(--muted);
+      margin-top: 8px;
+    }
+
+    /* Filter Bar */
+    .toolbar {
       display: flex;
-      gap: 16px;
-      flex-wrap: wrap;
+      justify-content: space-between;
       align-items: center;
-    }
-
-    .header-actions {
-      display: flex;
+      flex-wrap: wrap;
       gap: 12px;
-      align-items: center;
+      padding-bottom: 14px;
+      margin-bottom: 22px;
+      border-bottom: 2px solid var(--ink);
     }
 
-    button.icon-btn {
-      background: var(--card-bg);
-      border: 1px solid var(--border-color);
-      color: var(--text-color);
-      padding: 8px 14px;
-      border-radius: 4px;
-      cursor: pointer;
-      font-weight: 600;
-      font-size: 0.85rem;
-      transition: all 0.2s;
-    }
-
-    button.icon-btn:hover {
-      border-color: var(--text-color);
-    }
-
-    .controls {
+    .region-tabs {
       display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 16px;
-      margin-bottom: 24px;
-      padding: 12px 0;
-      border-bottom: 1px solid var(--border-color);
-    }
-
-    .region-filters {
-      display: flex;
-      gap: 8px;
+      gap: 6px;
       flex-wrap: wrap;
     }
 
-    .filter-btn {
+    .tab-btn {
       background: transparent;
-      border: 1px solid var(--border-color);
-      color: var(--text-color);
+      border: 1px solid var(--rule);
+      color: var(--ink);
       padding: 6px 12px;
-      border-radius: 20px;
-      font-size: 0.85rem;
-      font-weight: 500;
-      cursor: pointer;
-      transition: all 0.2s;
-    }
-
-    .filter-btn.active, .filter-btn:hover {
-      background: var(--text-color);
-      color: var(--bg-color);
-      border-color: var(--text-color);
-    }
-
-    .search-box {
-      padding: 8px 14px;
-      border: 1px solid var(--border-color);
-      border-radius: 4px;
-      background: var(--card-bg);
-      color: var(--text-color);
-      font-size: 0.9rem;
-      width: 260px;
-    }
-
-    .gigs-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
-      gap: 20px;
-    }
-
-    .gig-card {
-      background: var(--card-bg);
-      border: 1px solid var(--border-color);
-      border-radius: 6px;
-      padding: 20px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      position: relative;
-      transition: transform 0.2s, box-shadow 0.2s;
-    }
-
-    .gig-card:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 6px 16px rgba(0,0,0,0.06);
-    }
-
-    .gig-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      margin-bottom: 12px;
-    }
-
-    .gig-date {
-      font-family: 'Playfair Display', serif;
-      font-size: 1.1rem;
+      font-size: 0.78rem;
       font-weight: 700;
-      color: var(--accent-color);
-    }
-
-    .star-btn {
-      background: none;
-      border: none;
-      cursor: pointer;
-      font-size: 1.2rem;
-      color: var(--border-color);
-      transition: color 0.2s;
-    }
-
-    .star-btn.starred {
-      color: #e5a900;
-    }
-
-    .gig-artist {
-      font-family: 'Playfair Display', serif;
-      font-size: 1.4rem;
-      font-weight: 700;
-      margin-bottom: 8px;
-      line-height: 1.2;
-    }
-
-    .gig-venue {
-      font-size: 0.95rem;
-      font-weight: 600;
-      color: var(--text-color);
-      margin-bottom: 4px;
-    }
-
-    .gig-location {
-      font-size: 0.85rem;
-      color: var(--muted-text);
-      margin-bottom: 16px;
-    }
-
-    .gig-footer {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      border-top: 1px solid var(--border-color);
-      padding-top: 12px;
-      margin-top: auto;
-    }
-
-    .badge {
-      background: var(--tag-bg);
-      color: var(--muted-text);
-      font-size: 0.75rem;
-      font-weight: 600;
-      padding: 4px 8px;
-      border-radius: 4px;
       text-transform: uppercase;
-      letter-spacing: 0.05em;
+      letter-spacing: 0.06em;
+      cursor: pointer;
+      transition: all 0.15s;
     }
 
-    .badge.new-badge {
-      background: var(--accent-color);
+    .tab-btn:hover, .tab-btn.active {
+      background: var(--ink);
+      color: var(--paper);
+      border-color: var(--ink);
+    }
+
+    .tab-btn.star-tab.active {
+      background: var(--accent);
+      border-color: var(--accent);
       color: #fff;
     }
 
-    .ticket-btn {
-      background: var(--text-color);
-      color: var(--bg-color);
-      text-decoration: none;
-      padding: 6px 14px;
-      border-radius: 4px;
+    .search-input {
+      padding: 7px 12px;
+      border: 1px solid var(--rule);
+      background: #fff;
       font-size: 0.85rem;
+      width: 240px;
+      color: var(--ink);
+    }
+
+    /* 3-Column Print Magazine Spread */
+    .magazine-columns {
+      column-count: 3;
+      column-gap: 32px;
+      column-rule: 1px solid var(--rule);
+    }
+
+    .venue-block {
+      break-inside: avoid;
+      margin-bottom: 28px;
+      padding-bottom: 16px;
+      border-bottom: 2px solid var(--ink);
+    }
+
+    .venue-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+      border-top: 2px solid var(--ink);
+      border-bottom: 1px solid var(--ink);
+      padding: 8px 0;
+      margin-bottom: 10px;
+    }
+
+    .venue-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.32rem;
+      font-weight: 900;
+      line-height: 1.15;
+    }
+
+    .venue-sub {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .venue-star {
+      background: none;
+      border: 1px solid var(--rule);
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      cursor: pointer;
+      font-size: 1rem;
+      color: var(--muted);
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .venue-star.starred {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+
+    /* Show Rows inside each Venue */
+    .show-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 7px 4px;
+      border-bottom: 1px dotted var(--rule);
+      text-decoration: none;
+      color: inherit;
+      transition: background-color 0.12s;
+    }
+
+    .show-row:last-child {
+      border-bottom: none;
+    }
+
+    .show-row:hover {
+      background-color: var(--highlight);
+    }
+
+    .show-left {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .show-date {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--accent);
+      white-space: nowrap;
+      min-width: 72px;
+    }
+
+    .show-artist {
+      font-size: 0.92rem;
       font-weight: 600;
-      transition: background 0.2s;
+      color: var(--ink);
     }
 
-    .ticket-btn:hover {
-      background: var(--accent-color);
+    .new-pill {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      font-size: 0.62rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      padding: 1px 5px;
+      border-radius: 2px;
+      margin-left: 5px;
+      vertical-align: middle;
+      letter-spacing: 0.04em;
     }
 
-    .ticket-btn.sold-out {
-      background: var(--border-color);
-      color: var(--muted-text);
-      pointer-events: none;
+    .tix-tag {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--ink);
+      border: 1px solid var(--ink);
+      padding: 2px 6px;
+      white-space: nowrap;
+      flex-shrink: 0;
     }
 
-    .loading-state, .empty-state {
+    .show-row:hover .tix-tag {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+
+    .tix-tag.sold-out {
+      border-color: var(--rule);
+      color: var(--muted);
+    }
+
+    .status-msg {
       text-align: center;
-      padding: 60px 20px;
-      font-size: 1.1rem;
-      color: var(--muted-text);
-      grid-column: 1 / -1;
+      padding: 48px 16px;
+      color: var(--muted);
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.2rem;
     }
 
-    @media (max-width: 600px) {
-      body { padding: 12px; }
-      .search-box { width: 100%; }
-      .controls { flex-direction: column; align-items: stretch; }
+    /* Tablet & Mobile Responsive */
+    @media (max-width: 1024px) {
+      .magazine-columns {
+        column-count: 2;
+      }
+    }
+
+    @media (max-width: 680px) {
+      body { padding: 8px; }
+      .sheet { padding: 18px 14px; }
+      .magazine-columns {
+        column-count: 1;
+      }
+      .search-input {
+        width: 100%;
+      }
+      .masthead-meta {
+        flex-direction: column;
+        gap: 4px;
+      }
     }
   </style>
 </head>
 <body>
 
-  <div class="container">
-    <header>
-      <div class="header-top">
-        <div>
-          <h1 class="masthead-title">Upstate Gig Guide</h1>
-          <div class="masthead-sub">
-            <span>Rochester</span> • <span>Buffalo</span> • <span>Syracuse</span> • <span>Finger Lakes</span> • <span>Toronto</span>
-          </div>
-        </div>
-        <div class="header-actions">
-          <button class="icon-btn" id="starred-filter-btn" onclick="toggleStarredOnly()">★ My Lineup</button>
-          <button class="icon-btn" onclick="toggleTheme()">🌓 Theme</button>
-        </div>
+  <div class="sheet">
+    <header class="masthead">
+      <div class="masthead-meta">
+        <span>Upstate New York &amp; Regional Road-Trip Edition</span>
+        <span id="updated-stamp">Live Venue Directory</span>
       </div>
+      <h1>Upstate Gig Guide</h1>
+      <div class="masthead-tagline">Rochester • Buffalo • Syracuse • Homer &amp; Finger Lakes • Toronto</div>
     </header>
 
-    <div class="controls">
-      <div class="region-filters" id="region-filters">
-        <button class="filter-btn active" onclick="setRegion('ALL')">All Regions</button>
-        <button class="filter-btn" onclick="setRegion('ROC')">Rochester</button>
-        <button class="filter-btn" onclick="setRegion('BUF')">Buffalo</button>
-        <button class="filter-btn" onclick="setRegion('SYR')">Syracuse</button>
-        <button class="filter-btn" onclick="setRegion('HOMER / FINGER LAKES')">Finger Lakes / Homer</button>
-        <button class="filter-btn" onclick="setRegion('TORONTO')">Toronto</button>
+    <div class="toolbar">
+      <div class="region-tabs">
+        <button class="tab-btn active" data-region="ALL" onclick="setRegion('ALL')">All Rooms</button>
+        <button class="tab-btn" data-region="ROC" onclick="setRegion('ROC')">Rochester</button>
+        <button class="tab-btn" data-region="BUF" onclick="setRegion('BUF')">Buffalo</button>
+        <button class="tab-btn" data-region="SYR" onclick="setRegion('SYR')">Syracuse</button>
+        <button class="tab-btn" data-region="HOMER / FINGER LAKES" onclick="setRegion('HOMER / FINGER LAKES')">Homer / Finger Lakes</button>
+        <button class="tab-btn" data-region="TORONTO" onclick="setRegion('TORONTO')">Toronto</button>
+        <button class="tab-btn star-tab" id="lineup-btn" onclick="toggleLineupOnly()">★ My Lineup</button>
       </div>
-      <input type="text" class="search-box" id="search-input" placeholder="Search artist, venue, city..." oninput="filterGigs()">
+      <input type="text" class="search-input" id="search-input" placeholder="Filter by band or venue..." oninput="renderSpread()">
     </div>
 
-    <main class="gigs-grid" id="gigs-container">
-      <div class="loading-state">Loading upcoming shows across Upstate New York...</div>
+    <main id="spread-container">
+      <div class="status-msg">Loading venue calendars...</div>
     </main>
   </div>
 
   <script>
-    let allGigs = [];
-    let currentRegion = 'ALL';
-    let starredOnly = false;
-    let starredIds = JSON.parse(localStorage.getItem('upstate_starred') || '[]');
+    let allEvents = [];
+    let activeRegion = 'ALL';
+    let lineupOnly = false;
+    let starredVenues = JSON.parse(localStorage.getItem('ugg_starred_venues') || '[]');
 
-    async function loadGigs() {
+    async function init() {
       try {
-        const response = await fetch('events.json');
-        if (!response.ok) throw new Error('Could not load events data');
-        const data = await response.json();
-        allGigs = data.events || [];
-        renderGigs();
+        const res = await fetch('events.json?v=' + Date.now());
+        if (!res.ok) throw new Error('Failed to load events.json');
+        const data = await res.json();
+        allEvents = data.events || [];
+        if (data.updated_at) {
+          const d = new Date(data.updated_at);
+          document.getElementById('updated-stamp').textContent =
+            'Updated ' + d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+        }
+        renderSpread();
       } catch (err) {
-        document.getElementById('gigs-container').innerHTML = `
-          <div class="empty-state">
-            <h3>Calendar syncing in progress</h3>
-            <p>The daily scraper is assembling upcoming shows. Check back in a moment or run the workflow on GitHub!</p>
-          </div>
-        `;
+        document.getElementById('spread-container').innerHTML =
+          '<div class="status-msg">No shows loaded yet. Run the Daily Venue Scraper action in GitHub to populate events.json.</div>';
       }
-    }
-
-    function renderGigs() {
-      const container = document.getElementById('gigs-container');
-      const searchTerm = document.getElementById('search-input').value.toLowerCase();
-
-      let filtered = allGigs.filter(gig => {
-        const matchesRegion = currentRegion === 'ALL' || gig.region === currentRegion;
-        const matchesSearch = gig.artist.toLowerCase().includes(searchTerm) ||
-                              gig.venue_name.toLowerCase().includes(searchTerm) ||
-                              gig.city.toLowerCase().includes(searchTerm);
-        const matchesStarred = !starredOnly || starredIds.includes(gig.id);
-        return matchesRegion && matchesSearch && matchesStarred;
-      });
-
-      if (filtered.length === 0) {
-        container.innerHTML = `
-          <div class="empty-state">
-            <h3>No shows found</h3>
-            <p>Try adjusting your region filters or search terms.</p>
-          </div>
-        `;
-        return;
-      }
-
-      container.innerHTML = filtered.map(gig => {
-        const isStarred = starredIds.includes(gig.id);
-        const dateFormatted = formatDate(gig.date);
-        return `
-          <div class="gig-card">
-            <div>
-              <div class="gig-header">
-                <span class="gig-date">${dateFormatted}</span>
-                <button class="star-btn ${isStarred ? 'starred' : ''}" onclick="toggleStar('${gig.id}')" title="Save to My Lineup">
-                  ${isStarred ? '★' : '☆'}
-                </button>
-              </div>
-              <h2 class="gig-artist">${escapeHtml(gig.artist)}</h2>
-              <div class="gig-venue">${escapeHtml(gig.venue_name)}</div>
-              <div class="gig-location">${escapeHtml(gig.city)}</div>
-            </div>
-            <div class="gig-footer">
-              <div>
-                ${gig.is_new ? '<span class="badge new-badge">New</span>' : ''}
-                <span class="badge">${escapeHtml(gig.region)}</span>
-              </div>
-              ${gig.sold_out 
-                ? '<span class="ticket-btn sold-out">Sold Out</span>'
-                : `<a href="${escapeAttr(gig.ticket_url)}" target="_blank" rel="noopener" class="ticket-btn">Tix ↗</a>`
-              }
-            </div>
-          </div>
-        `;
-      }).join('');
     }
 
     function setRegion(region) {
-      currentRegion = region;
-      document.querySelectorAll('.region-filters .filter-btn').forEach(btn => {
-        btn.classList.toggle('active', btn.textContent.toLowerCase().includes(region.toLowerCase()) || (region === 'ALL' && btn.textContent === 'All Regions'));
+      activeRegion = region;
+      document.querySelectorAll('.region-tabs .tab-btn[data-region]').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.region === region);
       });
-      renderGigs();
+      renderSpread();
     }
 
-    function toggleStarredOnly() {
-      starredOnly = !starredOnly;
-      const btn = document.getElementById('starred-filter-btn');
-      btn.style.borderColor = starredOnly ? 'var(--accent-color)' : 'var(--border-color)';
-      btn.style.color = starredOnly ? 'var(--accent-color)' : 'var(--text-color)';
-      renderGigs();
+    function toggleLineupOnly() {
+      lineupOnly = !lineupOnly;
+      document.getElementById('lineup-btn').classList.toggle('active', lineupOnly);
+      renderSpread();
     }
 
-    function toggleStar(id) {
-      if (starredIds.includes(id)) {
-        starredIds = starredIds.filter(item => item !== id);
+    function toggleVenueStar(venueId) {
+      if (starredVenues.includes(venueId)) {
+        starredVenues = starredVenues.filter(id => id !== venueId);
       } else {
-        starredIds.push(id);
+        starredVenues.push(venueId);
       }
-      localStorage.setItem('upstate_starred', JSON.stringify(starredIds));
-      renderGigs();
+      localStorage.setItem('ugg_starred_venues', JSON.stringify(starredVenues));
+      renderSpread();
     }
 
-    function filterGigs() {
-      renderGigs();
+    function formatShortDate(iso) {
+      const [y, m, d] = iso.split('-');
+      const dt = new Date(Number(y), Number(m) - 1, Number(d));
+      return dt.toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' });
     }
 
-    function formatDate(dateStr) {
-      try {
-        const [year, month, day] = dateStr.split('-');
-        const date = new Date(year, month - 1, day);
-        return date.toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' });
-      } catch (e) {
-        return dateStr;
+    function esc(str) {
+      return (str || '').replace(/[&<>'"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', "'": '&#39;', '"': '&quot;' }[c]));
+    }
+
+    function renderSpread() {
+      const container = document.getElementById('spread-container');
+      const q = document.getElementById('search-input').value.trim().toLowerCase();
+
+      const filtered = allEvents.filter(ev => {
+        if (activeRegion !== 'ALL' && ev.region !== activeRegion) return false;
+        if (lineupOnly && !starredVenues.includes(ev.venue_id)) return false;
+        if (q && !ev.artist.toLowerCase().includes(q) && !ev.venue_name.toLowerCase().includes(q) && !ev.city.toLowerCase().includes(q)) return false;
+        return true;
+      });
+
+      if (!filtered.length) {
+        container.innerHTML = '<div class="status-msg">No matching shows found for this filter.</div>';
+        return;
       }
+
+      // Group shows by venue so each room appears as its own editorial block
+      const byVenue = new Map();
+      for (const ev of filtered) {
+        if (!byVenue.has(ev.venue_id)) {
+          byVenue.set(ev.venue_id, {
+            venue_id: ev.venue_id,
+            venue_name: ev.venue_name,
+            city: ev.city,
+            region: ev.region,
+            shows: []
+          });
+        }
+        byVenue.get(ev.venue_id).shows.push(ev);
+      }
+
+      const blocks = Array.from(byVenue.values()).map(v => {
+        const isStarred = starredVenues.includes(v.venue_id);
+        const rows = v.shows.map(s => `
+          <a class="show-row" href="${esc(s.ticket_url)}" target="_blank" rel="noopener">
+            <div class="show-left">
+              <span class="show-date">${formatShortDate(s.date)}</span>
+              <span class="show-artist">${esc(s.artist)}${s.is_new ? '<span class="new-pill">New</span>' : ''}</span>
+            </div>
+            ${s.sold_out
+              ? '<span class="tix-tag sold-out">Sold Out</span>'
+              : '<span class="tix-tag">Tix ↗</span>'}
+          </a>
+        `).join('');
+
+        return `
+          <section class="venue-block">
+            <div class="venue-header">
+              <div>
+                <h2 class="venue-title">${esc(v.venue_name)}</h2>
+                <div class="venue-sub">${esc(v.city)} • ${esc(v.region)}</div>
+              </div>
+              <button class="venue-star ${isStarred ? 'starred' : ''}" onclick="toggleVenueStar('${esc(v.venue_id)}')" title="Star this venue for My Lineup">
+                ${isStarred ? '★' : '☆'}
+              </button>
+            </div>
+            <div class="show-list">${rows}</div>
+          </section>
+        `;
+      }).join('');
+
+      container.innerHTML = `<div class="magazine-columns">${blocks}</div>`;
     }
 
-    function escapeHtml(str) {
-      return (str || '').replace(/[&<>'"]/g, 
-        tag => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', "'": '&#39;', '"': '&quot;' }[tag] || tag)
-      );
-    }
-
-    function escapeAttr(str) {
-      return (str || '').replace(/"/g, '&quot;');
-    }
-
-    function toggleTheme() {
-      const current = document.documentElement.getAttribute('data-theme');
-      const next = current === 'dark' ? 'light' : 'dark';
-      document.documentElement.setAttribute('data-theme', next);
-      localStorage.setItem('upstate_theme', next);
-    }
-
-    if (localStorage.getItem('upstate_theme') === 'dark') {
-      document.documentElement.setAttribute('data-theme', 'dark');
-    }
-
-    loadGigs();
+    init();
   </script>
 </body>
 </html>
