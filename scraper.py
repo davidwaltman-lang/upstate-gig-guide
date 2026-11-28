@@ -2,7 +2,7 @@ import json
 import re
 import time
 from datetime import datetime, timezone
-from urllib.parse import urljoin, urlencode, urlparse, parse_qs, urlunparse
+from urllib.parse import urljoin, urlparse
 import requests
 from bs4 import BeautifulSoup
 
@@ -10,16 +10,6 @@ HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8",
     "Accept-Language": "en-US,en;q=0.5",
-    "Accept-Encoding": "gzip, deflate, br",
-    "Connection": "keep-alive",
-    "Upgrade-Insecure-Requests": "1",
-}
-
-AFFILIATE_PARAMS = {
-    "ticketmaster.com": {"camefrom": "CFC_BUYAT_YOUR_ID"},
-    "stubhub.com": {"gcid": "YOUR_STUBHUB_ID"},
-    "vividseats.com": {"wsUser": "YOUR_VIVID_ID"},
-    "seatgeek.com": {"aid": "YOUR_SEATGEEK_ID"},
 }
 
 MONTH_MAP = {
@@ -32,8 +22,7 @@ MONTH_MAP = {
 NOISE_TITLES = {
     "events", "event", "all events", "tickets", "buy tickets", "get tickets",
     "more info", "details", "info", "rsvp", "sold out", "view event",
-    "calendar", "shows", "upcoming events", "learn more", "read more",
-    "google calendar", "ics", "map", "view map", "free"
+    "calendar", "shows", "upcoming events", "learn more", "read more"
 }
 
 def is_valid_title(title: str) -> bool:
@@ -42,25 +31,9 @@ def is_valid_title(title: str) -> bool:
     clean = re.sub(r"\s+", " ", title).strip()
     if len(clean) < 3 or len(clean) > 140:
         return False
-    low = clean.lower().strip("•|/-: ")
-    if low in NOISE_TITLES or low.startswith("events") or low.startswith("door time"):
-        return False
-    if infer_iso_date(clean) and len(clean) < 22:
+    if clean.lower() in NOISE_TITLES:
         return False
     return True
-
-def apply_affiliate(url: str) -> str:
-    if not url:
-        return ""
-    parsed = urlparse(url)
-    host = parsed.netloc.lower().replace("www.", "")
-    for domain, params in AFFILIATE_PARAMS.items():
-        if domain in host and not any("YOUR_" in v for v in params.values()):
-            query = parse_qs(parsed.query)
-            for k, v in params.items():
-                query[k] = [v]
-            return urlunparse(parsed._replace(query=urlencode(query, doseq=True)))
-    return url
 
 def infer_iso_date(text: str) -> str | None:
     if not text:
@@ -90,29 +63,9 @@ def infer_iso_date(text: str) -> str | None:
             return datetime(year, month, day).strftime("%Y-%m-%d")
         except ValueError:
             return None
-
-    m_slash = re.search(r"\b(\d{1,2})/(\d{1,2})(?:/(20\d{2}|\d{2}))?\b", text)
-    if m_slash:
-        month, day = int(m_slash.group(1)), int(m_slash.group(2))
-        now = datetime.now(timezone.utc)
-        if m_slash.group(3):
-            y = int(m_slash.group(3))
-            year = y + 2000 if y < 100 else y
-        else:
-            year = now.year
-            try:
-                if (now - datetime(year, month, day, tzinfo=timezone.utc)).days > 30:
-                    year += 1
-            except ValueError:
-                return None
-        try:
-            return datetime(year, month, day).strftime("%Y-%m-%d")
-        except ValueError:
-            return None
-
     return None
 
-def build_event(venue: dict, date_iso: str, title: str, ticket_url: str, sold_out: bool = False) -> dict:
+def build_event(venue: dict, date_iso: str, title: str, ticket_url: str) -> dict:
     clean_title = re.sub(r"\s+", " ", title).strip()
     slug = re.sub(r"[^a-z0-9]+", "-", clean_title.lower()).strip("-")[:40]
     return {
@@ -123,86 +76,30 @@ def build_event(venue: dict, date_iso: str, title: str, ticket_url: str, sold_ou
         "region": venue["region"],
         "date": date_iso,
         "artist": clean_title,
-        "ticket_url": apply_affiliate(urljoin(venue["calendar_url"], ticket_url or venue["calendar_url"])),
-        "sold_out": sold_out or ("SOLD OUT" in clean_title.upper())
+        "ticket_url": urljoin(venue["calendar_url"], ticket_url or venue["calendar_url"]),
+        "sold_out": "SOLD OUT" in clean_title.upper()
     }
 
-def extract_jsonld_events(soup: BeautifulSoup, venue: dict) -> list[dict]:
-    found = []
-    for script in soup.find_all("script", type="application/ld+json"):
-        raw = script.string or ""
-        try:
-            data = json.loads(raw)
-        except json.JSONDecodeError:
-            continue
-
-        items = data if isinstance(data, list) else data.get("@graph", [data])
-        for item in items:
-            if not isinstance(item, dict):
-                continue
-            item_type = item.get("@type", "")
-            types = item_type if isinstance(item_type, list) else [item_type]
-            if not any(t in ("Event", "MusicEvent", "ComedyEvent", "Festival") for t in types):
-                continue
-
-            title = (item.get("name") or "").strip()
-            start_raw = (item.get("startDate") or "").strip()
-            ticket_url = (item.get("url") or "").strip()
-            offers = item.get("offers")
-            if isinstance(offers, dict) and offers.get("url"):
-                ticket_url = offers["url"]
-            elif isinstance(offers, list) and offers and isinstance(offers[0], dict) and offers[0].get("url"):
-                ticket_url = offers[0]["url"]
-
-            if not is_valid_title(title) or not start_raw:
-                continue
-
-            date_iso = start_raw[:10]
-            if not re.match(r"^\d{4}-\d{2}-\d{2}$", date_iso):
-                continue
-
-            found.append(build_event(venue, date_iso, title, ticket_url))
-    return found
-
-def extract_etix_events(soup: BeautifulSoup, venue: dict) -> list[dict]:
+def extract_webflow_anthology(soup: BeautifulSoup, venue: dict) -> list[dict]:
     found = []
     seen = set()
-    # Target Etix item containers where title and date coexist
-    for item in soup.select(".list-item, .etix-event, [class*='event-item'], .list-view-item, article"):
+    for item in soup.select(".w-dyn-item"):
         text = item.get_text(" | ", strip=True)
         date_iso = infer_iso_date(text)
         if not date_iso:
             continue
-        
-        # Grab the headline title element specifically
-        title_el = item.select_one("h2, h3, h4, .list-item-title, .event-title, a[href*='details']")
-        if not title_el:
+        heading = item.find(["h1", "h2", "h3", "h4", "strong", "a"])
+        if not heading:
             continue
-        title = title_el.get_text(" ", strip=True)
+        title = heading.get_text(" ", strip=True)
         if not is_valid_title(title):
             continue
-
-        link = item.find("a", href=re.compile(r"etix|ticket|details", re.I)) or item.find("a", href=True)
+        link = item.find("a", href=True)
         ticket_url = link["href"] if link else venue["calendar_url"]
-        
         key = (date_iso, title.lower())
         if key not in seen:
             seen.add(key)
-            found.append(build_event(venue, date_iso, title, ticket_url, "sold out" in text.lower()))
-    return found
-
-def extract_squarespace_json(resp_text: str, venue: dict) -> list[dict]:
-    found = []
-    seen = set()
-    # Squarespace embeds items in JSON format within script tags or item collections
-    for m in re.finditer(r'"title"\s*:\s*"([^"]{3,100})".*?"startDate"\s*:\s*(\d{10,13})', resp_text):
-        title, ts = m.group(1), int(m.group(2))
-        if ts > 10000000000:
-            ts //= 1000
-        date_iso = datetime.fromtimestamp(ts, tz=timezone.utc).strftime("%Y-%m-%d")
-        if is_valid_title(title) and (date_iso, title.lower()) not in seen:
-            seen.add((date_iso, title.lower()))
-            found.append(build_event(venue, date_iso, title, venue["calendar_url"]))
+            found.append(build_event(venue, date_iso, title, ticket_url))
     return found
 
 def extract_generic_cards(soup: BeautifulSoup, venue: dict) -> list[dict]:
@@ -223,13 +120,13 @@ def extract_generic_cards(soup: BeautifulSoup, venue: dict) -> list[dict]:
         if not is_valid_title(title):
             continue
 
-        link = card.find("a", href=re.compile(r"ticket|eventbrite|etix|tixr|ticketmaster|show|event", re.I)) or card.find("a", href=True)
+        link = card.find("a", href=re.compile(r"ticket|eventbrite|etix|tixr|show|event", re.I)) or card.find("a", href=True)
         ticket_url = link["href"] if link else venue["calendar_url"]
 
         key = (date_iso, title.lower())
         if key not in seen:
             seen.add(key)
-            found.append(build_event(venue, date_iso, title, ticket_url, "sold out" in text.lower()))
+            found.append(build_event(venue, date_iso, title, ticket_url))
     return found
 
 def scrape_venue(venue: dict) -> list[dict]:
@@ -240,16 +137,10 @@ def scrape_venue(venue: dict) -> list[dict]:
         soup = BeautifulSoup(resp.text, "html.parser")
 
         events = []
-        if venue.get("parser") == "squarespace_json":
-            events = extract_squarespace_json(resp.text, venue)
-        elif venue.get("parser") == "etix_venue":
-            events = extract_etix_events(soup, venue)
-
-        if not events:
-            events = extract_jsonld_events(soup, venue)
+        if venue.get("parser") == "webflow_anthology":
+            events = extract_webflow_anthology(soup, venue)
         if not events:
             events = extract_generic_cards(soup, venue)
-            
         return events
     except Exception as exc:
         print(f"[WARN] Failed scraping {venue['name']}: {exc}")
@@ -285,8 +176,6 @@ def main():
                 new_count += 1
             else:
                 ev["first_seen"] = merged[ev["id"]].get("first_seen", today_iso)
-                days_old = (datetime.strptime(today_iso, "%Y-%m-%d") - datetime.strptime(ev["first_seen"], "%Y-%m-%d")).days
-                ev["is_new"] = days_old <= 7
             merged[ev["id"]] = ev
 
     sorted_events = sorted(merged.values(), key=lambda x: (x["date"], x["venue_name"], x["artist"]))
@@ -301,7 +190,7 @@ def main():
     with open("events.json", "w", encoding="utf-8") as f:
         json.dump(output, f, indent=2, ensure_ascii=False)
 
-    print(f"[DONE] Saved {len(sorted_events)} active shows ({new_count} newly added).")
+    print(f"[DONE] Saved {len(sorted_events)} active shows.")
 
 if __name__ == "__main__":
     main()
