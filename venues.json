@@ -4,8 +4,8 @@
     "name": "Water Street Music Hall",
     "city": "Rochester, NY",
     "region": "ROC",
-    "calendar_url": "https://www.eventbrite.com/o/water-street-music-hall-27416025129",
-    "parser": "eventbrite_org",
+    "calendar_url": "https://www.eventbrite.com/d/ny--rochester/water-street-music-hall/",
+    "parser": "eventbrite_search",
     "active": true
   },
   {
@@ -31,8 +31,8 @@
     "name": "Photo City Music Hall",
     "city": "Rochester, NY",
     "region": "ROC",
-    "calendar_url": "https://www.eventbrite.com/o/photo-city-music-hall-17633506928",
-    "parser": "eventbrite_org",
+    "calendar_url": "https://www.eventbrite.com/d/ny--rochester/photo-city-music-hall/",
+    "parser": "eventbrite_search",
     "active": true
   },
   {
@@ -58,7 +58,7 @@
     "name": "The Bug Jar",
     "city": "Rochester, NY",
     "region": "ROC",
-    "calendar_url": "https://www.bugjar.com/events/",
+    "calendar_url": "https://bugjar.com/",
     "parser": "wordpress_events",
     "active": true
   },
