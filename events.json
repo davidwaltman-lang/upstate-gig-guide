@@ -1,196 +1,1333 @@
-import json
-import re
-import time
-from datetime import datetime, timezone
-from urllib.parse import urljoin, urlencode, urlparse, parse_qs, urlunparse
-import requests
-from bs4 import BeautifulSoup
-
-HEADERS = {
-    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
-    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8",
-    "Accept-Language": "en-US,en;q=0.5",
-}
-
-MONTH_MAP = {
-    "jan": 1, "january": 1, "feb": 2, "february": 2, "mar": 3, "march": 3,
-    "apr": 4, "april": 4, "may": 5, "jun": 6, "june": 6,
-    "jul": 7, "july": 7, "aug": 8, "august": 8, "sep": 9, "sept": 9, "september": 9,
-    "oct": 10, "october": 10, "nov": 11, "november": 11, "dec": 12, "december": 12
-}
-
-NOISE_TITLES = {
-    "events", "event", "all events", "tickets", "buy tickets", "get tickets",
-    "more info", "details", "info", "rsvp", "sold out", "view event",
-    "calendar", "shows", "upcoming events", "learn more", "read more"
-}
-
-def is_valid_title(title: str) -> bool:
-    if not title:
-        return False
-    clean = re.sub(r"\s+", " ", title).strip()
-    if len(clean) < 3 or len(clean) > 140:
-        return False
-    if clean.lower() in NOISE_TITLES:
-        return False
-    return True
-
-def infer_iso_date(text: str) -> str | None:
-    if not text:
-        return None
-    m_iso = re.search(r"\b(20\d{2})-(\d{2})-(\d{2})\b", text)
-    if m_iso:
-        return f"{m_iso.group(1)}-{m_iso.group(2)}-{m_iso.group(3)}"
-
-    m_word = re.search(
-        r"\b(Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:t(?:ember)?)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\.?\s+(\d{1,2})(?:st|nd|rd|th)?(?:,?\s+(20\d{2}))?\b",
-        text,
-        re.IGNORECASE
-    )
-    if m_word:
-        month = MONTH_MAP[m_word.group(1).lower().rstrip(".")]
-        day = int(m_word.group(2))
-        now = datetime.now(timezone.utc)
-        year = int(m_word.group(3)) if m_word.group(3) else now.year
-        if not m_word.group(3):
-            try:
-                candidate = datetime(year, month, day, tzinfo=timezone.utc)
-                if (now - candidate).days > 30:
-                    year += 1
-            except ValueError:
-                return None
-        try:
-            return datetime(year, month, day).strftime("%Y-%m-%d")
-        except ValueError:
-            return None
-    return None
-
-def build_event(venue: dict, date_iso: str, title: str, ticket_url: str) -> dict:
-    clean_title = re.sub(r"\s+", " ", title).strip()
-    slug = re.sub(r"[^a-z0-9]+", "-", clean_title.lower()).strip("-")[:40]
-    return {
-        "id": f"{venue['id']}-{date_iso}-{slug}",
-        "venue_id": venue["id"],
-        "venue_name": venue["name"],
-        "city": venue["city"],
-        "region": venue["region"],
-        "date": date_iso,
-        "artist": clean_title,
-        "ticket_url": urljoin(venue["calendar_url"], ticket_url or venue["calendar_url"]),
-        "sold_out": "SOLD OUT" in clean_title.upper()
+{
+  "updated_at": "2026-11-28T23:47:25.781089+00:00",
+  "total_events": 102,
+  "new_today": 102,
+  "events": [
+    {
+      "id": "funk-n-waffles-syr-2026-11-28-ruha-w-s-g-the-chops-w-emma-derhak",
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "city": "Syracuse, NY",
+      "region": "SYR",
+      "date": "2026-11-28",
+      "artist": "RUHA w/s/g The Chops w/ Emma Derhak",
+      "ticket_url": "https://www.ticketweb.com/event/ruha-wsg-the-chops-w-funk-n-waffles-tickets/14383754?REFID=clientsitewp",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "iron-smoke-roc-2026-11-28-m80-s",
+      "venue_id": "iron-smoke-roc",
+      "venue_name": "Iron Smoke Distillery",
+      "city": "Fairport, NY",
+      "region": "ROC",
+      "date": "2026-11-28",
+      "artist": "M80’s",
+      "ticket_url": "https://ironsmokedistillery.com/event/m80s-7/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "lovin-cup-roc-2026-11-28-the-smiths-etc-tribute-to-the-smiths",
+      "venue_id": "lovin-cup-roc",
+      "venue_name": "Lovin' Cup",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-11-28",
+      "artist": "THE SMITHS etc (Tribute to The Smiths)",
+      "ticket_url": "https://lovincup.com/event/the-smiths-etc-tribute-to-the-smiths/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "bug-jar-roc-2026-11-28-saturday-november-28th",
+      "venue_id": "bug-jar-roc",
+      "venue_name": "The Bug Jar",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-11-28",
+      "artist": "SATURDAY NOVEMBER 28TH",
+      "ticket_url": "https://www.ticketweb.com/event/sevared-fest-extremely-rotten-the-bug-jar-tickets/14386154?theme=bugjar",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "funk-n-waffles-syr-2026-11-29-jazz-jam",
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "city": "Syracuse, NY",
+      "region": "SYR",
+      "date": "2026-11-29",
+      "artist": "Jazz Jam",
+      "ticket_url": "https://www.ticketweb.com/event/jazz-jam-funk-n-waffles-tickets/14700693?REFID=clientsitewp",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "funk-n-waffles-syr-2026-11-29-open-mic-hosted-by-attamizk-friends",
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "city": "Syracuse, NY",
+      "region": "SYR",
+      "date": "2026-11-29",
+      "artist": "Open mic hosted by Attamizk & friends",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-hosted-by-attamizk-funk-n-waffles-tickets/14734233?REFID=clientsitewp",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "iron-smoke-roc-2026-11-29-croon-tunes-by-rich-greene-acoustic",
+      "venue_id": "iron-smoke-roc",
+      "venue_name": "Iron Smoke Distillery",
+      "city": "Fairport, NY",
+      "region": "ROC",
+      "date": "2026-11-29",
+      "artist": "Croon Tunes by Rich Greene: Acoustic",
+      "ticket_url": "https://ironsmokedistillery.com/event/croon-tuunes-by-rich-greene-acoustic-2/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "lovin-cup-roc-2026-11-29-bill-kirchen-s-honky-tonk-holiday-show-p",
+      "venue_id": "lovin-cup-roc",
+      "venue_name": "Lovin' Cup",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-11-29",
+      "artist": "Bill Kirchenâs Honky Tonk Holiday Show: presented by Bop Shop Records",
+      "ticket_url": "https://lovincup.com/event/bill-kirchens-honky-tonk-holiday-show-presented-by-bop-shop-records/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "funk-n-waffles-syr-2026-11-30-dead-night-w-wolfman-jack",
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "city": "Syracuse, NY",
+      "region": "SYR",
+      "date": "2026-11-30",
+      "artist": "DEAD NIGHT w/ Wolfman Jack",
+      "ticket_url": "https://www.ticketweb.com/event/dead-night-w-wolfman-jack-funk-n-waffles-tickets/15059603?REFID=clientsitewp",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "lovin-cup-roc-2026-11-30-closed-for-a-private-event-after-6pm",
+      "venue_id": "lovin-cup-roc",
+      "venue_name": "Lovin' Cup",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-11-30",
+      "artist": "CLOSED FOR A PRIVATE EVENT AFTER 6PM",
+      "ticket_url": "https://lovincup.com/event/closed-for-a-private-event-after-6pm/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "iron-smoke-roc-2026-12-01-monthly-smartphone-music-trivia",
+      "venue_id": "iron-smoke-roc",
+      "venue_name": "Iron Smoke Distillery",
+      "city": "Fairport, NY",
+      "region": "ROC",
+      "date": "2026-12-01",
+      "artist": "Monthly Smartphone Music Trivia",
+      "ticket_url": "https://ironsmokedistillery.com/event/monthly-smartttphone-music-trivia/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "lovin-cup-roc-2026-12-01-open-mic-night",
+      "venue_id": "lovin-cup-roc",
+      "venue_name": "Lovin' Cup",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-01",
+      "artist": "OPEN MIC NIGHT",
+      "ticket_url": "https://lovincup.com/event/open-mic-night-21/2026-12-01/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "babeville-buf-2026-12-02-the-mid-week-vibe-xlix",
+      "venue_id": "babeville-buf",
+      "venue_name": "Babeville (Asbury Hall)",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2026-12-02",
+      "artist": "The Mid-Week Vibe XLIX",
+      "ticket_url": "https://babevillebuffalo.com/events/the-mid-week-vibe-xlix/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "iron-smoke-roc-2026-12-02-live-band-karaoke-sing-with-a-live-rocks",
+      "venue_id": "iron-smoke-roc",
+      "venue_name": "Iron Smoke Distillery",
+      "city": "Fairport, NY",
+      "region": "ROC",
+      "date": "2026-12-02",
+      "artist": "Live Band Karaoke – Sing with a live Rockstar Band!",
+      "ticket_url": "https://ironsmokedistillery.com/event/live-band-karaoke-sing-with-a-live-rockstar-band-5/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "lovin-cup-roc-2026-12-02-rit-popular-music-collective-night-ft-av",
+      "venue_id": "lovin-cup-roc",
+      "venue_name": "Lovin' Cup",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-02",
+      "artist": "RIT Popular Music Collective Night ft. Avoca, Stand in Place, The Second Places & Fruit of Our Labor",
+      "ticket_url": "https://lovincup.com/event/rit-popular-music-collective-night-5/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "babeville-buf-2026-12-03-the-buffalodown-home-for-the-holidays-be",
+      "venue_id": "babeville-buf",
+      "venue_name": "Babeville (Asbury Hall)",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2026-12-03",
+      "artist": "The Buffalodown: Home for the Holidays, benefiting Compass House",
+      "ticket_url": "https://babevillebuffalo.com/events/the-buffalodown-home-for-the-holidays-benefiting-compass-house/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "funk-n-waffles-syr-2026-12-03-su-records-presents-anthony-martinelli-m",
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "city": "Syracuse, NY",
+      "region": "SYR",
+      "date": "2026-12-03",
+      "artist": "SU RECORDS presents: ANTHONY MARTINELLI + MARLENE RODRIGUEZ w/s/g Maria Profili",
+      "ticket_url": "https://www.ticketweb.com/event/su-records-presents-anthony-martinelli-funk-n-waffles-tickets/14418974?REFID=clientsitewp",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "iron-smoke-roc-2026-12-03-rusty-nickel",
+      "venue_id": "iron-smoke-roc",
+      "venue_name": "Iron Smoke Distillery",
+      "city": "Fairport, NY",
+      "region": "ROC",
+      "date": "2026-12-03",
+      "artist": "Rusty Nickel",
+      "ticket_url": "https://ironsmokedistillery.com/event/rusty-nickel/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "babeville-buf-2026-12-04-ariella-nicolaas",
+      "venue_id": "babeville-buf",
+      "venue_name": "Babeville (Asbury Hall)",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2026-12-04",
+      "artist": "Ariella & Nicolaas",
+      "ticket_url": "https://babevillebuffalo.com/events/ariella-nicolaas/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "funk-n-waffles-syr-2026-12-04-amber-martin-the-fruit-stand-loveday-the",
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "city": "Syracuse, NY",
+      "region": "SYR",
+      "date": "2026-12-04",
+      "artist": "AMBER MARTIN & THE FRUIT STAND + LOVEDAY & THE SOIREE",
+      "ticket_url": "https://www.ticketweb.com/event/amber-martin-the-fruit-funk-n-waffles-tickets/14370444?REFID=clientsitewp",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "iron-smoke-roc-2026-12-04-claudia-hoyser-and-candy",
+      "venue_id": "iron-smoke-roc",
+      "venue_name": "Iron Smoke Distillery",
+      "city": "Fairport, NY",
+      "region": "ROC",
+      "date": "2026-12-04",
+      "artist": "Claudia Hoyser and Candy",
+      "ticket_url": "https://ironsmokedistillery.com/event/claudia-hoyser-and-candy/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "lovin-cup-roc-2026-12-04-same-holiday-show-different-title",
+      "venue_id": "lovin-cup-roc",
+      "venue_name": "Lovin' Cup",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-04",
+      "artist": "“Same Holiday Show, Different Title!”",
+      "ticket_url": "https://lovincup.com/event/same-holiday-show-different-title/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "bug-jar-roc-2026-12-04-friday-december-4th",
+      "venue_id": "bug-jar-roc",
+      "venue_name": "The Bug Jar",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-04",
+      "artist": "FRIDAY DECEMBER 4TH",
+      "ticket_url": "https://www.ticketweb.com/event/hillside-special-santa-toy-drive-the-bug-jar-tickets/15065033?theme=bugjar",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "funk-n-waffles-syr-2026-12-05-annie-in-the-water-fungkshui",
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "city": "Syracuse, NY",
+      "region": "SYR",
+      "date": "2026-12-05",
+      "artist": "Annie In The Water + Fungkshui",
+      "ticket_url": "https://www.ticketweb.com/event/annie-in-the-water-funk-n-waffles-tickets/14280024?REFID=clientsitewp",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "iron-smoke-roc-2026-12-05-roc-academy",
+      "venue_id": "iron-smoke-roc",
+      "venue_name": "Iron Smoke Distillery",
+      "city": "Fairport, NY",
+      "region": "ROC",
+      "date": "2026-12-05",
+      "artist": "ROC ACADEMY",
+      "ticket_url": "https://ironsmokedistillery.com/event/roc-academy-week-2/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "lovin-cup-roc-2026-12-05-same-holiday-show-different-title",
+      "venue_id": "lovin-cup-roc",
+      "venue_name": "Lovin' Cup",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-05",
+      "artist": "“Same Holiday Show, Different Title!”",
+      "ticket_url": "https://lovincup.com/event/same-holiday-show-different-title-2/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "bug-jar-roc-2026-12-05-saturday-december-5th",
+      "venue_id": "bug-jar-roc",
+      "venue_name": "The Bug Jar",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-05",
+      "artist": "SATURDAY DECEMBER 5TH",
+      "ticket_url": "https://www.ticketweb.com/event/big-bs-bday-bash-ft-the-bug-jar-tickets/14446614?theme=bugjar",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "babeville-buf-2026-12-06-junior-jerry-jam-holiday-market-shakedow",
+      "venue_id": "babeville-buf",
+      "venue_name": "Babeville (Asbury Hall)",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2026-12-06",
+      "artist": "Junior Jerry Jam Holiday Market Shakedown Street with Big Martha",
+      "ticket_url": "https://babevillebuffalo.com/events/junior-jerry-jam-holiday-market-shakedown-street/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "funk-n-waffles-syr-2026-12-06-jazz-jam",
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "city": "Syracuse, NY",
+      "region": "SYR",
+      "date": "2026-12-06",
+      "artist": "Jazz Jam",
+      "ticket_url": "https://www.ticketweb.com/event/jazz-jam-funk-n-waffles-tickets/14700663?REFID=clientsitewp",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "funk-n-waffles-syr-2026-12-06-open-mic-hosted-by-attamizk-friends",
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "city": "Syracuse, NY",
+      "region": "SYR",
+      "date": "2026-12-06",
+      "artist": "Open mic hosted by Attamizk & friends",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-hosted-by-attamizk-funk-n-waffles-tickets/14734333?REFID=clientsitewp",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "lovin-cup-roc-2026-12-06-same-holiday-show-different-title",
+      "venue_id": "lovin-cup-roc",
+      "venue_name": "Lovin' Cup",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-06",
+      "artist": "“Same Holiday Show, Different Title!”",
+      "ticket_url": "https://lovincup.com/event/same-holiday-show-different-title-3/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "funk-n-waffles-syr-2026-12-07-dead-night-w-grateful-upstate-toodeloo",
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "city": "Syracuse, NY",
+      "region": "SYR",
+      "date": "2026-12-07",
+      "artist": "'DEAD NIGHT w/ Grateful Upstate Toodeloo",
+      "ticket_url": "https://www.ticketweb.com/event/dead-night-w-grateful-upstate-funk-n-waffles-tickets/14409024?REFID=clientsitewp",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "lovin-cup-roc-2026-12-07-geeks-who-drink-trivia-night",
+      "venue_id": "lovin-cup-roc",
+      "venue_name": "Lovin' Cup",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-07",
+      "artist": "âGEEKS WHO DRINKâ TRIVIA NIGHT",
+      "ticket_url": "https://lovincup.com/event/geeks-who-drink-trivia-night-new-starting-time-7pm/2026-12-07/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "iron-smoke-roc-2026-12-08-acoustic-session-dallas-greene",
+      "venue_id": "iron-smoke-roc",
+      "venue_name": "Iron Smoke Distillery",
+      "city": "Fairport, NY",
+      "region": "ROC",
+      "date": "2026-12-08",
+      "artist": "Acoustic Session: Dallas Greene",
+      "ticket_url": "https://ironsmokedistillery.com/event/acoustic-session-dallas-greene/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "lovin-cup-roc-2026-12-08-open-mic-night",
+      "venue_id": "lovin-cup-roc",
+      "venue_name": "Lovin' Cup",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-08",
+      "artist": "OPEN MIC NIGHT",
+      "ticket_url": "https://lovincup.com/event/open-mic-night-21/2026-12-08/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "iron-smoke-roc-2026-12-09-acoustic-session-josh-ketchum",
+      "venue_id": "iron-smoke-roc",
+      "venue_name": "Iron Smoke Distillery",
+      "city": "Fairport, NY",
+      "region": "ROC",
+      "date": "2026-12-09",
+      "artist": "Acoustic Session: Josh Ketchum",
+      "ticket_url": "https://ironsmokedistillery.com/event/acoustic-session-josh-kechum/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "lovin-cup-roc-2026-12-09-an-irish-christmas-with-john-doyle-cathi",
+      "venue_id": "lovin-cup-roc",
+      "venue_name": "Lovin' Cup",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-09",
+      "artist": "AN IRISH CHRISTMAS with John Doyle, Cathie Ryan, and Mick McAuley",
+      "ticket_url": "https://lovincup.com/event/an-irish-christmas-with-john-doyle-cathie-ryan-and-mick-mcauley/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "babeville-buf-2026-12-10-chris-trapper",
+      "venue_id": "babeville-buf",
+      "venue_name": "Babeville (Asbury Hall)",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2026-12-10",
+      "artist": "Chris Trapper",
+      "ticket_url": "https://babevillebuffalo.com/events/chris-trapper-13/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "funk-n-waffles-syr-2026-12-10-hayley-jane-band-organ-fairchild",
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "city": "Syracuse, NY",
+      "region": "SYR",
+      "date": "2026-12-10",
+      "artist": "HAYLEY JANE BAND + ORGAN FAIRCHILD",
+      "ticket_url": "https://www.ticketweb.com/event/hayley-jane-band-organ-funk-n-waffles-tickets/14307964?REFID=clientsitewp",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "lovin-cup-roc-2026-12-10-kelley-s-heroes-presents-wilco-etc",
+      "venue_id": "lovin-cup-roc",
+      "venue_name": "Lovin' Cup",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-10",
+      "artist": "Kelley’s Heroes Presents: Wilco Etc.",
+      "ticket_url": "https://lovincup.com/event/kelleys-heroes-presents-wilco-etc/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "babeville-buf-2026-12-11-nikki-timothy-chooi-double",
+      "venue_id": "babeville-buf",
+      "venue_name": "Babeville (Asbury Hall)",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2026-12-11",
+      "artist": "Nikki & Timothy Chooi: Double",
+      "ticket_url": "https://babevillebuffalo.com/events/nikki-timothy-chooi-double/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "funk-n-waffles-syr-2026-12-11-the-nasty-flyers-a-tribute-to-phish",
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "city": "Syracuse, NY",
+      "region": "SYR",
+      "date": "2026-12-11",
+      "artist": "THE NASTY FLYERS • A TRIBUTE TO PHISH",
+      "ticket_url": "https://www.ticketweb.com/event/the-nasty-flyers-a-funk-n-waffles-tickets/14370644?REFID=clientsitewp",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "iron-smoke-roc-2026-12-11-dial-up",
+      "venue_id": "iron-smoke-roc",
+      "venue_name": "Iron Smoke Distillery",
+      "city": "Fairport, NY",
+      "region": "ROC",
+      "date": "2026-12-11",
+      "artist": "Dial Up",
+      "ticket_url": "https://ironsmokedistillery.com/event/dial-upp/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "babeville-buf-2026-12-12-musicians-of-buffalo-christmas-rocks-con",
+      "venue_id": "babeville-buf",
+      "venue_name": "Babeville (Asbury Hall)",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2026-12-12",
+      "artist": "Musicians of Buffalo: Christmas Rocks Concert",
+      "ticket_url": "https://babevillebuffalo.com/events/musicians-of-buffalo-christmas-rocks-concert-3/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "funk-n-waffles-syr-2026-12-12-dead-man-s-waltz-triple-tribute-to-the-d",
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "city": "Syracuse, NY",
+      "region": "SYR",
+      "date": "2026-12-12",
+      "artist": "DEAD MAN'S WALTZ - Triple Tribute To The Dead, Allmans & The Band",
+      "ticket_url": "https://www.ticketweb.com/event/dead-mans-waltz-funk-n-waffles-tickets/14327904?REFID=clientsitewp",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "iron-smoke-roc-2026-12-12-bb-dang",
+      "venue_id": "iron-smoke-roc",
+      "venue_name": "Iron Smoke Distillery",
+      "city": "Fairport, NY",
+      "region": "ROC",
+      "date": "2026-12-12",
+      "artist": "BB DANG",
+      "ticket_url": "https://ironsmokedistillery.com/event/bb-dang-3/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "funk-n-waffles-syr-2026-12-13-jazz-jam",
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "city": "Syracuse, NY",
+      "region": "SYR",
+      "date": "2026-12-13",
+      "artist": "Jazz Jam",
+      "ticket_url": "https://www.ticketweb.com/event/jazz-jam-funk-n-waffles-tickets/14700473?REFID=clientsitewp",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "funk-n-waffles-syr-2026-12-13-possessed-by-paul-james-coleman-williams",
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "city": "Syracuse, NY",
+      "region": "SYR",
+      "date": "2026-12-13",
+      "artist": "POSSESSED BY PAUL JAMES + COLEMAN WILLIAMS",
+      "ticket_url": "https://www.ticketweb.com/event/possessed-by-paul-james-funk-n-waffles-tickets/14327894?REFID=clientsitewp",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "iron-smoke-roc-2026-12-13-acoustic-sunset-sessions-griffin-wiegel",
+      "venue_id": "iron-smoke-roc",
+      "venue_name": "Iron Smoke Distillery",
+      "city": "Fairport, NY",
+      "region": "ROC",
+      "date": "2026-12-13",
+      "artist": "Acoustic Sunset Sessions: Griffin Wiegel",
+      "ticket_url": "https://ironsmokedistillery.com/event/acoustic-session-griffin-wiegell/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "funk-n-waffles-syr-2026-12-14-dead-night-w-half-past-dead",
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "city": "Syracuse, NY",
+      "region": "SYR",
+      "date": "2026-12-14",
+      "artist": "'DEAD NIGHT w/ Half Past Dead",
+      "ticket_url": "https://www.ticketweb.com/event/dead-night-w-half-past-funk-n-waffles-tickets/14409034?REFID=clientsitewp",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "iron-smoke-roc-2026-12-15-silver-arrow-band",
+      "venue_id": "iron-smoke-roc",
+      "venue_name": "Iron Smoke Distillery",
+      "city": "Fairport, NY",
+      "region": "ROC",
+      "date": "2026-12-15",
+      "artist": "Silver Arrow Band",
+      "ticket_url": "https://ironsmokedistillery.com/event/silver-arrow-band/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "funk-n-waffles-syr-2026-12-17-free-show-colin-aberdeen",
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "city": "Syracuse, NY",
+      "region": "SYR",
+      "date": "2026-12-17",
+      "artist": "FREE SHOW - Colin Aberdeen",
+      "ticket_url": "https://www.ticketweb.com/event/free-show-colin-funk-n-waffles-tickets/14437824?REFID=clientsitewp",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "funk-n-waffles-syr-2026-12-18-pat-tato-the-baked-potatoes-part-time-ge",
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "city": "Syracuse, NY",
+      "region": "SYR",
+      "date": "2026-12-18",
+      "artist": "PAT TATO & THE BAKED POTATOES + PART TIME GENIUS + HIGH PINES",
+      "ticket_url": "https://www.ticketweb.com/event/pat-tato-the-baked-funk-n-waffles-tickets/14380744?REFID=clientsitewp",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "funk-n-waffles-syr-2026-12-19-stars-over-everest",
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "city": "Syracuse, NY",
+      "region": "SYR",
+      "date": "2026-12-19",
+      "artist": "Stars Over Everest",
+      "ticket_url": "https://www.ticketweb.com/event/stars-over-everest-funk-n-waffles-tickets/14402044?REFERRAL_ID=tmfeed?REFID=clientsitewp",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "babeville-buf-2026-12-20-american-football-with-she-s-green",
+      "venue_id": "babeville-buf",
+      "venue_name": "Babeville (Asbury Hall)",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2026-12-20",
+      "artist": "American Football with She's Green",
+      "ticket_url": "https://babevillebuffalo.com/events/american-football/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "funk-n-waffles-syr-2026-12-20-jazz-jam",
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "city": "Syracuse, NY",
+      "region": "SYR",
+      "date": "2026-12-20",
+      "artist": "Jazz Jam",
+      "ticket_url": "https://www.ticketweb.com/event/jazz-jam-funk-n-waffles-tickets/14700643?REFID=clientsitewp",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "funk-n-waffles-syr-2026-12-20-open-mic-hosted-by-attamizk-friends",
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "city": "Syracuse, NY",
+      "region": "SYR",
+      "date": "2026-12-20",
+      "artist": "Open mic hosted by Attamizk & friends",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-hosted-by-attamizk-funk-n-waffles-tickets/14734083?REFID=clientsitewp",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "funk-n-waffles-syr-2026-12-21-dead-night-w-lady-in-red",
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "city": "Syracuse, NY",
+      "region": "SYR",
+      "date": "2026-12-21",
+      "artist": "'DEAD NIGHT w/ Lady in Red",
+      "ticket_url": "https://www.ticketweb.com/event/dead-night-w-lady-in-funk-n-waffles-tickets/14409054?REFID=clientsitewp",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "funk-n-waffles-syr-2026-12-26-ky-mcclinton-free-show",
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "city": "Syracuse, NY",
+      "region": "SYR",
+      "date": "2026-12-26",
+      "artist": "KY MCCLINTON - Free Show!",
+      "ticket_url": "https://www.ticketweb.com/event/ky-mcclinton-free-funk-n-waffles-tickets/14393094?REFID=clientsitewp",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "funk-n-waffles-syr-2026-12-27-jazz-jam",
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "city": "Syracuse, NY",
+      "region": "SYR",
+      "date": "2026-12-27",
+      "artist": "Jazz Jam",
+      "ticket_url": "https://www.ticketweb.com/event/jazz-jam-funk-n-waffles-tickets/14700433?REFID=clientsitewp",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "funk-n-waffles-syr-2026-12-27-open-mic-hosted-by-attamizk-friends",
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "city": "Syracuse, NY",
+      "region": "SYR",
+      "date": "2026-12-27",
+      "artist": "Open mic hosted by Attamizk & friends",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-hosted-by-attamizk-funk-n-waffles-tickets/14734303?REFID=clientsitewp",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "funk-n-waffles-syr-2026-12-28-dead-night-w-pearly-baker-s-best",
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "city": "Syracuse, NY",
+      "region": "SYR",
+      "date": "2026-12-28",
+      "artist": "'DEAD NIGHT w/ Pearly Baker's Best",
+      "ticket_url": "https://www.ticketweb.com/event/dead-night-w-pearly-bakers-funk-n-waffles-tickets/14409064?REFID=clientsitewp",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "funk-n-waffles-syr-2026-12-31-nye-w-small-batch",
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "city": "Syracuse, NY",
+      "region": "SYR",
+      "date": "2026-12-31",
+      "artist": "NYE w/ SMALL BATCH",
+      "ticket_url": "https://www.ticketweb.com/event/nye-w-small-batch-funk-n-waffles-tickets/15059563?REFID=clientsitewp",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "funk-n-waffles-syr-2027-01-02-t-3-w-s-g-tbd",
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "city": "Syracuse, NY",
+      "region": "SYR",
+      "date": "2027-01-02",
+      "artist": "T.3 w/s/g TBD",
+      "ticket_url": "https://www.ticketweb.com/event/t3-wsg-tbd-funk-n-waffles-tickets/14396314?REFID=clientsitewp",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "funk-n-waffles-syr-2027-01-04-dead-night-w-timbers-of-fennario",
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "city": "Syracuse, NY",
+      "region": "SYR",
+      "date": "2027-01-04",
+      "artist": "'DEAD NIGHT w/ Timbers of Fennario",
+      "ticket_url": "https://www.ticketweb.com/event/dead-night-w-timbers-of-funk-n-waffles-tickets/15073773?REFID=clientsitewp",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "babeville-buf-2027-01-08-the-strictly-hip-january-residency-night",
+      "venue_id": "babeville-buf",
+      "venue_name": "Babeville (Asbury Hall)",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2027-01-08",
+      "artist": "The Strictly Hip: January Residency Night 1",
+      "ticket_url": "https://babevillebuffalo.com/events/the-strictly-hip-january-residency-2027-night-1/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "funk-n-waffles-syr-2027-01-08-the-faux-paws",
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "city": "Syracuse, NY",
+      "region": "SYR",
+      "date": "2027-01-08",
+      "artist": "THE FAUX PAWS",
+      "ticket_url": "https://www.ticketweb.com/event/the-faux-paws-funk-n-waffles-tickets/15059583?REFID=clientsitewp",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "funk-n-waffles-syr-2027-01-09-the-war-lovers-the-parasitix-w-s-g-the-r",
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "city": "Syracuse, NY",
+      "region": "SYR",
+      "date": "2027-01-09",
+      "artist": "THE WAR LOVERS + THE PARASITIX w/s/g The Results + Peace For The Kids",
+      "ticket_url": "https://www.ticketweb.com/event/the-war-lovers-the-funk-n-waffles-tickets/15073723?REFID=clientsitewp",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "funk-n-waffles-syr-2027-01-11-dead-night-w-salt-city-getaway",
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "city": "Syracuse, NY",
+      "region": "SYR",
+      "date": "2027-01-11",
+      "artist": "'DEAD NIGHT w/ Salt City Getaway",
+      "ticket_url": "https://www.ticketweb.com/event/dead-night-w-salt-city-funk-n-waffles-tickets/15073763?REFID=clientsitewp",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "funk-n-waffles-syr-2027-01-12-albert-lee-w-s-g-the-cryers",
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "city": "Syracuse, NY",
+      "region": "SYR",
+      "date": "2027-01-12",
+      "artist": "ALBERT LEE w/s/g The Cryers",
+      "ticket_url": "https://www.ticketweb.com/event/albert-lee-wsg-the-cryers-funk-n-waffles-tickets/14409134?REFID=clientsitewp",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "babeville-buf-2027-01-13-bobby-rush-his-band",
+      "venue_id": "babeville-buf",
+      "venue_name": "Babeville (Asbury Hall)",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2027-01-13",
+      "artist": "Bobby Rush & His Band",
+      "ticket_url": "https://babevillebuffalo.com/events/bobby-rush-his-band/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "funk-n-waffles-syr-2027-01-14-jon-spencer",
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "city": "Syracuse, NY",
+      "region": "SYR",
+      "date": "2027-01-14",
+      "artist": "Jon Spencer",
+      "ticket_url": "https://www.ticketweb.com/event/jon-spencer-funk-n-waffles-tickets/14344344?REFERRAL_ID=tmfeed?REFID=clientsitewp",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "funk-n-waffles-syr-2027-01-18-dead-night-w-dead-friends",
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "city": "Syracuse, NY",
+      "region": "SYR",
+      "date": "2027-01-18",
+      "artist": "'DEAD NIGHT w/ Dead & Friends",
+      "ticket_url": "https://www.ticketweb.com/event/dead-night-w-dead-funk-n-waffles-tickets/15073743?REFID=clientsitewp",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "funk-n-waffles-syr-2027-01-21-the-grandstand-jockeys-plastic-sunface-a",
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "city": "Syracuse, NY",
+      "region": "SYR",
+      "date": "2027-01-21",
+      "artist": "THE GRANDSTAND JOCKEYS + PLASTIC SUNFACE + AMERIKAN PRIMITIVE",
+      "ticket_url": "https://www.ticketweb.com/event/the-grandstand-jockeys-plastic-funk-n-waffles-tickets/15059593?REFID=clientsitewp",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "funk-n-waffles-syr-2027-01-22-big-deep-ft-jordan-fairless-formerly-of-",
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "city": "Syracuse, NY",
+      "region": "SYR",
+      "date": "2027-01-22",
+      "artist": "BIG DEEP ft. Jordan Fairless formerly of Spafford and Weird Phishes",
+      "ticket_url": "https://www.ticketweb.com/event/big-deep-ft-jordan-fairless-funk-n-waffles-tickets/15073203?REFID=clientsitewp",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "funk-n-waffles-syr-2027-01-25-dead-night-w-the-bog-brothers",
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "city": "Syracuse, NY",
+      "region": "SYR",
+      "date": "2027-01-25",
+      "artist": "'DEAD NIGHT w/ The Bog Brothers",
+      "ticket_url": "https://www.ticketweb.com/event/dead-night-w-the-bog-funk-n-waffles-tickets/15073733?REFID=clientsitewp",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "funk-n-waffles-syr-2027-01-30-photo-city-presents-the-three-stone-city",
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "city": "Syracuse, NY",
+      "region": "SYR",
+      "date": "2027-01-30",
+      "artist": "PHOTO CITY PRESENTS: The Three + Stone City Saints + The Flashing Astonishers",
+      "ticket_url": "https://www.ticketweb.com/event/photo-city-presents-the-three-funk-n-waffles-tickets/14446514?REFID=clientsitewp",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "babeville-buf-2027-01-31-tommy-emmanuel-cgp-w-special-guest-jack-",
+      "venue_id": "babeville-buf",
+      "venue_name": "Babeville (Asbury Hall)",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2027-01-31",
+      "artist": "Tommy Emmanuel, CGP w. special guest Jack Schneider",
+      "ticket_url": "https://babevillebuffalo.com/events/tommy-emmanuel-cgp-w-special-guest-jack-schneider/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "funk-n-waffles-syr-2027-02-07-that-1-guy-salty-snacks-tour",
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "city": "Syracuse, NY",
+      "region": "SYR",
+      "date": "2027-02-07",
+      "artist": "THAT 1 GUY - Salty Snacks Tour",
+      "ticket_url": "https://www.ticketweb.com/event/that-1-guy-funk-n-waffles-tickets/14413494?REFID=clientsitewp",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "funk-n-waffles-syr-2027-02-20-night-zero",
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "city": "Syracuse, NY",
+      "region": "SYR",
+      "date": "2027-02-20",
+      "artist": "NIGHT ZERO",
+      "ticket_url": "https://www.ticketweb.com/event/night-zero-funk-n-waffles-tickets/15073783?REFID=clientsitewp",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "funk-n-waffles-syr-2027-04-10-millington",
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "city": "Syracuse, NY",
+      "region": "SYR",
+      "date": "2027-04-10",
+      "artist": "Millington",
+      "ticket_url": "https://www.ticketweb.com/event/millington-funk-n-waffles-tickets/14416024?REFERRAL_ID=tmfeed?REFID=clientsitewp",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "cmac-canandaigua-2027-06-05-teddy-swims",
+      "venue_id": "cmac-canandaigua",
+      "venue_name": "CMAC",
+      "city": "Canandaigua, NY",
+      "region": "HOMER / FINGER LAKES",
+      "date": "2027-06-05",
+      "artist": "TEDDY SWIMS",
+      "ticket_url": "https://www.cmacevents.com/event/teddyswims/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "cmac-canandaigua-2027-06-06-darius-rucker",
+      "venue_id": "cmac-canandaigua",
+      "venue_name": "CMAC",
+      "city": "Canandaigua, NY",
+      "region": "HOMER / FINGER LAKES",
+      "date": "2027-06-06",
+      "artist": "DARIUS RUCKER",
+      "ticket_url": "https://www.cmacevents.com/event/dariusrucker26/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "cmac-canandaigua-2027-06-20-bleachers",
+      "venue_id": "cmac-canandaigua",
+      "venue_name": "CMAC",
+      "city": "Canandaigua, NY",
+      "region": "HOMER / FINGER LAKES",
+      "date": "2027-06-20",
+      "artist": "BLEACHERS",
+      "ticket_url": "https://www.cmacevents.com/event/bleachers/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "cmac-canandaigua-2027-06-26-chicago",
+      "venue_id": "cmac-canandaigua",
+      "venue_name": "CMAC",
+      "city": "Canandaigua, NY",
+      "region": "HOMER / FINGER LAKES",
+      "date": "2027-06-26",
+      "artist": "CHICAGO",
+      "ticket_url": "https://www.cmacevents.com/event/chicago26/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "cmac-canandaigua-2027-07-01-jack-johnson-sold-out",
+      "venue_id": "cmac-canandaigua",
+      "venue_name": "CMAC",
+      "city": "Canandaigua, NY",
+      "region": "HOMER / FINGER LAKES",
+      "date": "2027-07-01",
+      "artist": "JACK JOHNSON: SOLD OUT",
+      "ticket_url": "https://www.cmacevents.com/event/jackjohnson/",
+      "sold_out": true,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "cmac-canandaigua-2027-07-02-rpo-red-white-boom",
+      "venue_id": "cmac-canandaigua",
+      "venue_name": "CMAC",
+      "city": "Canandaigua, NY",
+      "region": "HOMER / FINGER LAKES",
+      "date": "2027-07-02",
+      "artist": "RPO: Red, White, & Boom!",
+      "ticket_url": "https://www.cmacevents.com/event/redwhiteboom/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "cmac-canandaigua-2027-07-11-dierks-bentley",
+      "venue_id": "cmac-canandaigua",
+      "venue_name": "CMAC",
+      "city": "Canandaigua, NY",
+      "region": "HOMER / FINGER LAKES",
+      "date": "2027-07-11",
+      "artist": "DIERKS BENTLEY",
+      "ticket_url": "https://www.cmacevents.com/event/dierks26/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "cmac-canandaigua-2027-07-18-death-cab-for-cutie",
+      "venue_id": "cmac-canandaigua",
+      "venue_name": "CMAC",
+      "city": "Canandaigua, NY",
+      "region": "HOMER / FINGER LAKES",
+      "date": "2027-07-18",
+      "artist": "DEATH CAB FOR CUTIE",
+      "ticket_url": "https://www.cmacevents.com/event/deathcab/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "cmac-canandaigua-2027-07-21-caamp",
+      "venue_id": "cmac-canandaigua",
+      "venue_name": "CMAC",
+      "city": "Canandaigua, NY",
+      "region": "HOMER / FINGER LAKES",
+      "date": "2027-07-21",
+      "artist": "Caamp",
+      "ticket_url": "https://www.cmacevents.com/event/caamp/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "cmac-canandaigua-2027-07-25-alison-krauss-union-station",
+      "venue_id": "cmac-canandaigua",
+      "venue_name": "CMAC",
+      "city": "Canandaigua, NY",
+      "region": "HOMER / FINGER LAKES",
+      "date": "2027-07-25",
+      "artist": "ALISON KRAUSS & UNION STATION",
+      "ticket_url": "https://www.cmacevents.com/event/alisonkrauss/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "cmac-canandaigua-2027-07-29-the-red-clay-strays",
+      "venue_id": "cmac-canandaigua",
+      "venue_name": "CMAC",
+      "city": "Canandaigua, NY",
+      "region": "HOMER / FINGER LAKES",
+      "date": "2027-07-29",
+      "artist": "THE RED CLAY STRAYS",
+      "ticket_url": "https://www.cmacevents.com/event/redclaystrays/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "cmac-canandaigua-2027-07-29-upcoming-shows",
+      "venue_id": "cmac-canandaigua",
+      "venue_name": "CMAC",
+      "city": "Canandaigua, NY",
+      "region": "HOMER / FINGER LAKES",
+      "date": "2027-07-29",
+      "artist": "UPCOMING SHOWS!",
+      "ticket_url": "https://www.cmacevents.com/event/redclaystrays/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "cmac-canandaigua-2027-07-31-ella-langley-sold-out",
+      "venue_id": "cmac-canandaigua",
+      "venue_name": "CMAC",
+      "city": "Canandaigua, NY",
+      "region": "HOMER / FINGER LAKES",
+      "date": "2027-07-31",
+      "artist": "ELLA LANGLEY — SOLD OUT",
+      "ticket_url": "https://www.cmacevents.com/event/ellalangley/",
+      "sold_out": true,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "cmac-canandaigua-2027-08-08-zach-top",
+      "venue_id": "cmac-canandaigua",
+      "venue_name": "CMAC",
+      "city": "Canandaigua, NY",
+      "region": "HOMER / FINGER LAKES",
+      "date": "2027-08-08",
+      "artist": "ZACH TOP",
+      "ticket_url": "https://www.cmacevents.com/event/zachtop/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "cmac-canandaigua-2027-08-09-blues-traveler-and-gin-blossoms",
+      "venue_id": "cmac-canandaigua",
+      "venue_name": "CMAC",
+      "city": "Canandaigua, NY",
+      "region": "HOMER / FINGER LAKES",
+      "date": "2027-08-09",
+      "artist": "BLUES TRAVELER AND GIN BLOSSOMS",
+      "ticket_url": "https://www.cmacevents.com/event/bluestraveler_ginblossoms/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "cmac-canandaigua-2027-08-18-josh-groban",
+      "venue_id": "cmac-canandaigua",
+      "venue_name": "CMAC",
+      "city": "Canandaigua, NY",
+      "region": "HOMER / FINGER LAKES",
+      "date": "2027-08-18",
+      "artist": "JOSH GROBAN",
+      "ticket_url": "https://www.cmacevents.com/event/joshgroban/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "cmac-canandaigua-2027-08-20-brandi-carlile",
+      "venue_id": "cmac-canandaigua",
+      "venue_name": "CMAC",
+      "city": "Canandaigua, NY",
+      "region": "HOMER / FINGER LAKES",
+      "date": "2027-08-20",
+      "artist": "BRANDI CARLILE",
+      "ticket_url": "https://www.cmacevents.com/event/brandi26/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "cmac-canandaigua-2027-08-22-sublime",
+      "venue_id": "cmac-canandaigua",
+      "venue_name": "CMAC",
+      "city": "Canandaigua, NY",
+      "region": "HOMER / FINGER LAKES",
+      "date": "2027-08-22",
+      "artist": "SUBLIME",
+      "ticket_url": "https://www.cmacevents.com/event/sublime26/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "cmac-canandaigua-2027-08-26-luke-bryan",
+      "venue_id": "cmac-canandaigua",
+      "venue_name": "CMAC",
+      "city": "Canandaigua, NY",
+      "region": "HOMER / FINGER LAKES",
+      "date": "2027-08-26",
+      "artist": "LUKE BRYAN",
+      "ticket_url": "https://www.cmacevents.com/event/lukebryan26/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "cmac-canandaigua-2027-09-01-jerry-garcia-symphonic-celebration",
+      "venue_id": "cmac-canandaigua",
+      "venue_name": "CMAC",
+      "city": "Canandaigua, NY",
+      "region": "HOMER / FINGER LAKES",
+      "date": "2027-09-01",
+      "artist": "JERRY GARCIA SYMPHONIC CELEBRATION",
+      "ticket_url": "https://www.cmacevents.com/event/jgsc/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "cmac-canandaigua-2027-09-05-john-fogerty-and-steve-winwood",
+      "venue_id": "cmac-canandaigua",
+      "venue_name": "CMAC",
+      "city": "Canandaigua, NY",
+      "region": "HOMER / FINGER LAKES",
+      "date": "2027-09-05",
+      "artist": "JOHN FOGERTY AND STEVE WINWOOD",
+      "ticket_url": "https://www.cmacevents.com/event/fogerty_winwood/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
     }
-
-def extract_webflow_anthology(soup: BeautifulSoup, venue: dict) -> list[dict]:
-    found = []
-    seen = set()
-    for item in soup.select(".w-dyn-item"):
-        text = item.get_text(" | ", strip=True)
-        date_iso = infer_iso_date(text)
-        if not date_iso:
-            continue
-        heading = item.find(["h1", "h2", "h3", "h4", "strong", "a"])
-        if not heading:
-            continue
-        title = heading.get_text(" ", strip=True)
-        if not is_valid_title(title):
-            continue
-        link = item.find("a", href=True)
-        ticket_url = link["href"] if link else venue["calendar_url"]
-        key = (date_iso, title.lower())
-        if key not in seen:
-            seen.add(key)
-            found.append(build_event(venue, date_iso, title, ticket_url))
-    return found
-
-def extract_generic_cards(soup: BeautifulSoup, venue: dict) -> list[dict]:
-    found = []
-    seen = set()
-    for card in soup.select("article, .event, .show, .concert, [class*='event'], [class*='show'], div"):
-        text = card.get_text(" | ", strip=True)
-        if len(text) < 10 or len(text) > 800:
-            continue
-        date_iso = infer_iso_date(text)
-        if not date_iso:
-            continue
-
-        heading = card.find(["h1", "h2", "h3", "h4", "strong"])
-        if not heading:
-            continue
-        title = heading.get_text(" ", strip=True)
-        if not is_valid_title(title):
-            continue
-
-        link = card.find("a", href=re.compile(r"ticket|eventbrite|etix|tixr|show|event", re.I)) or card.find("a", href=True)
-        ticket_url = link["href"] if link else venue["calendar_url"]
-
-        key = (date_iso, title.lower())
-        if key not in seen:
-            seen.add(key)
-            found.append(build_event(venue, date_iso, title, ticket_url))
-    return found
-
-def scrape_venue(venue: dict) -> list[dict]:
-    try:
-        time.sleep(1.0)
-        resp = requests.get(venue["calendar_url"], headers=HEADERS, timeout=25)
-        resp.raise_for_status()
-        soup = BeautifulSoup(resp.text, "html.parser")
-
-        events = []
-        if venue.get("parser") == "webflow_anthology":
-            events = extract_webflow_anthology(soup, venue)
-        if not events:
-            events = extract_generic_cards(soup, venue)
-        return events
-    except Exception as exc:
-        print(f"[WARN] Failed scraping {venue['name']}: {exc}")
-        return []
-
-def main():
-    today_iso = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-
-    with open("venues.json", "r", encoding="utf-8") as f:
-        venues = json.load(f)
-
-    try:
-        with open("events.json", "r", encoding="utf-8") as f:
-            existing_data = json.load(f)
-            existing_events = {e["id"]: e for e in existing_data.get("events", [])}
-    except FileNotFoundError:
-        existing_events = {}
-
-    merged = {eid: ev for eid, ev in existing_events.items() if ev.get("date", "") >= today_iso}
-    new_count = 0
-
-    for venue in venues:
-        if not venue.get("active", True):
-            continue
-        scraped = scrape_venue(venue)
-        print(f"[INFO] {venue['name']}: {len(scraped)} events parsed")
-        for ev in scraped:
-            if ev["date"] < today_iso or not is_valid_title(ev["artist"]):
-                continue
-            if ev["id"] not in merged:
-                ev["first_seen"] = today_iso
-                ev["is_new"] = True
-                new_count += 1
-            else:
-                ev["first_seen"] = merged[ev["id"]].get("first_seen", today_iso)
-            merged[ev["id"]] = ev
-
-    sorted_events = sorted(merged.values(), key=lambda x: (x["date"], x["venue_name"], x["artist"]))
-
-    output = {
-        "updated_at": datetime.now(timezone.utc).isoformat(),
-        "total_events": len(sorted_events),
-        "new_today": new_count,
-        "events": sorted_events
-    }
-
-    with open("events.json", "w", encoding="utf-8") as f:
-        json.dump(output, f, indent=2, ensure_ascii=False)
-
-    print(f"[DONE] Saved {len(sorted_events)} active shows.")
-
-if __name__ == "__main__":
-    main()
+  ]
+}
