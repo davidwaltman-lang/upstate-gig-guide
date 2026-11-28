@@ -1,0 +1,101 @@
+[
+  {
+    "id": "water-street-roc",
+    "name": "Water Street Music Hall",
+    "city": "Rochester, NY",
+    "region": "ROC",
+    "calendar_url": "https://www.eventbrite.com/o/water-street-music-hall-27416025129",
+    "parser": "eventbrite_organizer",
+    "active": true
+  },
+  {
+    "id": "anthology-roc",
+    "name": "Anthology",
+    "city": "Rochester, NY",
+    "region": "ROC",
+    "calendar_url": "https://www.anthologylive.com/shows",
+    "parser": "anthology_web",
+    "active": true
+  },
+  {
+    "id": "iron-smoke-roc",
+    "name": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "region": "ROC",
+    "calendar_url": "https://ironsmokedistillery.com/calendar/",
+    "parser": "wordpress_events",
+    "active": true
+  },
+  {
+    "id": "photo-city-roc",
+    "name": "Photo City Music Hall",
+    "city": "Rochester, NY",
+    "region": "ROC",
+    "calendar_url": "https://www.eventbrite.com/o/photo-city-music-hall-30563847750",
+    "parser": "eventbrite_organizer",
+    "active": true
+  },
+  {
+    "id": "town-ballroom-buf",
+    "name": "Town Ballroom",
+    "city": "Buffalo, NY",
+    "region": "BUF",
+    "calendar_url": "https://www.townballroom.com/events/",
+    "parser": "etix_venue",
+    "active": true
+  },
+  {
+    "id": "babeville-buf",
+    "name": "Babeville (Asbury Hall)",
+    "city": "Buffalo, NY",
+    "region": "BUF",
+    "calendar_url": "https://www.babevillebuffalo.com/events/",
+    "parser": "wordpress_events",
+    "active": true
+  },
+  {
+    "id": "westcott-syr",
+    "name": "The Westcott Theater",
+    "city": "Syracuse, NY",
+    "region": "SYR",
+    "calendar_url": "https://www.thewestcotttheater.com/",
+    "parser": "etix_venue",
+    "active": true
+  },
+  {
+    "id": "homer-center",
+    "name": "Center for the Arts of Homer",
+    "city": "Homer, NY",
+    "region": "HOMER / FINGER LAKES",
+    "calendar_url": "https://www.tixr.com/groups/center4art",
+    "parser": "tixr_group",
+    "active": true
+  },
+  {
+    "id": "cmac-canandaigua",
+    "name": "CMAC",
+    "city": "Canandaigua, NY",
+    "region": "HOMER / FINGER LAKES",
+    "calendar_url": "https://www.cmacevents.com/events",
+    "parser": "ticketmaster_venue",
+    "active": true
+  },
+  {
+    "id": "history-toronto",
+    "name": "HISTORY",
+    "city": "Toronto, ON",
+    "region": "TORONTO",
+    "calendar_url": "https://www.historytoronto.com/events",
+    "parser": "ticketmaster_venue",
+    "active": true
+  },
+  {
+    "id": "massey-hall-toronto",
+    "name": "Massey Hall",
+    "city": "Toronto, ON",
+    "region": "TORONTO",
+    "calendar_url": "https://masseyhall.mhrth.com/tickets/",
+    "parser": "mhrth_web",
+    "active": true
+  }
+]
