@@ -81,59 +81,6 @@ def build_event(venue: dict, date_iso: str, title: str, ticket_url: str) -> dict
         "sold_out": "SOLD OUT" in clean_title.upper()
     }
 
-def extract_wordpress_events(soup: BeautifulSoup, venue: dict) -> list[dict]:
-    found = []
-    seen = set()
-    # Target standard WordPress event archive/calendar cards
-    selectors = [
-        ".type-tribe_events", ".mec-event-article", ".event-item", 
-        "article", ".post", "[class*='event']"
-    ]
-    for item in soup.select(", ".join(selectors)):
-        text = item.get_text(" | ", strip=True)
-        date_iso = infer_iso_date(text)
-        if not date_iso:
-            continue
-        
-        # Look for headers or event titles
-        title_el = item.find(["h1", "h2", "h3", "h4", "a"])
-        if not title_el:
-            continue
-        title = title_el.get_text(" ", strip=True)
-        if not is_valid_title(title):
-            continue
-
-        link = item.find("a", href=True)
-        ticket_url = link["href"] if link else venue["calendar_url"]
-
-        key = (date_iso, title.lower())
-        if key not in seen:
-            seen.add(key)
-            found.append(build_event(venue, date_iso, title, ticket_url))
-    return found
-
-def extract_webflow_anthology(soup: BeautifulSoup, venue: dict) -> list[dict]:
-    found = []
-    seen = set()
-    for item in soup.select(".w-dyn-item"):
-        text = item.get_text(" | ", strip=True)
-        date_iso = infer_iso_date(text)
-        if not date_iso:
-            continue
-        heading = item.find(["h1", "h2", "h3", "h4", "strong", "a"])
-        if not heading:
-            continue
-        title = heading.get_text(" ", strip=True)
-        if not is_valid_title(title):
-            continue
-        link = item.find("a", href=True)
-        ticket_url = link["href"] if link else venue["calendar_url"]
-        key = (date_iso, title.lower())
-        if key not in seen:
-            seen.add(key)
-            found.append(build_event(venue, date_iso, title, ticket_url))
-    return found
-
 def scrape_venue(venue: dict) -> list[dict]:
     try:
         time.sleep(1.0)
@@ -141,14 +88,42 @@ def scrape_venue(venue: dict) -> list[dict]:
         resp.raise_for_status()
         soup = BeautifulSoup(resp.text, "html.parser")
 
-        events = []
-        if venue.get("parser") == "webflow_anthology":
-            events = extract_webflow_anthology(soup, venue)
+        found = []
+        seen = set()
+
+        # Ultra-permissive extraction: scans every block, article, list item, and div on the page
+        selectors = [
+            "article", ".type-tribe_events", ".mec-event-article", ".event-item", 
+            ".w-dyn-item", "[class*='event']", "[class*='show']", "li", "tr", "div"
+        ]
         
-        if not events:
-            events = extract_wordpress_events(soup, venue)
+        for item in soup.select(", ".join(selectors)):
+            text = item.get_text(" | ", strip=True)
+            if len(text) < 8 or len(text) > 1000:
+                continue
             
-        return events
+            date_iso = infer_iso_date(text)
+            if not date_iso:
+                continue
+
+            # Look for any heading, strong text, or link acting as an event title
+            title_el = item.find(["h1", "h2", "h3", "h4", "strong", "a"])
+            if not title_el:
+                continue
+            
+            title = title_el.get_text(" ", strip=True)
+            if not is_valid_title(title):
+                continue
+
+            link = item.find("a", href=True)
+            ticket_url = link["href"] if link else venue["calendar_url"]
+
+            key = (date_iso, title.lower())
+            if key not in seen:
+                seen.add(key)
+                found.append(build_event(venue, date_iso, title, ticket_url))
+
+        return found
     except Exception as exc:
         print(f"[WARN] Failed scraping {venue['name']}: {exc}")
         return []
