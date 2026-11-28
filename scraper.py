@@ -165,17 +165,17 @@ def extract_jsonld_events(soup: BeautifulSoup, venue: dict) -> list[dict]:
     return found
 
 def extract_etix_events(soup: BeautifulSoup, venue: dict) -> list[dict]:
-    """Robust parser for Town Ballroom and Etix list widgets."""
     found = []
     seen = set()
-    for item in soup.select(".list-item, .etix-event, [class*='event-item'], .list-view-item"):
+    # Target Etix item containers where title and date coexist
+    for item in soup.select(".list-item, .etix-event, [class*='event-item'], .list-view-item, article"):
         text = item.get_text(" | ", strip=True)
         date_iso = infer_iso_date(text)
         if not date_iso:
             continue
         
-        # Look specifically for the bold event title heading inside Etix rows
-        title_el = item.select_one("h2, h3, h4, .list-item-title, .event-title, strong")
+        # Grab the headline title element specifically
+        title_el = item.select_one("h2, h3, h4, .list-item-title, .event-title, a[href*='details']")
         if not title_el:
             continue
         title = title_el.get_text(" ", strip=True)
@@ -191,45 +191,24 @@ def extract_etix_events(soup: BeautifulSoup, venue: dict) -> list[dict]:
             found.append(build_event(venue, date_iso, title, ticket_url, "sold out" in text.lower()))
     return found
 
-def extract_squarespace_events(soup: BeautifulSoup, venue: dict) -> list[dict]:
-    """Dedicated parser for Horseshoe Tavern homepage / event list."""
+def extract_squarespace_json(resp_text: str, venue: dict) -> list[dict]:
     found = []
     seen = set()
-    for item in soup.select("ul li, .eventlist-event, div"):
-        text = item.get_text(" | ", strip=True)
-        date_iso = infer_iso_date(text)
-        if not date_iso:
-            continue
-        
-        # Extract artist/show text before door times or prices
-        parts = text.split("|")
-        title = ""
-        for p in parts:
-            p_clean = p.strip()
-            if is_valid_title(p_clean) and not "door time" in p_clean.lower() and not p_clean.startswith("$"):
-                title = p_clean
-                break
-
-        if not title:
-            continue
-
-        link = item.find("a", href=re.compile(r"ticket|showclix|eventbrite|dice", re.I)) or item.find("a", href=True)
-        ticket_url = link["href"] if link else venue["calendar_url"]
-
-        key = (date_iso, title.lower())
-        if key not in seen:
-            seen.add(key)
-            found.append(build_event(venue, date_iso, title, ticket_url, "sold out" in text.lower()))
+    # Squarespace embeds items in JSON format within script tags or item collections
+    for m in re.finditer(r'"title"\s*:\s*"([^"]{3,100})".*?"startDate"\s*:\s*(\d{10,13})', resp_text):
+        title, ts = m.group(1), int(m.group(2))
+        if ts > 10000000000:
+            ts //= 1000
+        date_iso = datetime.fromtimestamp(ts, tz=timezone.utc).strftime("%Y-%m-%d")
+        if is_valid_title(title) and (date_iso, title.lower()) not in seen:
+            seen.add((date_iso, title.lower()))
+            found.append(build_event(venue, date_iso, title, venue["calendar_url"]))
     return found
 
 def extract_generic_cards(soup: BeautifulSoup, venue: dict) -> list[dict]:
     found = []
     seen = set()
-    selectors = [
-        "article", ".event", ".show", ".concert", ".tribe-events-calendar-list__event",
-        "[class*='event']", "[class*='show']", "div"
-    ]
-    for card in soup.select(", ".join(selectors)):
+    for card in soup.select("article, .event, .show, .concert, [class*='event'], [class*='show'], div"):
         text = card.get_text(" | ", strip=True)
         if len(text) < 10 or len(text) > 800:
             continue
@@ -237,7 +216,7 @@ def extract_generic_cards(soup: BeautifulSoup, venue: dict) -> list[dict]:
         if not date_iso:
             continue
 
-        heading = card.find(["h1", "h2", "h3", "h4", "strong", "a"])
+        heading = card.find(["h1", "h2", "h3", "h4", "strong"])
         if not heading:
             continue
         title = heading.get_text(" ", strip=True)
@@ -261,8 +240,8 @@ def scrape_venue(venue: dict) -> list[dict]:
         soup = BeautifulSoup(resp.text, "html.parser")
 
         events = []
-        if venue.get("parser") == "squarespace_events":
-            events = extract_squarespace_events(soup, venue)
+        if venue.get("parser") == "squarespace_json":
+            events = extract_squarespace_json(resp.text, venue)
         elif venue.get("parser") == "etix_venue":
             events = extract_etix_events(soup, venue)
 
