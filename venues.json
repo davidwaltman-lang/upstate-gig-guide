@@ -36,6 +36,33 @@
     "active": true
   },
   {
+    "id": "abilene-roc",
+    "name": "Abilene Bar & Lounge",
+    "city": "Rochester, NY",
+    "region": "ROC",
+    "calendar_url": "https://abilenebarandlounge.com/events/",
+    "parser": "wordpress_events",
+    "active": true
+  },
+  {
+    "id": "lovin-cup-roc",
+    "name": "Lovin' Cup",
+    "city": "Rochester, NY",
+    "region": "ROC",
+    "calendar_url": "https://lovincup.com/events/",
+    "parser": "wordpress_events",
+    "active": true
+  },
+  {
+    "id": "essex-roc",
+    "name": "Essex",
+    "city": "Rochester, NY",
+    "region": "ROC",
+    "calendar_url": "https://www.essexroc.com/events",
+    "parser": "generic",
+    "active": true
+  },
+  {
     "id": "town-ballroom-buf",
     "name": "Town Ballroom",
     "city": "Buffalo, NY",
@@ -54,6 +81,24 @@
     "active": true
   },
   {
+    "id": "iron-works-buf",
+    "name": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "region": "BUF",
+    "calendar_url": "https://buffaloironworks.com/events/",
+    "parser": "wordpress_events",
+    "active": true
+  },
+  {
+    "id": "electric-city-buf",
+    "name": "Electric City",
+    "city": "Buffalo, NY",
+    "region": "BUF",
+    "calendar_url": "https://www.electriccitybuffalo.com/events/",
+    "parser": "generic",
+    "active": true
+  },
+  {
     "id": "westcott-syr",
     "name": "The Westcott Theater",
     "city": "Syracuse, NY",
@@ -63,12 +108,30 @@
     "active": true
   },
   {
+    "id": "funk-n-waffles-syr",
+    "name": "Funk 'n Waffles",
+    "city": "Syracuse, NY",
+    "region": "SYR",
+    "calendar_url": "https://www.funknwaffles.com/events/",
+    "parser": "wordpress_events",
+    "active": true
+  },
+  {
     "id": "homer-center",
     "name": "Center for the Arts of Homer",
     "city": "Homer, NY",
     "region": "HOMER / FINGER LAKES",
-    "calendar_url": "https://www.tixr.com/groups/center4art",
-    "parser": "tixr_group",
+    "calendar_url": "https://www.center4art.org/concerts-events-calendar/",
+    "parser": "wordpress_events",
+    "active": true
+  },
+  {
+    "id": "state-theatre-ithaca",
+    "name": "State Theatre of Ithaca",
+    "city": "Ithaca, NY",
+    "region": "HOMER / FINGER LAKES",
+    "calendar_url": "https://stateofithaca.org/events/",
+    "parser": "wordpress_events",
     "active": true
   },
   {
@@ -81,12 +144,21 @@
     "active": true
   },
   {
-    "id": "history-toronto",
-    "name": "HISTORY",
+    "id": "danforth-toronto",
+    "name": "The Danforth Music Hall",
     "city": "Toronto, ON",
     "region": "TORONTO",
-    "calendar_url": "https://www.historytoronto.com/events",
+    "calendar_url": "https://www.thedanforth.com/events",
     "parser": "ticketmaster_venue",
+    "active": true
+  },
+  {
+    "id": "horseshoe-toronto",
+    "name": "The Horseshoe Tavern",
+    "city": "Toronto, ON",
+    "region": "TORONTO",
+    "calendar_url": "https://www.horseshoetavern.com/events",
+    "parser": "generic",
     "active": true
   },
   {
