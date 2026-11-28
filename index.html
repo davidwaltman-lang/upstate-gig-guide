@@ -3,20 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Upstate Gig Guide — Live Music Magazine & Venue Directory</title>
+  <title>Upstate Gig Guide — WNY, CNY &amp; Road Trip</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Inter:wght@500;600;700;800&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #111111;
-      --card-bg: #1a1a1a;
-      --text: #f4f4f0;
-      --muted: #a0a09a;
-      --border: #333330;
-      --accent: #e63946;
-      --highlight: #242422;
-      --gold: #f4a261;
+      --bg: #111110;
+      --surface: #181816;
+      --ink: #f4f3ee;
+      --muted: #9a9890;
+      --rule: #464540;
+      --strong-rule: #d8d6ce;
+      --red: #d93829;
+      --gold: #eab308;
     }
 
     * {
@@ -28,440 +28,614 @@
     body {
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
       background-color: var(--bg);
-      color: var(--text);
-      line-height: 1.45;
-      padding: 20px;
+      color: var(--ink);
+      padding: 18px 22px;
+      line-height: 1.3;
     }
 
-    .container {
-      max-width: 1360px;
+    .page {
+      max-width: 1420px;
       margin: 0 auto;
+    }
+
+    /* Top Issue Metadata */
+    .issue-strip {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 10px;
+      flex-wrap: wrap;
+    }
+
+    .issue-pill {
+      border: 1px solid var(--strong-rule);
+      color: var(--ink);
+      padding: 3px 8px;
+      letter-spacing: 0.12em;
+    }
+
+    .date-range-label {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      color: var(--gold);
+      text-transform: uppercase;
+      margin-bottom: 6px;
     }
 
     /* Masthead */
     .masthead {
-      background: var(--card-bg);
-      border: 1px solid var(--border);
-      padding: 24px 32px;
-      margin-bottom: 20px;
-      box-shadow: 0 10px 30px rgba(0,0,0,0.5);
-    }
-
-    .masthead-top {
       display: flex;
       justify-content: space-between;
-      align-items: center;
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 12px;
-      margin-bottom: 16px;
-      font-size: 0.8rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      color: var(--muted);
+      align-items: flex-start;
+      gap: 16px;
       flex-wrap: wrap;
-      gap: 10px;
+      margin-bottom: 14px;
     }
 
     .masthead h1 {
-      font-family: 'Playfair Display', Georgia, serif;
-      font-size: clamp(2.5rem, 6vw, 4.2rem);
-      font-weight: 900;
-      letter-spacing: -0.02em;
+      font-family: 'Oswald', sans-serif;
+      font-size: clamp(2.1rem, 4.6vw, 3.4rem);
+      font-weight: 700;
       text-transform: uppercase;
-      line-height: 1;
-      margin-bottom: 8px;
+      letter-spacing: 0.01em;
+      line-height: 0.98;
+      color: var(--ink);
     }
 
     .masthead-sub {
-      font-size: 0.95rem;
+      font-family: 'Oswald', sans-serif;
+      font-size: 1.35rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
       color: var(--muted);
-      font-weight: 500;
+      text-transform: uppercase;
+      margin-top: 4px;
     }
 
-    /* Toolbar & Filters */
-    .toolbar {
-      background: var(--card-bg);
-      border: 1px solid var(--border);
-      padding: 16px 24px;
-      margin-bottom: 24px;
+    .masthead-actions {
       display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 16px;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 10px;
     }
 
-    .region-filters {
+    .top-btn-group {
       display: flex;
       gap: 8px;
       flex-wrap: wrap;
     }
 
-    .filter-btn {
-      background: transparent;
-      border: 1px solid var(--border);
-      color: var(--text);
-      padding: 7px 14px;
-      font-size: 0.8rem;
+    .btn-box {
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      color: var(--ink);
+      padding: 7px 12px;
+      font-size: 0.75rem;
       font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.05em;
+      letter-spacing: 0.06em;
       cursor: pointer;
-      border-radius: 4px;
-      transition: all 0.2s;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
     }
 
-    .filter-btn:hover, .filter-btn.active {
-      background: var(--text);
-      color: var(--bg);
-      border-color: var(--text);
+    .btn-box:hover {
+      border-color: var(--strong-rule);
     }
 
-    .filter-btn.star-btn.active {
-      background: var(--accent);
-      border-color: var(--accent);
-      color: #fff;
+    .count-chip {
+      background: var(--gold);
+      color: #111;
+      padding: 1px 5px;
+      font-size: 0.7rem;
+      font-weight: 800;
     }
 
     .search-input {
-      background: var(--bg);
-      border: 1px solid var(--border);
-      color: var(--text);
-      padding: 8px 14px;
-      border-radius: 4px;
-      font-size: 0.9rem;
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      color: var(--ink);
+      padding: 8px 12px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
       width: 260px;
     }
 
-    /* 3-Column Magazine Spread */
-    .magazine-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
-      gap: 24px;
-    }
-
-    .venue-card {
-      background: var(--card-bg);
-      border: 1px solid var(--border);
-      border-radius: 6px;
-      overflow: hidden;
+    /* Filter Strips */
+    .filter-row {
       display: flex;
-      flex-direction: column;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
     }
 
-    .venue-header {
-      background: #222220;
-      border-bottom: 2px solid var(--border);
-      padding: 14px 18px;
+    .tab {
+      background: transparent;
+      border: 1px solid var(--rule);
+      color: var(--muted);
+      padding: 6px 12px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .tab:hover {
+      color: var(--ink);
+      border-color: var(--strong-rule);
+    }
+
+    .tab.active {
+      background: var(--ink);
+      color: var(--bg);
+      border-color: var(--ink);
+    }
+
+    .tab.fav-tab.active {
+      background: var(--gold);
+      color: #111;
+      border-color: var(--gold);
+    }
+
+    .new-tag {
+      background: var(--red);
+      color: #fff;
+      font-size: 0.62rem;
+      padding: 1px 4px;
+      font-weight: 800;
+    }
+
+    /* Status & Sync Bar */
+    .control-strip {
       display: flex;
       justify-content: space-between;
       align-items: center;
-    }
-
-    .venue-title {
-      font-family: 'Playfair Display', Georgia, serif;
-      font-size: 1.25rem;
-      font-weight: 900;
+      gap: 10px;
+      flex-wrap: wrap;
+      padding: 10px 0;
+      margin-top: 10px;
+      border-top: 1px solid var(--rule);
+      border-bottom: 2px solid var(--strong-rule);
+      font-size: 0.74rem;
+      font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.02em;
+      letter-spacing: 0.06em;
+      color: var(--muted);
     }
 
-    .venue-location {
+    .sync-link {
+      background: var(--red);
+      color: #fff;
+      padding: 6px 12px;
+      text-decoration: none;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+    }
+
+    .sub-strip {
+      display: flex;
+      justify-content: space-between;
+      padding: 8px 0 18px;
       font-size: 0.72rem;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.08em;
       color: var(--muted);
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .sub-strip strong {
+      color: var(--ink);
+    }
+
+    /* Two-Column Newspaper Venue Spread */
+    .venue-columns {
+      column-count: 2;
+      column-gap: 32px;
+    }
+
+    .venue-section {
+      break-inside: avoid;
+      margin-bottom: 26px;
+    }
+
+    .venue-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+
+    .venue-head-left {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+    }
+
+    .star-toggle {
+      background: none;
+      border: none;
+      color: var(--muted);
+      font-size: 1.15rem;
+      cursor: pointer;
+      line-height: 1;
+      padding: 0;
+    }
+
+    .star-toggle.starred {
+      color: var(--gold);
+    }
+
+    .venue-name {
+      font-family: 'Oswald', sans-serif;
+      font-size: 1.38rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+      color: var(--ink);
+      line-height: 1.1;
+    }
+
+    .region-badge {
+      border: 1px solid var(--rule);
+      color: var(--muted);
+      font-size: 0.68rem;
+      font-weight: 700;
+      padding: 2px 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      white-space: nowrap;
+    }
+
+    /* Ruled Table Rows (DD.MM | ARTIST + TIX) */
+    .gig-table {
+      width: 100%;
+      border-collapse: collapse;
+      border: 1px solid var(--strong-rule);
+    }
+
+    .gig-table tr {
+      border-bottom: 1px solid var(--strong-rule);
+      transition: background-color 0.12s;
+    }
+
+    .gig-table tr:hover {
+      background-color: #22221f;
+    }
+
+    .date-cell {
+      width: 66px;
+      border-right: 1px solid var(--strong-rule);
+      text-align: center;
+      vertical-align: middle;
+      padding: 7px 6px;
+      font-family: 'Oswald', sans-serif;
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.05;
+    }
+
+    .date-year {
+      display: block;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.62rem;
+      font-weight: 700;
+      color: var(--muted);
       margin-top: 2px;
     }
 
-    .star-venue-btn {
-      background: none;
-      border: 1px solid var(--border);
-      width: 32px;
-      height: 32px;
-      border-radius: 50%;
-      cursor: pointer;
-      font-size: 1rem;
-      color: var(--muted);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      transition: all 0.2s;
+    .artist-cell {
+      padding: 7px 12px;
+      vertical-align: middle;
     }
 
-    .star-venue-btn.starred {
-      background: var(--accent);
-      border-color: var(--accent);
-      color: #fff;
-    }
-
-    .show-list {
-      padding: 6px 18px;
+    .artist-link {
       display: flex;
-      flex-direction: column;
-    }
-
-    .show-row {
-      display: flex;
-      align-items: center;
       justify-content: space-between;
-      padding: 12px 0;
-      border-bottom: 1px solid var(--border);
-      text-decoration: none;
-      color: inherit;
-      transition: background 0.15s;
-    }
-
-    .show-row:last-child {
-      border-bottom: none;
-    }
-
-    .show-row:hover {
-      background-color: var(--highlight);
-      padding-left: 6px;
-      padding-right: 6px;
-      margin-left: -6px;
-      margin-right: -6px;
-    }
-
-    .show-info {
-      display: flex;
-      flex-direction: column;
-      gap: 2px;
-      min-width: 0;
-      padding-right: 12px;
-    }
-
-    .show-date {
-      font-size: 0.75rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      color: var(--accent);
-      letter-spacing: 0.05em;
-    }
-
-    .show-artist {
-      font-size: 0.95rem;
-      font-weight: 600;
-      color: var(--text);
-    }
-
-    .badge-wrapper {
-      display: flex;
-      gap: 6px;
       align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--ink);
+      width: 100%;
     }
 
-    .new-badge {
-      background: var(--accent);
-      color: #fff;
-      font-size: 0.6rem;
-      font-weight: 700;
+    .artist-name {
+      font-family: 'Oswald', sans-serif;
+      font-size: 0.98rem;
+      font-weight: 600;
       text-transform: uppercase;
-      padding: 2px 5px;
-      border-radius: 3px;
+      letter-spacing: 0.02em;
+      line-height: 1.2;
+    }
+
+    .row-tags {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      flex-shrink: 0;
+    }
+
+    .tix-mini {
+      font-size: 0.66rem;
+      font-weight: 800;
+      text-transform: uppercase;
       letter-spacing: 0.05em;
-    }
-
-    .tix-pill {
-      font-size: 0.75rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      border: 1px solid var(--border);
-      padding: 5px 12px;
-      border-radius: 4px;
-      background: var(--bg);
-      color: var(--text);
+      border: 1px solid var(--rule);
+      color: var(--muted);
+      padding: 2px 6px;
       white-space: nowrap;
-      transition: all 0.2s;
     }
 
-    .show-row:hover .tix-pill {
-      background: var(--accent);
-      border-color: var(--accent);
-      color: #fff;
+    .gig-table tr:hover .tix-mini {
+      border-color: var(--ink);
+      color: var(--ink);
+      background: var(--red);
+      border-color: var(--red);
     }
 
-    .tix-pill.sold-out {
-      border-color: var(--border);
-      color: var(--muted);
-      background: transparent;
-    }
-
-    .status-box {
-      grid-column: 1 / -1;
+    .empty-msg {
+      padding: 50px 20px;
       text-align: center;
-      padding: 60px 20px;
       color: var(--muted);
-      font-size: 1.1rem;
-      font-family: 'Playfair Display', Georgia, serif;
+      font-family: 'Oswald', sans-serif;
+      font-size: 1.2rem;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
     }
 
-    @media (max-width: 768px) {
-      body { padding: 10px; }
-      .masthead { padding: 16px; }
-      .toolbar { flex-direction: column; align-items: stretch; }
-      .search-input { width: 100%; }
-      .magazine-grid { grid-template-columns: 1fr; }
+    @media (max-width: 860px) {
+      .venue-columns {
+        column-count: 1;
+      }
+      .masthead-actions {
+        align-items: flex-start;
+        width: 100%;
+      }
+      .search-input {
+        width: 100%;
+      }
     }
   </style>
 </head>
 <body>
 
-  <div class="container">
-    <header class="masthead">
-      <div class="masthead-top">
-        <span id="update-badge">Upstate New York &amp; Regional Road-Trip Edition</span>
-        <span>★ @DAVE_ROC</span>
-      </div>
-      <h1>Upstate Gig Guide</h1>
-      <div class="masthead-sub">Rochester • Buffalo • Syracuse • Homer &amp; Finger Lakes • Toronto</div>
-    </header>
-
-    <div class="toolbar">
-      <div class="region-filters">
-        <button class="filter-btn active" data-region="ALL" onclick="setRegion('ALL')">All Markets</button>
-        <button class="filter-btn" data-region="ROC" onclick="setRegion('ROC')">Rochester</button>
-        <button class="filter-btn" data-region="BUF" onclick="setRegion('BUF')">Buffalo</button>
-        <button class="filter-btn" data-region="SYR" onclick="setRegion('SYR')">Syracuse</button>
-        <button class="filter-btn" data-region="HOMER / FINGER LAKES" onclick="setRegion('HOMER / FINGER LAKES')">Finger Lakes</button>
-        <button class="filter-btn" data-region="TORONTO" onclick="setRegion('TORONTO')">Toronto</button>
-        <button class="filter-btn star-btn" id="lineup-btn" onclick="toggleLineup()">★ My Lineup</button>
-      </div>
-      <input type="text" class="search-input" id="search-input" placeholder="Filter artist or venue..." oninput="renderApp()">
+  <div class="page">
+    <div class="issue-strip">
+      <span class="issue-pill">ISSUE NO. 49</span>
+      <span>ROCHESTER • BUFFALO • SYRACUSE • FINGER LAKES • TORONTO</span>
     </div>
 
-    <main class="magazine-grid" id="venues-container">
-      <div class="status-box">Loading venue directories &amp; live calendar feeds...</div>
+    <div class="date-range-label" id="range-banner">LIVE CONCERT DIRECTORY</div>
+
+    <header class="masthead">
+      <div>
+        <h1>UPSTATE GIG GUIDE — WNY, CNY &amp; ROAD TRIP</h1>
+        <div class="masthead-sub">LISTINGS</div>
+      </div>
+      <div class="masthead-actions">
+        <div class="top-btn-group">
+          <button class="btn-box" onclick="toggleFavOnly()">★ @DAVE_ROC <span class="count-chip" id="fav-count">0</span></button>
+          <a class="btn-box" href="https://github.com/davidwaltman-lang/upstate-gig-guide/edit/main/venues.json" target="_blank">+ ADD VENUE</a>
+        </div>
+        <input type="text" class="search-input" id="search-input" placeholder="FILTER ARTIST OR VENUE..." oninput="render()">
+      </div>
+    </header>
+
+    <div class="filter-row">
+      <button class="tab active" data-region="ALL" onclick="setRegion('ALL')">ALL MARKETS</button>
+      <button class="tab" data-region="ROC" onclick="setRegion('ROC')">ROCHESTER [ROC]</button>
+      <button class="tab" data-region="BUF" onclick="setRegion('BUF')">BUFFALO [BUF]</button>
+      <button class="tab" data-region="SYR" onclick="setRegion('SYR')">SYRACUSE [SYR]</button>
+      <button class="tab" data-region="HOMER / FINGER LAKES" onclick="setRegion('HOMER / FINGER LAKES')">HOMER / FINGER LAKES</button>
+      <button class="tab" data-region="TORONTO" onclick="setRegion('TORONTO')">TORONTO [ON]</button>
+    </div>
+
+    <div class="filter-row">
+      <button class="tab fav-tab" id="fav-tab" onclick="toggleFavOnly()">★ MY FAVORITE VENUES</button>
+      <button class="tab" id="weekend-tab" onclick="toggleWeekend()">THIS WEEKEND</button>
+      <button class="tab" id="new-tab" onclick="toggleNewOnly()">JUST ANNOUNCED <span class="new-tag">NEW</span></button>
+    </div>
+
+    <div class="control-strip">
+      <span id="sync-stamp">● LIVE SCRAPER FEED</span>
+      <div style="display:flex; gap:8px; flex-wrap:wrap;">
+        <a class="sync-link" href="https://github.com/davidwaltman-lang/upstate-gig-guide/actions" target="_blank">↻ RUN SCRAPER SYNC</a>
+        <a class="btn-box" href="https://github.com/davidwaltman-lang/upstate-gig-guide" target="_blank">&lt;/&gt; SCRAPER &amp; REGISTRY CODE</a>
+      </div>
+    </div>
+
+    <div class="sub-strip">
+      <span id="summary-count">LOADING UPCOMING GIGS...</span>
+      <span>CLICK ANY ROW FOR DIRECT VENUE TICKETS</span>
+    </div>
+
+    <main id="listings-root">
+      <div class="empty-msg">LOADING VENUE DIRECTORIES...</div>
     </main>
   </div>
 
   <script>
-    let eventsData = [];
+    let allEvents = [];
     let activeRegion = 'ALL';
-    let lineupOnly = false;
+    let favOnly = false;
+    let weekendOnly = false;
+    let newOnly = false;
     let starredVenues = JSON.parse(localStorage.getItem('ugg_starred_venues') || '[]');
+    const currentYear = new Date().getFullYear();
 
-    async function loadData() {
+    async function boot() {
+      updateFavCounter();
       try {
         const res = await fetch('events.json?v=' + Date.now());
-        if (!res.ok) throw new Error('Failed to fetch events');
+        if (!res.ok) throw new Error('Could not load events.json');
         const data = await res.json();
-        eventsData = data.events || [];
+        allEvents = data.events || [];
         if (data.updated_at) {
           const d = new Date(data.updated_at);
-          document.getElementById('update-badge').textContent = 
-            'Updated ' + d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+          document.getElementById('sync-stamp').textContent =
+            '● LAST SYNCED: ' + d.toLocaleDateString('en-US', { month: '2-digit', day: '2-digit', year: 'numeric' });
         }
-        renderApp();
-      } catch (err) {
-        document.getElementById('venues-container').innerHTML = 
-          '<div class="status-box">Calendar syncing in progress. Trigger the scraper workflow in GitHub Actions!</div>';
+        render();
+      } catch (e) {
+        document.getElementById('listings-root').innerHTML =
+          '<div class="empty-msg">NO EVENTS LOADED YET — CLICK "RUN SCRAPER SYNC" ABOVE</div>';
       }
     }
 
-    function setRegion(region) {
-      activeRegion = region;
-      document.querySelectorAll('.region-filters .filter-btn[data-region]').forEach(b => {
-        b.classList.toggle('active', b.dataset.region === region);
+    function updateFavCounter() {
+      document.getElementById('fav-count').textContent = starredVenues.length;
+    }
+
+    function setRegion(reg) {
+      activeRegion = reg;
+      document.querySelectorAll('.tab[data-region]').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.region === reg);
       });
-      renderApp();
+      render();
     }
 
-    function toggleLineup() {
-      lineupOnly = !lineupOnly;
-      document.getElementById('lineup-btn').classList.toggle('active', lineupOnly);
-      renderApp();
+    function toggleFavOnly() {
+      favOnly = !favOnly;
+      document.getElementById('fav-tab').classList.toggle('active', favOnly);
+      render();
     }
 
-    function toggleStar(venueId) {
+    function toggleWeekend() {
+      weekendOnly = !weekendOnly;
+      document.getElementById('weekend-tab').classList.toggle('active', weekendOnly);
+      render();
+    }
+
+    function toggleNewOnly() {
+      newOnly = !newOnly;
+      document.getElementById('new-tab').classList.toggle('active', newOnly);
+      render();
+    }
+
+    function toggleVenueStar(venueId) {
       if (starredVenues.includes(venueId)) {
         starredVenues = starredVenues.filter(id => id !== venueId);
       } else {
         starredVenues.push(venueId);
       }
       localStorage.setItem('ugg_starred_venues', JSON.stringify(starredVenues));
-      renderApp();
+      updateFavCounter();
+      render();
     }
 
-    function formatDate(iso) {
-      const [y, m, d] = iso.split('-');
-      const dt = new Date(Number(y), Number(m) - 1, Number(d));
-      return dt.toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' });
+    function isThisWeekend(isoDate) {
+      const [y, m, d] = isoDate.split('-').map(Number);
+      const showDate = new Date(y, m - 1, d);
+      const now = new Date();
+      now.setHours(0, 0, 0, 0);
+      const diffDays = (showDate - now) / (1000 * 60 * 60 * 24);
+      const dow = showDate.getDay(); // 5=Fri, 6=Sat, 0=Sun
+      return diffDays >= 0 && diffDays <= 4 && (dow === 5 || dow === 6 || dow === 0);
     }
 
-    function esc(str) {
-      return (str || '').replace(/[&<>'"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', "'": '&#39;', '"': '&quot;' }[c]));
+    function formatBoxDate(isoDate) {
+      const [y, m, d] = isoDate.split('-');
+      const yearTag = Number(y) > currentYear ? `<span class="date-year">${y}</span>` : '';
+      return `${d}.${m}${yearTag}`;
     }
 
-    function renderApp() {
-      const container = document.getElementById('venues-container');
+    function decodeAndEscape(str) {
+      const txt = document.createElement('textarea');
+      txt.innerHTML = str || '';
+      return txt.value.replace(/[&<>'"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', "'": '&#39;', '"': '&quot;' }[c]));
+    }
+
+    function render() {
+      const root = document.getElementById('listings-root');
       const q = document.getElementById('search-input').value.trim().toLowerCase();
 
-      const filtered = eventsData.filter(ev => {
+      const filtered = allEvents.filter(ev => {
         if (activeRegion !== 'ALL' && ev.region !== activeRegion) return false;
-        if (lineupOnly && !starredVenues.includes(ev.venue_id)) return false;
+        if (favOnly && !starredVenues.includes(ev.venue_id)) return false;
+        if (weekendOnly && !isThisWeekend(ev.date)) return false;
+        if (newOnly && !ev.is_new) return false;
         if (q && !ev.artist.toLowerCase().includes(q) && !ev.venue_name.toLowerCase().includes(q) && !ev.city.toLowerCase().includes(q)) return false;
         return true;
       });
 
-      if (!filtered.length) {
-        container.innerHTML = '<div class="status-box">No upcoming shows match your current filters.</div>';
-        return;
-      }
-
-      const venueMap = new Map();
+      const byVenue = new Map();
       for (const ev of filtered) {
-        if (!venueMap.has(ev.venue_id)) {
-          venueMap.set(ev.venue_id, {
+        if (!byVenue.has(ev.venue_id)) {
+          byVenue.set(ev.venue_id, {
             venue_id: ev.venue_id,
             venue_name: ev.venue_name,
-            city: ev.city,
             region: ev.region,
             shows: []
           });
         }
-        venueMap.get(ev.venue_id).shows.push(ev);
+        byVenue.get(ev.venue_id).shows.push(ev);
       }
 
-      container.innerHTML = Array.from(venueMap.values()).map(v => {
+      document.getElementById('summary-count').innerHTML =
+        `SHOWING <strong>${filtered.length}</strong> UPCOMING GIGS ACROSS <strong>${byVenue.size}</strong> VENUES`;
+
+      if (!filtered.length) {
+        root.innerHTML = '<div class="empty-msg">NO GIGS MATCH CURRENT FILTERS</div>';
+        return;
+      }
+
+      const sections = Array.from(byVenue.values()).map(v => {
         const isStarred = starredVenues.includes(v.venue_id);
         const rows = v.shows.map(s => `
-          <a class="show-row" href="${esc(s.ticket_url)}" target="_blank" rel="noopener">
-            <div class="show-info">
-              <span class="show-date">${formatDate(s.date)}</span>
-              <span class="show-artist">${esc(s.artist)}</span>
-            </div>
-            <div class="badge-wrapper">
-              ${s.is_new ? '<span class="new-badge">New</span>' : ''}
-              ${s.sold_out 
-                ? '<span class="tix-pill sold-out">Sold Out</span>'
-                : '<span class="tix-pill">Tix ↗</span>'}
-            </div>
-          </a>
+          <tr>
+            <td class="date-cell">${formatBoxDate(s.date)}</td>
+            <td class="artist-cell">
+              <a class="artist-link" href="${(s.ticket_url || '').replace(/"/g, '&quot;')}" target="_blank" rel="noopener">
+                <span class="artist-name">${decodeAndEscape(s.artist)}</span>
+                <span class="row-tags">
+                  ${s.is_new ? '<span class="new-tag">NEW</span>' : ''}
+                  <span class="tix-mini">${s.sold_out ? 'SOLD OUT' : 'TIX ↗'}</span>
+                </span>
+              </a>
+            </td>
+          </tr>
         `).join('');
 
         return `
-          <div class="venue-card">
-            <div class="venue-header">
-              <div>
-                <h2 class="venue-title">${esc(v.venue_name)}</h2>
-                <div class="venue-location">${esc(v.city)} • ${esc(v.region)}</div>
+          <section class="venue-section">
+            <div class="venue-head">
+              <div class="venue-head-left">
+                <button class="star-toggle ${isStarred ? 'starred' : ''}" onclick="toggleVenueStar('${v.venue_id}')" title="Favorite venue">
+                  ${isStarred ? '★' : '☆'}
+                </button>
+                <h2 class="venue-name">${decodeAndEscape(v.venue_name)}</h2>
               </div>
-              <button class="star-venue-btn ${isStarred ? 'starred' : ''}" onclick="toggleStar('${esc(v.venue_id)}')" title="Star venue">
-                ${isStarred ? '★' : '☆'}
-              </button>
+              <span class="region-badge">${decodeAndEscape(v.region)}</span>
             </div>
-            <div class="show-list">${rows}</div>
-          </div>
+            <table class="gig-table">
+              <tbody>${rows}</tbody>
+            </table>
+          </section>
         `;
       }).join('');
+
+      root.innerHTML = `<div class="venue-columns">${sections}</div>`;
     }
 
-    loadData();
+    boot();
   </script>
 </body>
 </html>
