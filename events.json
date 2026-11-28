@@ -1,8 +1,21 @@
 {
-  "updated_at": "2026-11-28T23:47:25.781089+00:00",
-  "total_events": 102,
-  "new_today": 102,
+  "updated_at": "2026-11-28T23:52:07.019141+00:00",
+  "total_events": 141,
+  "new_today": 39,
   "events": [
+    {
+      "id": "iron-works-buf-2026-11-28-workingman-s-dead",
+      "venue_id": "iron-works-buf",
+      "venue_name": "Buffalo Iron Works",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2026-11-28",
+      "artist": "Workingman’s Dead",
+      "ticket_url": "https://buffaloironworks.com/event/workingmans-dead-19/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
     {
       "id": "funk-n-waffles-syr-2026-11-28-ruha-w-s-g-the-chops-w-emma-derhak",
       "venue_id": "funk-n-waffles-syr",
@@ -12,6 +25,18 @@
       "date": "2026-11-28",
       "artist": "RUHA w/s/g The Chops w/ Emma Derhak",
       "ticket_url": "https://www.ticketweb.com/event/ruha-wsg-the-chops-w-funk-n-waffles-tickets/14383754?REFID=clientsitewp",
+      "sold_out": false,
+      "first_seen": "2026-11-28"
+    },
+    {
+      "id": "funk-n-waffles-syr-2026-11-28-skip-to-content",
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "city": "Syracuse, NY",
+      "region": "SYR",
+      "date": "2026-11-28",
+      "artist": "Skip to content",
+      "ticket_url": "https://www.funknwaffles.com/events/#main",
       "sold_out": false,
       "first_seen": "2026-11-28",
       "is_new": true
@@ -26,6 +51,44 @@
       "artist": "M80’s",
       "ticket_url": "https://ironsmokedistillery.com/event/m80s-7/",
       "sold_out": false,
+      "first_seen": "2026-11-28"
+    },
+    {
+      "id": "iron-smoke-roc-2026-11-28-november-2026",
+      "venue_id": "iron-smoke-roc",
+      "venue_name": "Iron Smoke Distillery",
+      "city": "Fairport, NY",
+      "region": "ROC",
+      "date": "2026-11-28",
+      "artist": "November 2026",
+      "ticket_url": "https://ironsmokedistillery.com/event/m80s-7/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "iron-smoke-roc-2026-11-28-sideshow-calendar",
+      "venue_id": "iron-smoke-roc",
+      "venue_name": "Iron Smoke Distillery",
+      "city": "Fairport, NY",
+      "region": "ROC",
+      "date": "2026-11-28",
+      "artist": "Sideshow Calendar",
+      "ticket_url": "https://ironsmokedistillery.com/events/list/?shortcode=49150f70",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "lovin-cup-roc-2026-11-28-november-2026",
+      "venue_id": "lovin-cup-roc",
+      "venue_name": "Lovin' Cup",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-11-28",
+      "artist": "November 2026",
+      "ticket_url": "https://lovincup.com/event/the-smiths-etc-tribute-to-the-smiths/",
+      "sold_out": false,
       "first_seen": "2026-11-28",
       "is_new": true
     },
@@ -39,8 +102,7 @@
       "artist": "THE SMITHS etc (Tribute to The Smiths)",
       "ticket_url": "https://lovincup.com/event/the-smiths-etc-tribute-to-the-smiths/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "bug-jar-roc-2026-11-28-saturday-november-28th",
@@ -65,8 +127,7 @@
       "artist": "Jazz Jam",
       "ticket_url": "https://www.ticketweb.com/event/jazz-jam-funk-n-waffles-tickets/14700693?REFID=clientsitewp",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "funk-n-waffles-syr-2026-11-29-open-mic-hosted-by-attamizk-friends",
@@ -78,8 +139,7 @@
       "artist": "Open mic hosted by Attamizk & friends",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-hosted-by-attamizk-funk-n-waffles-tickets/14734233?REFID=clientsitewp",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "iron-smoke-roc-2026-11-29-croon-tunes-by-rich-greene-acoustic",
@@ -91,8 +151,7 @@
       "artist": "Croon Tunes by Rich Greene: Acoustic",
       "ticket_url": "https://ironsmokedistillery.com/event/croon-tuunes-by-rich-greene-acoustic-2/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "lovin-cup-roc-2026-11-29-bill-kirchen-s-honky-tonk-holiday-show-p",
@@ -104,8 +163,7 @@
       "artist": "Bill Kirchenâs Honky Tonk Holiday Show: presented by Bop Shop Records",
       "ticket_url": "https://lovincup.com/event/bill-kirchens-honky-tonk-holiday-show-presented-by-bop-shop-records/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "funk-n-waffles-syr-2026-11-30-dead-night-w-wolfman-jack",
@@ -117,8 +175,7 @@
       "artist": "DEAD NIGHT w/ Wolfman Jack",
       "ticket_url": "https://www.ticketweb.com/event/dead-night-w-wolfman-jack-funk-n-waffles-tickets/15059603?REFID=clientsitewp",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "lovin-cup-roc-2026-11-30-closed-for-a-private-event-after-6pm",
@@ -130,8 +187,7 @@
       "artist": "CLOSED FOR A PRIVATE EVENT AFTER 6PM",
       "ticket_url": "https://lovincup.com/event/closed-for-a-private-event-after-6pm/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "iron-smoke-roc-2026-12-01-monthly-smartphone-music-trivia",
@@ -143,8 +199,7 @@
       "artist": "Monthly Smartphone Music Trivia",
       "ticket_url": "https://ironsmokedistillery.com/event/monthly-smartttphone-music-trivia/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "lovin-cup-roc-2026-12-01-open-mic-night",
@@ -155,6 +210,18 @@
       "date": "2026-12-01",
       "artist": "OPEN MIC NIGHT",
       "ticket_url": "https://lovincup.com/event/open-mic-night-21/2026-12-01/",
+      "sold_out": false,
+      "first_seen": "2026-11-28"
+    },
+    {
+      "id": "babeville-buf-2026-12-02-events-calendar",
+      "venue_id": "babeville-buf",
+      "venue_name": "Babeville (Asbury Hall)",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2026-12-02",
+      "artist": "Events Calendar",
+      "ticket_url": "https://www.babevillebuffalo.com/events/",
       "sold_out": false,
       "first_seen": "2026-11-28",
       "is_new": true
@@ -169,6 +236,18 @@
       "artist": "The Mid-Week Vibe XLIX",
       "ticket_url": "https://babevillebuffalo.com/events/the-mid-week-vibe-xlix/",
       "sold_out": false,
+      "first_seen": "2026-11-28"
+    },
+    {
+      "id": "iron-works-buf-2026-12-02-mihali-w-stone-throwers",
+      "venue_id": "iron-works-buf",
+      "venue_name": "Buffalo Iron Works",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2026-12-02",
+      "artist": "Mihali w/ Stone Throwers",
+      "ticket_url": "https://buffaloironworks.com/event/mihali/",
+      "sold_out": false,
       "first_seen": "2026-11-28",
       "is_new": true
     },
@@ -182,8 +261,7 @@
       "artist": "Live Band Karaoke – Sing with a live Rockstar Band!",
       "ticket_url": "https://ironsmokedistillery.com/event/live-band-karaoke-sing-with-a-live-rockstar-band-5/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "lovin-cup-roc-2026-12-02-rit-popular-music-collective-night-ft-av",
@@ -195,8 +273,7 @@
       "artist": "RIT Popular Music Collective Night ft. Avoca, Stand in Place, The Second Places & Fruit of Our Labor",
       "ticket_url": "https://lovincup.com/event/rit-popular-music-collective-night-5/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "babeville-buf-2026-12-03-the-buffalodown-home-for-the-holidays-be",
@@ -208,8 +285,7 @@
       "artist": "The Buffalodown: Home for the Holidays, benefiting Compass House",
       "ticket_url": "https://babevillebuffalo.com/events/the-buffalodown-home-for-the-holidays-benefiting-compass-house/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "funk-n-waffles-syr-2026-12-03-su-records-presents-anthony-martinelli-m",
@@ -221,8 +297,7 @@
       "artist": "SU RECORDS presents: ANTHONY MARTINELLI + MARLENE RODRIGUEZ w/s/g Maria Profili",
       "ticket_url": "https://www.ticketweb.com/event/su-records-presents-anthony-martinelli-funk-n-waffles-tickets/14418974?REFID=clientsitewp",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "iron-smoke-roc-2026-12-03-rusty-nickel",
@@ -234,8 +309,7 @@
       "artist": "Rusty Nickel",
       "ticket_url": "https://ironsmokedistillery.com/event/rusty-nickel/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "babeville-buf-2026-12-04-ariella-nicolaas",
@@ -246,6 +320,18 @@
       "date": "2026-12-04",
       "artist": "Ariella & Nicolaas",
       "ticket_url": "https://babevillebuffalo.com/events/ariella-nicolaas/",
+      "sold_out": false,
+      "first_seen": "2026-11-28"
+    },
+    {
+      "id": "iron-works-buf-2026-12-04-the-hip-experience",
+      "venue_id": "iron-works-buf",
+      "venue_name": "Buffalo Iron Works",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2026-12-04",
+      "artist": "The Hip Experience",
+      "ticket_url": "https://buffaloironworks.com/event/the-hip-experience-7/",
       "sold_out": false,
       "first_seen": "2026-11-28",
       "is_new": true
@@ -260,8 +346,7 @@
       "artist": "AMBER MARTIN & THE FRUIT STAND + LOVEDAY & THE SOIREE",
       "ticket_url": "https://www.ticketweb.com/event/amber-martin-the-fruit-funk-n-waffles-tickets/14370444?REFID=clientsitewp",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "iron-smoke-roc-2026-12-04-claudia-hoyser-and-candy",
@@ -273,8 +358,7 @@
       "artist": "Claudia Hoyser and Candy",
       "ticket_url": "https://ironsmokedistillery.com/event/claudia-hoyser-and-candy/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "lovin-cup-roc-2026-12-04-same-holiday-show-different-title",
@@ -286,8 +370,7 @@
       "artist": "“Same Holiday Show, Different Title!”",
       "ticket_url": "https://lovincup.com/event/same-holiday-show-different-title/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "bug-jar-roc-2026-12-04-friday-december-4th",
@@ -303,6 +386,19 @@
       "is_new": true
     },
     {
+      "id": "iron-works-buf-2026-12-05-tom-from-myspace-2000s-night-w-dad-vibes",
+      "venue_id": "iron-works-buf",
+      "venue_name": "Buffalo Iron Works",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2026-12-05",
+      "artist": "Tom From Myspace – 2000s Night w/ Dad Vibes",
+      "ticket_url": "https://buffaloironworks.com/event/tom-from-myspace-2000s-night-w-dad-vibes/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
       "id": "funk-n-waffles-syr-2026-12-05-annie-in-the-water-fungkshui",
       "venue_id": "funk-n-waffles-syr",
       "venue_name": "Funk 'n Waffles",
@@ -312,8 +408,7 @@
       "artist": "Annie In The Water + Fungkshui",
       "ticket_url": "https://www.ticketweb.com/event/annie-in-the-water-funk-n-waffles-tickets/14280024?REFID=clientsitewp",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "iron-smoke-roc-2026-12-05-roc-academy",
@@ -325,8 +420,7 @@
       "artist": "ROC ACADEMY",
       "ticket_url": "https://ironsmokedistillery.com/event/roc-academy-week-2/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "lovin-cup-roc-2026-12-05-same-holiday-show-different-title",
@@ -338,8 +432,7 @@
       "artist": "“Same Holiday Show, Different Title!”",
       "ticket_url": "https://lovincup.com/event/same-holiday-show-different-title-2/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "bug-jar-roc-2026-12-05-saturday-december-5th",
@@ -364,6 +457,18 @@
       "artist": "Junior Jerry Jam Holiday Market Shakedown Street with Big Martha",
       "ticket_url": "https://babevillebuffalo.com/events/junior-jerry-jam-holiday-market-shakedown-street/",
       "sold_out": false,
+      "first_seen": "2026-11-28"
+    },
+    {
+      "id": "iron-works-buf-2026-12-06-santas-of-swig",
+      "venue_id": "iron-works-buf",
+      "venue_name": "Buffalo Iron Works",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2026-12-06",
+      "artist": "Santas of Swig",
+      "ticket_url": "https://buffaloironworks.com/event/santas-of-swig-2/",
+      "sold_out": false,
       "first_seen": "2026-11-28",
       "is_new": true
     },
@@ -377,8 +482,7 @@
       "artist": "Jazz Jam",
       "ticket_url": "https://www.ticketweb.com/event/jazz-jam-funk-n-waffles-tickets/14700663?REFID=clientsitewp",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "funk-n-waffles-syr-2026-12-06-open-mic-hosted-by-attamizk-friends",
@@ -390,8 +494,7 @@
       "artist": "Open mic hosted by Attamizk & friends",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-hosted-by-attamizk-funk-n-waffles-tickets/14734333?REFID=clientsitewp",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "lovin-cup-roc-2026-12-06-same-holiday-show-different-title",
@@ -403,8 +506,7 @@
       "artist": "“Same Holiday Show, Different Title!”",
       "ticket_url": "https://lovincup.com/event/same-holiday-show-different-title-3/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "funk-n-waffles-syr-2026-12-07-dead-night-w-grateful-upstate-toodeloo",
@@ -416,8 +518,7 @@
       "artist": "'DEAD NIGHT w/ Grateful Upstate Toodeloo",
       "ticket_url": "https://www.ticketweb.com/event/dead-night-w-grateful-upstate-funk-n-waffles-tickets/14409024?REFID=clientsitewp",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "lovin-cup-roc-2026-12-07-geeks-who-drink-trivia-night",
@@ -429,8 +530,7 @@
       "artist": "âGEEKS WHO DRINKâ TRIVIA NIGHT",
       "ticket_url": "https://lovincup.com/event/geeks-who-drink-trivia-night-new-starting-time-7pm/2026-12-07/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "iron-smoke-roc-2026-12-08-acoustic-session-dallas-greene",
@@ -442,8 +542,7 @@
       "artist": "Acoustic Session: Dallas Greene",
       "ticket_url": "https://ironsmokedistillery.com/event/acoustic-session-dallas-greene/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "lovin-cup-roc-2026-12-08-open-mic-night",
@@ -455,8 +554,7 @@
       "artist": "OPEN MIC NIGHT",
       "ticket_url": "https://lovincup.com/event/open-mic-night-21/2026-12-08/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "iron-smoke-roc-2026-12-09-acoustic-session-josh-ketchum",
@@ -468,8 +566,7 @@
       "artist": "Acoustic Session: Josh Ketchum",
       "ticket_url": "https://ironsmokedistillery.com/event/acoustic-session-josh-kechum/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "lovin-cup-roc-2026-12-09-an-irish-christmas-with-john-doyle-cathi",
@@ -481,8 +578,7 @@
       "artist": "AN IRISH CHRISTMAS with John Doyle, Cathie Ryan, and Mick McAuley",
       "ticket_url": "https://lovincup.com/event/an-irish-christmas-with-john-doyle-cathie-ryan-and-mick-mcauley/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "babeville-buf-2026-12-10-chris-trapper",
@@ -493,6 +589,18 @@
       "date": "2026-12-10",
       "artist": "Chris Trapper",
       "ticket_url": "https://babevillebuffalo.com/events/chris-trapper-13/",
+      "sold_out": false,
+      "first_seen": "2026-11-28"
+    },
+    {
+      "id": "iron-works-buf-2026-12-10-fireside-collective-w-the-rollin-rust",
+      "venue_id": "iron-works-buf",
+      "venue_name": "Buffalo Iron Works",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2026-12-10",
+      "artist": "Fireside Collective w/ The Rollin’ Rust",
+      "ticket_url": "https://buffaloironworks.com/event/fireside-collective/",
       "sold_out": false,
       "first_seen": "2026-11-28",
       "is_new": true
@@ -507,8 +615,7 @@
       "artist": "HAYLEY JANE BAND + ORGAN FAIRCHILD",
       "ticket_url": "https://www.ticketweb.com/event/hayley-jane-band-organ-funk-n-waffles-tickets/14307964?REFID=clientsitewp",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "lovin-cup-roc-2026-12-10-kelley-s-heroes-presents-wilco-etc",
@@ -520,8 +627,7 @@
       "artist": "Kelley’s Heroes Presents: Wilco Etc.",
       "ticket_url": "https://lovincup.com/event/kelleys-heroes-presents-wilco-etc/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "babeville-buf-2026-12-11-nikki-timothy-chooi-double",
@@ -532,6 +638,18 @@
       "date": "2026-12-11",
       "artist": "Nikki & Timothy Chooi: Double",
       "ticket_url": "https://babevillebuffalo.com/events/nikki-timothy-chooi-double/",
+      "sold_out": false,
+      "first_seen": "2026-11-28"
+    },
+    {
+      "id": "iron-works-buf-2026-12-11-letter-to-elise-w-tj-zindle-the-sure-thi",
+      "venue_id": "iron-works-buf",
+      "venue_name": "Buffalo Iron Works",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2026-12-11",
+      "artist": "Letter to Elise w/ TJ Zindle & The Sure Things and Adelaide",
+      "ticket_url": "https://buffaloironworks.com/event/letter-to-elise-w-tj-zindle-the-sure-things-and-adelaide/",
       "sold_out": false,
       "first_seen": "2026-11-28",
       "is_new": true
@@ -546,8 +664,7 @@
       "artist": "THE NASTY FLYERS • A TRIBUTE TO PHISH",
       "ticket_url": "https://www.ticketweb.com/event/the-nasty-flyers-a-funk-n-waffles-tickets/14370644?REFID=clientsitewp",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "iron-smoke-roc-2026-12-11-dial-up",
@@ -559,8 +676,7 @@
       "artist": "Dial Up",
       "ticket_url": "https://ironsmokedistillery.com/event/dial-upp/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "babeville-buf-2026-12-12-musicians-of-buffalo-christmas-rocks-con",
@@ -571,6 +687,18 @@
       "date": "2026-12-12",
       "artist": "Musicians of Buffalo: Christmas Rocks Concert",
       "ticket_url": "https://babevillebuffalo.com/events/musicians-of-buffalo-christmas-rocks-concert-3/",
+      "sold_out": false,
+      "first_seen": "2026-11-28"
+    },
+    {
+      "id": "iron-works-buf-2026-12-12-project-x-mas",
+      "venue_id": "iron-works-buf",
+      "venue_name": "Buffalo Iron Works",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2026-12-12",
+      "artist": "Project X-Mas",
+      "ticket_url": "https://buffaloironworks.com/event/project-x-mas/",
       "sold_out": false,
       "first_seen": "2026-11-28",
       "is_new": true
@@ -585,8 +713,7 @@
       "artist": "DEAD MAN'S WALTZ - Triple Tribute To The Dead, Allmans & The Band",
       "ticket_url": "https://www.ticketweb.com/event/dead-mans-waltz-funk-n-waffles-tickets/14327904?REFID=clientsitewp",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "iron-smoke-roc-2026-12-12-bb-dang",
@@ -597,6 +724,18 @@
       "date": "2026-12-12",
       "artist": "BB DANG",
       "ticket_url": "https://ironsmokedistillery.com/event/bb-dang-3/",
+      "sold_out": false,
+      "first_seen": "2026-11-28"
+    },
+    {
+      "id": "iron-works-buf-2026-12-13-give-her-a-fighting-chance-benefit-help-",
+      "venue_id": "iron-works-buf",
+      "venue_name": "Buffalo Iron Works",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2026-12-13",
+      "artist": "Give Her a Fighting Chance Benefit – Help Mary John Fight Wilson’s Disease",
+      "ticket_url": "https://buffaloironworks.com/event/give-her-a-fighting-chance-benefit-help-mary-john-fight-wilsons-disease/",
       "sold_out": false,
       "first_seen": "2026-11-28",
       "is_new": true
@@ -611,8 +750,7 @@
       "artist": "Jazz Jam",
       "ticket_url": "https://www.ticketweb.com/event/jazz-jam-funk-n-waffles-tickets/14700473?REFID=clientsitewp",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "funk-n-waffles-syr-2026-12-13-possessed-by-paul-james-coleman-williams",
@@ -624,8 +762,7 @@
       "artist": "POSSESSED BY PAUL JAMES + COLEMAN WILLIAMS",
       "ticket_url": "https://www.ticketweb.com/event/possessed-by-paul-james-funk-n-waffles-tickets/14327894?REFID=clientsitewp",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "iron-smoke-roc-2026-12-13-acoustic-sunset-sessions-griffin-wiegel",
@@ -637,8 +774,7 @@
       "artist": "Acoustic Sunset Sessions: Griffin Wiegel",
       "ticket_url": "https://ironsmokedistillery.com/event/acoustic-session-griffin-wiegell/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "funk-n-waffles-syr-2026-12-14-dead-night-w-half-past-dead",
@@ -650,8 +786,7 @@
       "artist": "'DEAD NIGHT w/ Half Past Dead",
       "ticket_url": "https://www.ticketweb.com/event/dead-night-w-half-past-funk-n-waffles-tickets/14409034?REFID=clientsitewp",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "iron-smoke-roc-2026-12-15-silver-arrow-band",
@@ -662,6 +797,18 @@
       "date": "2026-12-15",
       "artist": "Silver Arrow Band",
       "ticket_url": "https://ironsmokedistillery.com/event/silver-arrow-band/",
+      "sold_out": false,
+      "first_seen": "2026-11-28"
+    },
+    {
+      "id": "iron-works-buf-2026-12-17-ripe-w-the-sideways",
+      "venue_id": "iron-works-buf",
+      "venue_name": "Buffalo Iron Works",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2026-12-17",
+      "artist": "Ripe w/ The Sideways",
+      "ticket_url": "https://buffaloironworks.com/event/ripe/",
       "sold_out": false,
       "first_seen": "2026-11-28",
       "is_new": true
@@ -676,6 +823,18 @@
       "artist": "FREE SHOW - Colin Aberdeen",
       "ticket_url": "https://www.ticketweb.com/event/free-show-colin-funk-n-waffles-tickets/14437824?REFID=clientsitewp",
       "sold_out": false,
+      "first_seen": "2026-11-28"
+    },
+    {
+      "id": "iron-works-buf-2026-12-18-the-shakermakers-w-johnny-the-man-kids",
+      "venue_id": "iron-works-buf",
+      "venue_name": "Buffalo Iron Works",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2026-12-18",
+      "artist": "The Shakermakers w/ Johnny & the Man Kids",
+      "ticket_url": "https://buffaloironworks.com/event/the-shakermakers-w-johnny-the-man-kids/",
+      "sold_out": false,
       "first_seen": "2026-11-28",
       "is_new": true
     },
@@ -688,6 +847,18 @@
       "date": "2026-12-18",
       "artist": "PAT TATO & THE BAKED POTATOES + PART TIME GENIUS + HIGH PINES",
       "ticket_url": "https://www.ticketweb.com/event/pat-tato-the-baked-funk-n-waffles-tickets/14380744?REFID=clientsitewp",
+      "sold_out": false,
+      "first_seen": "2026-11-28"
+    },
+    {
+      "id": "iron-works-buf-2026-12-19-driftwood-w-folkfaces",
+      "venue_id": "iron-works-buf",
+      "venue_name": "Buffalo Iron Works",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2026-12-19",
+      "artist": "Driftwood w/ Folkfaces",
+      "ticket_url": "https://buffaloironworks.com/event/driftwood-3/",
       "sold_out": false,
       "first_seen": "2026-11-28",
       "is_new": true
@@ -702,8 +873,7 @@
       "artist": "Stars Over Everest",
       "ticket_url": "https://www.ticketweb.com/event/stars-over-everest-funk-n-waffles-tickets/14402044?REFERRAL_ID=tmfeed?REFID=clientsitewp",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "babeville-buf-2026-12-20-american-football-with-she-s-green",
@@ -714,6 +884,18 @@
       "date": "2026-12-20",
       "artist": "American Football with She's Green",
       "ticket_url": "https://babevillebuffalo.com/events/american-football/",
+      "sold_out": false,
+      "first_seen": "2026-11-28"
+    },
+    {
+      "id": "iron-works-buf-2026-12-20-photo-city-presents-end-of-the-world-par",
+      "venue_id": "iron-works-buf",
+      "venue_name": "Buffalo Iron Works",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2026-12-20",
+      "artist": "Photo City Presents: End Of The World Party 2026 – Feat: Until I Wake",
+      "ticket_url": "https://buffaloironworks.com/event/photo-city-presents-end-of-the-world-party-2026-feat-until-i-wake/",
       "sold_out": false,
       "first_seen": "2026-11-28",
       "is_new": true
@@ -728,8 +910,7 @@
       "artist": "Jazz Jam",
       "ticket_url": "https://www.ticketweb.com/event/jazz-jam-funk-n-waffles-tickets/14700643?REFID=clientsitewp",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "funk-n-waffles-syr-2026-12-20-open-mic-hosted-by-attamizk-friends",
@@ -741,8 +922,7 @@
       "artist": "Open mic hosted by Attamizk & friends",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-hosted-by-attamizk-funk-n-waffles-tickets/14734083?REFID=clientsitewp",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "funk-n-waffles-syr-2026-12-21-dead-night-w-lady-in-red",
@@ -754,8 +934,7 @@
       "artist": "'DEAD NIGHT w/ Lady in Red",
       "ticket_url": "https://www.ticketweb.com/event/dead-night-w-lady-in-funk-n-waffles-tickets/14409054?REFID=clientsitewp",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "funk-n-waffles-syr-2026-12-26-ky-mcclinton-free-show",
@@ -767,8 +946,7 @@
       "artist": "KY MCCLINTON - Free Show!",
       "ticket_url": "https://www.ticketweb.com/event/ky-mcclinton-free-funk-n-waffles-tickets/14393094?REFID=clientsitewp",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "funk-n-waffles-syr-2026-12-27-jazz-jam",
@@ -780,8 +958,7 @@
       "artist": "Jazz Jam",
       "ticket_url": "https://www.ticketweb.com/event/jazz-jam-funk-n-waffles-tickets/14700433?REFID=clientsitewp",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "funk-n-waffles-syr-2026-12-27-open-mic-hosted-by-attamizk-friends",
@@ -793,8 +970,7 @@
       "artist": "Open mic hosted by Attamizk & friends",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-hosted-by-attamizk-funk-n-waffles-tickets/14734303?REFID=clientsitewp",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "funk-n-waffles-syr-2026-12-28-dead-night-w-pearly-baker-s-best",
@@ -805,6 +981,18 @@
       "date": "2026-12-28",
       "artist": "'DEAD NIGHT w/ Pearly Baker's Best",
       "ticket_url": "https://www.ticketweb.com/event/dead-night-w-pearly-bakers-funk-n-waffles-tickets/14409064?REFID=clientsitewp",
+      "sold_out": false,
+      "first_seen": "2026-11-28"
+    },
+    {
+      "id": "iron-works-buf-2026-12-31-se2-silent-disco-presents-nye-silent-dis",
+      "venue_id": "iron-works-buf",
+      "venue_name": "Buffalo Iron Works",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2026-12-31",
+      "artist": "SE2 Silent Disco Presents: NYE Silent Disco",
+      "ticket_url": "https://buffaloironworks.com/event/se2-silent-disco-presents-nye-silent-disco/",
       "sold_out": false,
       "first_seen": "2026-11-28",
       "is_new": true
@@ -819,6 +1007,31 @@
       "artist": "NYE w/ SMALL BATCH",
       "ticket_url": "https://www.ticketweb.com/event/nye-w-small-batch-funk-n-waffles-tickets/15059563?REFID=clientsitewp",
       "sold_out": false,
+      "first_seen": "2026-11-28"
+    },
+    {
+      "id": "iron-works-buf-2027-01-01-smells-like-dave-grohl-90s-new-years-par",
+      "venue_id": "iron-works-buf",
+      "venue_name": "Buffalo Iron Works",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2027-01-01",
+      "artist": "Smells Like Dave Grohl – 90s New Years Party",
+      "ticket_url": "https://buffaloironworks.com/event/smells-like-dave-grohl-90s-new-years-party/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "iron-works-buf-2027-01-02-spongerave-buffalo",
+      "venue_id": "iron-works-buf",
+      "venue_name": "Buffalo Iron Works",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2027-01-02",
+      "artist": "Spongerave Buffalo",
+      "ticket_url": "https://buffaloironworks.com/event/spongerave-buffalo/",
+      "sold_out": false,
       "first_seen": "2026-11-28",
       "is_new": true
     },
@@ -832,8 +1045,7 @@
       "artist": "T.3 w/s/g TBD",
       "ticket_url": "https://www.ticketweb.com/event/t3-wsg-tbd-funk-n-waffles-tickets/14396314?REFID=clientsitewp",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "funk-n-waffles-syr-2027-01-04-dead-night-w-timbers-of-fennario",
@@ -845,8 +1057,7 @@
       "artist": "'DEAD NIGHT w/ Timbers of Fennario",
       "ticket_url": "https://www.ticketweb.com/event/dead-night-w-timbers-of-funk-n-waffles-tickets/15073773?REFID=clientsitewp",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "babeville-buf-2027-01-08-the-strictly-hip-january-residency-night",
@@ -857,6 +1068,18 @@
       "date": "2027-01-08",
       "artist": "The Strictly Hip: January Residency Night 1",
       "ticket_url": "https://babevillebuffalo.com/events/the-strictly-hip-january-residency-2027-night-1/",
+      "sold_out": false,
+      "first_seen": "2026-11-28"
+    },
+    {
+      "id": "iron-works-buf-2027-01-08-crystal-ship-tribute-to-the-doors",
+      "venue_id": "iron-works-buf",
+      "venue_name": "Buffalo Iron Works",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2027-01-08",
+      "artist": "Crystal Ship – Tribute to The Doors",
+      "ticket_url": "https://buffaloironworks.com/event/crystal-ship-tribute-to-the-doors/",
       "sold_out": false,
       "first_seen": "2026-11-28",
       "is_new": true
@@ -871,6 +1094,18 @@
       "artist": "THE FAUX PAWS",
       "ticket_url": "https://www.ticketweb.com/event/the-faux-paws-funk-n-waffles-tickets/15059583?REFID=clientsitewp",
       "sold_out": false,
+      "first_seen": "2026-11-28"
+    },
+    {
+      "id": "iron-works-buf-2027-01-09-spirit-of-the-bear-ramblewood",
+      "venue_id": "iron-works-buf",
+      "venue_name": "Buffalo Iron Works",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2027-01-09",
+      "artist": "Spirit of the Bear & Ramblewood",
+      "ticket_url": "https://buffaloironworks.com/event/spirit-of-the-bear-ramblewood/",
+      "sold_out": false,
       "first_seen": "2026-11-28",
       "is_new": true
     },
@@ -884,8 +1119,7 @@
       "artist": "THE WAR LOVERS + THE PARASITIX w/s/g The Results + Peace For The Kids",
       "ticket_url": "https://www.ticketweb.com/event/the-war-lovers-the-funk-n-waffles-tickets/15073723?REFID=clientsitewp",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "funk-n-waffles-syr-2027-01-11-dead-night-w-salt-city-getaway",
@@ -897,8 +1131,7 @@
       "artist": "'DEAD NIGHT w/ Salt City Getaway",
       "ticket_url": "https://www.ticketweb.com/event/dead-night-w-salt-city-funk-n-waffles-tickets/15073763?REFID=clientsitewp",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "funk-n-waffles-syr-2027-01-12-albert-lee-w-s-g-the-cryers",
@@ -910,8 +1143,7 @@
       "artist": "ALBERT LEE w/s/g The Cryers",
       "ticket_url": "https://www.ticketweb.com/event/albert-lee-wsg-the-cryers-funk-n-waffles-tickets/14409134?REFID=clientsitewp",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "babeville-buf-2027-01-13-bobby-rush-his-band",
@@ -923,8 +1155,7 @@
       "artist": "Bobby Rush & His Band",
       "ticket_url": "https://babevillebuffalo.com/events/bobby-rush-his-band/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "funk-n-waffles-syr-2027-01-14-jon-spencer",
@@ -936,8 +1167,7 @@
       "artist": "Jon Spencer",
       "ticket_url": "https://www.ticketweb.com/event/jon-spencer-funk-n-waffles-tickets/14344344?REFERRAL_ID=tmfeed?REFID=clientsitewp",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "funk-n-waffles-syr-2027-01-18-dead-night-w-dead-friends",
@@ -949,8 +1179,7 @@
       "artist": "'DEAD NIGHT w/ Dead & Friends",
       "ticket_url": "https://www.ticketweb.com/event/dead-night-w-dead-funk-n-waffles-tickets/15073743?REFID=clientsitewp",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "funk-n-waffles-syr-2027-01-21-the-grandstand-jockeys-plastic-sunface-a",
@@ -962,8 +1191,7 @@
       "artist": "THE GRANDSTAND JOCKEYS + PLASTIC SUNFACE + AMERIKAN PRIMITIVE",
       "ticket_url": "https://www.ticketweb.com/event/the-grandstand-jockeys-plastic-funk-n-waffles-tickets/15059593?REFID=clientsitewp",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "funk-n-waffles-syr-2027-01-22-big-deep-ft-jordan-fairless-formerly-of-",
@@ -975,8 +1203,7 @@
       "artist": "BIG DEEP ft. Jordan Fairless formerly of Spafford and Weird Phishes",
       "ticket_url": "https://www.ticketweb.com/event/big-deep-ft-jordan-fairless-funk-n-waffles-tickets/15073203?REFID=clientsitewp",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "funk-n-waffles-syr-2027-01-25-dead-night-w-the-bog-brothers",
@@ -987,6 +1214,31 @@
       "date": "2027-01-25",
       "artist": "'DEAD NIGHT w/ The Bog Brothers",
       "ticket_url": "https://www.ticketweb.com/event/dead-night-w-the-bog-funk-n-waffles-tickets/15073733?REFID=clientsitewp",
+      "sold_out": false,
+      "first_seen": "2026-11-28"
+    },
+    {
+      "id": "iron-works-buf-2027-01-26-boys-go-to-jupiter-w-thesaurus-rex",
+      "venue_id": "iron-works-buf",
+      "venue_name": "Buffalo Iron Works",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2027-01-26",
+      "artist": "Boys Go To Jupiter w/ Thesaurus Rex",
+      "ticket_url": "https://buffaloironworks.com/event/boys-go-to-jupiter-w-thesaurus-rex/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "iron-works-buf-2027-01-29-cruel-summer-a-live-band-tribute-to-tayl",
+      "venue_id": "iron-works-buf",
+      "venue_name": "Buffalo Iron Works",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2027-01-29",
+      "artist": "Cruel Summer: A Live Band Tribute to Taylor Swift",
+      "ticket_url": "https://buffaloironworks.com/event/cruel-summer-a-live-band-tribute-to-taylor-swift-2/",
       "sold_out": false,
       "first_seen": "2026-11-28",
       "is_new": true
@@ -1001,8 +1253,7 @@
       "artist": "PHOTO CITY PRESENTS: The Three + Stone City Saints + The Flashing Astonishers",
       "ticket_url": "https://www.ticketweb.com/event/photo-city-presents-the-three-funk-n-waffles-tickets/14446514?REFID=clientsitewp",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "babeville-buf-2027-01-31-tommy-emmanuel-cgp-w-special-guest-jack-",
@@ -1027,6 +1278,57 @@
       "artist": "THAT 1 GUY - Salty Snacks Tour",
       "ticket_url": "https://www.ticketweb.com/event/that-1-guy-funk-n-waffles-tickets/14413494?REFID=clientsitewp",
       "sold_out": false,
+      "first_seen": "2026-11-28"
+    },
+    {
+      "id": "iron-works-buf-2027-02-12-joey-harkum",
+      "venue_id": "iron-works-buf",
+      "venue_name": "Buffalo Iron Works",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2027-02-12",
+      "artist": "Joey Harkum",
+      "ticket_url": "https://buffaloironworks.com/event/joey-harkum-2/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "iron-works-buf-2027-02-18-night-zero-w-mjt",
+      "venue_id": "iron-works-buf",
+      "venue_name": "Buffalo Iron Works",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2027-02-18",
+      "artist": "Night Zero w/ MJT",
+      "ticket_url": "https://buffaloironworks.com/event/night-zero-w-mjt/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "iron-works-buf-2027-02-19-capyac-the-gum-tour",
+      "venue_id": "iron-works-buf",
+      "venue_name": "Buffalo Iron Works",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2027-02-19",
+      "artist": "CAPYAC: The Gum Tour",
+      "ticket_url": "https://buffaloironworks.com/event/capyac-the-gum-tour/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "iron-works-buf-2027-02-20-twenty6-productions-presents-saxsquatch-",
+      "venue_id": "iron-works-buf",
+      "venue_name": "Buffalo Iron Works",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2027-02-20",
+      "artist": "Twenty6 Productions Presents: Saxsquatch w/ Britt. at Town Ballroom – Night 1",
+      "ticket_url": "https://buffaloironworks.com/event/twenty6-productions-presents-saxsquatch-at-town-ballroom-night-1/",
+      "sold_out": false,
       "first_seen": "2026-11-28",
       "is_new": true
     },
@@ -1039,6 +1341,109 @@
       "date": "2027-02-20",
       "artist": "NIGHT ZERO",
       "ticket_url": "https://www.ticketweb.com/event/night-zero-funk-n-waffles-tickets/15073783?REFID=clientsitewp",
+      "sold_out": false,
+      "first_seen": "2026-11-28"
+    },
+    {
+      "id": "iron-works-buf-2027-02-21-twenty6-productions-presents-saxsquatch-",
+      "venue_id": "iron-works-buf",
+      "venue_name": "Buffalo Iron Works",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2027-02-21",
+      "artist": "Twenty6 Productions Presents: Saxsquatch at Town Ballroom – Night 2",
+      "ticket_url": "https://buffaloironworks.com/event/twenty6-productions-presents-saxsquatch-at-town-ballroom-night-2/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "iron-works-buf-2027-02-27-divorced-dad-rock-night-the-soundtrack-o",
+      "venue_id": "iron-works-buf",
+      "venue_name": "Buffalo Iron Works",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2027-02-27",
+      "artist": "Divorced Dad Rock Night – The Soundtrack of Separation",
+      "ticket_url": "https://buffaloironworks.com/event/divorced-dad-rock-night-the-soundtrack-of-separation/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "iron-works-buf-2027-03-06-lazlo-hollyfeld-plays-lcd-soundsystem",
+      "venue_id": "iron-works-buf",
+      "venue_name": "Buffalo Iron Works",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2027-03-06",
+      "artist": "Lazlo Hollyfeld Plays LCD Soundsystem",
+      "ticket_url": "https://buffaloironworks.com/event/lazlo-hollyfeld-plays-lcd-soundsystem/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "iron-works-buf-2027-03-13-koo-koo",
+      "venue_id": "iron-works-buf",
+      "venue_name": "Buffalo Iron Works",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2027-03-13",
+      "artist": "Koo Koo",
+      "ticket_url": "https://buffaloironworks.com/event/koo-koo/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "iron-works-buf-2027-03-18-hogslop-string-band-hannah-marie-kelley-",
+      "venue_id": "iron-works-buf",
+      "venue_name": "Buffalo Iron Works",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2027-03-18",
+      "artist": "Hogslop String Band / Hannah Marie Kelley / Roy Caudill",
+      "ticket_url": "https://buffaloironworks.com/event/hogslop-string-band/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "iron-works-buf-2027-03-24-before-we-burn-it-down-nickelback-pre-co",
+      "venue_id": "iron-works-buf",
+      "venue_name": "Buffalo Iron Works",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2027-03-24",
+      "artist": "BEFORE WE BURN IT DOWN | Nickelback Pre-Concert Party",
+      "ticket_url": "https://buffaloironworks.com/event/before-we-burn-it-down-nickelback-pre-concert-party/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "iron-works-buf-2027-04-03-robert-jon-the-wreck",
+      "venue_id": "iron-works-buf",
+      "venue_name": "Buffalo Iron Works",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2027-04-03",
+      "artist": "Robert Jon & The Wreck",
+      "ticket_url": "https://buffaloironworks.com/event/robert-jon-the-wreck/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "iron-works-buf-2027-04-08-carbon-leaf-wolves-at-the-door-tour",
+      "venue_id": "iron-works-buf",
+      "venue_name": "Buffalo Iron Works",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2027-04-08",
+      "artist": "Carbon Leaf: Wolves At The Door Tour",
+      "ticket_url": "https://buffaloironworks.com/event/carbon-leaf-wolves-at-the-door-tour/",
       "sold_out": false,
       "first_seen": "2026-11-28",
       "is_new": true
@@ -1053,6 +1458,18 @@
       "artist": "Millington",
       "ticket_url": "https://www.ticketweb.com/event/millington-funk-n-waffles-tickets/14416024?REFERRAL_ID=tmfeed?REFID=clientsitewp",
       "sold_out": false,
+      "first_seen": "2026-11-28"
+    },
+    {
+      "id": "iron-works-buf-2027-04-30-the-seven-wonders",
+      "venue_id": "iron-works-buf",
+      "venue_name": "Buffalo Iron Works",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2027-04-30",
+      "artist": "The Seven Wonders",
+      "ticket_url": "https://buffaloironworks.com/event/the-seven-wonders-2/",
+      "sold_out": false,
       "first_seen": "2026-11-28",
       "is_new": true
     },
@@ -1066,8 +1483,7 @@
       "artist": "TEDDY SWIMS",
       "ticket_url": "https://www.cmacevents.com/event/teddyswims/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "cmac-canandaigua-2027-06-06-darius-rucker",
@@ -1079,8 +1495,7 @@
       "artist": "DARIUS RUCKER",
       "ticket_url": "https://www.cmacevents.com/event/dariusrucker26/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "cmac-canandaigua-2027-06-20-bleachers",
@@ -1092,8 +1507,7 @@
       "artist": "BLEACHERS",
       "ticket_url": "https://www.cmacevents.com/event/bleachers/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "cmac-canandaigua-2027-06-26-chicago",
@@ -1105,8 +1519,7 @@
       "artist": "CHICAGO",
       "ticket_url": "https://www.cmacevents.com/event/chicago26/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "cmac-canandaigua-2027-07-01-jack-johnson-sold-out",
@@ -1118,8 +1531,7 @@
       "artist": "JACK JOHNSON: SOLD OUT",
       "ticket_url": "https://www.cmacevents.com/event/jackjohnson/",
       "sold_out": true,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "cmac-canandaigua-2027-07-02-rpo-red-white-boom",
@@ -1131,8 +1543,7 @@
       "artist": "RPO: Red, White, & Boom!",
       "ticket_url": "https://www.cmacevents.com/event/redwhiteboom/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "cmac-canandaigua-2027-07-11-dierks-bentley",
@@ -1143,6 +1554,18 @@
       "date": "2027-07-11",
       "artist": "DIERKS BENTLEY",
       "ticket_url": "https://www.cmacevents.com/event/dierks26/",
+      "sold_out": false,
+      "first_seen": "2026-11-28"
+    },
+    {
+      "id": "iron-works-buf-2027-07-17-calling-of-the-outlaws",
+      "venue_id": "iron-works-buf",
+      "venue_name": "Buffalo Iron Works",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2027-07-17",
+      "artist": "Calling of the Outlaws",
+      "ticket_url": "https://buffaloironworks.com/event/calling-of-the-outlaws/",
       "sold_out": false,
       "first_seen": "2026-11-28",
       "is_new": true
@@ -1157,8 +1580,7 @@
       "artist": "DEATH CAB FOR CUTIE",
       "ticket_url": "https://www.cmacevents.com/event/deathcab/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "cmac-canandaigua-2027-07-21-caamp",
@@ -1170,8 +1592,7 @@
       "artist": "Caamp",
       "ticket_url": "https://www.cmacevents.com/event/caamp/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "cmac-canandaigua-2027-07-25-alison-krauss-union-station",
@@ -1183,8 +1604,7 @@
       "artist": "ALISON KRAUSS & UNION STATION",
       "ticket_url": "https://www.cmacevents.com/event/alisonkrauss/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "cmac-canandaigua-2027-07-29-the-red-clay-strays",
@@ -1196,8 +1616,7 @@
       "artist": "THE RED CLAY STRAYS",
       "ticket_url": "https://www.cmacevents.com/event/redclaystrays/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "cmac-canandaigua-2027-07-29-upcoming-shows",
@@ -1222,8 +1641,7 @@
       "artist": "ELLA LANGLEY — SOLD OUT",
       "ticket_url": "https://www.cmacevents.com/event/ellalangley/",
       "sold_out": true,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "cmac-canandaigua-2027-08-08-zach-top",
@@ -1235,8 +1653,7 @@
       "artist": "ZACH TOP",
       "ticket_url": "https://www.cmacevents.com/event/zachtop/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "cmac-canandaigua-2027-08-09-blues-traveler-and-gin-blossoms",
@@ -1248,8 +1665,7 @@
       "artist": "BLUES TRAVELER AND GIN BLOSSOMS",
       "ticket_url": "https://www.cmacevents.com/event/bluestraveler_ginblossoms/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "cmac-canandaigua-2027-08-18-josh-groban",
@@ -1261,8 +1677,7 @@
       "artist": "JOSH GROBAN",
       "ticket_url": "https://www.cmacevents.com/event/joshgroban/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "cmac-canandaigua-2027-08-20-brandi-carlile",
@@ -1274,8 +1689,7 @@
       "artist": "BRANDI CARLILE",
       "ticket_url": "https://www.cmacevents.com/event/brandi26/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "cmac-canandaigua-2027-08-22-sublime",
@@ -1287,8 +1701,7 @@
       "artist": "SUBLIME",
       "ticket_url": "https://www.cmacevents.com/event/sublime26/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "cmac-canandaigua-2027-08-26-luke-bryan",
@@ -1300,8 +1713,7 @@
       "artist": "LUKE BRYAN",
       "ticket_url": "https://www.cmacevents.com/event/lukebryan26/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "cmac-canandaigua-2027-09-01-jerry-garcia-symphonic-celebration",
@@ -1313,8 +1725,7 @@
       "artist": "JERRY GARCIA SYMPHONIC CELEBRATION",
       "ticket_url": "https://www.cmacevents.com/event/jgsc/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "cmac-canandaigua-2027-09-05-john-fogerty-and-steve-winwood",
@@ -1326,8 +1737,7 @@
       "artist": "JOHN FOGERTY AND STEVE WINWOOD",
       "ticket_url": "https://www.cmacevents.com/event/fogerty_winwood/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     }
   ]
 }
