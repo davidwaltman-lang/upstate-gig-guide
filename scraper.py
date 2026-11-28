@@ -1,8 +1,9 @@
+from __future__ import annotations
 import json
 import re
 import time
 from datetime import datetime, timezone
-from urllib.parse import urljoin, urlparse
+from urllib.parse import urljoin
 import requests
 from bs4 import BeautifulSoup
 
@@ -149,8 +150,12 @@ def scrape_venue(venue: dict) -> list[dict]:
 def main():
     today_iso = datetime.now(timezone.utc).strftime("%Y-%m-%d")
 
-    with open("venues.json", "r", encoding="utf-8") as f:
-        venues = json.load(f)
+    try:
+        with open("venues.json", "r", encoding="utf-8") as f:
+            venues = json.load(f)
+    except Exception as e:
+        print(f"[ERROR] Could not load venues.json: {e}")
+        return
 
     try:
         with open("events.json", "r", encoding="utf-8") as f:
