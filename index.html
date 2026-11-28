@@ -1,0 +1,1923 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UPSTATE GIG GUIDE — WNY & CNY Concert Listings</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Oswald & Bebas Neue for authentic condensed print display typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:wght@500;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-charcoal: #171717;
+      --bg-ink: #111111;
+      --paper-box: #f2f1ec;
+      --paper-hover: #ffffff;
+      --ink-text: #151515;
+      --accent-red: #d93829;
+      --accent-amber: #e2a03f;
+    }
+
+    body {
+      background-color: var(--bg-charcoal);
+      color: var(--paper-box);
+      font-family: 'Oswald', sans-serif;
+      /* Subtle newsprint & matte charcoal paper grain */
+      background-image:
+        radial-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 0),
+        radial-gradient(rgba(0, 0, 0, 0.25) 1px, transparent 0);
+      background-size: 24px 24px;
+      background-position: 0 0, 12px 12px;
+      overflow-x: hidden;
+    }
+
+    .font-display {
+      font-family: 'Bebas Neue', 'Oswald', sans-serif;
+      letter-spacing: 0.03em;
+    }
+
+    .font-condensed {
+      font-family: 'Oswald', sans-serif;
+    }
+
+    .font-mono-code {
+      font-family: 'IBM Plex Mono', monospace;
+    }
+
+    /* Multi-column newspaper/magazine layout matching the print spread */
+    .magazine-columns {
+      column-count: 1;
+      column-gap: 1.25rem;
+    }
+
+    @media (min-width: 768px) {
+      .magazine-columns {
+        column-count: 2;
+        column-gap: 1.35rem;
+      }
+    }
+
+    @media (min-width: 1140px) {
+      .magazine-columns {
+        column-count: 3;
+        column-gap: 1.45rem;
+      }
+    }
+
+    /* Prevent venue headers from splitting awkwardly from their first few rows */
+    .venue-header-block {
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .gig-row-wrapper {
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    /* Print listing two-box style (Date box + Artist box) */
+    .gig-row {
+      display: grid;
+      grid-template-columns: 52px 1fr;
+      gap: 3px;
+      margin-bottom: 3px;
+      cursor: pointer;
+      transition: transform 0.1s ease, filter 0.12s ease;
+    }
+
+    .gig-row:hover {
+      transform: translateX(2px);
+    }
+
+    .gig-row:hover .date-box,
+    .gig-row:hover .artist-box {
+      background-color: var(--paper-hover);
+      box-shadow: 0 0 0 1px #ffffff;
+    }
+
+    .gig-row:hover .tix-hover-pill {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    .tix-hover-pill {
+      opacity: 0.72;
+      transition: opacity 0.12s ease, transform 0.12s ease;
+    }
+
+    @media (min-width: 768px) {
+      .tix-hover-pill {
+        opacity: 0;
+        transform: translateX(3px);
+      }
+    }
+
+    /* Promoted / Featured Show Print Highlight */
+    .gig-row.featured-gig .date-box {
+      background-color: #e2a03f;
+      color: #111111;
+    }
+
+    .gig-row.featured-gig .artist-box {
+      background-color: #fff6dc;
+      border-left: 3px solid #d93829;
+    }
+
+    .date-box {
+      background-color: var(--paper-box);
+      color: var(--ink-text);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 25px;
+      padding: 2px 3px;
+      line-height: 0.95;
+      font-weight: 700;
+      font-size: 0.82rem;
+      letter-spacing: -0.01em;
+      text-align: center;
+      user-select: none;
+    }
+
+    .date-box .year-sub {
+      font-size: 0.62rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      margin-top: 1px;
+      color: #2b2b2b;
+    }
+
+    .artist-box {
+      background-color: var(--paper-box);
+      color: var(--ink-text);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 25px;
+      padding: 2px 7px;
+      font-weight: 700;
+      font-size: 0.84rem;
+      line-height: 1.08;
+      text-transform: uppercase;
+      letter-spacing: 0.01em;
+    }
+
+    /* Highlight animation for newly scraped gigs */
+    @keyframes flashNewStamp {
+      0% { background-color: #ffe885; }
+      60% { background-color: #fff6cc; }
+      100% { background-color: var(--paper-box); }
+    }
+
+    .newly-scraped .date-box,
+    .newly-scraped .artist-box {
+      animation: flashNewStamp 3.2s ease-out forwards;
+    }
+
+    /* Custom subtle scrollbars for modals */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #141414;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #3f3f3f;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #5a5a5a;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-[#d93829] selection:text-white">
+
+  <!-- TOP PRINT MASTHEAD & CONTROLS -->
+  <header class="border-b-2 border-[#333333] bg-[#121212]/95 sticky top-0 z-30 backdrop-blur-sm">
+    <div class="max-w-[1380px] mx-auto px-3 sm:px-6 py-3">
+      
+      <!-- Masthead Top Strip -->
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-3 pb-2.5 border-b border-[#2b2b2b]">
+        <div>
+          <div class="flex flex-wrap items-center gap-2 text-[11px] font-mono-code uppercase tracking-widest text-[#a3a19b]">
+            <span class="bg-[#f2f1ec] text-[#141414] px-1.5 py-0.5 font-bold rounded-sm">ISSUE NO. 49</span>
+            <span>ROCHESTER • BUFFALO • SYRACUSE • FINGER LAKES • TORONTO</span>
+            <span class="hidden sm:inline">•</span>
+            <span id="mastheadIssueRange" class="text-[#e2a03f]">NOV 2026 — SUMMER 2027</span>
+          </div>
+          <h1 class="font-display text-3xl sm:text-5xl tracking-wide text-[#f2f1ec] leading-none mt-1">
+            UPSTATE GIG GUIDE <span class="text-[#9e9c95] text-xl sm:text-3xl">— WNY, CNY &amp; ROAD TRIP LISTINGS</span>
+          </h1>
+        </div>
+
+        <!-- Account / My Lineup + Search -->
+        <div class="flex flex-wrap items-center gap-2">
+          <button id="btnOpenAccount" class="bg-[#222222] hover:bg-[#2d2d2d] border border-[#444444] text-[#f2f1ec] px-3 py-2 rounded text-xs sm:text-sm font-condensed font-bold uppercase tracking-wider flex items-center gap-1.5 transition">
+            <span id="accountStarBadge" class="text-[#e2a03f]">★</span>
+            <span id="accountBtnLabel">Sign In / My Lineup</span>
+            <span id="favCountPill" class="bg-[#e2a03f] text-[#141414] font-mono-code text-[10px] px-1.5 py-0.2 rounded-sm font-bold">3</span>
+          </button>
+
+          <button id="btnOpenAddVenue" class="bg-[#222222] hover:bg-[#2d2d2d] border border-[#444444] text-[#e2a03f] px-3 py-2 rounded text-xs sm:text-sm font-condensed font-bold uppercase tracking-wider flex items-center gap-1 transition">
+            <span>+ Add Venue</span>
+          </button>
+
+          <div class="relative flex-1 sm:flex-initial">
+            <input
+              id="searchInput"
+              type="text"
+              placeholder="FILTER ARTIST OR VENUE..."
+              class="w-full sm:w-52 bg-[#1f1f1f] border border-[#3a3a3a] focus:border-[#f2f1ec] text-[#f2f1ec] placeholder-[#787670] text-xs sm:text-sm font-condensed uppercase tracking-wider px-3 py-2 rounded outline-none"
+            />
+            <button id="clearSearchBtn" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-xs text-[#9c9a93] hover:text-white px-1" title="Clear search">✕</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Region, Road-Trip & Quick-View Filter Bar -->
+      <div class="py-2 border-b border-[#2b2b2b] flex flex-wrap items-center justify-between gap-2">
+        <div class="flex flex-wrap items-center gap-1.5" role="group" aria-label="Market and quick view filters">
+          <button data-city="ALL" class="city-tab px-2.5 py-1 text-xs font-bold uppercase tracking-wider rounded-sm transition bg-[#f2f1ec] text-[#141414]">
+            All Markets
+          </button>
+          <button data-city="ROC" class="city-tab px-2.5 py-1 text-xs font-bold uppercase tracking-wider rounded-sm transition bg-[#1f1f1f] text-[#cfcdc6] hover:text-white border border-[#333333]">
+            Rochester <span class="opacity-65 text-[10px]">[ROC]</span>
+          </button>
+          <button data-city="BUF" class="city-tab px-2.5 py-1 text-xs font-bold uppercase tracking-wider rounded-sm transition bg-[#1f1f1f] text-[#cfcdc6] hover:text-white border border-[#333333]">
+            Buffalo <span class="opacity-65 text-[10px]">[BUF]</span>
+          </button>
+          <button data-city="SYR" class="city-tab px-2.5 py-1 text-xs font-bold uppercase tracking-wider rounded-sm transition bg-[#1f1f1f] text-[#cfcdc6] hover:text-white border border-[#333333]">
+            Syracuse <span class="opacity-65 text-[10px]">[SYR]</span>
+          </button>
+          <button data-city="HOMER" class="city-tab px-2.5 py-1 text-xs font-bold uppercase tracking-wider rounded-sm transition bg-[#1f1f1f] text-[#cfcdc6] hover:text-white border border-[#333333]">
+            Homer / Finger Lakes
+          </button>
+          <button data-city="TOR" class="city-tab px-2.5 py-1 text-xs font-bold uppercase tracking-wider rounded-sm transition bg-[#1f1f1f] text-[#cfcdc6] hover:text-white border border-[#333333]">
+            Toronto <span class="opacity-65 text-[10px]">[ON]</span>
+          </button>
+        </div>
+
+        <!-- Quick View Filter Pills -->
+        <div class="flex flex-wrap items-center gap-1.5">
+          <button id="btnFilterFavorites" class="quick-pill px-2.5 py-1 text-xs font-bold uppercase tracking-wider rounded-sm transition bg-[#1f1f1f] text-[#e2a03f] border border-[#4a3b22] hover:border-[#e2a03f]">
+            ★ My Favorite Venues
+          </button>
+          <button id="btnFilterWeekend" class="quick-pill px-2.5 py-1 text-xs font-bold uppercase tracking-wider rounded-sm transition bg-[#1f1f1f] text-[#cfcdc6] border border-[#333333] hover:text-white">
+            This Weekend
+          </button>
+          <button id="btnFilterNew" class="quick-pill px-2.5 py-1 text-xs font-bold uppercase tracking-wider rounded-sm transition bg-[#1f1f1f] text-[#cfcdc6] border border-[#333333] hover:text-white">
+            Just Announced <span class="bg-[#d93829] text-white text-[9px] px-1 rounded-xs ml-0.5">NEW</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Interactive Auto-Sync & Date Simulation Toolbar -->
+      <div class="pt-2 flex flex-wrap items-center justify-between gap-2 text-xs">
+        
+        <!-- Left: Simulated Current Date & Fast-Forward Controls -->
+        <div class="flex flex-wrap items-center gap-2">
+          <div class="flex items-center gap-1.5 bg-[#1e1e1e] border border-[#343434] px-2.5 py-1 rounded">
+            <span class="inline-block w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+            <span class="text-[#9e9c95] uppercase tracking-wider font-semibold">Simulated Today:</span>
+            <input
+              type="date"
+              id="simDateInput"
+              value="2026-11-28"
+              min="2026-11-01"
+              max="2027-08-01"
+              class="bg-transparent text-[#f2f1ec] font-mono-code font-bold text-xs outline-none cursor-pointer"
+            />
+          </div>
+
+          <div class="flex items-center gap-1">
+            <button id="btnPlusWeek" class="bg-[#252525] hover:bg-[#333333] active:scale-95 border border-[#3e3e3e] text-[#f2f1ec] px-2.5 py-1 rounded font-bold uppercase tracking-wider transition">
+              +1 Week
+            </button>
+            <button id="btnPlusMonth" class="bg-[#252525] hover:bg-[#333333] active:scale-95 border border-[#3e3e3e] text-[#f2f1ec] px-2.5 py-1 rounded font-bold uppercase tracking-wider transition">
+              +1 Month
+            </button>
+            <button id="btnResetDate" class="bg-[#252525] hover:bg-[#333333] active:scale-95 border border-[#3e3e3e] text-[#b3b0a8] hover:text-white px-2.5 py-1 rounded font-bold uppercase tracking-wider transition">
+              Reset (Nov 28)
+            </button>
+          </div>
+
+          <span id="expiredCounterBadge" class="hidden sm:inline-flex items-center gap-1 bg-[#261b1a] border border-[#592b27] text-[#f08b82] px-2 py-1 rounded font-mono-code text-[11px]">
+            <span id="expiredCountNum">0</span> PAST SHOWS PURGED
+          </span>
+        </div>
+
+        <!-- Right: Scraper Sync & Production Code Blueprint Buttons -->
+        <div class="flex flex-wrap items-center gap-2">
+          <button id="btnRunSync" class="bg-[#d93829] hover:bg-[#e54334] active:scale-95 text-white px-3 py-1.5 rounded font-bold uppercase tracking-wider flex items-center gap-1.5 shadow-sm transition">
+            <svg id="syncSpinnerIcon" class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+            </svg>
+            <span id="btnRunSyncText">Run Scraper Sync</span>
+          </button>
+
+          <button id="btnOpenBlueprint" class="bg-[#f2f1ec] hover:bg-white active:scale-95 text-[#141414] px-3 py-1.5 rounded font-bold uppercase tracking-wider flex items-center gap-1.5 transition">
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+            </svg>
+            <span>Scraper &amp; Registry Code</span>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+  <!-- LIVE SCRAPER STATUS BANNER (APPEARS AFTER SYNC) -->
+  <div id="syncToastBanner" class="hidden bg-[#1e261f] border-b border-[#344e37] text-[#b9e6be] text-xs font-mono-code">
+    <div class="max-w-[1380px] mx-auto px-4 sm:px-6 py-2 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-2">
+        <span class="bg-emerald-500 text-[#111] font-bold px-1.5 py-0.5 rounded-sm text-[10px]">SYNC OK</span>
+        <span id="syncToastMessage">Scraped 12 official venue calendars. 6 newly announced dates added.</span>
+      </div>
+      <div class="flex items-center gap-3">
+        <button id="btnViewSyncLog" class="underline hover:text-white uppercase font-bold">Inspect Sync Log</button>
+        <button id="btnDismissToast" class="text-[#87b38c] hover:text-white">✕</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN MAGAZINE SPREAD CONTAINER -->
+  <main class="flex-1 max-w-[1380px] w-full mx-auto px-3 sm:px-6 py-5 sm:py-7">
+    
+    <!-- Mobile Expired Count & Active Stats Bar -->
+    <div class="flex flex-wrap items-center justify-between gap-2 mb-4 pb-2 border-b border-[#2b2b2b] text-xs font-mono-code text-[#9a9891]">
+      <div>
+        SHOWING <span id="activeShowCount" class="text-[#f2f1ec] font-bold">0</span> UPCOMING GIGS ACROSS <span id="activeVenueCount" class="text-[#f2f1ec] font-bold">0</span> VENUES
+      </div>
+      <div class="flex items-center gap-3">
+        <span class="sm:hidden text-[#f08b82]" id="mobileExpiredText">0 PAST SHOWS PURGED</span>
+        <span>CLICK ANY ROW FOR DOORS, ADDRESS &amp; TICKETS</span>
+      </div>
+    </div>
+
+    <!-- THREE-COLUMN MAGAZINE PRINT LAYOUT -->
+    <div id="magazineSpread" class="magazine-columns">
+      <!-- Venue blocks & stacked date/artist boxes dynamically rendered here -->
+    </div>
+
+    <!-- Empty State if search/date filters out everything -->
+    <div id="emptyState" class="hidden py-16 text-center border border-dashed border-[#383838] rounded-lg my-4">
+      <p class="font-display text-3xl text-[#f2f1ec] tracking-wider">NO UPCOMING GIGS MATCH CURRENT FILTER / DATE</p>
+      <p class="text-sm text-[#9c9a93] mt-1 font-condensed uppercase tracking-wider">Try resetting the simulated date to Nov 28, 2026 or clearing your artist/city filter.</p>
+      <button id="emptyResetBtn" class="mt-4 bg-[#f2f1ec] text-[#141414] px-4 py-2 rounded font-bold text-xs uppercase tracking-wider hover:bg-white">
+        Reset Date &amp; Filters
+      </button>
+    </div>
+
+  </main>
+
+  <!-- PRINT FOOTER -->
+  <footer class="border-t border-[#2b2b2b] bg-[#121212] py-4 px-4 sm:px-6 text-[11px] font-mono-code text-[#82807a]">
+    <div class="max-w-[1380px] mx-auto flex flex-col sm:flex-row items-center justify-between gap-2">
+      <div>UPSTATE GIG GUIDE • PRINT-EDITION CONCERT ARCHIVE • ALL DATES SUBJECT TO VENUE BOX OFFICE</div>
+      <div>AUTO-PURGES EXPIRED SHOWS AT 00:01 EST • ROC / BUF / SYR</div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- MODAL 1: ZINE TICKET / AFFILIATE REDIRECT PREVIEW POPOVER             -->
+  <!-- ===================================================================== -->
+  <div id="showModal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-xs flex items-center justify-center p-4" role="dialog" aria-modal="true">
+    <div class="bg-[#f2f1ec] text-[#141414] w-full max-w-md rounded border-4 border-[#141414] shadow-2xl overflow-hidden">
+      <!-- Top Stub Header -->
+      <div class="bg-[#141414] text-[#f2f1ec] px-4 py-3 flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <span id="modalCityBadge" class="bg-[#d93829] text-white text-xs font-bold px-2 py-0.5 rounded-sm tracking-wider">ROC</span>
+          <span id="modalVenueName" class="font-display text-xl tracking-wide">WATER STREET MUSIC HALL</span>
+        </div>
+        <button id="closeShowModal" class="text-[#a8a69f] hover:text-white text-lg font-bold px-1.5" aria-label="Close modal">✕</button>
+      </div>
+
+      <!-- Ticket Body -->
+      <div class="p-5">
+        <div class="flex items-start justify-between gap-3 border-b-2 border-dashed border-[#141414]/30 pb-4">
+          <div>
+            <div class="flex items-center gap-1.5">
+              <span class="text-xs font-mono-code uppercase text-[#55534e] font-bold">OFFICIAL LISTING</span>
+              <span id="modalPromotedBadge" class="hidden bg-[#e2a03f] text-[#141414] font-mono-code text-[10px] font-bold px-1.5 py-0.2 rounded-xs">PROMOTED PICK</span>
+            </div>
+            <h2 id="modalArtistTitle" class="font-display text-3xl sm:text-4xl leading-none mt-1 text-[#141414]">ARTIST NAME</h2>
+            <p id="modalSupportText" class="text-xs font-condensed uppercase tracking-wider text-[#4a4843] mt-1.5 font-semibold"></p>
+          </div>
+          <div class="bg-[#141414] text-[#f2f1ec] px-3 py-2 text-center rounded-sm shrink-0">
+            <div id="modalDateDayMonth" class="font-display text-2xl leading-none">12.04</div>
+            <div id="modalDateYear" class="font-mono-code text-[11px] text-[#e2a03f] mt-0.5">2026</div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-3 py-3.5 text-xs font-mono-code border-b-2 border-dashed border-[#141414]/30">
+          <div>
+            <span class="block text-[#696761] uppercase text-[10px]">DOORS / SHOW</span>
+            <span id="modalDoorsTime" class="font-bold text-[#141414]">7:00 PM / 8:00 PM</span>
+          </div>
+          <div>
+            <span class="block text-[#696761] uppercase text-[10px]">AGE LIMIT / ADV</span>
+            <span id="modalAgePrice" class="font-bold text-[#141414]">18+ • $28 ADV</span>
+          </div>
+          <div class="col-span-2">
+            <span class="block text-[#696761] uppercase text-[10px]">VENUE ADDRESS</span>
+            <span id="modalVenueAddress" class="font-bold text-[#141414]">204 N Water St, Rochester, NY 14604</span>
+          </div>
+          <div class="col-span-2 bg-[#141414]/5 p-2 rounded border border-[#141414]/15">
+            <span class="block text-[#5a5852] uppercase text-[10px] font-bold">AFFILIATE TICKET REDIRECT URL (MONETIZED)</span>
+            <span id="modalAffiliateUrl" class="text-[#141414] text-[11px] break-all font-bold">https://ticketmaster.com/event/...?aff=upstategigguide</span>
+          </div>
+        </div>
+
+        <div class="pt-4 space-y-2">
+          <div class="flex items-center justify-between gap-2">
+            <a id="modalTicketLink" href="#tickets" onclick="event.preventDefault(); showBoxOfficeNotice('Primary Box Office');" class="flex-1 bg-[#141414] hover:bg-[#d93829] text-[#f2f1ec] text-center py-2.5 px-3 rounded-sm font-display text-xl tracking-wider transition">
+              PRIMARY TICKETS ↗
+            </a>
+            <a href="#resale" onclick="event.preventDefault(); showBoxOfficeNotice('Verified Resale (StubHub / SeatGeek Partner)');" class="bg-[#e2a03f] hover:bg-[#ebb057] text-[#141414] text-center py-2.5 px-3 rounded-sm font-display text-xl tracking-wider transition">
+              RESALE ↗
+            </a>
+          </div>
+        </div>
+        <p id="boxOfficeNotice" class="hidden mt-2.5 text-[11px] font-mono-code bg-[#141414] text-[#f2f1ec] px-2.5 py-2 rounded">
+          Affiliate Redirect Preview: Visitor routes through your Impact / CJ partner link (<span class="text-[#e2a03f]">?aff=upstategigguide</span>) earning 6%–10% commission on completed ticket orders.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- MODAL 2: "MY LINEUP" USER ACCOUNT & DATABASE PREVIEW                  -->
+  <!-- ===================================================================== -->
+  <div id="accountModal" class="hidden fixed inset-0 z-50 bg-black/85 backdrop-blur-xs flex items-center justify-center p-4" role="dialog" aria-modal="true">
+    <div class="bg-[#181818] text-[#f2f1ec] w-full max-w-2xl rounded border border-[#3c3c3c] shadow-2xl overflow-hidden flex flex-col max-h-[90vh]">
+      <div class="bg-[#101010] px-5 py-3.5 border-b border-[#2e2e2e] flex items-center justify-between">
+        <div>
+          <span class="text-[10px] font-mono-code uppercase tracking-widest text-[#e2a03f]">SUBSCRIBER ACCOUNT &amp; LINEUP PREFERENCES</span>
+          <h3 class="font-display text-2xl sm:text-3xl tracking-wider leading-none mt-0.5">MY LINEUP &amp; FAVORITE VENUES</h3>
+        </div>
+        <button id="closeAccountModal" class="text-[#9e9c95] hover:text-white text-xl px-2">✕</button>
+      </div>
+
+      <div class="p-5 overflow-y-auto space-y-4">
+        <!-- Sign-in / Profile Form -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 bg-[#121212] p-3.5 rounded border border-[#2c2c2c]">
+          <div>
+            <label class="block text-[10px] font-mono-code uppercase text-[#9e9c95] mb-1">USERNAME / HANDLE</label>
+            <input id="inputUsername" type="text" value="dave_roc" class="w-full bg-[#1f1f1f] border border-[#3a3a3a] focus:border-[#e2a03f] text-white font-mono-code text-xs px-2.5 py-1.5 rounded outline-none" />
+          </div>
+          <div>
+            <label class="block text-[10px] font-mono-code uppercase text-[#9e9c95] mb-1">EMAIL (FOR THURSDAY CONCERT DIGEST)</label>
+            <input id="inputUserEmail" type="email" value="dave@rochesterlive.example.com" class="w-full bg-[#1f1f1f] border border-[#3a3a3a] focus:border-[#e2a03f] text-white font-mono-code text-xs px-2.5 py-1.5 rounded outline-none" />
+          </div>
+          <div class="sm:col-span-2 flex flex-wrap items-center justify-between gap-2 pt-1">
+            <label class="inline-flex items-center gap-2 text-xs text-[#cfcdc6] cursor-pointer">
+              <input id="inputDigestOptIn" type="checkbox" checked class="accent-[#e2a03f] w-4 h-4" />
+              <span>Send me Thursday 8:00 AM "Just Announced &amp; This Weekend" email for my starred venues</span>
+            </label>
+            <button id="btnSaveProfile" class="bg-[#e2a03f] hover:bg-[#ebb057] text-[#141414] px-3 py-1 rounded font-bold text-xs uppercase tracking-wider">
+              Save Account
+            </button>
+          </div>
+        </div>
+
+        <!-- Quick Venue Star Checklist -->
+        <div>
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-xs font-mono-code uppercase text-[#a3a19b] font-bold">STARRED VENUES (CLICK TO TOGGLE)</span>
+            <button id="btnApplyFavFilterFromModal" class="text-xs font-mono-code text-[#e2a03f] underline hover:text-white">
+              Filter Page to My Favorites →
+            </button>
+          </div>
+          <div id="accountVenueChecklist" class="grid grid-cols-1 sm:grid-cols-2 gap-1.5 max-h-44 overflow-y-auto pr-1">
+            <!-- Populated dynamically -->
+          </div>
+        </div>
+
+        <!-- Live User Database Record Preview (Supabase / PostgreSQL Schema) -->
+        <div class="bg-[#0d0d0d] border border-[#2a2a2a] rounded p-3">
+          <div class="flex items-center justify-between text-[10px] font-mono-code text-[#8c8a84] mb-1">
+            <span>LIVE USER DATABASE RECORD (SUPABASE `profiles` TABLE)</span>
+            <span class="text-emerald-400">● SYNCED</span>
+          </div>
+          <pre id="userDbJsonPreview" class="font-mono-code text-[11px] text-[#d6d4cd] overflow-x-auto leading-snug"></pre>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- MODAL 3: "+ ADD VENUE" QUICK-ENTRY ADMIN REGISTRY DRAWER              -->
+  <!-- ===================================================================== -->
+  <div id="addVenueModal" class="hidden fixed inset-0 z-50 bg-black/85 backdrop-blur-xs flex items-center justify-center p-4" role="dialog" aria-modal="true">
+    <div class="bg-[#181818] text-[#f2f1ec] w-full max-w-lg rounded border border-[#3c3c3c] shadow-2xl overflow-hidden">
+      <div class="bg-[#101010] px-5 py-3.5 border-b border-[#2e2e2e] flex items-center justify-between">
+        <div>
+          <span class="text-[10px] font-mono-code uppercase tracking-widest text-[#e2a03f]">CONFIG-DRIVEN REGISTRY (VENUES.JSON)</span>
+          <h3 class="font-display text-2xl sm:text-3xl tracking-wider leading-none mt-0.5">+ ADD NEW VENUE OR ROAD-TRIP ROOM</h3>
+        </div>
+        <button id="closeAddVenueModal" class="text-[#9e9c95] hover:text-white text-xl px-2">✕</button>
+      </div>
+
+      <form id="addVenueForm" class="p-5 space-y-3 text-xs">
+        <p class="text-[#b8b6af] font-sans leading-relaxed">
+          Add any local club or road-trip venue below. In production, adding a row to <code class="text-[#e2a03f]">venues.json</code> or your Google Sheet automatically queues it for the 6:00 AM scraper.
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block font-mono-code uppercase text-[#9e9c95] mb-1">VENUE NAME *</label>
+            <input id="newVenueName" type="text" required placeholder="e.g. DANFORTH MUSIC HALL" class="w-full bg-[#101010] border border-[#3a3a3a] focus:border-[#f2f1ec] text-white px-3 py-2 rounded uppercase font-condensed text-sm outline-none" />
+          </div>
+          <div>
+            <label class="block font-mono-code uppercase text-[#9e9c95] mb-1">CITY / STATE OR PROVINCE *</label>
+            <input id="newVenueCityLabel" type="text" required placeholder="e.g. TORONTO, ON" class="w-full bg-[#101010] border border-[#3a3a3a] focus:border-[#f2f1ec] text-white px-3 py-2 rounded uppercase font-condensed text-sm outline-none" />
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block font-mono-code uppercase text-[#9e9c95] mb-1">REGION TAB *</label>
+            <select id="newVenueRegion" class="w-full bg-[#101010] border border-[#3a3a3a] focus:border-[#f2f1ec] text-white px-3 py-2 rounded font-condensed text-sm uppercase outline-none">
+              <option value="ROC">ROCHESTER (ROC)</option>
+              <option value="BUF">BUFFALO (BUF)</option>
+              <option value="SYR">SYRACUSE (SYR)</option>
+              <option value="HOMER">HOMER / FINGER LAKES</option>
+              <option value="TOR" selected>TORONTO (ON)</option>
+            </select>
+          </div>
+          <div>
+            <label class="block font-mono-code uppercase text-[#9e9c95] mb-1">CALENDAR PLATFORM PARSER</label>
+            <select id="newVenuePlatform" class="w-full bg-[#101010] border border-[#3a3a3a] focus:border-[#f2f1ec] text-white px-3 py-2 rounded font-condensed text-sm uppercase outline-none">
+              <option value="Ticketmaster / Live Nation">Ticketmaster / Live Nation</option>
+              <option value="Eventbrite / See Tickets">Eventbrite / See Tickets</option>
+              <option value="WordPress / Squarespace">WordPress / Squarespace</option>
+              <option value="Prism.fm / Seated">Prism.fm / Seated</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label class="block font-mono-code uppercase text-[#9e9c95] mb-1">OFFICIAL EVENTS URL *</label>
+          <input id="newVenueUrl" type="url" required value="https://thedanforth.com/events" class="w-full bg-[#101010] border border-[#3a3a3a] focus:border-[#f2f1ec] text-[#e2a03f] font-mono-code px-3 py-2 rounded text-xs outline-none" />
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1 border-t border-[#2b2b2b]">
+          <div>
+            <label class="block font-mono-code uppercase text-[#9e9c95] mb-1">SAMPLE HEADLINER #1</label>
+            <input id="newVenueShow1" type="text" value="BROKEN SOCIAL SCENE" class="w-full bg-[#101010] border border-[#3a3a3a] text-white px-3 py-1.5 rounded uppercase font-condensed text-sm outline-none" />
+          </div>
+          <div>
+            <label class="block font-mono-code uppercase text-[#9e9c95] mb-1">SHOW #1 DATE</label>
+            <input id="newVenueDate1" type="date" value="2027-02-18" class="w-full bg-[#101010] border border-[#3a3a3a] text-white px-3 py-1.5 rounded font-mono-code text-xs outline-none" />
+          </div>
+        </div>
+
+        <div class="pt-3 flex items-center justify-end gap-2">
+          <button type="button" id="cancelAddVenueBtn" class="border border-[#444] text-[#cfcdc6] hover:text-white px-4 py-2 rounded font-bold uppercase tracking-wider">
+            Cancel
+          </button>
+          <button type="submit" class="bg-[#d93829] hover:bg-[#e54334] text-white px-4 py-2 rounded font-bold uppercase tracking-wider">
+            Add Venue &amp; Scrape Now
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- MODAL 4: SPONSOR / BAND PROMOTION BOOKING PREVIEW                     -->
+  <!-- ===================================================================== -->
+  <div id="sponsorModal" class="hidden fixed inset-0 z-50 bg-black/85 backdrop-blur-xs flex items-center justify-center p-4" role="dialog" aria-modal="true">
+    <div class="bg-[#f2f1ec] text-[#141414] w-full max-w-md rounded border-4 border-[#141414] shadow-2xl overflow-hidden">
+      <div class="bg-[#141414] text-[#f2f1ec] px-4 py-3 flex items-center justify-between">
+        <span class="font-display text-2xl tracking-wider">PROMOTE A SHOW OR LOCAL BUSINESS</span>
+        <button id="closeSponsorModal" class="text-[#a8a69f] hover:text-white text-lg font-bold px-1.5">✕</button>
+      </div>
+      <div class="p-5 space-y-3 text-xs">
+        <p class="font-sans text-sm text-[#242320] leading-snug">
+          Self-serve monetization placement for local bands, touring promoters, record shops, and pre-show breweries across Rochester, Buffalo &amp; Syracuse.
+        </p>
+        <div class="space-y-2 font-mono-code">
+          <div class="p-3 bg-white border-2 border-[#141414] rounded-sm flex items-center justify-between">
+            <div>
+              <div class="font-bold text-[#141414]">FEATURED SHOW ROW HIGHLIGHT</div>
+              <div class="text-[11px] text-[#555]">Gold/Red print highlight + Thursday Digest feature</div>
+            </div>
+            <span class="bg-[#d93829] text-white font-bold px-2 py-1 rounded-sm">$35/WK</span>
+          </div>
+          <div class="p-3 bg-white border-2 border-[#141414] rounded-sm flex items-center justify-between">
+            <div>
+              <div class="font-bold text-[#141414]">PRINT ZINE COLUMN SPONSOR BOX</div>
+              <div class="text-[11px] text-[#555]">Exclusive venue-adjacent placement in 1 city</div>
+            </div>
+            <span class="bg-[#141414] text-[#e2a03f] font-bold px-2 py-1 rounded-sm">$150/MO</span>
+          </div>
+        </div>
+        <div class="pt-2 flex justify-end">
+          <button id="closeSponsorModalBtn" class="bg-[#141414] text-[#f2f1ec] px-4 py-2 rounded-sm font-bold uppercase tracking-wider">
+            Close Preview
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- MODAL 5: LIVE SCRAPER SYNC LOG DRAWER/MODAL                           -->
+  <!-- ===================================================================== -->
+  <div id="showModal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-xs flex items-center justify-center p-4" role="dialog" aria-modal="true">
+    <div class="bg-[#f2f1ec] text-[#141414] w-full max-w-md rounded border-4 border-[#141414] shadow-2xl overflow-hidden">
+      <!-- Top Stub Header -->
+      <div class="bg-[#141414] text-[#f2f1ec] px-4 py-3 flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <span id="modalCityBadge" class="bg-[#d93829] text-white text-xs font-bold px-2 py-0.5 rounded-sm tracking-wider">ROC</span>
+          <span id="modalVenueName" class="font-display text-xl tracking-wide">WATER STREET MUSIC HALL</span>
+        </div>
+        <button id="closeShowModal" class="text-[#a8a69f] hover:text-white text-lg font-bold px-1.5" aria-label="Close modal">✕</button>
+      </div>
+
+      <!-- Ticket Body -->
+      <div class="p-5">
+        <div class="flex items-start justify-between gap-3 border-b-2 border-dashed border-[#141414]/30 pb-4">
+          <div>
+            <div class="text-xs font-mono-code uppercase text-[#55534e] font-bold">OFFICIAL LISTING</div>
+            <h2 id="modalArtistTitle" class="font-display text-3xl sm:text-4xl leading-none mt-1 text-[#141414]">ARTIST NAME</h2>
+            <p id="modalSupportText" class="text-xs font-condensed uppercase tracking-wider text-[#4a4843] mt-1.5 font-semibold"></p>
+          </div>
+          <div class="bg-[#141414] text-[#f2f1ec] px-3 py-2 text-center rounded-sm shrink-0">
+            <div id="modalDateDayMonth" class="font-display text-2xl leading-none">12.04</div>
+            <div id="modalDateYear" class="font-mono-code text-[11px] text-[#e2a03f] mt-0.5">2026</div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-3 py-4 text-xs font-mono-code border-b-2 border-dashed border-[#141414]/30">
+          <div>
+            <span class="block text-[#696761] uppercase text-[10px]">DOORS / SHOW</span>
+            <span id="modalDoorsTime" class="font-bold text-[#141414]">7:00 PM / 8:00 PM</span>
+          </div>
+          <div>
+            <span class="block text-[#696761] uppercase text-[10px]">AGE LIMIT / ADV</span>
+            <span id="modalAgePrice" class="font-bold text-[#141414]">18+ • $28 ADV</span>
+          </div>
+          <div class="col-span-2">
+            <span class="block text-[#696761] uppercase text-[10px]">VENUE ADDRESS</span>
+            <span id="modalVenueAddress" class="font-bold text-[#141414]">204 N Water St, Rochester, NY 14604</span>
+          </div>
+          <div class="col-span-2">
+            <span class="block text-[#696761] uppercase text-[10px]">SCRAPER SOURCE URL</span>
+            <span id="modalSourceUrl" class="text-[#3b3935] break-all">https://waterstreetmusic.com/events</span>
+          </div>
+        </div>
+
+        <div class="pt-4 flex items-center justify-between gap-3">
+          <a id="modalTicketLink" href="#tickets" onclick="event.preventDefault(); showBoxOfficeNotice();" class="flex-1 bg-[#141414] hover:bg-[#d93829] text-[#f2f1ec] text-center py-2.5 px-4 rounded-sm font-display text-xl tracking-wider transition">
+            BOX OFFICE &amp; TICKETS ↗
+          </a>
+          <button id="closeShowModalSecondary" class="border-2 border-[#141414] text-[#141414] hover:bg-[#141414]/10 py-2 px-3 rounded-sm font-bold text-xs uppercase tracking-wider">
+            Close
+          </button>
+        </div>
+        <p id="boxOfficeNotice" class="hidden mt-2.5 text-[11px] font-mono-code bg-[#141414]/10 text-[#141414] px-2.5 py-1.5 rounded">
+          Preview Mode: In production, this links directly to the venue's Etix / Ticketweb / Eventbrite URL extracted during the nightly scrape.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- MODAL 6: BACKEND SCRAPER BLUEPRINT (NODE.JS + PLAYWRIGHT + CRON)      -->
+  <!-- ===================================================================== -->
+  <div id="syncLogModal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-xs flex items-center justify-center p-4" role="dialog" aria-modal="true">
+    <div class="bg-[#161616] text-[#f2f1ec] w-full max-w-2xl rounded border border-[#3a3a3a] shadow-2xl overflow-hidden">
+      <div class="bg-[#101010] px-4 py-3 border-b border-[#2e2e2e] flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+          <h3 class="font-display text-2xl tracking-wider">VENUE SCRAPER TELEMETRY LOG</h3>
+        </div>
+        <button id="closeSyncLogModal" class="text-[#9e9c95] hover:text-white text-lg px-2">✕</button>
+      </div>
+      <div class="p-4">
+        <div id="syncLogTerminal" class="bg-[#0c0c0c] border border-[#2a2a2a] rounded p-3.5 font-mono-code text-xs text-[#d6d4cd] max-h-80 overflow-y-auto space-y-1.5 leading-relaxed">
+          <!-- Populated dynamically when sync runs -->
+        </div>
+        <div class="mt-4 flex items-center justify-between text-xs text-[#9c9a93]">
+          <span>Deduplication Key: <code class="text-[#e2a03f]">venue_id + ISO_date + normalized_headliner</code></span>
+          <button id="closeSyncLogBtn" class="bg-[#f2f1ec] text-[#141414] px-4 py-1.5 rounded font-bold uppercase tracking-wider hover:bg-white">
+            Done
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- MODAL 3: BACKEND SCRAPER BLUEPRINT (NODE.JS + PLAYWRIGHT + CRON)      -->
+  <!-- ===================================================================== -->
+  <div id="blueprintModal" class="hidden fixed inset-0 z-50 bg-black/85 backdrop-blur-xs flex items-center justify-center p-3 sm:p-5" role="dialog" aria-modal="true">
+    <div class="bg-[#161616] text-[#f2f1ec] w-full max-w-4xl rounded border border-[#3c3c3c] shadow-2xl flex flex-col max-h-[90vh]">
+      
+      <!-- Modal Header -->
+      <div class="bg-[#101010] px-4 sm:px-6 py-3.5 border-b border-[#2e2e2e] flex items-center justify-between shrink-0">
+        <div>
+          <span class="text-[10px] font-mono-code uppercase tracking-widest text-[#e2a03f]">PRODUCTION ARCHITECTURE</span>
+          <h3 class="font-display text-2xl sm:text-3xl tracking-wider leading-none mt-0.5">AUTOMATED UPSTATE VENUE SCRAPER BLUEPRINT</h3>
+        </div>
+        <button id="closeBlueprintModal" class="text-[#9e9c95] hover:text-white text-xl px-2">✕</button>
+      </div>
+
+      <!-- Explanation & Code Tabs -->
+      <div class="px-4 sm:px-6 pt-3 bg-[#1a1a1a] border-b border-[#2e2e2e] shrink-0">
+        <p class="text-xs text-[#c7c5be] leading-relaxed mb-3 font-sans">
+          Because web browsers block direct cross-origin scraping (<code class="text-[#e2a03f]">CORS</code>) and modern venue calendars (like Water Street, Anthology, and Town Ballroom) render event widgets via JavaScript/Ticketweb/SeeTickets, run a lightweight daily background worker (GitHub Actions Cron, Vercel Cron, or a $5 VPS) that scrapes the official pages, purges dates earlier than today, and outputs <code class="text-[#e2a03f]">concerts.json</code> for this magazine layout.
+        </p>
+        <div class="flex items-center justify-between gap-2 pb-2">
+          <div class="flex gap-1.5">
+            <button data-code-tab="node" class="code-tab-btn bg-[#f2f1ec] text-[#141414] px-3 py-1 rounded-t text-xs font-bold uppercase tracking-wider">
+              1. scraper.mjs (Node + Playwright)
+            </button>
+            <button data-code-tab="python" class="code-tab-btn bg-[#262626] text-[#b5b3ac] hover:text-white px-3 py-1 rounded-t text-xs font-bold uppercase tracking-wider">
+              2. scraper.py (Python + BeautifulSoup)
+            </button>
+            <button data-code-tab="cron" class="code-tab-btn bg-[#262626] text-[#b5b3ac] hover:text-white px-3 py-1 rounded-t text-xs font-bold uppercase tracking-wider">
+              3. GitHub Action (Daily Auto-Update)
+            </button>
+          </div>
+          <button id="copyBlueprintBtn" class="bg-[#d93829] hover:bg-[#e54334] text-white px-3 py-1 rounded text-xs font-bold uppercase tracking-wider transition">
+            Copy Code
+          </button>
+        </div>
+      </div>
+
+      <!-- Code Display Area -->
+      <div class="p-4 sm:p-6 overflow-y-auto bg-[#0d0d0d] flex-1">
+        <pre id="blueprintCodeBlock" class="font-mono-code text-xs text-[#e5e3dc] leading-relaxed whitespace-pre overflow-x-auto"></pre>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- APPLICATION LOGIC & CONCERT DATASET                                   -->
+  <!-- ===================================================================== -->
+  <script>
+    /**
+     * MASTER VENUE REGISTRY (venues.json structure)
+     * Covers Rochester (ROC), Buffalo (BUF), Syracuse (SYR),
+     * plus Road-Trip markets: Homer / Finger Lakes (HOMER) & Toronto, ON (TOR).
+     */
+    const VENUES_META = {
+      // ROCHESTER, NY
+      "water-street": {
+        id: "water-street",
+        name: "WATER STREET MUSIC HALL",
+        city: "ROC",
+        badge: "ROC",
+        cityLabel: "ROCHESTER, NY",
+        address: "204 N Water St, Rochester, NY 14604",
+        platform: "Ticketmaster / Live Nation",
+        url: "https://waterstreetmusic.com/events"
+      },
+      "anthology": {
+        id: "anthology",
+        name: "ANTHOLOGY",
+        city: "ROC",
+        badge: "ROC",
+        cityLabel: "ROCHESTER, NY",
+        address: "336 East Ave, Rochester, NY 14604",
+        platform: "Eventbrite / See Tickets",
+        url: "https://anthologylive.com/calendar"
+      },
+      "iron-smoke": {
+        id: "iron-smoke",
+        name: "IRON SMOKE DISTILLERY",
+        city: "ROC",
+        badge: "ROC",
+        cityLabel: "FAIRPORT / ROCHESTER, NY",
+        address: "111 Parce Ave #5B, Fairport, NY 14450",
+        platform: "WordPress / Squarespace",
+        url: "https://ironsmokedistillery.com/live-music"
+      },
+      "photo-city": {
+        id: "photo-city",
+        name: "PHOTO CITY MUSIC HALL",
+        city: "ROC",
+        badge: "ROC",
+        cityLabel: "ROCHESTER, NY",
+        address: "543 Atlantic Ave, Rochester, NY 14609",
+        platform: "Eventbrite / See Tickets",
+        url: "https://photocitymusichall.com/shows"
+      },
+      "abilene": {
+        id: "abilene",
+        name: "ABILENE BAR & LOUNGE",
+        city: "ROC",
+        badge: "ROC",
+        cityLabel: "ROCHESTER, NY",
+        address: "153 Liberty Pole Way, Rochester, NY 14604",
+        platform: "WordPress / Squarespace",
+        url: "https://abilenebarandlounge.com/events"
+      },
+
+      // BUFFALO, NY
+      "town-ballroom": {
+        id: "town-ballroom",
+        name: "TOWN BALLROOM",
+        city: "BUF",
+        badge: "BUF",
+        cityLabel: "BUFFALO, NY",
+        address: "681 Main St, Buffalo, NY 14203",
+        platform: "Eventbrite / See Tickets",
+        url: "https://townballroom.com/events"
+      },
+      "asbury-hall": {
+        id: "asbury-hall",
+        name: "BABEVILLE (ASBURY HALL)",
+        city: "BUF",
+        badge: "BUF",
+        cityLabel: "BUFFALO, NY",
+        address: "341 Delaware Ave, Buffalo, NY 14202",
+        platform: "Eventbrite / See Tickets",
+        url: "https://babevillebuffalo.com/events"
+      },
+      "electric-city": {
+        id: "electric-city",
+        name: "ELECTRIC CITY",
+        city: "BUF",
+        badge: "BUF",
+        cityLabel: "BUFFALO, NY",
+        address: "433 Pearl St, Buffalo, NY 14202",
+        platform: "Ticketmaster / Live Nation",
+        url: "https://electriccitybuffalo.com/calendar"
+      },
+
+      // SYRACUSE, NY
+      "westcott-theater": {
+        id: "westcott-theater",
+        name: "THE WESTCOTT THEATER",
+        city: "SYR",
+        badge: "SYR",
+        cityLabel: "SYRACUSE, NY",
+        address: "524 Westcott St, Syracuse, NY 13210",
+        platform: "Eventbrite / See Tickets",
+        url: "https://thewestcotttheater.com/calendar"
+      },
+      "song-and-dance": {
+        id: "song-and-dance",
+        name: "THE SONG & DANCE",
+        city: "SYR",
+        badge: "SYR",
+        cityLabel: "SYRACUSE, NY",
+        address: "115 E Jefferson St, Syracuse, NY 13202",
+        platform: "Prism.fm / Seated",
+        url: "https://thesonganddance.com/events"
+      },
+
+      // ROAD TRIPS: HOMER / FINGER LAKES
+      "homer-center": {
+        id: "homer-center",
+        name: "CENTER FOR THE ARTS OF HOMER",
+        city: "HOMER",
+        badge: "HOMER NY",
+        cityLabel: "HOMER, NY (FINGER LAKES)",
+        address: "72 S Main St, Homer, NY 13077",
+        platform: "WordPress / Squarespace",
+        url: "https://center4art.org/events"
+      },
+      "cmac": {
+        id: "cmac",
+        name: "CMAC PERFORMING ARTS CENTER",
+        city: "HOMER",
+        badge: "FLX",
+        cityLabel: "CANANDAIGUA, NY (FINGER LAKES)",
+        address: "3355 Marvin Sands Dr, Canandaigua, NY 14424",
+        platform: "Ticketmaster / Live Nation",
+        url: "https://cmacevents.com/events"
+      },
+
+      // ROAD TRIPS: TORONTO, ON
+      "history-toronto": {
+        id: "history-toronto",
+        name: "HISTORY",
+        city: "TOR",
+        badge: "TORONTO",
+        cityLabel: "TORONTO, ON (ROAD TRIP)",
+        address: "1663 Queen St E, Toronto, ON M4L 1G5",
+        platform: "Ticketmaster / Live Nation",
+        url: "https://historytoronto.com/events"
+      },
+      "massey-hall": {
+        id: "massey-hall",
+        name: "MASSEY HALL",
+        city: "TOR",
+        badge: "TORONTO",
+        cityLabel: "TORONTO, ON (ROAD TRIP)",
+        address: "178 Victoria St, Toronto, ON M5B 1T7",
+        platform: "Ticketmaster / Live Nation",
+        url: "https://masseyhall.mhrth.com/tickets"
+      }
+    };
+
+    const INITIAL_SHOWS = [
+      // WATER STREET MUSIC HALL (ROC)
+      { id: "ws-1", venueId: "water-street", date: "2026-11-28", artist: "GIANTS IN THE TREES", support: "With Local Openers", doors: "7:00 PM / 8:00 PM", info: "18+ • $25 ADV" },
+      { id: "ws-2", venueId: "water-street", date: "2026-12-03", artist: "THE MOVEMENT", support: "Fall Into Winter Tour", doors: "7:00 PM / 8:00 PM", info: "16+ • $32 ADV" },
+      { id: "ws-3", venueId: "water-street", date: "2026-12-05", artist: "START MAKING SENSE", support: "Talking Heads Tribute", doors: "7:30 PM / 8:30 PM", info: "18+ • $28 ADV", promoted: true },
+      { id: "ws-4", venueId: "water-street", date: "2026-12-11", artist: "BETTER LOVERS (HOLIDAY THROWDOWN)", support: "Every Time I Die Alumni", doors: "6:30 PM / 7:30 PM", info: "16+ • $35 ADV" },
+      { id: "ws-5", venueId: "water-street", date: "2026-12-19", artist: "DARK STAR ORCHESTRA", support: "Grateful Dead Experience", doors: "7:00 PM / 8:00 PM", info: "18+ • $42 ADV" },
+      { id: "ws-6", venueId: "water-street", date: "2026-12-31", artist: "SUBTRONICS (NYE AFTERHOURS)", support: "Special Late Night Set", doors: "10:00 PM / 11:00 PM", info: "18+ • $55 ADV" },
+      { id: "ws-7", venueId: "water-street", date: "2027-01-15", artist: "LOTUS", support: "Winter Bloom Tour", doors: "7:30 PM / 8:30 PM", info: "18+ • $34 ADV" },
+      { id: "ws-8", venueId: "water-street", date: "2027-02-05", artist: "PIGEONS PLAYING PING PONG", support: "Two Full Sets", doors: "7:00 PM / 8:00 PM", info: "18+ • $36 ADV" },
+      { id: "ws-9", venueId: "water-street", date: "2027-02-19", artist: "LETTUCE", support: "Keep That Funk Alive", doors: "7:30 PM / 8:30 PM", info: "18+ • $38 ADV" },
+
+      // ANTHOLOGY (ROC)
+      { id: "an-1", venueId: "anthology", date: "2026-11-29", artist: "KNOCKED LOOSE", support: "With Speed & Harm's Way", doors: "6:00 PM / 7:00 PM", info: "ALL AGES • $38 ADV" },
+      { id: "an-2", venueId: "anthology", date: "2026-12-04", artist: "THE WOOD BROTHERS", support: "Heart Is The Hero Tour", doors: "7:00 PM / 8:00 PM", info: "18+ • $44 ADV" },
+      { id: "an-3", venueId: "anthology", date: "2026-12-10", artist: "DRIVE-BY TRUCKERS", support: "Southern Rock Opera", doors: "7:00 PM / 8:00 PM", info: "18+ • $42 ADV" },
+      { id: "an-4", venueId: "anthology", date: "2027-01-16", artist: "MOE.", support: "An Evening With moe.", doors: "7:00 PM / 8:00 PM", info: "18+ • $45 ADV" },
+      { id: "an-5", venueId: "anthology", date: "2027-02-12", artist: "RAILROAD EARTH", support: "Winter Americana Run", doors: "7:00 PM / 8:00 PM", info: "18+ • $36 ADV" },
+      { id: "an-6", venueId: "anthology", date: "2027-03-11", artist: "CORY WONG", support: "The Power Station Tour", doors: "7:00 PM / 8:00 PM", info: "ALL AGES • $46 ADV" },
+
+      // IRON SMOKE DISTILLERY (ROC / FAIRPORT)
+      { id: "is-1", venueId: "iron-smoke", date: "2026-11-28", artist: "DIRT ROAD RUCKUS", support: "Bourbon & Country Night", doors: "7:30 PM / 8:30 PM", info: "21+ • $10 COVER" },
+      { id: "is-2", venueId: "iron-smoke", date: "2026-12-04", artist: "THE SKYCOASTERS", support: "High Energy Party Band", doors: "8:00 PM / 9:00 PM", info: "21+ • $15 ADV" },
+      { id: "is-3", venueId: "iron-smoke", date: "2026-12-11", artist: "ZAC BROWN TRIBUTE: ZBTB", support: "Country Rock Showcase", doors: "7:30 PM / 8:30 PM", info: "21+ • $20 ADV" },
+      { id: "is-4", venueId: "iron-smoke", date: "2027-01-09", artist: "CHRIS WILSON & THE HERITICS", support: "Southern Blues & Whiskey", doors: "7:30 PM / 8:30 PM", info: "21+ • $12 ADV" },
+      { id: "is-5", venueId: "iron-smoke", date: "2027-02-14", artist: "HEARTBREAKERS & BOURBON", support: "Tom Petty Tribute", doors: "7:30 PM / 8:30 PM", info: "21+ • $20 ADV" },
+
+      // PHOTO CITY MUSIC HALL (ROC)
+      { id: "pc-1", venueId: "photo-city", date: "2026-12-06", artist: "EMO NITE ROCHESTER", support: "Guest DJs All Night", doors: "9:00 PM / 9:30 PM", info: "18+ • $18 ADV" },
+      { id: "pc-2", venueId: "photo-city", date: "2026-12-13", artist: "BOOGIE T", support: "Wubz & Bass Tour", doors: "8:00 PM / 9:00 PM", info: "18+ • $30 ADV" },
+      { id: "pc-3", venueId: "photo-city", date: "2027-01-24", artist: "GOTH BABE (DJ SET)", support: "Indie Electronic Night", doors: "8:30 PM / 9:30 PM", info: "18+ • $25 ADV" },
+
+      // ABILENE BAR & LOUNGE (ROC)
+      { id: "ab-1", venueId: "abilene", date: "2026-11-29", artist: "THE DUSTBOWL REVIVAL", support: "Roots & Americana Matinee", doors: "6:00 PM / 7:00 PM", info: "21+ • $22 ADV" },
+      { id: "ab-2", venueId: "abilene", date: "2026-12-12", artist: "JASON ISBELL TRIBUTE NIGHT", support: "Supporting Foodlink", doors: "8:00 PM / 9:00 PM", info: "21+ • $15 ADV" },
+      { id: "ab-3", venueId: "abilene", date: "2027-01-21", artist: "SARAH SHOOK & THE DISARMERS", support: "Outlaw Country Tour", doors: "7:30 PM / 8:30 PM", info: "21+ • $24 ADV" },
+
+      // TOWN BALLROOM (BUF)
+      { id: "tb-1", venueId: "town-ballroom", date: "2026-11-29", artist: "MEN I TRUST", support: "Equus Tour", doors: "7:00 PM / 8:00 PM", info: "16+ • $39 ADV" },
+      { id: "tb-2", venueId: "town-ballroom", date: "2026-12-03", artist: "ALVVAYS", support: "With Slow Pulp", doors: "7:00 PM / 8:00 PM", info: "16+ • $36 ADV" },
+      { id: "tb-3", venueId: "town-ballroom", date: "2026-12-09", artist: "THE GASLIGHT ANTHEM", support: "History Books Winter Run", doors: "6:30 PM / 7:30 PM", info: "16+ • $45 ADV" },
+      { id: "tb-4", venueId: "town-ballroom", date: "2027-01-17", artist: "FUTURE ISLANDS", support: "People Who Aren't There Tour", doors: "7:00 PM / 8:00 PM", info: "16+ • $42 ADV" },
+      { id: "tb-5", venueId: "town-ballroom", date: "2027-02-11", artist: "MANCHESTER ORCHESTRA", support: "The Valley of Vision", doors: "7:00 PM / 8:00 PM", info: "16+ • $44 ADV" },
+
+      // BABEVILLE / ASBURY HALL (BUF)
+      { id: "ah-1", venueId: "asbury-hall", date: "2026-12-05", artist: "IRON & WINE", support: "Light Verse Solo Tour", doors: "7:00 PM / 8:00 PM", info: "ALL AGES • $48 ADV" },
+      { id: "ah-2", venueId: "asbury-hall", date: "2027-01-19", artist: "NEKO CASE", support: "Winter Sanctuary Tour", doors: "7:00 PM / 8:00 PM", info: "ALL AGES • $46 ADV" },
+      { id: "ah-3", venueId: "asbury-hall", date: "2027-02-20", artist: "ANI DIFRANCO", support: "Hometown Homecoming", doors: "7:00 PM / 8:00 PM", info: "ALL AGES • $50 ADV" },
+
+      // ELECTRIC CITY (BUF)
+      { id: "ec-1", venueId: "electric-city", date: "2026-12-02", artist: "JAPANDROIDS", support: "Farewell North America Tour", doors: "7:00 PM / 8:00 PM", info: "16+ • $32 ADV" },
+      { id: "ec-2", venueId: "electric-city", date: "2026-12-12", artist: "DJ SHADOW", support: "Action Adventure Live", doors: "8:00 PM / 9:00 PM", info: "18+ • $45 ADV" },
+      { id: "ec-3", venueId: "electric-city", date: "2027-02-06", artist: "THUNDERCAT", support: "In Yo Girl's City Tour", doors: "7:30 PM / 8:30 PM", info: "16+ • $52 ADV" },
+
+      // THE WESTCOTT THEATER (SYR)
+      { id: "wt-1", venueId: "westcott-theater", date: "2026-11-30", artist: "THE FRONT BOTTOMS", support: "With Kevin Devine", doors: "7:00 PM / 8:00 PM", info: "ALL AGES • $38 ADV" },
+      { id: "wt-2", venueId: "westcott-theater", date: "2026-12-06", artist: "GREENSKY BLUEGRASS", support: "Winter Strings Tour", doors: "7:00 PM / 8:00 PM", info: "18+ • $42 ADV" },
+      { id: "wt-3", venueId: "westcott-theater", date: "2027-01-18", artist: "GOGOL BORDELLO", support: "Gypsy Punk Winter Riot", doors: "7:00 PM / 8:00 PM", info: "18+ • $44 ADV" },
+      { id: "wt-4", venueId: "westcott-theater", date: "2027-02-07", artist: "UMPHREY'S MCGEE", support: "Two Sets • No Opener", doors: "6:30 PM / 7:30 PM", info: "18+ • $46 ADV" },
+
+      // THE SONG & DANCE (SYR)
+      { id: "sd-1", venueId: "song-and-dance", date: "2026-12-02", artist: "TURNOVER", support: "Peripheral Vision 10YR", doors: "7:00 PM / 8:00 PM", info: "ALL AGES • $34 ADV" },
+      { id: "sd-2", venueId: "song-and-dance", date: "2026-12-11", artist: "HOT MULLIGAN", support: "Why Would I Watch Tour", doors: "6:30 PM / 7:30 PM", info: "ALL AGES • $36 ADV" },
+
+      // CENTER FOR THE ARTS OF HOMER (HOMER / FINGER LAKES)
+      { id: "hm-1", venueId: "homer-center", date: "2026-12-05", artist: "MARTIN SEXTON", support: "Intimate Church Sanctuary Show", doors: "7:00 PM / 8:00 PM", info: "ALL AGES • $45 ADV" },
+      { id: "hm-2", venueId: "homer-center", date: "2026-12-18", artist: "THE WEIGHT BAND", support: "Members of The Band & Levon Helm Band", doors: "7:00 PM / 8:00 PM", info: "ALL AGES • $48 ADV" },
+      { id: "hm-3", venueId: "homer-center", date: "2027-01-23", artist: "LOS LOBOS", support: "Acoustic & Electric Evening", doors: "7:00 PM / 8:00 PM", info: "ALL AGES • $55 ADV" },
+      { id: "hm-4", venueId: "homer-center", date: "2027-02-27", artist: "SON VOLT", support: "Trace 30th Anniversary", doors: "7:00 PM / 8:00 PM", info: "ALL AGES • $42 ADV" },
+
+      // CMAC PERFORMING ARTS CENTER (CANANDAIGUA / FINGER LAKES)
+      { id: "cm-1", venueId: "cmac", date: "2027-05-29", artist: "GOOSE (MEMORIAL DAY WEEKEND)", support: "Two-Night Shell Opener", doors: "5:30 PM / 7:00 PM", info: "ALL AGES • $59 ADV" },
+      { id: "cm-2", venueId: "cmac", date: "2027-06-12", artist: "TEDESCHI TRUCKS BAND", support: "Deuces Wild Summer Tour", doors: "5:30 PM / 7:00 PM", info: "ALL AGES • $65 ADV" },
+
+      // HISTORY (TORONTO, ON — ROAD TRIP)
+      { id: "ht-1", venueId: "history-toronto", date: "2026-12-04", artist: "FONTAINES D.C.", support: "Romance North America Tour", doors: "7:00 PM / 8:00 PM", info: "19+ • $54 CAD" },
+      { id: "ht-2", venueId: "history-toronto", date: "2026-12-14", artist: "KHRAUNGBIN", support: "A La Sala Tour", doors: "7:00 PM / 8:00 PM", info: "ALL AGES • $68 CAD" },
+      { id: "ht-3", venueId: "history-toronto", date: "2027-01-29", artist: "GLASS ANIMALS", support: "Tour of Earth", doors: "7:00 PM / 8:00 PM", info: "ALL AGES • $72 CAD" },
+      { id: "ht-4", venueId: "history-toronto", date: "2027-03-08", artist: "PARCELS", support: "Live Vol. 3 World Tour", doors: "7:00 PM / 8:00 PM", info: "19+ • $58 CAD" },
+
+      // MASSEY HALL (TORONTO, ON — ROAD TRIP)
+      { id: "mh-1", venueId: "massey-hall", date: "2026-12-08", artist: "FLEET FOXES", support: "Shore Winter Residency", doors: "7:00 PM / 8:00 PM", info: "ALL AGES • $75 CAD" },
+      { id: "mh-2", venueId: "massey-hall", date: "2027-01-31", artist: "NICK CAVE & THE BAD SEEDS", support: "Wild God Tour", doors: "7:00 PM / 8:00 PM", info: "ALL AGES • $95 CAD" },
+      { id: "mh-3", venueId: "massey-hall", date: "2027-03-22", artist: "BON IVER", support: "SABLE, fABLE Tour", doors: "7:00 PM / 8:00 PM", info: "ALL AGES • $89 CAD" }
+    ];
+
+    /**
+     * NEWLY ANNOUNCED SHOWS POOL (Injected when user triggers "Run Scraper Sync")
+     */
+    const SCRAPER_INCOMING_BATCHES = [
+      [
+        { id: "new-1", venueId: "water-street", date: "2027-02-26", artist: "THE DISCO BISCUITS", support: "Newly Announced • Trancefusion Tour", doors: "7:30 PM / 8:30 PM", info: "18+ • $42 ADV" },
+        { id: "new-2", venueId: "anthology", date: "2027-02-28", artist: "WAXAHATCHEE", support: "Newly Announced • Tigers Blood Tour", doors: "7:00 PM / 8:00 PM", info: "18+ • $40 ADV" },
+        { id: "new-3", venueId: "homer-center", date: "2027-03-14", artist: "STEVE EARLE (SOLO ACOUSTIC)", support: "Newly Announced • Finger Lakes Road Trip", doors: "7:00 PM / 8:00 PM", info: "ALL AGES • $48 ADV" },
+        { id: "new-4", venueId: "town-ballroom", date: "2027-03-19", artist: "IDLES", support: "Newly Announced • TANGK World Tour", doors: "7:00 PM / 8:00 PM", info: "16+ • $48 ADV" },
+        { id: "new-5", venueId: "history-toronto", date: "2027-04-02", artist: "PULP", support: "Newly Announced • Toronto Exclusive", doors: "7:00 PM / 8:00 PM", info: "19+ • $85 CAD" },
+        { id: "new-6", venueId: "westcott-theater", date: "2027-04-10", artist: "BILLY STRINGS (LATE NIGHT AFTERPARTY)", support: "Newly Announced • Special Bluegrass Jam", doors: "10:30 PM / 11:15 PM", info: "18+ • $35 ADV" }
+      ],
+      [
+        { id: "new-7", venueId: "iron-smoke", date: "2027-03-05", artist: "WHISKEY MYERS TRIBUTE: BROKEN WINDOW", support: "Newly Announced • Southern Rock", doors: "8:00 PM / 9:00 PM", info: "21+ • $16 ADV" },
+        { id: "new-8", venueId: "water-street", date: "2027-04-17", artist: "STEEL PULSE", support: "Newly Announced • Reggae Legends", doors: "7:30 PM / 8:30 PM", info: "18+ • $38 ADV" },
+        { id: "new-9", venueId: "massey-hall", date: "2027-04-11", artist: "SIGUR RÓS WITH WORDLESS ORCHESTRA", support: "Newly Announced • Massey Hall", doors: "7:00 PM / 8:00 PM", info: "ALL AGES • $98 CAD" },
+        { id: "new-10", venueId: "song-and-dance", date: "2027-03-28", artist: "JOYCE MANOR", support: "Newly Announced • Spring Punk Run", doors: "7:00 PM / 8:00 PM", info: "ALL AGES • $30 ADV" }
+      ]
+    ];
+
+    /**
+     * BACKEND PRODUCTION BLUEPRINT CODE SNIPPETS
+     */
+    const BLUEPRINT_CODES = {
+      node: `// scraper.mjs — Config-Driven Nightly Scraper for ROC, BUF, SYR, Homer & Toronto
+// Reads venues.json so adding a new venue or road-trip city takes 0 code edits.
+import { chromium } from 'playwright';
+import * as cheerio from 'cheerio';
+import fs from 'fs/promises';
+
+async function runDailyScrape() {
+  const venues = JSON.parse(await fs.readFile('./venues.json', 'utf-8'));
+  const browser = await chromium.launch({ headless: true });
+  const page = await browser.newPage();
+  const todayISO = new Date().toISOString().slice(0, 10);
+  const freshListings = [];
+
+  for (const venue of venues.filter(v => v.active !== false)) {
+    try {
+      await page.goto(venue.url, { waitUntil: 'networkidle', timeout: 30000 });
+      const $ = cheerio.load(await page.content());
+
+      $('.event-card, .seetickets-list-event-container, .tw-section').each((_, el) => {
+        const rawTitle = $(el).find('.event-title, .title, h3').first().text().trim();
+        const rawDate = $(el).find('time, .event-date, .date').first().attr('datetime')
+                     || $(el).find('time, .event-date, .date').first().text().trim();
+        const rawTicketUrl = $(el).find('a[href*="ticket"], a.btn-tickets').attr('href') || venue.url;
+
+        const isoDate = normalizeToISODate(rawDate);
+        if (rawTitle && isoDate && isoDate >= todayISO) {
+          // Automatically append affiliate tracking parameter for monetization
+          const affiliateUrl = appendAffiliateTag(rawTicketUrl, 'upstategigguide');
+          freshListings.push({
+            id: \`\${venue.id}-\${isoDate}-\${slugify(rawTitle)}\`,
+            venueId: venue.id,
+            region: venue.city,
+            date: isoDate,
+            artist: rawTitle.toUpperCase(),
+            ticketUrl: affiliateUrl
+          });
+        }
+      });
+    } catch (err) {
+      console.error(\`[WARN] \${venue.name}:\`, err.message);
+    }
+  }
+
+  await browser.close();
+  const uniqueShows = Array.from(new Map(freshListings.map(s => [s.id, s])).values())
+    .sort((a, b) => a.date.localeCompare(b.date));
+
+  await fs.writeFile('./public/concerts.json', JSON.stringify({
+    updatedAt: new Date().toISOString(),
+    shows: uniqueShows
+  }, null, 2));
+}
+
+function appendAffiliateTag(url, partnerId) {
+  const sep = url.includes('?') ? '&' : '?';
+  return \`\${url}\${sep}aff=\${partnerId}\`;
+}
+
+function slugify(str) {
+  return str.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
+}
+
+function normalizeToISODate(input) {
+  const parsed = new Date(input);
+  return isNaN(parsed.getTime()) ? null : parsed.toISOString().slice(0, 10);
+}
+
+runDailyScrape();`,
+
+      python: `# scraper.py — Python Config-Driven Aggregator (reads venues.json)
+import json
+from datetime import date
+from dateutil import parser as date_parser
+from playwright.sync_api import sync_playwright
+from bs4 import BeautifulSoup
+
+def scrape_venues():
+    with open("venues.json", "r", encoding="utf-8") as vf:
+        venues = json.load(vf)
+
+    today_iso = date.today().isoformat()
+    deduped = {}
+
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=True)
+        page = browser.new_page()
+
+        for v in [x for x in venues if x.get("active", True)]:
+            try:
+                page.goto(v["url"], wait_until="networkidle", timeout=30000)
+                soup = BeautifulSoup(page.content(), "html.parser")
+
+                for card in soup.select(".event-card, .seetickets-list-event-container"):
+                    title_el = card.select_one(".event-title, .title, h3")
+                    date_el = card.select_one("time, .event-date, .date")
+                    if not title_el or not date_el:
+                        continue
+
+                    artist = title_el.get_text(strip=True).upper()
+                    iso_date = date_parser.parse(date_el.get_text(strip=True), fuzzy=True).date().isoformat()
+
+                    if iso_date >= today_iso:
+                        key = f"{v['id']}:{iso_date}:{artist}"
+                        deduped[key] = {
+                            "venueId": v["id"],
+                            "region": v["city"],
+                            "date": iso_date,
+                            "artist": artist,
+                            "ticketUrl": f"{v['url']}?aff=upstategigguide"
+                        }
+            except Exception as exc:
+                print(f"Error scraping {v['id']}: {exc}")
+
+        browser.close()
+
+    sorted_shows = sorted(deduped.values(), key=lambda x: x["date"])
+    with open("concerts.json", "w", encoding="utf-8") as f:
+        json.dump({"updatedAt": today_iso, "shows": sorted_shows}, f, indent=2)
+
+if __name__ == "__main__":
+    scrape_venues()`,
+
+      cron: `# .github/workflows/daily-concert-sync.yml
+# Runs daily at 6:00 AM EST — reads venues.json, purges past gigs & publishes concerts.json
+name: Daily Upstate Venue Scraper Sync
+
+on:
+  schedule:
+    - cron: '0 11 * * *' # 11:00 UTC = 6:00 AM EST
+  workflow_dispatch:
+
+jobs:
+  scrape-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - run: npm ci && npx playwright install --with-deps chromium
+      - run: node scraper.mjs
+      - name: Commit updated concerts.json
+        run: |
+          git config user.name "Upstate Gig Bot"
+          git config user.email "bot@upstategigguide.local"
+          git add public/concerts.json
+          git diff --staged --quiet || git commit -m "chore(sync): update ROC/BUF/SYR/HOMER/TOR listings"
+          git push`
+    };
+
+    // =========================================================================
+    // APPLICATION STATE (Including User Account & Starred Venues)
+    // =========================================================================
+    const state = {
+      shows: [...INITIAL_SHOWS],
+      simulatedToday: "2026-11-28",
+      selectedCity: "ALL",
+      quickFilter: "NONE", // "NONE" | "FAVORITES" | "WEEKEND" | "NEW"
+      searchQuery: "",
+      syncBatchIndex: 0,
+      newlyAddedIds: new Set(["ws-3", "hm-1", "ht-1"]),
+      lastSyncLog: [],
+      activeCodeTab: "node",
+      userProfile: {
+        signedIn: true,
+        username: "dave_roc",
+        email: "dave@rochesterlive.example.com",
+        fav_venues: ["water-street", "anthology", "iron-smoke"],
+        weekly_digest_opt_in: true
+      }
+    };
+
+    // =========================================================================
+    // DATE FORMATTING HELPERS (Matching the Print Magazine Aesthetic)
+    // =========================================================================
+    function formatPrintDate(isoDateStr) {
+      const [year, month, day] = isoDateStr.split("-");
+      const baseYear = state.simulatedToday.split("-")[0];
+      return {
+        dayMonth: `${day}.${month}`,
+        showYear: year !== baseYear ? year : null
+      };
+    }
+
+    function addDaysToISO(isoStr, daysToAdd) {
+      const [y, m, d] = isoStr.split("-").map(Number);
+      const dt = new Date(Date.UTC(y, m - 1, d));
+      dt.setUTCDate(dt.getUTCDate() + daysToAdd);
+      return dt.toISOString().slice(0, 10);
+    }
+
+    // =========================================================================
+    // USER FAVORITE VENUE TOGGLES
+    // =========================================================================
+    function toggleFavoriteVenue(venueId, event) {
+      if (event) event.stopPropagation();
+      const idx = state.userProfile.fav_venues.indexOf(venueId);
+      if (idx === -1) {
+        state.userProfile.fav_venues.push(venueId);
+      } else {
+        state.userProfile.fav_venues.splice(idx, 1);
+      }
+      updateAccountBadges();
+      renderMagazine();
+    }
+
+    function updateAccountBadges() {
+      const favCountPill = document.getElementById("favCountPill");
+      const accountBtnLabel = document.getElementById("accountBtnLabel");
+      favCountPill.textContent = state.userProfile.fav_venues.length;
+      accountBtnLabel.textContent = state.userProfile.signedIn
+        ? `@${state.userProfile.username}`
+        : "Sign In / My Lineup";
+    }
+
+    // =========================================================================
+    // CORE RENDER PIPELINE
+    // =========================================================================
+    function renderMagazine() {
+      const spreadEl = document.getElementById("magazineSpread");
+      const emptyEl = document.getElementById("emptyState");
+      const activeShowCountEl = document.getElementById("activeShowCount");
+      const activeVenueCountEl = document.getElementById("activeVenueCount");
+      const expiredCounterBadge = document.getElementById("expiredCounterBadge");
+      const expiredCountNum = document.getElementById("expiredCountNum");
+      const mobileExpiredText = document.getElementById("mobileExpiredText");
+
+      const query = state.searchQuery.trim().toLowerCase();
+      const weekendEndISO = addDaysToISO(state.simulatedToday, 3);
+
+      // 1. Filter by simulated date (purge past shows) & track how many expired
+      let expiredCount = 0;
+      const upcomingShows = state.shows.filter((show) => {
+        if (show.date < state.simulatedToday) {
+          expiredCount++;
+          return false;
+        }
+        return true;
+      });
+
+      // Update purged counter badges
+      expiredCountNum.textContent = expiredCount;
+      mobileExpiredText.textContent = `${expiredCount} PAST SHOWS PURGED`;
+      if (expiredCount > 0) {
+        expiredCounterBadge.classList.remove("hidden");
+        expiredCounterBadge.classList.add("sm:inline-flex");
+      } else {
+        expiredCounterBadge.classList.add("hidden");
+      }
+
+      // 2. Group upcoming shows by venue, applying Region, Quick Filter & Search
+      const venueOrder = Object.keys(VENUES_META);
+      let renderedShowsTotal = 0;
+      let renderedVenuesTotal = 0;
+      let htmlChunks = [];
+
+      venueOrder.forEach((venueId) => {
+        const venue = VENUES_META[venueId];
+        const isStarred = state.userProfile.fav_venues.includes(venueId);
+
+        // Quick Filter: My Favorite Venues
+        if (state.quickFilter === "FAVORITES" && !isStarred) {
+          return;
+        }
+
+        // Region filter check
+        if (state.selectedCity !== "ALL" && venue.city !== state.selectedCity) {
+          return;
+        }
+
+        // Filter shows for this venue
+        const venueShows = upcomingShows
+          .filter((s) => s.venueId === venueId)
+          .filter((s) => {
+            if (state.quickFilter === "WEEKEND") {
+              return s.date >= state.simulatedToday && s.date <= weekendEndISO;
+            }
+            if (state.quickFilter === "NEW") {
+              return state.newlyAddedIds.has(s.id);
+            }
+            return true;
+          })
+          .filter((s) => {
+            if (!query) return true;
+            return (
+              s.artist.toLowerCase().includes(query) ||
+              venue.name.toLowerCase().includes(query) ||
+              venue.city.toLowerCase().includes(query) ||
+              venue.cityLabel.toLowerCase().includes(query)
+            );
+          })
+          .sort((a, b) => a.date.localeCompare(b.date));
+
+        if (venueShows.length === 0) return;
+
+        renderedVenuesTotal++;
+        renderedShowsTotal += venueShows.length;
+
+        const firstShow = venueShows[0];
+        const remainingShows = venueShows.slice(1);
+
+        // Venue Header + Favorite Star Toggle + First Row inside break-inside:avoid
+        htmlChunks.push(`
+          <div class="venue-header-block mt-4 first:mt-0">
+            <div class="flex items-center justify-between gap-2 mb-1.5 pt-1">
+              <div class="flex items-center gap-1.5 min-w-0">
+                <button
+                  type="button"
+                  onclick="toggleFavoriteVenue('${venue.id}', event)"
+                  title="${isStarred ? "Remove from My Favorite Venues" : "Star venue to save to My Lineup"}"
+                  class="text-base leading-none px-1 py-0.5 rounded transition ${
+                    isStarred
+                      ? "text-[#e2a03f] scale-110"
+                      : "text-[#5c5a55] hover:text-[#e2a03f]"
+                  }"
+                >
+                  ${isStarred ? "★" : "☆"}
+                </button>
+                <h2 class="font-display text-[1.58rem] sm:text-[1.78rem] leading-none text-[#f2f1ec] tracking-wide truncate">
+                  ${escapeHtml(venue.name)}
+                </h2>
+              </div>
+              <span class="font-mono-code text-[10px] px-1.5 py-0.5 rounded-sm bg-[#262626] text-[#a3a19b] border border-[#383838] shrink-0">
+                ${escapeHtml(venue.badge || venue.city)}
+              </span>
+            </div>
+            ${renderGigRowHTML(firstShow)}
+          </div>
+        `);
+
+        remainingShows.forEach((show) => {
+          htmlChunks.push(`
+            <div class="gig-row-wrapper">
+              ${renderGigRowHTML(show)}
+            </div>
+          `);
+        });
+      });
+
+      // Append a print-style Local Sponsor / Promote Your Show box at the end of the columns
+      if (renderedShowsTotal > 0) {
+        htmlChunks.push(`
+          <div class="gig-row-wrapper mt-5">
+            <div onclick="openSponsorModal()" role="button" tabindex="0" class="border-2 border-dashed border-[#4d4b45] hover:border-[#e2a03f] bg-[#141414] p-3 rounded-sm cursor-pointer transition group">
+              <div class="flex items-center justify-between text-[10px] font-mono-code text-[#e2a03f] uppercase tracking-wider">
+                <span>LOCAL SPONSOR / BAND PROMO</span>
+                <span class="bg-[#e2a03f] text-[#141414] font-bold px-1.5 py-0.2 rounded-xs">$35/WK</span>
+              </div>
+              <div class="font-display text-xl text-[#f2f1ec] tracking-wide mt-1 group-hover:text-[#e2a03f] transition">
+                PLAYING ROC, BUF OR SYR SOON? FEATURE YOUR GIG HERE ↗
+              </div>
+              <p class="text-[11px] font-sans text-[#9e9c95] mt-0.5 leading-snug">
+                Highlight your show row in gold &amp; get featured in our Thursday concert digest.
+              </p>
+            </div>
+          </div>
+        `);
+      }
+
+      activeShowCountEl.textContent = renderedShowsTotal;
+      activeVenueCountEl.textContent = renderedVenuesTotal;
+
+      if (renderedShowsTotal === 0) {
+        spreadEl.innerHTML = "";
+        emptyEl.classList.remove("hidden");
+      } else {
+        emptyEl.classList.add("hidden");
+        spreadEl.innerHTML = htmlChunks.join("");
+      }
+    }
+
+    function renderGigRowHTML(show) {
+      const { dayMonth, showYear } = formatPrintDate(show.date);
+      const isNew = state.newlyAddedIds.has(show.id);
+      const isPromoted = Boolean(show.promoted);
+
+      return `
+        <div
+          class="gig-row ${isNew ? "newly-scraped" : ""} ${isPromoted ? "featured-gig" : ""}"
+          onclick="openShowDetail('${show.id}')"
+          role="button"
+          tabindex="0"
+          aria-label="${escapeHtml(show.artist)} on ${dayMonth}${showYear ? " " + showYear : ""}"
+        >
+          <div class="date-box">
+            <span>${dayMonth}</span>
+            ${showYear ? `<span class="year-sub">${showYear}</span>` : ""}
+          </div>
+          <div class="artist-box">
+            <span class="truncate pr-1">${escapeHtml(show.artist)}</span>
+            <div class="flex items-center gap-1 shrink-0">
+              ${
+                isPromoted
+                  ? `<span class="bg-[#e2a03f] text-[#141414] font-mono-code text-[9px] px-1 py-0.2 rounded-xs tracking-wider font-bold">PICK</span>`
+                  : ""
+              }
+              ${
+                isNew
+                  ? `<span class="bg-[#d93829] text-white font-mono-code text-[9px] px-1 py-0.2 rounded-xs tracking-wider">NEW</span>`
+                  : ""
+              }
+              <span class="tix-hover-pill bg-[#141414] text-[#f2f1ec] font-mono-code text-[9px] px-1 py-0.2 rounded-xs tracking-wider">
+                TIX ↗
+              </span>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    // =========================================================================
+    // SCRAPER SYNC SIMULATION
+    // =========================================================================
+    function triggerScraperSync() {
+      const btn = document.getElementById("btnRunSync");
+      const btnText = document.getElementById("btnRunSyncText");
+      const spinner = document.getElementById("syncSpinnerIcon");
+
+      btn.disabled = true;
+      btnText.textContent = "Scraping Venues...";
+      spinner.classList.add("animate-spin");
+
+      setTimeout(() => {
+        const batch = SCRAPER_INCOMING_BATCHES[state.syncBatchIndex % SCRAPER_INCOMING_BATCHES.length];
+        state.syncBatchIndex++;
+
+        const totalVenuesCount = Object.keys(VENUES_META).length;
+        const timestamp = new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit", second: "2-digit" });
+        const logs = [
+          `[${timestamp}] INIT Upstate Gig Scraper v2.5 (Simulated Today: ${state.simulatedToday})`,
+          `[${timestamp}] REGISTRY Loaded ${totalVenuesCount} active venues across ROC, BUF, SYR, HOMER & TORONTO`,
+          `[${timestamp}] PURGE Dropped all expired dates < ${state.simulatedToday}`
+        ];
+
+        let addedCount = 0;
+
+        batch.forEach((incoming) => {
+          const venue = VENUES_META[incoming.venueId];
+          if (!venue) return;
+          const exists = state.shows.some((s) => s.id === incoming.id);
+          if (!exists && incoming.date >= state.simulatedToday) {
+            state.shows.push({ ...incoming });
+            state.newlyAddedIds.add(incoming.id);
+            addedCount++;
+            logs.push(`[${timestamp}] + INSERT [${venue.badge || venue.city}] ${venue.name}: ${incoming.date} — ${incoming.artist}`);
+          } else {
+            logs.push(`[${timestamp}] = DEDUPE [${venue.badge || venue.city}] ${venue.name}: ${incoming.artist} already indexed`);
+          }
+        });
+
+        logs.push(`[${timestamp}] DONE Sync complete. ${addedCount} new gigs merged & tagged with affiliate redirect links.`);
+        state.lastSyncLog = logs;
+
+        btn.disabled = false;
+        btnText.textContent = "Run Scraper Sync";
+        spinner.classList.remove("animate-spin");
+
+        const toast = document.getElementById("syncToastBanner");
+        const toastMsg = document.getElementById("syncToastMessage");
+        toastMsg.textContent =
+          addedCount > 0
+            ? `Scraped ${totalVenuesCount} official venue calendars. ${addedCount} newly announced gigs tagged NEW.`
+            : `Scraped ${totalVenuesCount} official venue calendars. All listings up to date (0 duplicates added).`;
+        toast.classList.remove("hidden");
+
+        renderMagazine();
+      }, 600);
+    }
+
+    // =========================================================================
+    // SHOW DETAIL & AFFILIATE TICKET POPOVER HANDLERS
+    // =========================================================================
+    function openShowDetail(showId) {
+      const show = state.shows.find((s) => s.id === showId);
+      if (!show) return;
+      const venue = VENUES_META[show.venueId];
+      const [year, month, day] = show.date.split("-");
+      const artistSlug = show.artist.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
+
+      document.getElementById("modalCityBadge").textContent = venue.badge || venue.city;
+      document.getElementById("modalVenueName").textContent = venue.name;
+      document.getElementById("modalArtistTitle").textContent = show.artist;
+      document.getElementById("modalSupportText").textContent = show.support || "Official Venue Listing";
+      document.getElementById("modalDateDayMonth").textContent = `${day}.${month}`;
+      document.getElementById("modalDateYear").textContent = year;
+      document.getElementById("modalDoorsTime").textContent = show.doors || "7:00 PM / 8:00 PM";
+      document.getElementById("modalAgePrice").textContent = show.info || "18+ • BOX OFFICE";
+      document.getElementById("modalVenueAddress").textContent = venue.address;
+      document.getElementById("modalAffiliateUrl").textContent = `${venue.url}/${artistSlug}?aff=upstategigguide`;
+
+      const promotedBadge = document.getElementById("modalPromotedBadge");
+      promotedBadge.classList.toggle("hidden", !show.promoted);
+
+      document.getElementById("boxOfficeNotice").classList.add("hidden");
+      document.getElementById("showModal").classList.remove("hidden");
+    }
+
+    function showBoxOfficeNotice(channelName) {
+      const notice = document.getElementById("boxOfficeNotice");
+      notice.innerHTML = `Affiliate Redirect (${escapeHtml(channelName)}): Routes visitor via partner link (<span class="text-[#e2a03f]">?aff=upstategigguide</span>) earning 6%–10% commission on completed ticket sales.`;
+      notice.classList.remove("hidden");
+    }
+
+    // =========================================================================
+    // ACCOUNT / MY LINEUP MODAL HANDLERS
+    // =========================================================================
+    function openAccountModal() {
+      document.getElementById("inputUsername").value = state.userProfile.username;
+      document.getElementById("inputUserEmail").value = state.userProfile.email;
+      document.getElementById("inputDigestOptIn").checked = state.userProfile.weekly_digest_opt_in;
+      renderAccountChecklistAndJson();
+      document.getElementById("accountModal").classList.remove("hidden");
+    }
+
+    function renderAccountChecklistAndJson() {
+      const checklistEl = document.getElementById("accountVenueChecklist");
+      checklistEl.innerHTML = Object.values(VENUES_META)
+        .map((v) => {
+          const checked = state.userProfile.fav_venues.includes(v.id);
+          return `
+            <label class="flex items-center justify-between gap-2 bg-[#121212] border border-[#2c2c2c] hover:border-[#4a4a4a] px-2.5 py-1.5 rounded cursor-pointer text-xs">
+              <span class="truncate font-condensed uppercase text-[#e6e4dd]">${escapeHtml(v.name)}</span>
+              <div class="flex items-center gap-1.5 shrink-0">
+                <span class="font-mono-code text-[9px] text-[#8d8b84]">${escapeHtml(v.badge || v.city)}</span>
+                <input type="checkbox" ${checked ? "checked" : ""} onchange="toggleVenueFromAccountModal('${v.id}')" class="accent-[#e2a03f] w-3.5 h-3.5" />
+              </div>
+            </label>
+          `;
+        })
+        .join("");
+
+      const favCities = Array.from(
+        new Set(
+          state.userProfile.fav_venues
+            .map((vid) => VENUES_META[vid]?.city)
+            .filter(Boolean)
+        )
+      );
+
+      const dbRecord = {
+        user_id: "usr_98a4f2c1",
+        username: state.userProfile.username,
+        email: state.userProfile.email,
+        fav_cities: favCities,
+        fav_venues: state.userProfile.fav_venues,
+        weekly_digest_opt_in: state.userProfile.weekly_digest_opt_in
+      };
+      document.getElementById("userDbJsonPreview").textContent = JSON.stringify(dbRecord, null, 2);
+    }
+
+    function toggleVenueFromAccountModal(venueId) {
+      toggleFavoriteVenue(venueId);
+      renderAccountChecklistAndJson();
+    }
+
+    // =========================================================================
+    // SPONSOR MODAL HANDLER
+    // =========================================================================
+    function openSponsorModal() {
+      document.getElementById("sponsorModal").classList.remove("hidden");
+    }
+
+    // =========================================================================
+    // BLUEPRINT MODAL HANDLERS
+    // =========================================================================
+    function renderBlueprintCode(tabKey) {
+      state.activeCodeTab = tabKey;
+      document.getElementById("blueprintCodeBlock").textContent = BLUEPRINT_CODES[tabKey];
+
+      document.querySelectorAll(".code-tab-btn").forEach((btn) => {
+        if (btn.dataset.codeTab === tabKey) {
+          btn.classList.remove("bg-[#262626]", "text-[#b5b3ac]");
+          btn.classList.add("bg-[#f2f1ec]", "text-[#141414]");
+        } else {
+          btn.classList.remove("bg-[#f2f1ec]", "text-[#141414]");
+          btn.classList.add("bg-[#262626]", "text-[#b5b3ac]");
+        }
+      });
+    }
+
+    // =========================================================================
+    // EVENT LISTENERS & INITIALIZATION
+    // =========================================================================
+    window.addEventListener("DOMContentLoaded", () => {
+      updateAccountBadges();
+
+      // Region / City filter buttons
+      document.querySelectorAll(".city-tab").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          state.selectedCity = btn.dataset.city;
+          document.querySelectorAll(".city-tab").forEach((b) => {
+            b.classList.remove("bg-[#f2f1ec]", "text-[#141414]");
+            b.classList.add("bg-[#1f1f1f]", "text-[#cfcdc6]");
+          });
+          btn.classList.remove("bg-[#1f1f1f]", "text-[#cfcdc6]");
+          btn.classList.add("bg-[#f2f1ec]", "text-[#141414]");
+          renderMagazine();
+        });
+      });
+
+      // Quick View Filter Pills (My Favorite Venues, This Weekend, Just Announced)
+      const quickPillMap = [
+        { id: "btnFilterFavorites", mode: "FAVORITES" },
+        { id: "btnFilterWeekend", mode: "WEEKEND" },
+        { id: "btnFilterNew", mode: "NEW" }
+      ];
+
+      quickPillMap.forEach(({ id, mode }) => {
+        const el = document.getElementById(id);
+        el.addEventListener("click", () => {
+          state.quickFilter = state.quickFilter === mode ? "NONE" : mode;
+          quickPillMap.forEach((item) => {
+            const pillEl = document.getElementById(item.id);
+            const active = state.quickFilter === item.mode;
+            pillEl.classList.toggle("bg-[#e2a03f]", active);
+            pillEl.classList.toggle("text-[#141414]", active);
+            pillEl.classList.toggle("bg-[#1f1f1f]", !active);
+            if (item.mode === "FAVORITES") {
+              pillEl.classList.toggle("text-[#e2a03f]", !active);
+            } else {
+              pillEl.classList.toggle("text-[#cfcdc6]", !active);
+            }
+          });
+          renderMagazine();
+        });
+      });
+
+      // Search filter input
+      const searchInput = document.getElementById("searchInput");
+      const clearSearchBtn = document.getElementById("clearSearchBtn");
+      searchInput.addEventListener("input", (e) => {
+        state.searchQuery = e.target.value;
+        clearSearchBtn.classList.toggle("hidden", !state.searchQuery);
+        renderMagazine();
+      });
+
+      clearSearchBtn.addEventListener("click", () => {
+        state.searchQuery = "";
+        searchInput.value = "";
+        clearSearchBtn.classList.add("hidden");
+        renderMagazine();
+      });
+
+      // Date simulation controls
+      const simDateInput = document.getElementById("simDateInput");
+      simDateInput.addEventListener("change", (e) => {
+        if (e.target.value) {
+          state.simulatedToday = e.target.value;
+          renderMagazine();
+        }
+      });
+
+      document.getElementById("btnPlusWeek").addEventListener("click", () => {
+        state.simulatedToday = addDaysToISO(state.simulatedToday, 7);
+        simDateInput.value = state.simulatedToday;
+        renderMagazine();
+      });
+
+      document.getElementById("btnPlusMonth").addEventListener("click", () => {
+        state.simulatedToday = addDaysToISO(state.simulatedToday, 30);
+        simDateInput.value = state.simulatedToday;
+        renderMagazine();
+      });
+
+      document.getElementById("btnResetDate").addEventListener("click", () => {
+        state.simulatedToday = "2026-11-28";
+        simDateInput.value = state.simulatedToday;
+        renderMagazine();
+      });
+
+      document.getElementById("emptyResetBtn").addEventListener("click", () => {
+        state.simulatedToday = "2026-11-28";
+        simDateInput.value = state.simulatedToday;
+        state.selectedCity = "ALL";
+        state.quickFilter = "NONE";
+        state.searchQuery = "";
+        searchInput.value = "";
+        clearSearchBtn.classList.add("hidden");
+
+        document.querySelectorAll(".city-tab").forEach((b) => {
+          b.classList.remove("bg-[#f2f1ec]", "text-[#141414]");
+          b.classList.add("bg-[#1f1f1f]", "text-[#cfcdc6]");
+          if (b.dataset.city === "ALL") {
+            b.classList.remove("bg-[#1f1f1f]", "text-[#cfcdc6]");
+            b.classList.add("bg-[#f2f1ec]", "text-[#141414]");
+          }
+        });
+
+        quickPillMap.forEach((item) => {
+          const pillEl = document.getElementById(item.id);
+          pillEl.classList.remove("bg-[#e2a03f]", "text-[#141414]");
+          pillEl.classList.add("bg-[#1f1f1f]");
+          pillEl.classList.add(item.mode === "FAVORITES" ? "text-[#e2a03f]" : "text-[#cfcdc6]");
+        });
+
+        renderMagazine();
+      });
+
+      // Scraper sync button & toast actions
+      document.getElementById("btnRunSync").addEventListener("click", triggerScraperSync);
+
+      document.getElementById("btnDismissToast").addEventListener("click", () => {
+        document.getElementById("syncToastBanner").classList.add("hidden");
+      });
+
+      document.getElementById("btnViewSyncLog").addEventListener("click", () => {
+        const terminal = document.getElementById("syncLogTerminal");
+        terminal.innerHTML = state.lastSyncLog
+          .map((line) => {
+            const isInsert = line.includes("+ INSERT");
+            const colorClass = isInsert ? "text-emerald-400 font-bold" : "text-[#cfcdc6]";
+            return `<div class="${colorClass}">${escapeHtml(line)}</div>`;
+          })
+          .join("");
+        document.getElementById("syncLogModal").classList.remove("hidden");
+      });
+
+      // Account / My Lineup Modal handlers
+      document.getElementById("btnOpenAccount").addEventListener("click", openAccountModal);
+      const closeAccountFn = () => document.getElementById("accountModal").classList.add("hidden");
+      document.getElementById("closeAccountModal").addEventListener("click", closeAccountFn);
+      document.getElementById("accountModal").addEventListener("click", (e) => {
+        if (e.target.id === "accountModal") closeAccountFn();
+      });
+
+      document.getElementById("btnSaveProfile").addEventListener("click", () => {
+        const u = document.getElementById("inputUsername").value.trim() || "concert_fan";
+        const em = document.getElementById("inputUserEmail").value.trim() || "fan@upstategigguide.local";
+        state.userProfile.username = u.replace(/^@/, "");
+        state.userProfile.email = em;
+        state.userProfile.weekly_digest_opt_in = document.getElementById("inputDigestOptIn").checked;
+        state.userProfile.signedIn = true;
+        updateAccountBadges();
+        renderAccountChecklistAndJson();
+      });
+
+      document.getElementById("btnApplyFavFilterFromModal").addEventListener("click", () => {
+        closeAccountFn();
+        if (state.quickFilter !== "FAVORITES") {
+          document.getElementById("btnFilterFavorites").click();
+        }
+      });
+
+      // "+ Add Venue" Quick-Entry Registry Modal handlers
+      document.getElementById("btnOpenAddVenue").addEventListener("click", () => {
+        document.getElementById("addVenueModal").classList.remove("hidden");
+      });
+      const closeAddVenueFn = () => document.getElementById("addVenueModal").classList.add("hidden");
+      document.getElementById("closeAddVenueModal").addEventListener("click", closeAddVenueFn);
+      document.getElementById("cancelAddVenueBtn").addEventListener("click", closeAddVenueFn);
+      document.getElementById("addVenueModal").addEventListener("click", (e) => {
+        if (e.target.id === "addVenueModal") closeAddVenueFn();
+      });
+
+      document.getElementById("addVenueForm").addEventListener("submit", (e) => {
+        e.preventDefault();
+        const name = document.getElementById("newVenueName").value.trim().toUpperCase();
+        const cityLabel = document.getElementById("newVenueCityLabel").value.trim().toUpperCase();
+        const region = document.getElementById("newVenueRegion").value;
+        const platform = document.getElementById("newVenuePlatform").value;
+        const url = document.getElementById("newVenueUrl").value.trim();
+        const show1 = document.getElementById("newVenueShow1").value.trim().toUpperCase() || "SPECIAL GUEST LIVE";
+        const date1 = document.getElementById("newVenueDate1").value || "2027-02-18";
+
+        if (!name) return;
+
+        const newId = `${name.toLowerCase().replace(/[^a-z0-9]+/g, "-")}-${Date.now().toString().slice(-4)}`;
+        const badgeMap = { ROC: "ROC", BUF: "BUF", SYR: "SYR", HOMER: "HOMER NY", TOR: "TORONTO" };
+
+        VENUES_META[newId] = {
+          id: newId,
+          name,
+          city: region,
+          badge: badgeMap[region] || region,
+          cityLabel: cityLabel || region,
+          address: `${cityLabel} (Verified Box Office)`,
+          platform,
+          url
+        };
+
+        const newShowId = `custom-${Date.now()}`;
+        state.shows.push({
+          id: newShowId,
+          venueId: newId,
+          date: date1,
+          artist: show1,
+          support: `Scraped via ${platform}`,
+          doors: "7:00 PM / 8:00 PM",
+          info: "ALL AGES • ON SALE NOW"
+        });
+        state.newlyAddedIds.add(newShowId);
+
+        // Star the newly added venue automatically so user sees it immediately
+        state.userProfile.fav_venues.push(newId);
+        updateAccountBadges();
+
+        closeAddVenueFn();
+
+        const toast = document.getElementById("syncToastBanner");
+        document.getElementById("syncToastMessage").textContent =
+          `Added "${name}" (${badgeMap[region] || region}) to venues.json registry and scraped initial listing.`;
+        toast.classList.remove("hidden");
+
+        renderMagazine();
+      });
+
+      // Sponsor Modal handlers
+      const closeSponsorFn = () => document.getElementById("sponsorModal").classList.add("hidden");
+      document.getElementById("closeSponsorModal").addEventListener("click", closeSponsorFn);
+      document.getElementById("closeSponsorModalBtn").addEventListener("click", closeSponsorFn);
+      document.getElementById("sponsorModal").addEventListener("click", (e) => {
+        if (e.target.id === "sponsorModal") closeSponsorFn();
+      });
+
+      // Close Show Modal
+      const closeShowModalFn = () => document.getElementById("showModal").classList.add("hidden");
+      document.getElementById("closeShowModal").addEventListener("click", closeShowModalFn);
+      document.getElementById("showModal").addEventListener("click", (e) => {
+        if (e.target.id === "showModal") closeShowModalFn();
+      });
+
+      // Close Sync Log Modal
+      const closeSyncLogFn = () => document.getElementById("syncLogModal").classList.add("hidden");
+      document.getElementById("closeSyncLogModal").addEventListener("click", closeSyncLogFn);
+      document.getElementById("closeSyncLogBtn").addEventListener("click", closeSyncLogFn);
+      document.getElementById("syncLogModal").addEventListener("click", (e) => {
+        if (e.target.id === "syncLogModal") closeSyncLogFn();
+      });
+
+      // Blueprint Modal & Copy Code
+      document.getElementById("btnOpenBlueprint").addEventListener("click", () => {
+        renderBlueprintCode(state.activeCodeTab);
+        document.getElementById("blueprintModal").classList.remove("hidden");
+      });
+
+      const closeBlueprintFn = () => document.getElementById("blueprintModal").classList.add("hidden");
+      document.getElementById("closeBlueprintModal").addEventListener("click", closeBlueprintFn);
+      document.getElementById("blueprintModal").addEventListener("click", (e) => {
+        if (e.target.id === "blueprintModal") closeBlueprintFn();
+      });
+
+      document.querySelectorAll(".code-tab-btn").forEach((btn) => {
+        btn.addEventListener("click", () => renderBlueprintCode(btn.dataset.codeTab));
+      });
+
+      document.getElementById("copyBlueprintBtn").addEventListener("click", () => {
+        const textToCopy = BLUEPRINT_CODES[state.activeCodeTab];
+        const tempTextarea = document.createElement("textarea");
+        tempTextarea.value = textToCopy;
+        document.body.appendChild(tempTextarea);
+        tempTextarea.select();
+        document.execCommand("copy");
+        document.body.removeChild(tempTextarea);
+
+        const copyBtn = document.getElementById("copyBlueprintBtn");
+        const origText = copyBtn.textContent;
+        copyBtn.textContent = "Copied!";
+        setTimeout(() => {
+          copyBtn.textContent = origText;
+        }, 1600);
+      });
+
+      // Keyboard Escape closes open modals
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") {
+          closeShowModalFn();
+          closeAccountFn();
+          closeAddVenueFn();
+          closeSponsorFn();
+          closeSyncLogFn();
+          closeBlueprintFn();
+        }
+      });
+
+      // Initial render
+      renderMagazine();
+    });
+  </script>
+</body>
+</html>
