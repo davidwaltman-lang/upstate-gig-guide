@@ -63,15 +63,6 @@
     "active": true
   },
   {
-    "id": "town-ballroom-buf",
-    "name": "Town Ballroom",
-    "city": "Buffalo, NY",
-    "region": "BUF",
-    "calendar_url": "https://www.townballroom.com/events/",
-    "parser": "etix_venue",
-    "active": true
-  },
-  {
     "id": "babeville-buf",
     "name": "Babeville (Asbury Hall)",
     "city": "Buffalo, NY",
@@ -90,12 +81,12 @@
     "active": true
   },
   {
-    "id": "westcott-syr",
-    "name": "The Westcott Theater",
-    "city": "Syracuse, NY",
-    "region": "SYR",
-    "calendar_url": "https://www.thewestcotttheater.com/",
-    "parser": "etix_venue",
+    "id": "electric-city-buf",
+    "name": "Electric City",
+    "city": "Buffalo, NY",
+    "region": "BUF",
+    "calendar_url": "https://www.electriccitybuffalo.com/events/",
+    "parser": "generic",
     "active": true
   },
   {
@@ -126,30 +117,12 @@
     "active": true
   },
   {
-    "id": "history-toronto",
-    "name": "HISTORY",
-    "city": "Toronto, ON",
-    "region": "TORONTO",
-    "calendar_url": "https://www.historytoronto.com/",
-    "parser": "ticketmaster_json",
-    "active": true
-  },
-  {
-    "id": "danforth-toronto",
-    "name": "The Danforth Music Hall",
-    "city": "Toronto, ON",
-    "region": "TORONTO",
-    "calendar_url": "https://www.thedanforth.com/",
-    "parser": "ticketmaster_json",
-    "active": true
-  },
-  {
-    "id": "horseshoe-toronto",
-    "name": "The Horseshoe Tavern",
-    "city": "Toronto, ON",
-    "region": "TORONTO",
-    "calendar_url": "https://www.horseshoetavern.com/events",
-    "parser": "squarespace_json",
+    "id": "cmac-canandaigua",
+    "name": "CMAC",
+    "city": "Canandaigua, NY",
+    "region": "HOMER / FINGER LAKES",
+    "calendar_url": "https://www.cmacevents.com/events",
+    "parser": "generic",
     "active": true
   }
 ]
