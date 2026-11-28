@@ -6,15 +6,22 @@ import requests
 from bs4 import BeautifulSoup
 
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 (compatible; UpstateGigGuideBot/1.0; +https://upstate-gig-guide.davidwaltman.workers.dev)"
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+    "Accept-Language": "en-US,en;q=0.9"
 }
 
-# Optional affiliate tags (fill in once approved on Impact / CJ / Partnerize)
 AFFILIATE_PARAMS = {
     "ticketmaster.com": {"camefrom": "CFC_BUYAT_YOUR_ID"},
     "stubhub.com": {"gcid": "YOUR_STUBHUB_ID"},
     "vividseats.com": {"wsUser": "YOUR_VIVID_ID"},
     "seatgeek.com": {"aid": "YOUR_SEATGEEK_ID"},
+}
+
+MONTH_MAP = {
+    "jan": 1, "january": 1, "feb": 2, "february": 2, "mar": 3, "march": 3,
+    "apr": 4, "april": 4, "may": 5, "jun": 6, "june": 6,
+    "jul": 7, "july": 7, "aug": 8, "august": 8, "sep": 9, "sept": 9, "september": 9,
+    "oct": 10, "october": 10, "nov": 11, "november": 11, "dec": 12, "december": 12
 }
 
 def apply_affiliate(url: str) -> str:
@@ -30,8 +37,76 @@ def apply_affiliate(url: str) -> str:
             return urlunparse(parsed._replace(query=urlencode(query, doseq=True)))
     return url
 
+def infer_iso_date(text: str) -> str | None:
+    if not text:
+        return None
+    # Match ISO YYYY-MM-DD
+    m_iso = re.search(r"\b(20\d{2})-(\d{2})-(\d{2})\b", text)
+    if m_iso:
+        return f"{m_iso.group(1)}-{m_iso.group(2)}-{m_iso.group(3)}"
+
+    # Match "Dec 12" or "December 12, 2026"
+    m_word = re.search(
+        r"\b(Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:t(?:ember)?)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\.?\s+(\d{1,2})(?:st|nd|rd|th)?(?:,?\s+(20\d{2}))?\b",
+        text,
+        re.IGNORECASE
+    )
+    if m_word:
+        month = MONTH_MAP[m_word.group(1).lower().rstrip(".")]
+        day = int(m_word.group(2))
+        now = datetime.now(timezone.utc)
+        year = int(m_word.group(3)) if m_word.group(3) else now.year
+        # Roll forward to next year if date is more than 30 days in the past
+        if not m_word.group(3):
+            try:
+                candidate = datetime(year, month, day, tzinfo=timezone.utc)
+                if (now - candidate).days > 30:
+                    year += 1
+            except ValueError:
+                return None
+        try:
+            return datetime(year, month, day).strftime("%Y-%m-%d")
+        except ValueError:
+            return None
+
+    # Match MM/DD or MM/DD/YYYY
+    m_slash = re.search(r"\b(\d{1,2})/(\d{1,2})(?:/(20\d{2}|\d{2}))?\b", text)
+    if m_slash:
+        month, day = int(m_slash.group(1)), int(m_slash.group(2))
+        now = datetime.now(timezone.utc)
+        if m_slash.group(3):
+            y = int(m_slash.group(3))
+            year = y + 2000 if y < 100 else y
+        else:
+            year = now.year
+            try:
+                if (now - datetime(year, month, day, tzinfo=timezone.utc)).days > 30:
+                    year += 1
+            except ValueError:
+                return None
+        try:
+            return datetime(year, month, day).strftime("%Y-%m-%d")
+        except ValueError:
+            return None
+
+    return None
+
+def build_event(venue: dict, date_iso: str, title: str, ticket_url: str, sold_out: bool = False) -> dict:
+    clean_title = re.sub(r"\s+", " ", title).strip()
+    slug = re.sub(r"[^a-z0-9]+", "-", clean_title.lower()).strip("-")[:40]
+    return {
+        "id": f"{venue['id']}-{date_iso}-{slug}",
+        "venue_id": venue["id"],
+        "venue_name": venue["name"],
+        "city": venue["city"],
+        "region": venue["region"],
+        "date": date_iso,
+        "artist": clean_title,
+        "ticket_url": apply_affiliate(urljoin(venue["calendar_url"], ticket_url or venue["calendar_url"])),
+        "sold_out": sold_out or ("SOLD OUT" in clean_title.upper())
+    }
+
 def extract_jsonld_events(soup: BeautifulSoup, venue: dict) -> list[dict]:
-    """Extracts Schema.org Event / MusicEvent JSON-LD blocks used by Eventbrite, WordPress Events, Ticketmaster, and Etix."""
     found = []
     for script in soup.find_all("script", type="application/ld+json"):
         raw = script.string or ""
@@ -65,31 +140,83 @@ def extract_jsonld_events(soup: BeautifulSoup, venue: dict) -> list[dict]:
             if not re.match(r"^\d{4}-\d{2}-\d{2}$", date_iso):
                 continue
 
-            status = item.get("eventStatus", "")
-            sold_out = "SoldOut" in str(status) or "SOLD OUT" in title.upper()
-            cancelled = "Cancelled" in str(status) or "CANCELLED" in title.upper()
-            if cancelled:
+            status = str(item.get("eventStatus", ""))
+            if "Cancelled" in status or "CANCELLED" in title.upper():
                 continue
 
-            found.append({
-                "id": f"{venue['id']}-{date_iso}-{re.sub(r'[^a-z0-9]+', '-', title.lower()).strip('-')[:40]}",
-                "venue_id": venue["id"],
-                "venue_name": venue["name"],
-                "city": venue["city"],
-                "region": venue["region"],
-                "date": date_iso,
-                "artist": re.sub(r"\s+", " ", title),
-                "ticket_url": apply_affiliate(urljoin(venue["calendar_url"], ticket_url or venue["calendar_url"])),
-                "sold_out": sold_out
-            })
+            found.append(build_event(venue, date_iso, title, ticket_url, "SoldOut" in status))
+    return found
+
+def extract_eventbrite_html(soup: BeautifulSoup, venue: dict) -> list[dict]:
+    """Parses Eventbrite organizer pages where event cards use /e/... links."""
+    found = []
+    seen_urls = set()
+    for a in soup.find_all("a", href=re.compile(r"eventbrite\.com/e/")):
+        href = a["href"].split("?")[0]
+        if href in seen_urls:
+            continue
+        card = a.find_parent(["article", "section", "li", "div"])
+        # Walk up a couple levels to capture sibling date text
+        container = card
+        for _ in range(3):
+            if container and container.parent and len(container.get_text(" ", strip=True)) < 400:
+                container = container.parent
+        blob = container.get_text(" | ", strip=True) if container else a.get_text(" ", strip=True)
+        date_iso = infer_iso_date(blob)
+        heading = (container.find(["h1", "h2", "h3", "h4"]) if container else None)
+        title = heading.get_text(" ", strip=True) if heading else a.get_text(" ", strip=True)
+        if date_iso and title and len(title) > 2 and "view event" not in title.lower():
+            seen_urls.add(href)
+            found.append(build_event(venue, date_iso, title, href, "sold out" in blob.lower()))
+    return found
+
+def extract_generic_cards(soup: BeautifulSoup, venue: dict) -> list[dict]:
+    """Fallback HTML card parser for Anthology, Etix, Tixr, and custom venue calendars."""
+    found = []
+    seen = set()
+    selectors = [
+        "[class*='event']", "[class*='show']", "[class*='concert']",
+        "article", ".tribe-events-calendar-list__event", ".tw-section"
+    ]
+    for card in soup.select(", ".join(selectors)):
+        text = card.get_text(" | ", strip=True)
+        if len(text) < 15 or len(text) > 900:
+            continue
+        date_iso = infer_iso_date(text)
+        if not date_iso:
+            continue
+        heading = card.find(["h1", "h2", "h3", "h4", "strong"])
+        if not heading:
+            continue
+        title = heading.get_text(" ", strip=True)
+        if not title or len(title) < 3 or len(title) > 140:
+            continue
+        # Ignore headings that are just the date itself
+        if infer_iso_date(title) and len(title) < 22:
+            continue
+
+        link = card.find("a", href=re.compile(r"ticket|eventbrite|etix|tixr|ticketmaster|seetickets|dice|show|event", re.I)) or card.find("a", href=True)
+        ticket_url = link["href"] if link else venue["calendar_url"]
+
+        key = (date_iso, title.lower())
+        if key in seen:
+            continue
+        seen.add(key)
+        found.append(build_event(venue, date_iso, title, ticket_url, "sold out" in text.lower()))
     return found
 
 def scrape_venue(venue: dict) -> list[dict]:
     try:
-        resp = requests.get(venue["calendar_url"], headers=HEADERS, timeout=20)
+        resp = requests.get(venue["calendar_url"], headers=HEADERS, timeout=25)
         resp.raise_for_status()
         soup = BeautifulSoup(resp.text, "html.parser")
-        return extract_jsonld_events(soup, venue)
+
+        events = extract_jsonld_events(soup, venue)
+        if not events and "eventbrite" in venue.get("parser", ""):
+            events = extract_eventbrite_html(soup, venue)
+        if not events:
+            events = extract_generic_cards(soup, venue)
+        return events
     except Exception as exc:
         print(f"[WARN] Failed scraping {venue['name']}: {exc}")
         return []
@@ -108,7 +235,6 @@ def main():
         existing_events = {}
 
     merged = {}
-    # Keep existing future shows in case a venue page temporarily hiccups
     for eid, ev in existing_events.items():
         if ev.get("date", "") >= today_iso:
             merged[eid] = ev
@@ -128,7 +254,6 @@ def main():
                 new_count += 1
             else:
                 ev["first_seen"] = merged[ev["id"]].get("first_seen", today_iso)
-                # Keep "NEW" badge for 7 days after first discovery
                 days_old = (datetime.strptime(today_iso, "%Y-%m-%d") - datetime.strptime(ev["first_seen"], "%Y-%m-%d")).days
                 ev["is_new"] = days_old <= 7
             merged[ev["id"]] = ev
