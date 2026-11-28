@@ -333,25 +333,27 @@
     }
 
     .date-cell {
-      width: 72px;
+      width: 86px;
       border-right: 1.5px solid var(--rule);
       text-align: center;
       vertical-align: middle;
-      padding: 8px 6px;
+      padding: 8px 4px;
       font-family: 'Oswald', sans-serif;
-      font-size: 1.05rem;
+      font-size: 0.94rem;
       font-weight: 700;
       color: var(--show-text);
-      line-height: 1.05;
+      line-height: 1.1;
     }
 
-    .date-year {
+    .date-dow {
       display: block;
       font-family: 'Inter', sans-serif;
       font-size: 0.62rem;
-      font-weight: 700;
-      color: #555;
-      margin-top: 2px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      color: var(--red);
+      text-transform: uppercase;
+      margin-bottom: 2px;
     }
 
     .artist-cell {
@@ -491,7 +493,6 @@
     let weekendOnly = false;
     let newOnly = false;
     let starredVenues = JSON.parse(localStorage.getItem('ugg_starred_venues') || '[]');
-    const currentYear = new Date().getFullYear();
 
     async function boot() {
       updateFavCounter();
@@ -564,9 +565,11 @@
     }
 
     function formatBoxDate(isoDate) {
-      const [y, m, d] = isoDate.split('-');
-      const yearTag = Number(y) > currentYear ? `<span class="date-year">${y}</span>` : '';
-      return `${d}.${m}${yearTag}`;
+      const [y, m, d] = isoDate.split('-').map(Number);
+      const dt = new Date(y, m - 1, d);
+      const dow = dt.toLocaleDateString('en-US', { weekday: 'short' }).toUpperCase();
+      const shortYear = String(y).slice(-2);
+      return `<span class="date-dow">${dow}</span>${m}/${d}/${shortYear}`;
     }
 
     function decodeAndEscape(str) {
