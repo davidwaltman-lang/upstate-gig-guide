@@ -103,21 +103,6 @@ def build_event(venue: dict, date_iso: str, title: str, ticket_url: str, sold_ou
         "sold_out": sold_out or ("SOLD OUT" in clean_title.upper())
     }
 
-def venue_matches(item: dict, venue: dict) -> bool:
-    """For search pages, ensure the JSON-LD location actually matches the target venue."""
-    if venue.get("parser") != "eventbrite_search":
-        return True
-    loc = item.get("location")
-    loc_name = ""
-    if isinstance(loc, dict):
-        loc_name = (loc.get("name") or "").lower()
-    elif isinstance(loc, str):
-        loc_name = loc.lower()
-    if not loc_name:
-        return True
-    key_token = venue["name"].lower().split()[0]  # e.g., "water" or "photo"
-    return key_token in loc_name
-
 def extract_jsonld_events(soup: BeautifulSoup, venue: dict) -> list[dict]:
     found = []
     for script in soup.find_all("script", type="application/ld+json"):
@@ -134,8 +119,6 @@ def extract_jsonld_events(soup: BeautifulSoup, venue: dict) -> list[dict]:
             item_type = item.get("@type", "")
             types = item_type if isinstance(item_type, list) else [item_type]
             if not any(t in ("Event", "MusicEvent", "ComedyEvent", "Festival") for t in types):
-                continue
-            if not venue_matches(item, venue):
                 continue
 
             title = (item.get("name") or "").strip()
@@ -161,59 +144,24 @@ def extract_jsonld_events(soup: BeautifulSoup, venue: dict) -> list[dict]:
             found.append(build_event(venue, date_iso, title, ticket_url, "SoldOut" in status))
     return found
 
-def extract_webflow_items(soup: BeautifulSoup, venue: dict) -> list[dict]:
-    """Parses Webflow CMS lists (.w-dyn-item) used by Anthology Live."""
-    found = []
-    seen = set()
-    for item in soup.select(".w-dyn-item"):
-        full_text = item.get_text(" | ", strip=True)
-        date_iso = infer_iso_date(full_text)
-        if not date_iso:
-            continue
-
-        # Grab the first meaningful text segment that isn't a date or button label
-        segments = [s.strip() for s in full_text.split("|") if s.strip()]
-        title = ""
-        for seg in segments:
-            low = seg.lower()
-            if low in ("buy tickets", "more info", "tickets", "sold out", "rsvp"):
-                continue
-            if infer_iso_date(seg) and len(seg) < 25:
-                continue
-            if re.match(r"^\d{1,2}:\d{2}\s*(am|pm)$", low):
-                continue
-            if len(seg) >= 3:
-                title = seg
-                break
-
-        if not title:
-            continue
-
-        link = item.find("a", href=re.compile(r"eventbrite|ticketweb|theticketing|bingoloco|dice|tixr|etix|ticket", re.I)) or item.find("a", href=True)
-        ticket_url = link["href"] if link else venue["calendar_url"]
-
-        key = (date_iso, title.lower())
-        if key in seen:
-            continue
-        seen.add(key)
-        found.append(build_event(venue, date_iso, title, ticket_url, "sold out" in full_text.lower()))
-    return found
-
 def extract_generic_cards(soup: BeautifulSoup, venue: dict) -> list[dict]:
     found = []
     seen = set()
+    # Broad selectors covering WordPress events, list items, articles, and cards
     selectors = [
+        "article", ".type-tribe_events", ".tribe-events-calendar-list__event",
         "[class*='event']", "[class*='show']", "[class*='concert']",
-        "article", ".tribe-events-calendar-list__event", ".tw-section"
+        "li", ".list-item", ".card"
     ]
     for card in soup.select(", ".join(selectors)):
         text = card.get_text(" | ", strip=True)
-        if len(text) < 15 or len(text) > 900:
+        if len(text) < 10 or len(text) > 1200:
             continue
         date_iso = infer_iso_date(text)
         if not date_iso:
             continue
-        heading = card.find(["h1", "h2", "h3", "h4", "strong"])
+
+        heading = card.find(["h1", "h2", "h3", "h4", "strong", "a"])
         if not heading:
             continue
         title = heading.get_text(" ", strip=True)
@@ -239,8 +187,6 @@ def scrape_venue(venue: dict) -> list[dict]:
         soup = BeautifulSoup(resp.text, "html.parser")
 
         events = extract_jsonld_events(soup, venue)
-        if not events and venue.get("parser") == "webflow_anthology":
-            events = extract_webflow_items(soup, venue)
         if not events:
             events = extract_generic_cards(soup, venue)
         return events
