@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-28T22:07:08.597996+00:00",
-  "total_events": 329,
-  "new_today": 123,
+  "updated_at": "2026-11-28T22:16:02.724695+00:00",
+  "total_events": 361,
+  "new_today": 32,
   "events": [
     {
       "id": "babeville-buf-2026-11-28-buffalo-women-s-gifts-market",
@@ -147,6 +147,19 @@
       "is_new": true
     },
     {
+      "id": "town-ballroom-buf-2026-11-28-back-2-the-ballroom-iii-one-final-time",
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2026-11-28",
+      "artist": "Back 2 The Ballroom III: One Final Time",
+      "ticket_url": "https://townballroom.com/event/back-2-the-ballroom-iii-one-final-time/town-ballroom/buffalo-new-york/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
       "id": "town-ballroom-buf-2026-11-28-sat-nov-28",
       "venue_id": "town-ballroom-buf",
       "venue_name": "Town Ballroom",
@@ -207,6 +220,19 @@
       "date": "2026-11-29",
       "artist": "Bill Kirchen’s Honky Tonk Holiday Show: presented by Bop Shop Records",
       "ticket_url": "https://lovincup.com/event/bill-kirchens-honky-tonk-holiday-show-presented-by-bop-shop-records/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "town-ballroom-buf-2026-11-29-jkyl-hyde",
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2026-11-29",
+      "artist": "JKYL & HYDE",
+      "ticket_url": "https://townballroom.com/event/jkyl-hyde/town-ballroom/buffalo-new-york/",
       "sold_out": false,
       "first_seen": "2026-11-28",
       "is_new": true
@@ -433,6 +459,19 @@
       "is_new": true
     },
     {
+      "id": "town-ballroom-buf-2026-12-02-dexter-and-the-moonrocks",
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2026-12-02",
+      "artist": "Dexter and The Moonrocks",
+      "ticket_url": "https://townballroom.com/event/dexter-and-the-moonrocks-2/town-ballroom/buffalo-new-york/",
+      "sold_out": true,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
       "id": "town-ballroom-buf-2026-12-02-wed-dec-02",
       "venue_id": "town-ballroom-buf",
       "venue_name": "Town Ballroom",
@@ -641,6 +680,19 @@
       "is_new": true
     },
     {
+      "id": "town-ballroom-buf-2026-12-04-aqueous-night-1",
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2026-12-04",
+      "artist": "Aqueous [Night 1]",
+      "ticket_url": "https://townballroom.com/event/aqueous-night-1/town-ballroom/buffalo-new-york/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
       "id": "town-ballroom-buf-2026-12-04-fri-dec-04",
       "venue_id": "town-ballroom-buf",
       "venue_name": "Town Ballroom",
@@ -767,6 +819,32 @@
       "artist": "Saturday, December 5, 2026",
       "ticket_url": "https://horseshoetavern.com/",
       "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "town-ballroom-buf-2026-12-05-aqueous-vip-upgrade",
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2026-12-05",
+      "artist": "Aqueous VIP Upgrade",
+      "ticket_url": "https://townballroom.com/event/aqueous-vip-upgrade/town-ballroom/buffalo-new-york/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "town-ballroom-buf-2026-12-05-aqueous-night-2",
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2026-12-05",
+      "artist": "Aqueous [Night 2]",
+      "ticket_url": "https://townballroom.com/event/aqueous-night-2/town-ballroom/buffalo-new-york/",
+      "sold_out": true,
       "first_seen": "2026-11-28",
       "is_new": true
     },
@@ -1005,6 +1083,19 @@
       "is_new": true
     },
     {
+      "id": "town-ballroom-buf-2026-12-09-daily-bread",
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2026-12-09",
+      "artist": "Daily Bread",
+      "ticket_url": "https://townballroom.com/event/daily-bread-vanishing-point-tour/town-ballroom/buffalo-new-york/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
       "id": "town-ballroom-buf-2026-12-09-wed-dec-09",
       "venue_id": "town-ballroom-buf",
       "venue_name": "Town Ballroom",
@@ -1213,6 +1304,19 @@
       "is_new": true
     },
     {
+      "id": "town-ballroom-buf-2026-12-11-willie-nile-and-his-band",
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2026-12-11",
+      "artist": "Willie Nile and His Band",
+      "ticket_url": "https://townballroom.com/event/willie-nile-and-his-band/town-ballroom/buffalo-new-york/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
       "id": "anthology-roc-2026-12-12-11th-annual-kringle-krawl-for-a-cause",
       "venue_id": "anthology-roc",
       "venue_name": "Anthology",
@@ -1363,6 +1467,19 @@
       "region": "BUF",
       "date": "2026-12-12",
       "artist": "Sat, Dec 12",
+      "ticket_url": "https://townballroom.com/event/strummerville-25-a-tribute-to-joe-strummer-and-the-clash/town-ballroom/buffalo-new-york/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "town-ballroom-buf-2026-12-12-strummerville-25-a-tribute-to-joe-strumm",
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2026-12-12",
+      "artist": "Strummerville 25: A Tribute to Joe Strummer and The Clash",
       "ticket_url": "https://townballroom.com/event/strummerville-25-a-tribute-to-joe-strummer-and-the-clash/town-ballroom/buffalo-new-york/",
       "sold_out": false,
       "first_seen": "2026-11-28",
@@ -2084,6 +2201,19 @@
       "is_new": true
     },
     {
+      "id": "town-ballroom-buf-2026-12-26-dave-matthews-tribute-band-dangerous-hou",
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2026-12-26",
+      "artist": "Dave Matthews Tribute Band – Dangerous Hours 2026 NYE Run",
+      "ticket_url": "https://townballroom.com/event/dave-matthews-tribute-band-dangerous-hours-2026-nye-run/town-ballroom/buffalo-new-york/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
       "id": "town-ballroom-buf-2026-12-26-sat-dec-26",
       "venue_id": "town-ballroom-buf",
       "venue_name": "Town Ballroom",
@@ -2279,6 +2409,32 @@
       "is_new": true
     },
     {
+      "id": "town-ballroom-buf-2026-12-31-mersiv-2-night-packages",
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2026-12-31",
+      "artist": "MERSIV 2-NIGHT PACKAGES",
+      "ticket_url": "https://townballroom.com/event/mersiv-2-night-packages/town-ballroom/buffalo-new-york/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "town-ballroom-buf-2026-12-31-mersiv-new-years-eve",
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2026-12-31",
+      "artist": "Mersiv – New Years Eve",
+      "ticket_url": "https://townballroom.com/event/mersiv-new-years-eve/town-ballroom/buffalo-new-york/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
       "id": "town-ballroom-buf-2026-12-31-thu-dec-31",
       "venue_id": "town-ballroom-buf",
       "venue_name": "Town Ballroom",
@@ -2312,6 +2468,19 @@
       "region": "BUF",
       "date": "2027-01-01",
       "artist": "Fri, Jan 01",
+      "ticket_url": "https://townballroom.com/event/mersiv-new-years-day/town-ballroom/buffalo-new-york/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "town-ballroom-buf-2027-01-01-mersiv-new-years-day",
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2027-01-01",
+      "artist": "Mersiv – New Years Day",
       "ticket_url": "https://townballroom.com/event/mersiv-new-years-day/town-ballroom/buffalo-new-york/",
       "sold_out": false,
       "first_seen": "2026-11-28",
@@ -2378,6 +2547,19 @@
       "date": "2027-01-02",
       "artist": "The Luminous Veils",
       "ticket_url": "https://tixr.com/e/215150",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "town-ballroom-buf-2027-01-02-king-buffalo-handsome-jack",
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2027-01-02",
+      "artist": "King Buffalo & Handsome Jack",
+      "ticket_url": "https://townballroom.com/event/king-buffalo-handsome-jack-3/town-ballroom/buffalo-new-york/",
       "sold_out": false,
       "first_seen": "2026-11-28",
       "is_new": true
@@ -2903,6 +3085,19 @@
       "is_new": true
     },
     {
+      "id": "town-ballroom-buf-2027-01-22-donna-the-buffalo",
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2027-01-22",
+      "artist": "Donna The Buffalo",
+      "ticket_url": "https://townballroom.com/event/an-evening-with-donna-the-buffalo-4/town-ballroom/buffalo-new-york/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
       "id": "town-ballroom-buf-2027-01-22-fri-jan-22",
       "venue_id": "town-ballroom-buf",
       "venue_name": "Town Ballroom",
@@ -2981,6 +3176,19 @@
       "is_new": true
     },
     {
+      "id": "town-ballroom-buf-2027-01-27-trampled-by-turtles",
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2027-01-27",
+      "artist": "Trampled By Turtles",
+      "ticket_url": "https://townballroom.com/event/trampled-by-turtles/town-ballroom/buffalo-new-york/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
       "id": "town-ballroom-buf-2027-01-27-wed-jan-27",
       "venue_id": "town-ballroom-buf",
       "venue_name": "Town Ballroom",
@@ -3001,6 +3209,19 @@
       "region": "BUF",
       "date": "2027-01-28",
       "artist": "Thu, Jan 28",
+      "ticket_url": "https://townballroom.com/event/zingara-the-aliens-are-making-sounds-tour/town-ballroom/buffalo-new-york/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "town-ballroom-buf-2027-01-28-zingara-the-aliens-are-making-sounds-tou",
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2027-01-28",
+      "artist": "ZINGARA: The Aliens Are Making Sounds Tour",
       "ticket_url": "https://townballroom.com/event/zingara-the-aliens-are-making-sounds-tour/town-ballroom/buffalo-new-york/",
       "sold_out": false,
       "first_seen": "2026-11-28",
@@ -3098,6 +3319,19 @@
       "is_new": true
     },
     {
+      "id": "town-ballroom-buf-2027-02-03-badfish-a-tribute-to-sublime",
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2027-02-03",
+      "artist": "Badfish – A Tribute To Sublime",
+      "ticket_url": "https://townballroom.com/event/badfish-a-tribute-to-sublime-3/town-ballroom/buffalo-new-york/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
       "id": "town-ballroom-buf-2027-02-03-wed-feb-03",
       "venue_id": "town-ballroom-buf",
       "venue_name": "Town Ballroom",
@@ -3189,6 +3423,19 @@
       "is_new": true
     },
     {
+      "id": "town-ballroom-buf-2027-02-06-level-up-the-ritual-tour",
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2027-02-06",
+      "artist": "LEVEL UP: The Ritual Tour",
+      "ticket_url": "https://townballroom.com/event/level-up-the-ritual-tour/town-ballroom/buffalo-new-york/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
       "id": "town-ballroom-buf-2027-02-06-sat-feb-06",
       "venue_id": "town-ballroom-buf",
       "venue_name": "Town Ballroom",
@@ -3254,6 +3501,19 @@
       "is_new": true
     },
     {
+      "id": "town-ballroom-buf-2027-02-07-umphrey-s-mcgee-fresh-cut-2027",
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2027-02-07",
+      "artist": "UMPHREY’S McGEE – Fresh Cut 2027",
+      "ticket_url": "https://townballroom.com/event/umphreys-mcgee-fresh-cut-2027/town-ballroom/buffalo-new-york/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
       "id": "horseshoe-toronto-2027-02-11-the-band-feel",
       "venue_id": "horseshoe-toronto",
       "venue_name": "The Horseshoe Tavern",
@@ -3275,6 +3535,19 @@
       "date": "2027-02-11",
       "artist": "Thursday, February 11, 2027",
       "ticket_url": "https://horseshoetavern.com/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "town-ballroom-buf-2027-02-11-liquid-stranger",
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2027-02-11",
+      "artist": "Liquid Stranger",
+      "ticket_url": "https://townballroom.com/event/liquid-stranger-electric-helix/town-ballroom/buffalo-new-york/",
       "sold_out": false,
       "first_seen": "2026-11-28",
       "is_new": true
@@ -3358,6 +3631,32 @@
       "is_new": true
     },
     {
+      "id": "town-ballroom-buf-2027-02-12-the-trews-2-night-pass",
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2027-02-12",
+      "artist": "The Trews 2-Night Pass",
+      "ticket_url": "https://townballroom.com/event/the-trews-2-night-pass-2/town-ballroom/buffalo-new-york/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "town-ballroom-buf-2027-02-12-the-trews-night-1",
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2027-02-12",
+      "artist": "The Trews [Night 1]",
+      "ticket_url": "https://townballroom.com/event/the-trews-night-1/town-ballroom/buffalo-new-york/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
       "id": "horseshoe-toronto-2027-02-13-craig-cardiff-early",
       "venue_id": "horseshoe-toronto",
       "venue_name": "The Horseshoe Tavern",
@@ -3404,6 +3703,19 @@
       "region": "BUF",
       "date": "2027-02-13",
       "artist": "Sat, Feb 13",
+      "ticket_url": "https://townballroom.com/event/the-trews-night-2/town-ballroom/buffalo-new-york/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "town-ballroom-buf-2027-02-13-the-trews-night-2",
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2027-02-13",
+      "artist": "The Trews [Night 2]",
       "ticket_url": "https://townballroom.com/event/the-trews-night-2/town-ballroom/buffalo-new-york/",
       "sold_out": false,
       "first_seen": "2026-11-28",
@@ -3514,6 +3826,32 @@
       "is_new": true
     },
     {
+      "id": "town-ballroom-buf-2027-02-20-saxsquatch-2-night-pass",
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2027-02-20",
+      "artist": "Saxsquatch 2-Night Pass",
+      "ticket_url": "https://townballroom.com/event/saxsquatch-2-night-pass/town-ballroom/buffalo-new-york/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "town-ballroom-buf-2027-02-20-saxsquatch-the-conspiracy-theory-tour-ni",
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2027-02-20",
+      "artist": "Saxsquatch – The Conspiracy Theory Tour [Night 1]",
+      "ticket_url": "https://townballroom.com/event/saxsquatch-the-conspiracy-theory-tour-night-1/town-ballroom/buffalo-new-york/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
       "id": "iron-works-buf-2027-02-21-twenty6-productions-presents-saxsquatch-",
       "venue_id": "iron-works-buf",
       "venue_name": "Buffalo Iron Works",
@@ -3535,6 +3873,19 @@
       "date": "2027-02-21",
       "artist": "Tig Notaro: Out of Nowhere",
       "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/tig-notaro-out-of-nowhere-209364",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "town-ballroom-buf-2027-02-21-saxsquatch-the-conspiracy-theory-tour-ni",
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2027-02-21",
+      "artist": "Saxsquatch – The Conspiracy Theory Tour [Night 2]",
+      "ticket_url": "https://townballroom.com/event/saxsquatch-the-conspiracy-theory-tour-night-2/town-ballroom/buffalo-new-york/",
       "sold_out": false,
       "first_seen": "2026-11-28",
       "is_new": true
@@ -3605,6 +3956,19 @@
       "is_new": true
     },
     {
+      "id": "town-ballroom-buf-2027-02-24-rare-americans",
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2027-02-24",
+      "artist": "Rare Americans",
+      "ticket_url": "https://townballroom.com/event/rare-americans/town-ballroom/buffalo-new-york/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
       "id": "town-ballroom-buf-2027-02-24-wed-feb-24",
       "venue_id": "town-ballroom-buf",
       "venue_name": "Town Ballroom",
@@ -3644,6 +4008,19 @@
       "is_new": true
     },
     {
+      "id": "town-ballroom-buf-2027-02-26-come-back-to-earth-mac-miller-live-band-",
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2027-02-26",
+      "artist": "Come Back To Earth: Mac Miller Live Band Tribute",
+      "ticket_url": "https://townballroom.com/event/come-back-to-earth-mac-miller-live-band-tribute/town-ballroom/buffalo-new-york/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
       "id": "town-ballroom-buf-2027-02-26-fri-feb-26",
       "venue_id": "town-ballroom-buf",
       "venue_name": "Town Ballroom",
@@ -3665,6 +4042,19 @@
       "date": "2027-02-27",
       "artist": "Divorced Dad Rock Night &#8211; The Soundtrack of Separation",
       "ticket_url": "https://buffaloironworks.com/event/divorced-dad-rock-night-the-soundtrack-of-separation/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "town-ballroom-buf-2027-02-28-babyfxce-e-the-xperience-tour",
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2027-02-28",
+      "artist": "Babyfxce E – The Xperience Tour",
+      "ticket_url": "https://townballroom.com/event/babyfxce-e-the-xperience-tour/town-ballroom/buffalo-new-york/",
       "sold_out": false,
       "first_seen": "2026-11-28",
       "is_new": true
@@ -4112,6 +4502,19 @@
       "is_new": true
     },
     {
+      "id": "town-ballroom-buf-2027-04-05-sevendust-30-years-of-dust",
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2027-04-05",
+      "artist": "Sevendust – 30 Years of Dust",
+      "ticket_url": "https://townballroom.com/event/sevendust-30-years-of-dust/town-ballroom/buffalo-new-york/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
       "id": "iron-works-buf-2027-04-08-carbon-leaf-wolves-at-the-door-tour",
       "venue_id": "iron-works-buf",
       "venue_name": "Buffalo Iron Works",
@@ -4120,6 +4523,19 @@
       "date": "2027-04-08",
       "artist": "Carbon Leaf: Wolves At The Door Tour",
       "ticket_url": "https://buffaloironworks.com/event/carbon-leaf-wolves-at-the-door-tour/",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "town-ballroom-buf-2027-04-08-an-evening-with-lotus",
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "city": "Buffalo, NY",
+      "region": "BUF",
+      "date": "2027-04-08",
+      "artist": "An Evening With LOTUS",
+      "ticket_url": "https://townballroom.com/event/an-evening-with-lotus/town-ballroom/buffalo-new-york/",
       "sold_out": false,
       "first_seen": "2026-11-28",
       "is_new": true
