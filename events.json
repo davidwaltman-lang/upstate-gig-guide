@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-28T20:11:18.552366+00:00",
-  "total_events": 279,
-  "new_today": 0,
+  "updated_at": "2026-11-28T20:25:43.638123+00:00",
+  "total_events": 283,
+  "new_today": 4,
   "events": [
     {
       "id": "babeville-buf-2026-11-28-buffalo-women-s-gifts-market",
@@ -519,6 +519,19 @@
       "date": "2026-12-04",
       "artist": "Root Shock, Annie In The Water, & Fungkshui - Rochester, NY",
       "ticket_url": "https://www.eventbrite.com/e/root-shock-annie-in-the-water-fungkshui-rochester-ny-tickets-1996459268415?aff=ebdssbdestsearch",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "water-street-roc-2026-12-04-water-street-music-hall",
+      "venue_id": "water-street-roc",
+      "venue_name": "Water Street Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-04",
+      "artist": "Water Street Music Hall",
+      "ticket_url": "https://www.eventbrite.com/e/sophie-b-hawkins-ft-gay-mens-chorus-of-rochester-wsg-teressa-wilcox-tickets-1991741164439",
       "sold_out": false,
       "first_seen": "2026-11-28",
       "is_new": true
@@ -1460,6 +1473,19 @@
       "is_new": true
     },
     {
+      "id": "water-street-roc-2026-12-18-water-street-music-hall",
+      "venue_id": "water-street-roc",
+      "venue_name": "Water Street Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-18",
+      "artist": "Water Street Music Hall",
+      "ticket_url": "https://www.eventbrite.com/e/i-love-rb-party-tickets-2004676258654",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
       "id": "anthology-roc-2026-12-19-joywave-presents-joy-2-the-world-2026-ni",
       "venue_id": "anthology-roc",
       "venue_name": "Anthology",
@@ -2001,6 +2027,19 @@
       "date": "2027-01-02",
       "artist": "V. Cianni & Friends",
       "ticket_url": "https://www.eventbrite.com/e/v-cianni-friends-tickets-2005148847179?aff=ebdssbdestsearch",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "water-street-roc-2027-01-02-water-street-music-hall",
+      "venue_id": "water-street-roc",
+      "venue_name": "Water Street Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2027-01-02",
+      "artist": "Water Street Music Hall",
+      "ticket_url": "https://www.eventbrite.com/e/the-shakermakers-a-tribute-to-oasis-w-special-guests-the-stedwells-tickets-2004093500609",
       "sold_out": false,
       "first_seen": "2026-11-28",
       "is_new": true
@@ -3080,6 +3119,19 @@
       "date": "2027-03-16",
       "artist": "Alex Cameron with Josh Da Costa",
       "ticket_url": "https://www.eventbrite.com/e/alex-cameron-with-josh-da-costa-tickets-2003441617810?aff=ebdsoporgprofile",
+      "sold_out": false,
+      "first_seen": "2026-11-28",
+      "is_new": true
+    },
+    {
+      "id": "water-street-roc-2027-03-16-the-club-at-water-street",
+      "venue_id": "water-street-roc",
+      "venue_name": "Water Street Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2027-03-16",
+      "artist": "The Club at Water Street",
+      "ticket_url": "https://www.eventbrite.com/e/ty-segall-tickets-2004662300906",
       "sold_out": false,
       "first_seen": "2026-11-28",
       "is_new": true
