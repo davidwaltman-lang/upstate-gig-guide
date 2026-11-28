@@ -81,6 +81,37 @@ def build_event(venue: dict, date_iso: str, title: str, ticket_url: str) -> dict
         "sold_out": "SOLD OUT" in clean_title.upper()
     }
 
+def extract_wordpress_events(soup: BeautifulSoup, venue: dict) -> list[dict]:
+    found = []
+    seen = set()
+    # Target standard WordPress event archive/calendar cards
+    selectors = [
+        ".type-tribe_events", ".mec-event-article", ".event-item", 
+        "article", ".post", "[class*='event']"
+    ]
+    for item in soup.select(", ".join(selectors)):
+        text = item.get_text(" | ", strip=True)
+        date_iso = infer_iso_date(text)
+        if not date_iso:
+            continue
+        
+        # Look for headers or event titles
+        title_el = item.find(["h1", "h2", "h3", "h4", "a"])
+        if not title_el:
+            continue
+        title = title_el.get_text(" ", strip=True)
+        if not is_valid_title(title):
+            continue
+
+        link = item.find("a", href=True)
+        ticket_url = link["href"] if link else venue["calendar_url"]
+
+        key = (date_iso, title.lower())
+        if key not in seen:
+            seen.add(key)
+            found.append(build_event(venue, date_iso, title, ticket_url))
+    return found
+
 def extract_webflow_anthology(soup: BeautifulSoup, venue: dict) -> list[dict]:
     found = []
     seen = set()
@@ -103,33 +134,6 @@ def extract_webflow_anthology(soup: BeautifulSoup, venue: dict) -> list[dict]:
             found.append(build_event(venue, date_iso, title, ticket_url))
     return found
 
-def extract_generic_cards(soup: BeautifulSoup, venue: dict) -> list[dict]:
-    found = []
-    seen = set()
-    for card in soup.select("article, .event, .show, .concert, [class*='event'], [class*='show'], div"):
-        text = card.get_text(" | ", strip=True)
-        if len(text) < 10 or len(text) > 800:
-            continue
-        date_iso = infer_iso_date(text)
-        if not date_iso:
-            continue
-
-        heading = card.find(["h1", "h2", "h3", "h4", "strong"])
-        if not heading:
-            continue
-        title = heading.get_text(" ", strip=True)
-        if not is_valid_title(title):
-            continue
-
-        link = card.find("a", href=re.compile(r"ticket|eventbrite|etix|tixr|show|event", re.I)) or card.find("a", href=True)
-        ticket_url = link["href"] if link else venue["calendar_url"]
-
-        key = (date_iso, title.lower())
-        if key not in seen:
-            seen.add(key)
-            found.append(build_event(venue, date_iso, title, ticket_url))
-    return found
-
 def scrape_venue(venue: dict) -> list[dict]:
     try:
         time.sleep(1.0)
@@ -140,8 +144,10 @@ def scrape_venue(venue: dict) -> list[dict]:
         events = []
         if venue.get("parser") == "webflow_anthology":
             events = extract_webflow_anthology(soup, venue)
+        
         if not events:
-            events = extract_generic_cards(soup, venue)
+            events = extract_wordpress_events(soup, venue)
+            
         return events
     except Exception as exc:
         print(f"[WARN] Failed scraping {venue['name']}: {exc}")
@@ -150,7 +156,6 @@ def scrape_venue(venue: dict) -> list[dict]:
 def main():
     today_iso = datetime.now(timezone.utc).strftime("%Y-%m-%d")
 
-    # Safe loading of venues.json
     try:
         with open("venues.json", "r", encoding="utf-8") as f:
             content = f.read().strip()
@@ -159,7 +164,6 @@ def main():
         print(f"[ERROR] Could not load venues.json: {e}")
         return
 
-    # Safe loading of events.json (handles empty/corrupt files automatically)
     existing_events = {}
     try:
         with open("events.json", "r", encoding="utf-8") as f:
@@ -168,7 +172,6 @@ def main():
                 existing_data = json.loads(content)
                 existing_events = {e["id"]: e for e in existing_data.get("events", [])}
     except Exception:
-        print("[INFO] events.json was empty or missing; starting fresh.")
         existing_events = {}
 
     merged = {eid: ev for eid, ev in existing_events.items() if ev.get("date", "") >= today_iso}
