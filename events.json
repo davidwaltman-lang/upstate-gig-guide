@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-28T23:52:07.019141+00:00",
+  "updated_at": "2026-11-28T23:56:59.775903+00:00",
   "total_events": 141,
-  "new_today": 39,
+  "new_today": 0,
   "events": [
     {
       "id": "iron-works-buf-2026-11-28-workingman-s-dead",
@@ -13,8 +13,7 @@
       "artist": "Workingman’s Dead",
       "ticket_url": "https://buffaloironworks.com/event/workingmans-dead-19/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "funk-n-waffles-syr-2026-11-28-ruha-w-s-g-the-chops-w-emma-derhak",
@@ -114,8 +113,7 @@
       "artist": "SATURDAY NOVEMBER 28TH",
       "ticket_url": "https://www.ticketweb.com/event/sevared-fest-extremely-rotten-the-bug-jar-tickets/14386154?theme=bugjar",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "funk-n-waffles-syr-2026-11-29-jazz-jam",
@@ -248,8 +246,7 @@
       "artist": "Mihali w/ Stone Throwers",
       "ticket_url": "https://buffaloironworks.com/event/mihali/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "iron-smoke-roc-2026-12-02-live-band-karaoke-sing-with-a-live-rocks",
@@ -333,8 +330,7 @@
       "artist": "The Hip Experience",
       "ticket_url": "https://buffaloironworks.com/event/the-hip-experience-7/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "funk-n-waffles-syr-2026-12-04-amber-martin-the-fruit-stand-loveday-the",
@@ -382,8 +378,7 @@
       "artist": "FRIDAY DECEMBER 4TH",
       "ticket_url": "https://www.ticketweb.com/event/hillside-special-santa-toy-drive-the-bug-jar-tickets/15065033?theme=bugjar",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "iron-works-buf-2026-12-05-tom-from-myspace-2000s-night-w-dad-vibes",
@@ -395,8 +390,7 @@
       "artist": "Tom From Myspace – 2000s Night w/ Dad Vibes",
       "ticket_url": "https://buffaloironworks.com/event/tom-from-myspace-2000s-night-w-dad-vibes/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "funk-n-waffles-syr-2026-12-05-annie-in-the-water-fungkshui",
@@ -444,8 +438,7 @@
       "artist": "SATURDAY DECEMBER 5TH",
       "ticket_url": "https://www.ticketweb.com/event/big-bs-bday-bash-ft-the-bug-jar-tickets/14446614?theme=bugjar",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "babeville-buf-2026-12-06-junior-jerry-jam-holiday-market-shakedow",
@@ -469,8 +462,7 @@
       "artist": "Santas of Swig",
       "ticket_url": "https://buffaloironworks.com/event/santas-of-swig-2/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "funk-n-waffles-syr-2026-12-06-jazz-jam",
@@ -602,8 +594,7 @@
       "artist": "Fireside Collective w/ The Rollin’ Rust",
       "ticket_url": "https://buffaloironworks.com/event/fireside-collective/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "funk-n-waffles-syr-2026-12-10-hayley-jane-band-organ-fairchild",
@@ -651,8 +642,7 @@
       "artist": "Letter to Elise w/ TJ Zindle & The Sure Things and Adelaide",
       "ticket_url": "https://buffaloironworks.com/event/letter-to-elise-w-tj-zindle-the-sure-things-and-adelaide/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "funk-n-waffles-syr-2026-12-11-the-nasty-flyers-a-tribute-to-phish",
@@ -700,8 +690,7 @@
       "artist": "Project X-Mas",
       "ticket_url": "https://buffaloironworks.com/event/project-x-mas/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "funk-n-waffles-syr-2026-12-12-dead-man-s-waltz-triple-tribute-to-the-d",
@@ -737,8 +726,7 @@
       "artist": "Give Her a Fighting Chance Benefit – Help Mary John Fight Wilson’s Disease",
       "ticket_url": "https://buffaloironworks.com/event/give-her-a-fighting-chance-benefit-help-mary-john-fight-wilsons-disease/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "funk-n-waffles-syr-2026-12-13-jazz-jam",
@@ -810,8 +798,7 @@
       "artist": "Ripe w/ The Sideways",
       "ticket_url": "https://buffaloironworks.com/event/ripe/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "funk-n-waffles-syr-2026-12-17-free-show-colin-aberdeen",
@@ -835,8 +822,7 @@
       "artist": "The Shakermakers w/ Johnny & the Man Kids",
       "ticket_url": "https://buffaloironworks.com/event/the-shakermakers-w-johnny-the-man-kids/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "funk-n-waffles-syr-2026-12-18-pat-tato-the-baked-potatoes-part-time-ge",
@@ -860,8 +846,7 @@
       "artist": "Driftwood w/ Folkfaces",
       "ticket_url": "https://buffaloironworks.com/event/driftwood-3/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "funk-n-waffles-syr-2026-12-19-stars-over-everest",
@@ -897,8 +882,7 @@
       "artist": "Photo City Presents: End Of The World Party 2026 – Feat: Until I Wake",
       "ticket_url": "https://buffaloironworks.com/event/photo-city-presents-end-of-the-world-party-2026-feat-until-i-wake/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "funk-n-waffles-syr-2026-12-20-jazz-jam",
@@ -994,8 +978,7 @@
       "artist": "SE2 Silent Disco Presents: NYE Silent Disco",
       "ticket_url": "https://buffaloironworks.com/event/se2-silent-disco-presents-nye-silent-disco/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "funk-n-waffles-syr-2026-12-31-nye-w-small-batch",
@@ -1019,8 +1002,7 @@
       "artist": "Smells Like Dave Grohl – 90s New Years Party",
       "ticket_url": "https://buffaloironworks.com/event/smells-like-dave-grohl-90s-new-years-party/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "iron-works-buf-2027-01-02-spongerave-buffalo",
@@ -1032,8 +1014,7 @@
       "artist": "Spongerave Buffalo",
       "ticket_url": "https://buffaloironworks.com/event/spongerave-buffalo/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "funk-n-waffles-syr-2027-01-02-t-3-w-s-g-tbd",
@@ -1081,8 +1062,7 @@
       "artist": "Crystal Ship – Tribute to The Doors",
       "ticket_url": "https://buffaloironworks.com/event/crystal-ship-tribute-to-the-doors/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "funk-n-waffles-syr-2027-01-08-the-faux-paws",
@@ -1106,8 +1086,7 @@
       "artist": "Spirit of the Bear & Ramblewood",
       "ticket_url": "https://buffaloironworks.com/event/spirit-of-the-bear-ramblewood/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "funk-n-waffles-syr-2027-01-09-the-war-lovers-the-parasitix-w-s-g-the-r",
@@ -1227,8 +1206,7 @@
       "artist": "Boys Go To Jupiter w/ Thesaurus Rex",
       "ticket_url": "https://buffaloironworks.com/event/boys-go-to-jupiter-w-thesaurus-rex/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "iron-works-buf-2027-01-29-cruel-summer-a-live-band-tribute-to-tayl",
@@ -1240,8 +1218,7 @@
       "artist": "Cruel Summer: A Live Band Tribute to Taylor Swift",
       "ticket_url": "https://buffaloironworks.com/event/cruel-summer-a-live-band-tribute-to-taylor-swift-2/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "funk-n-waffles-syr-2027-01-30-photo-city-presents-the-three-stone-city",
@@ -1290,8 +1267,7 @@
       "artist": "Joey Harkum",
       "ticket_url": "https://buffaloironworks.com/event/joey-harkum-2/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "iron-works-buf-2027-02-18-night-zero-w-mjt",
@@ -1303,8 +1279,7 @@
       "artist": "Night Zero w/ MJT",
       "ticket_url": "https://buffaloironworks.com/event/night-zero-w-mjt/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "iron-works-buf-2027-02-19-capyac-the-gum-tour",
@@ -1316,8 +1291,7 @@
       "artist": "CAPYAC: The Gum Tour",
       "ticket_url": "https://buffaloironworks.com/event/capyac-the-gum-tour/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "iron-works-buf-2027-02-20-twenty6-productions-presents-saxsquatch-",
@@ -1329,8 +1303,7 @@
       "artist": "Twenty6 Productions Presents: Saxsquatch w/ Britt. at Town Ballroom – Night 1",
       "ticket_url": "https://buffaloironworks.com/event/twenty6-productions-presents-saxsquatch-at-town-ballroom-night-1/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "funk-n-waffles-syr-2027-02-20-night-zero",
@@ -1354,8 +1327,7 @@
       "artist": "Twenty6 Productions Presents: Saxsquatch at Town Ballroom – Night 2",
       "ticket_url": "https://buffaloironworks.com/event/twenty6-productions-presents-saxsquatch-at-town-ballroom-night-2/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "iron-works-buf-2027-02-27-divorced-dad-rock-night-the-soundtrack-o",
@@ -1367,8 +1339,7 @@
       "artist": "Divorced Dad Rock Night – The Soundtrack of Separation",
       "ticket_url": "https://buffaloironworks.com/event/divorced-dad-rock-night-the-soundtrack-of-separation/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "iron-works-buf-2027-03-06-lazlo-hollyfeld-plays-lcd-soundsystem",
@@ -1380,8 +1351,7 @@
       "artist": "Lazlo Hollyfeld Plays LCD Soundsystem",
       "ticket_url": "https://buffaloironworks.com/event/lazlo-hollyfeld-plays-lcd-soundsystem/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "iron-works-buf-2027-03-13-koo-koo",
@@ -1393,8 +1363,7 @@
       "artist": "Koo Koo",
       "ticket_url": "https://buffaloironworks.com/event/koo-koo/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "iron-works-buf-2027-03-18-hogslop-string-band-hannah-marie-kelley-",
@@ -1406,8 +1375,7 @@
       "artist": "Hogslop String Band / Hannah Marie Kelley / Roy Caudill",
       "ticket_url": "https://buffaloironworks.com/event/hogslop-string-band/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "iron-works-buf-2027-03-24-before-we-burn-it-down-nickelback-pre-co",
@@ -1419,8 +1387,7 @@
       "artist": "BEFORE WE BURN IT DOWN | Nickelback Pre-Concert Party",
       "ticket_url": "https://buffaloironworks.com/event/before-we-burn-it-down-nickelback-pre-concert-party/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "iron-works-buf-2027-04-03-robert-jon-the-wreck",
@@ -1432,8 +1399,7 @@
       "artist": "Robert Jon & The Wreck",
       "ticket_url": "https://buffaloironworks.com/event/robert-jon-the-wreck/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "iron-works-buf-2027-04-08-carbon-leaf-wolves-at-the-door-tour",
@@ -1445,8 +1411,7 @@
       "artist": "Carbon Leaf: Wolves At The Door Tour",
       "ticket_url": "https://buffaloironworks.com/event/carbon-leaf-wolves-at-the-door-tour/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "funk-n-waffles-syr-2027-04-10-millington",
@@ -1470,8 +1435,7 @@
       "artist": "The Seven Wonders",
       "ticket_url": "https://buffaloironworks.com/event/the-seven-wonders-2/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "cmac-canandaigua-2027-06-05-teddy-swims",
@@ -1567,8 +1531,7 @@
       "artist": "Calling of the Outlaws",
       "ticket_url": "https://buffaloironworks.com/event/calling-of-the-outlaws/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "cmac-canandaigua-2027-07-18-death-cab-for-cutie",
@@ -1628,8 +1591,7 @@
       "artist": "UPCOMING SHOWS!",
       "ticket_url": "https://www.cmacevents.com/event/redclaystrays/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
+      "first_seen": "2026-11-28"
     },
     {
       "id": "cmac-canandaigua-2027-07-31-ella-langley-sold-out",
