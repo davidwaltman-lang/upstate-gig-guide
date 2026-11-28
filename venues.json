@@ -130,8 +130,8 @@
     "name": "HISTORY",
     "city": "Toronto, ON",
     "region": "TORONTO",
-    "calendar_url": "https://www.historytoronto.com/shows",
-    "parser": "ticketmaster_venue",
+    "calendar_url": "https://www.historytoronto.com/",
+    "parser": "ticketmaster_json",
     "active": true
   },
   {
@@ -139,8 +139,8 @@
     "name": "The Danforth Music Hall",
     "city": "Toronto, ON",
     "region": "TORONTO",
-    "calendar_url": "https://www.thedanforth.com/events",
-    "parser": "ticketmaster_venue",
+    "calendar_url": "https://www.thedanforth.com/",
+    "parser": "ticketmaster_json",
     "active": true
   },
   {
@@ -148,8 +148,8 @@
     "name": "The Horseshoe Tavern",
     "city": "Toronto, ON",
     "region": "TORONTO",
-    "calendar_url": "https://horseshoetavern.com/",
-    "parser": "squarespace_events",
+    "calendar_url": "https://www.horseshoetavern.com/events",
+    "parser": "squarespace_json",
     "active": true
   }
 ]
