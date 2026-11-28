@@ -1,4 +1,3 @@
-
 import json
 import re
 from datetime import datetime, timezone
@@ -27,9 +26,10 @@ MONTH_MAP = {
 }
 
 NOISE_TITLES = {
-    "events", "event", "tickets", "buy tickets", "get tickets", "more info",
-    "details", "info", "rsvp", "sold out", "view event", "calendar", "shows",
-    "upcoming events", "learn more", "read more"
+    "events", "event", "all events", "tickets", "buy tickets", "get tickets",
+    "more info", "details", "info", "rsvp", "sold out", "view event",
+    "calendar", "shows", "upcoming events", "learn more", "read more",
+    "google calendar", "ics", "map", "view map"
 }
 
 def is_valid_title(title: str) -> bool:
@@ -38,7 +38,8 @@ def is_valid_title(title: str) -> bool:
     clean = re.sub(r"\s+", " ", title).strip()
     if len(clean) < 3 or len(clean) > 140:
         return False
-    if clean.lower() in NOISE_TITLES:
+    low = clean.lower().strip("•|/-: ")
+    if low in NOISE_TITLES or low.startswith("events"):
         return False
     if infer_iso_date(clean) and len(clean) < 22:
         return False
@@ -163,12 +164,35 @@ def extract_jsonld_events(soup: BeautifulSoup, venue: dict) -> list[dict]:
             found.append(build_event(venue, date_iso, title, ticket_url, "SoldOut" in status))
     return found
 
-def extract_eventbrite_org(html: str, soup: BeautifulSoup, venue: dict) -> list[dict]:
-    """Extracts events from Eventbrite organizer pages via embedded JSON or event links."""
+def extract_squarespace_events(soup: BeautifulSoup, venue: dict) -> list[dict]:
+    """Dedicated parser for Squarespace event lists (e.g., The Horseshoe Tavern)."""
     found = []
     seen = set()
+    for item in soup.select(".eventlist-event"):
+        title_el = item.select_one(".eventlist-title, .eventlist-title-link, h1, h2")
+        if not title_el:
+            continue
+        title = title_el.get_text(" ", strip=True)
+        if not is_valid_title(title):
+            continue
 
-    # Check embedded Eventbrite event objects in script tags
+        time_el = item.select_one("time[datetime]")
+        date_iso = time_el["datetime"][:10] if time_el and time_el.get("datetime") else infer_iso_date(item.get_text(" ", strip=True))
+        if not date_iso or not re.match(r"^\d{4}-\d{2}-\d{2}$", date_iso):
+            continue
+
+        link = item.select_one("a[href*='ticket'], a[href*='showclix'], a[href*='eventbrite'], a[href*='dice'], a.eventlist-button, .eventlist-title-link")
+        ticket_url = link["href"] if link and link.get("href") else venue["calendar_url"]
+
+        key = (date_iso, title.lower())
+        if key not in seen:
+            seen.add(key)
+            found.append(build_event(venue, date_iso, title, ticket_url, "sold out" in item.get_text(" ", strip=True).lower()))
+    return found
+
+def extract_eventbrite_org(html: str, soup: BeautifulSoup, venue: dict) -> list[dict]:
+    found = []
+    seen = set()
     for m in re.finditer(r'"name"\s*:\s*"([^"]{3,120})".*?"start_date"\s*:\s*"(20\d{2}-\d{2}-\d{2})".*?"url"\s*:\s*"(https://www\.eventbrite\.com/e/[^"]+)"', html):
         title, date_iso, url = m.group(1), m.group(2), m.group(3)
         if is_valid_title(title) and (date_iso, title.lower()) not in seen:
@@ -223,10 +247,11 @@ def extract_webflow_anthology(soup: BeautifulSoup, venue: dict) -> list[dict]:
 def extract_generic_cards(soup: BeautifulSoup, venue: dict) -> list[dict]:
     found = []
     seen = set()
+    # Notice: 'li' removed so nav/tag lists never pollute results
     selectors = [
         "article", ".type-tribe_events", ".tribe-events-calendar-list__event",
-        ".eventlist-event", "[class*='event-item']", "[class*='event-card']",
-        "[class*='show-item']", "[class*='concert']", ".tw-section", "li"
+        "[class*='event-item']", "[class*='event-card']",
+        "[class*='show-item']", "[class*='concert']", ".tw-section"
     ]
     for card in soup.select(", ".join(selectors)):
         text = card.get_text(" | ", strip=True)
@@ -236,7 +261,6 @@ def extract_generic_cards(soup: BeautifulSoup, venue: dict) -> list[dict]:
         if not date_iso:
             continue
 
-        # Prefer real semantic headings first, then meaningful links/bold text
         title = ""
         for tag in card.find_all(["h1", "h2", "h3", "h4", "strong", "a"]):
             candidate = tag.get_text(" ", strip=True)
@@ -263,6 +287,12 @@ def scrape_venue(venue: dict) -> list[dict]:
         resp.raise_for_status()
         soup = BeautifulSoup(resp.text, "html.parser")
 
+        # 1. Squarespace check first (Horseshoe Tavern) so JSON-LD/generic doesn't grab nav tags
+        if soup.select_one(".eventlist-event"):
+            sq_events = extract_squarespace_events(soup, venue)
+            if sq_events:
+                return sq_events
+
         events = extract_jsonld_events(soup, venue)
         if not events and venue.get("parser") == "eventbrite_org":
             events = extract_eventbrite_org(resp.text, soup, venue)
@@ -288,12 +318,11 @@ def main():
     except FileNotFoundError:
         existing_events = {}
 
+    # Rebuild cleanly from fresh scrape while preserving first_seen timestamps
+    first_seen_map = {eid: ev.get("first_seen", today_iso) for eid, ev in existing_events.items()}
     merged = {}
-    for eid, ev in existing_events.items():
-        if ev.get("date", "") >= today_iso and is_valid_title(ev.get("artist", "")):
-            merged[eid] = ev
-
     new_count = 0
+
     for venue in venues:
         if not venue.get("active", True):
             continue
@@ -302,12 +331,12 @@ def main():
         for ev in scraped:
             if ev["date"] < today_iso or not is_valid_title(ev["artist"]):
                 continue
-            if ev["id"] not in merged:
+            if ev["id"] not in first_seen_map:
                 ev["first_seen"] = today_iso
                 ev["is_new"] = True
                 new_count += 1
             else:
-                ev["first_seen"] = merged[ev["id"]].get("first_seen", today_iso)
+                ev["first_seen"] = first_seen_map[ev["id"]]
                 days_old = (datetime.strptime(today_iso, "%Y-%m-%d") - datetime.strptime(ev["first_seen"], "%Y-%m-%d")).days
                 ev["is_new"] = days_old <= 7
             merged[ev["id"]] = ev
