@@ -11,7 +11,6 @@ HEADERS = {
     "Accept-Language": "en-US,en;q=0.9"
 }
 
-# Strict blacklist of navigation/menu words to ignore completely
 NAV_BLACKLIST = {
     'home', 'about', 'contact', 'menu', 'privacy', 'terms', 'calendar', 
     'tickets', 'buy tickets', 'all events', 'skip to main content', 'skip to content', 
@@ -23,7 +22,7 @@ NAV_BLACKLIST = {
     'our crew', 'catering', 'your event', 'order online', 'order now', 'merch',
     'memberships', 'location & hours', 'sponsorship', 'in the news', 'past artists',
     'cmac experience', 'opportunities', 'store', 'venues', 'directions', 'mural contest',
-    'list', 'today'
+    'list', 'today', 'live music'
 }
 
 def load_venues():
@@ -35,7 +34,6 @@ def load_venues():
         return []
 
 def parse_date_from_text(text):
-    # Try to find patterns like "NOVEMBER 27" or "DEC 4" in the string
     match = re.search(r'(JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC)[A-Z]*\s+\d{1,2}', text, re.IGNORECASE)
     if match:
         try:
@@ -66,26 +64,38 @@ def scrape_venue(venue):
         soup = BeautifulSoup(response.text, "html.parser")
         seen_titles = set()
         
-        for a in soup.find_all('a', href=True):
-            text = a.get_text(strip=True)
-            href = a['href']
+        # Target containers or elements likely to hold gigs rather than raw site nav
+        selectors = ['article', '.event', '.show', '.gig', '.calendar-item', 'li', 'h3', 'h4']
+        
+        candidates = []
+        for sel in selectors:
+            candidates.extend(soup.select(sel))
             
+        # Fallback to all links if specific selectors return nothing
+        if not candidates:
+            candidates = soup.find_all('a', href=True)
+
+        for el in candidates:
+            # If it's a container, find its title link or text
+            a_tag = el if el.name == 'a' else el.find('a', href=True)
+            text_source = el if el.name in ['h3', 'h4', 'a'] else (el.find(['h2', 'h3', 'h4', 'a']) or el)
+            
+            text = text_source.get_text(strip=True) if text_source else ""
             if not text or len(text) < 5:
                 continue
                 
             clean_text_lower = text.lower()
             
-            # Skip if it matches navigation blacklist or is purely a phone number/address snippet
-            if clean_text_lower in NAV_BLACKLIST or any(nav in clean_text_lower for nav in ['http', 'www.', '@', '+ (315)']):
+            # Filter out navigation noise
+            if clean_text_lower in NAV_BLACKLIST or any(nav in clean_text_lower for nav in ['http', 'www.', '@', 'skip to']):
                 continue
                 
-            # Skip generic short phrases
             if len(text.split()) < 2 and not any(char.isdigit() for char in text):
                 continue
 
             if text not in seen_titles:
                 seen_titles.add(text)
-                event_url = urljoin(url, href)
+                event_url = urljoin(url, a_tag['href']) if a_tag and a_tag.has_attr('href') else url
                 event_date = parse_date_from_text(text)
                 
                 events.append({
@@ -99,7 +109,7 @@ def scrape_venue(venue):
                     "sold_out": False
                 })
         
-        print(f"[INFO] {name}: Successfully parsed {len(events)} clean events")
+        print(f"[INFO] {name}: Successfully parsed {len(events)} events")
         return events
 
     except Exception as e:
@@ -124,7 +134,7 @@ def main():
     with open("events.json", "w") as f:
         json.dump(output, f, indent=2)
         
-    print(f"[DONE] Total saved clean events: {len(all_events)}")
+    print(f"[DONE] Total saved events: {len(all_events)}")
 
 if __name__ == "__main__":
     main()
