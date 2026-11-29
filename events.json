@@ -1,2113 +1,2432 @@
-{
-  "updated_at": "2026-11-29T02:47:01.485416+00:00",
-  "total_events": 162,
-  "new_today": 162,
-  "events": [
-    {
-      "id": "funk-n-waffles-syr-2026-11-29-jazz-jam",
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "city": "Syracuse, NY",
-      "region": "SYR",
-      "date": "2026-11-29",
-      "artist": "Jazz Jam",
-      "ticket_url": "https://www.ticketweb.com/event/jazz-jam-funk-n-waffles-tickets/14700693?REFID=clientsitewp",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "funk-n-waffles-syr-2026-11-29-open-mic-hosted-by-attamizk-friends",
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "city": "Syracuse, NY",
-      "region": "SYR",
-      "date": "2026-11-29",
-      "artist": "Open mic hosted by Attamizk & friends",
-      "ticket_url": "https://www.ticketweb.com/event/open-mic-hosted-by-attamizk-funk-n-waffles-tickets/14734233?REFID=clientsitewp",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "iron-smoke-roc-2026-11-29-croon-tunes-by-rich-greene-acoustic",
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "city": "Fairport, NY",
-      "region": "ROC",
-      "date": "2026-11-29",
-      "artist": "Croon Tunes by Rich Greene: Acoustic",
-      "ticket_url": "https://ironsmokedistillery.com/event/croon-tuunes-by-rich-greene-acoustic-2/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "lovin-cup-roc-2026-11-29-bill-kirchen-s-honky-tonk-holiday-show-p",
-      "venue_id": "lovin-cup-roc",
-      "venue_name": "Lovin' Cup",
-      "city": "Rochester, NY",
-      "region": "ROC",
-      "date": "2026-11-29",
-      "artist": "Bill Kirchenâs Honky Tonk Holiday Show: presented by Bop Shop Records",
-      "ticket_url": "https://lovincup.com/event/bill-kirchens-honky-tonk-holiday-show-presented-by-bop-shop-records/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "funk-n-waffles-syr-2026-11-30-dead-night-w-wolfman-jack",
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "city": "Syracuse, NY",
-      "region": "SYR",
-      "date": "2026-11-30",
-      "artist": "DEAD NIGHT w/ Wolfman Jack",
-      "ticket_url": "https://www.ticketweb.com/event/dead-night-w-wolfman-jack-funk-n-waffles-tickets/15059603?REFID=clientsitewp",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "lovin-cup-roc-2026-11-30-closed-for-a-private-event-after-6pm",
-      "venue_id": "lovin-cup-roc",
-      "venue_name": "Lovin' Cup",
-      "city": "Rochester, NY",
-      "region": "ROC",
-      "date": "2026-11-30",
-      "artist": "CLOSED FOR A PRIVATE EVENT AFTER 6PM",
-      "ticket_url": "https://lovincup.com/event/closed-for-a-private-event-after-6pm/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "iron-smoke-roc-2026-12-01-monthly-smartphone-music-trivia",
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "city": "Fairport, NY",
-      "region": "ROC",
-      "date": "2026-12-01",
-      "artist": "Monthly Smartphone Music Trivia",
-      "ticket_url": "https://ironsmokedistillery.com/event/monthly-smartttphone-music-trivia/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "lovin-cup-roc-2026-12-01-open-mic-night",
-      "venue_id": "lovin-cup-roc",
-      "venue_name": "Lovin' Cup",
-      "city": "Rochester, NY",
-      "region": "ROC",
-      "date": "2026-12-01",
-      "artist": "OPEN MIC NIGHT",
-      "ticket_url": "https://lovincup.com/event/open-mic-night-21/2026-12-01/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "three-heads-roc-2026-12-01-tues-december-1-biggie-trivia",
-      "venue_id": "three-heads-roc",
-      "venue_name": "Three Heads Brewing",
-      "city": "Rochester, NY",
-      "region": "ROC",
-      "date": "2026-12-01",
-      "artist": "Tues. December 1 Biggie Trivia",
-      "ticket_url": "https://threeheadsbrewing.com/events/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "three-heads-roc-2026-12-01-special-events",
-      "venue_id": "three-heads-roc",
-      "venue_name": "Three Heads Brewing",
-      "city": "Rochester, NY",
-      "region": "ROC",
-      "date": "2026-12-01",
-      "artist": "• SPECIAL EVENTS •",
-      "ticket_url": "https://threeheadsbrewing.com/events/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "babeville-buf-2026-12-02-the-mid-week-vibe-xlix",
-      "venue_id": "babeville-buf",
-      "venue_name": "Babeville (Asbury Hall)",
-      "city": "Buffalo, NY",
-      "region": "BUF",
-      "date": "2026-12-02",
-      "artist": "The Mid-Week Vibe XLIX",
-      "ticket_url": "https://babevillebuffalo.com/events/the-mid-week-vibe-xlix/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "iron-works-buf-2026-12-02-mihali-w-stone-throwers",
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "city": "Buffalo, NY",
-      "region": "BUF",
-      "date": "2026-12-02",
-      "artist": "Mihali w/ Stone Throwers",
-      "ticket_url": "https://buffaloironworks.com/event/mihali/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "iron-smoke-roc-2026-12-02-live-band-karaoke-sing-with-a-live-rocks",
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "city": "Fairport, NY",
-      "region": "ROC",
-      "date": "2026-12-02",
-      "artist": "Live Band Karaoke – Sing with a live Rockstar Band!",
-      "ticket_url": "https://ironsmokedistillery.com/event/live-band-karaoke-sing-with-a-live-rockstar-band-5/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "lovin-cup-roc-2026-12-02-rit-popular-music-collective-night-ft-av",
-      "venue_id": "lovin-cup-roc",
-      "venue_name": "Lovin' Cup",
-      "city": "Rochester, NY",
-      "region": "ROC",
-      "date": "2026-12-02",
-      "artist": "RIT Popular Music Collective Night ft. Avoca, Stand in Place, The Second Places & Fruit of Our Labor",
-      "ticket_url": "https://lovincup.com/event/rit-popular-music-collective-night-5/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "babeville-buf-2026-12-03-the-buffalodown-home-for-the-holidays-be",
-      "venue_id": "babeville-buf",
-      "venue_name": "Babeville (Asbury Hall)",
-      "city": "Buffalo, NY",
-      "region": "BUF",
-      "date": "2026-12-03",
-      "artist": "The Buffalodown: Home for the Holidays, benefiting Compass House",
-      "ticket_url": "https://babevillebuffalo.com/events/the-buffalodown-home-for-the-holidays-benefiting-compass-house/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "funk-n-waffles-syr-2026-12-03-su-records-presents-anthony-martinelli-m",
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "city": "Syracuse, NY",
-      "region": "SYR",
-      "date": "2026-12-03",
-      "artist": "SU RECORDS presents: ANTHONY MARTINELLI + MARLENE RODRIGUEZ w/s/g Maria Profili",
-      "ticket_url": "https://www.ticketweb.com/event/su-records-presents-anthony-martinelli-funk-n-waffles-tickets/14418974?REFID=clientsitewp",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "iron-smoke-roc-2026-12-03-rusty-nickel",
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "city": "Fairport, NY",
-      "region": "ROC",
-      "date": "2026-12-03",
-      "artist": "Rusty Nickel",
-      "ticket_url": "https://ironsmokedistillery.com/event/rusty-nickel/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "babeville-buf-2026-12-04-ariella-nicolaas",
-      "venue_id": "babeville-buf",
-      "venue_name": "Babeville (Asbury Hall)",
-      "city": "Buffalo, NY",
-      "region": "BUF",
-      "date": "2026-12-04",
-      "artist": "Ariella & Nicolaas",
-      "ticket_url": "https://babevillebuffalo.com/events/ariella-nicolaas/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "iron-works-buf-2026-12-04-the-hip-experience",
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "city": "Buffalo, NY",
-      "region": "BUF",
-      "date": "2026-12-04",
-      "artist": "The Hip Experience",
-      "ticket_url": "https://buffaloironworks.com/event/the-hip-experience-7/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "funk-n-waffles-syr-2026-12-04-amber-martin-the-fruit-stand-loveday-the",
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "city": "Syracuse, NY",
-      "region": "SYR",
-      "date": "2026-12-04",
-      "artist": "AMBER MARTIN & THE FRUIT STAND + LOVEDAY & THE SOIREE",
-      "ticket_url": "https://www.ticketweb.com/event/amber-martin-the-fruit-funk-n-waffles-tickets/14370444?REFID=clientsitewp",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "iron-smoke-roc-2026-12-04-claudia-hoyser-and-candy",
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "city": "Fairport, NY",
-      "region": "ROC",
-      "date": "2026-12-04",
-      "artist": "Claudia Hoyser and Candy",
-      "ticket_url": "https://ironsmokedistillery.com/event/claudia-hoyser-and-candy/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "lovin-cup-roc-2026-12-04-same-holiday-show-different-title",
-      "venue_id": "lovin-cup-roc",
-      "venue_name": "Lovin' Cup",
-      "city": "Rochester, NY",
-      "region": "ROC",
-      "date": "2026-12-04",
-      "artist": "“Same Holiday Show, Different Title!”",
-      "ticket_url": "https://lovincup.com/event/same-holiday-show-different-title/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "montage-roc-2026-12-04-bit-brigade-performs-the-legend-of-zelda",
-      "venue_id": "montage-roc",
-      "venue_name": "The Montage Music Hall",
-      "city": "Rochester, NY",
-      "region": "ROC",
-      "date": "2026-12-04",
-      "artist": "Bit Brigade Performs “The Legend Of Zelda” + “Castlevania” + “Tetris” LIVE",
-      "ticket_url": "https://www.rocentevents.com/event/bit-brigade-performs-the-legend-of-zelda-castlevania-tetris-live/montage-music-hall/rochester-new-york/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "three-heads-roc-2026-12-04-fri-december-4-left-handed-2nd-baseman",
-      "venue_id": "three-heads-roc",
-      "venue_name": "Three Heads Brewing",
-      "city": "Rochester, NY",
-      "region": "ROC",
-      "date": "2026-12-04",
-      "artist": "Fri. December 4 Left-Handed 2nd Baseman",
-      "ticket_url": "https://www.facebook.com/events/1669957174664858",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "iron-works-buf-2026-12-05-tom-from-myspace-2000s-night-w-dad-vibes",
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "city": "Buffalo, NY",
-      "region": "BUF",
-      "date": "2026-12-05",
-      "artist": "Tom From Myspace – 2000s Night w/ Dad Vibes",
-      "ticket_url": "https://buffaloironworks.com/event/tom-from-myspace-2000s-night-w-dad-vibes/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "funk-n-waffles-syr-2026-12-05-annie-in-the-water-fungkshui",
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "city": "Syracuse, NY",
-      "region": "SYR",
-      "date": "2026-12-05",
-      "artist": "Annie In The Water + Fungkshui",
-      "ticket_url": "https://www.ticketweb.com/event/annie-in-the-water-funk-n-waffles-tickets/14280024?REFID=clientsitewp",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "iron-smoke-roc-2026-12-05-roc-academy",
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "city": "Fairport, NY",
-      "region": "ROC",
-      "date": "2026-12-05",
-      "artist": "ROC ACADEMY",
-      "ticket_url": "https://ironsmokedistillery.com/event/roc-academy-week-2/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "lovin-cup-roc-2026-12-05-same-holiday-show-different-title",
-      "venue_id": "lovin-cup-roc",
-      "venue_name": "Lovin' Cup",
-      "city": "Rochester, NY",
-      "region": "ROC",
-      "date": "2026-12-05",
-      "artist": "“Same Holiday Show, Different Title!”",
-      "ticket_url": "https://lovincup.com/event/same-holiday-show-different-title-2/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "three-heads-roc-2026-12-05-sat-december-5-moving-mountains",
-      "venue_id": "three-heads-roc",
-      "venue_name": "Three Heads Brewing",
-      "city": "Rochester, NY",
-      "region": "ROC",
-      "date": "2026-12-05",
-      "artist": "Sat. December 5 Moving Mountains",
-      "ticket_url": "https://www.facebook.com/events/1678256980554924",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "babeville-buf-2026-12-06-junior-jerry-jam-holiday-market-shakedow",
-      "venue_id": "babeville-buf",
-      "venue_name": "Babeville (Asbury Hall)",
-      "city": "Buffalo, NY",
-      "region": "BUF",
-      "date": "2026-12-06",
-      "artist": "Junior Jerry Jam Holiday Market Shakedown Street with Big Martha",
-      "ticket_url": "https://babevillebuffalo.com/events/junior-jerry-jam-holiday-market-shakedown-street/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "iron-works-buf-2026-12-06-santas-of-swig",
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "city": "Buffalo, NY",
-      "region": "BUF",
-      "date": "2026-12-06",
-      "artist": "Santas of Swig",
-      "ticket_url": "https://buffaloironworks.com/event/santas-of-swig-2/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "funk-n-waffles-syr-2026-12-06-jazz-jam",
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "city": "Syracuse, NY",
-      "region": "SYR",
-      "date": "2026-12-06",
-      "artist": "Jazz Jam",
-      "ticket_url": "https://www.ticketweb.com/event/jazz-jam-funk-n-waffles-tickets/14700663?REFID=clientsitewp",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "funk-n-waffles-syr-2026-12-06-open-mic-hosted-by-attamizk-friends",
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "city": "Syracuse, NY",
-      "region": "SYR",
-      "date": "2026-12-06",
-      "artist": "Open mic hosted by Attamizk & friends",
-      "ticket_url": "https://www.ticketweb.com/event/open-mic-hosted-by-attamizk-funk-n-waffles-tickets/14734333?REFID=clientsitewp",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "lovin-cup-roc-2026-12-06-same-holiday-show-different-title",
-      "venue_id": "lovin-cup-roc",
-      "venue_name": "Lovin' Cup",
-      "city": "Rochester, NY",
-      "region": "ROC",
-      "date": "2026-12-06",
-      "artist": "“Same Holiday Show, Different Title!”",
-      "ticket_url": "https://lovincup.com/event/same-holiday-show-different-title-3/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "funk-n-waffles-syr-2026-12-07-dead-night-w-grateful-upstate-toodeloo",
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "city": "Syracuse, NY",
-      "region": "SYR",
-      "date": "2026-12-07",
-      "artist": "'DEAD NIGHT w/ Grateful Upstate Toodeloo",
-      "ticket_url": "https://www.ticketweb.com/event/dead-night-w-grateful-upstate-funk-n-waffles-tickets/14409024?REFID=clientsitewp",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "lovin-cup-roc-2026-12-07-geeks-who-drink-trivia-night",
-      "venue_id": "lovin-cup-roc",
-      "venue_name": "Lovin' Cup",
-      "city": "Rochester, NY",
-      "region": "ROC",
-      "date": "2026-12-07",
-      "artist": "âGEEKS WHO DRINKâ TRIVIA NIGHT",
-      "ticket_url": "https://lovincup.com/event/geeks-who-drink-trivia-night-new-starting-time-7pm/2026-12-07/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "montage-roc-2026-12-07-distant-heavy-hitter-torn-open-katywentm",
-      "venue_id": "montage-roc",
-      "venue_name": "The Montage Music Hall",
-      "city": "Rochester, NY",
-      "region": "ROC",
-      "date": "2026-12-07",
-      "artist": "Distant, Heavy//Hitter, Torn Open, Katywentmissing, Squelching",
-      "ticket_url": "https://www.rocentevents.com/event/distant-heavy-hitter-torn-open-katywentmissing-squelching/montage-music-hall/rochester-new-york/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "iron-smoke-roc-2026-12-08-acoustic-session-dallas-greene",
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "city": "Fairport, NY",
-      "region": "ROC",
-      "date": "2026-12-08",
-      "artist": "Acoustic Session: Dallas Greene",
-      "ticket_url": "https://ironsmokedistillery.com/event/acoustic-session-dallas-greene/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "lovin-cup-roc-2026-12-08-open-mic-night",
-      "venue_id": "lovin-cup-roc",
-      "venue_name": "Lovin' Cup",
-      "city": "Rochester, NY",
-      "region": "ROC",
-      "date": "2026-12-08",
-      "artist": "OPEN MIC NIGHT",
-      "ticket_url": "https://lovincup.com/event/open-mic-night-21/2026-12-08/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "iron-smoke-roc-2026-12-09-acoustic-session-josh-ketchum",
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "city": "Fairport, NY",
-      "region": "ROC",
-      "date": "2026-12-09",
-      "artist": "Acoustic Session: Josh Ketchum",
-      "ticket_url": "https://ironsmokedistillery.com/event/acoustic-session-josh-kechum/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "lovin-cup-roc-2026-12-09-an-irish-christmas-with-john-doyle-cathi",
-      "venue_id": "lovin-cup-roc",
-      "venue_name": "Lovin' Cup",
-      "city": "Rochester, NY",
-      "region": "ROC",
-      "date": "2026-12-09",
-      "artist": "AN IRISH CHRISTMAS with John Doyle, Cathie Ryan, and Mick McAuley",
-      "ticket_url": "https://lovincup.com/event/an-irish-christmas-with-john-doyle-cathie-ryan-and-mick-mcauley/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "babeville-buf-2026-12-10-chris-trapper",
-      "venue_id": "babeville-buf",
-      "venue_name": "Babeville (Asbury Hall)",
-      "city": "Buffalo, NY",
-      "region": "BUF",
-      "date": "2026-12-10",
-      "artist": "Chris Trapper",
-      "ticket_url": "https://babevillebuffalo.com/events/chris-trapper-13/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "iron-works-buf-2026-12-10-fireside-collective-w-the-rollin-rust",
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "city": "Buffalo, NY",
-      "region": "BUF",
-      "date": "2026-12-10",
-      "artist": "Fireside Collective w/ The Rollin’ Rust",
-      "ticket_url": "https://buffaloironworks.com/event/fireside-collective/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "funk-n-waffles-syr-2026-12-10-hayley-jane-band-organ-fairchild",
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "city": "Syracuse, NY",
-      "region": "SYR",
-      "date": "2026-12-10",
-      "artist": "HAYLEY JANE BAND + ORGAN FAIRCHILD",
-      "ticket_url": "https://www.ticketweb.com/event/hayley-jane-band-organ-funk-n-waffles-tickets/14307964?REFID=clientsitewp",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "lovin-cup-roc-2026-12-10-kelley-s-heroes-presents-wilco-etc",
-      "venue_id": "lovin-cup-roc",
-      "venue_name": "Lovin' Cup",
-      "city": "Rochester, NY",
-      "region": "ROC",
-      "date": "2026-12-10",
-      "artist": "Kelley’s Heroes Presents: Wilco Etc.",
-      "ticket_url": "https://lovincup.com/event/kelleys-heroes-presents-wilco-etc/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "montage-roc-2026-12-10-trsh-with-adjust-the-sails-dear-maryanne",
-      "venue_id": "montage-roc",
-      "venue_name": "The Montage Music Hall",
-      "city": "Rochester, NY",
-      "region": "ROC",
-      "date": "2026-12-10",
-      "artist": "TRSH with Adjust The Sails, Dear Maryanne, Dear Cincinnati",
-      "ticket_url": "https://www.rocentevents.com/event/trsh-with-adjust-the-sails-dear-maryanne-dear-cincinnati/montage-music-hall/rochester-new-york/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "babeville-buf-2026-12-11-nikki-timothy-chooi-double",
-      "venue_id": "babeville-buf",
-      "venue_name": "Babeville (Asbury Hall)",
-      "city": "Buffalo, NY",
-      "region": "BUF",
-      "date": "2026-12-11",
-      "artist": "Nikki & Timothy Chooi: Double",
-      "ticket_url": "https://babevillebuffalo.com/events/nikki-timothy-chooi-double/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "iron-works-buf-2026-12-11-letter-to-elise-w-tj-zindle-the-sure-thi",
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "city": "Buffalo, NY",
-      "region": "BUF",
-      "date": "2026-12-11",
-      "artist": "Letter to Elise w/ TJ Zindle & The Sure Things and Adelaide",
-      "ticket_url": "https://buffaloironworks.com/event/letter-to-elise-w-tj-zindle-the-sure-things-and-adelaide/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "funk-n-waffles-syr-2026-12-11-the-nasty-flyers-a-tribute-to-phish",
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "city": "Syracuse, NY",
-      "region": "SYR",
-      "date": "2026-12-11",
-      "artist": "THE NASTY FLYERS • A TRIBUTE TO PHISH",
-      "ticket_url": "https://www.ticketweb.com/event/the-nasty-flyers-a-funk-n-waffles-tickets/14370644?REFID=clientsitewp",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "iron-smoke-roc-2026-12-11-dial-up",
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "city": "Fairport, NY",
-      "region": "ROC",
-      "date": "2026-12-11",
-      "artist": "Dial Up",
-      "ticket_url": "https://ironsmokedistillery.com/event/dial-upp/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "montage-roc-2026-12-11-holiday-havok",
-      "venue_id": "montage-roc",
-      "venue_name": "The Montage Music Hall",
-      "city": "Rochester, NY",
-      "region": "ROC",
-      "date": "2026-12-11",
-      "artist": "HOLIDAY HAVOK",
-      "ticket_url": "https://www.rocentevents.com/event/holiday-havok-2/montage-music-hall/rochester-new-york/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "three-heads-roc-2026-12-11-fri-december-11-farmhouse-welcome-americ",
-      "venue_id": "three-heads-roc",
-      "venue_name": "Three Heads Brewing",
-      "city": "Rochester, NY",
-      "region": "ROC",
-      "date": "2026-12-11",
-      "artist": "Fri. December 11 Farmhouse Welcome: Americana Tribute to Phish",
-      "ticket_url": "https://www.facebook.com/events/1676876007489696",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "anthology-roc-2026-12-12-11th-annual-kringle-krawl-for-a-cause",
-      "venue_id": "anthology-roc",
-      "venue_name": "Anthology",
-      "city": "Rochester, NY",
-      "region": "ROC",
-      "date": "2026-12-12",
-      "artist": "11th Annual Kringle Krawl For A Cause",
-      "ticket_url": "https://www.anthologylive.com/shows/11th-annual-kringle-krawl-for-a-cause-12-dec",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "babeville-buf-2026-12-12-musicians-of-buffalo-christmas-rocks-con",
-      "venue_id": "babeville-buf",
-      "venue_name": "Babeville (Asbury Hall)",
-      "city": "Buffalo, NY",
-      "region": "BUF",
-      "date": "2026-12-12",
-      "artist": "Musicians of Buffalo: Christmas Rocks Concert",
-      "ticket_url": "https://babevillebuffalo.com/events/musicians-of-buffalo-christmas-rocks-concert-3/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "iron-works-buf-2026-12-12-project-x-mas",
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "city": "Buffalo, NY",
-      "region": "BUF",
-      "date": "2026-12-12",
-      "artist": "Project X-Mas",
-      "ticket_url": "https://buffaloironworks.com/event/project-x-mas/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "funk-n-waffles-syr-2026-12-12-dead-man-s-waltz-triple-tribute-to-the-d",
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "city": "Syracuse, NY",
-      "region": "SYR",
-      "date": "2026-12-12",
-      "artist": "DEAD MAN'S WALTZ - Triple Tribute To The Dead, Allmans & The Band",
-      "ticket_url": "https://www.ticketweb.com/event/dead-mans-waltz-funk-n-waffles-tickets/14327904?REFID=clientsitewp",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "iron-smoke-roc-2026-12-12-bb-dang",
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "city": "Fairport, NY",
-      "region": "ROC",
-      "date": "2026-12-12",
-      "artist": "BB DANG",
-      "ticket_url": "https://ironsmokedistillery.com/event/bb-dang-3/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "montage-roc-2026-12-12-nu-metal-madness",
-      "venue_id": "montage-roc",
-      "venue_name": "The Montage Music Hall",
-      "city": "Rochester, NY",
-      "region": "ROC",
-      "date": "2026-12-12",
-      "artist": "NU METAL MADNESS",
-      "ticket_url": "https://www.rocentevents.com/event/nu-metal-madness/montage-music-hall/rochester-new-york/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "three-heads-roc-2026-12-12-sat-december-12-the-nasty-flyers",
-      "venue_id": "three-heads-roc",
-      "venue_name": "Three Heads Brewing",
-      "city": "Rochester, NY",
-      "region": "ROC",
-      "date": "2026-12-12",
-      "artist": "Sat. December 12 The Nasty Flyers",
-      "ticket_url": "https://www.facebook.com/events/3654348338061019",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "iron-works-buf-2026-12-13-give-her-a-fighting-chance-benefit-help-",
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "city": "Buffalo, NY",
-      "region": "BUF",
-      "date": "2026-12-13",
-      "artist": "Give Her a Fighting Chance Benefit – Help Mary John Fight Wilson’s Disease",
-      "ticket_url": "https://buffaloironworks.com/event/give-her-a-fighting-chance-benefit-help-mary-john-fight-wilsons-disease/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "funk-n-waffles-syr-2026-12-13-jazz-jam",
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "city": "Syracuse, NY",
-      "region": "SYR",
-      "date": "2026-12-13",
-      "artist": "Jazz Jam",
-      "ticket_url": "https://www.ticketweb.com/event/jazz-jam-funk-n-waffles-tickets/14700473?REFID=clientsitewp",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "funk-n-waffles-syr-2026-12-13-possessed-by-paul-james-coleman-williams",
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "city": "Syracuse, NY",
-      "region": "SYR",
-      "date": "2026-12-13",
-      "artist": "POSSESSED BY PAUL JAMES + COLEMAN WILLIAMS",
-      "ticket_url": "https://www.ticketweb.com/event/possessed-by-paul-james-funk-n-waffles-tickets/14327894?REFID=clientsitewp",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "iron-smoke-roc-2026-12-13-acoustic-sunset-sessions-griffin-wiegel",
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "city": "Fairport, NY",
-      "region": "ROC",
-      "date": "2026-12-13",
-      "artist": "Acoustic Sunset Sessions: Griffin Wiegel",
-      "ticket_url": "https://ironsmokedistillery.com/event/acoustic-session-griffin-wiegell/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "funk-n-waffles-syr-2026-12-14-dead-night-w-half-past-dead",
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "city": "Syracuse, NY",
-      "region": "SYR",
-      "date": "2026-12-14",
-      "artist": "'DEAD NIGHT w/ Half Past Dead",
-      "ticket_url": "https://www.ticketweb.com/event/dead-night-w-half-past-funk-n-waffles-tickets/14409034?REFID=clientsitewp",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "iron-smoke-roc-2026-12-15-silver-arrow-band",
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "city": "Fairport, NY",
-      "region": "ROC",
-      "date": "2026-12-15",
-      "artist": "Silver Arrow Band",
-      "ticket_url": "https://ironsmokedistillery.com/event/silver-arrow-band/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "iron-works-buf-2026-12-17-ripe-w-the-sideways",
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "city": "Buffalo, NY",
-      "region": "BUF",
-      "date": "2026-12-17",
-      "artist": "Ripe w/ The Sideways",
-      "ticket_url": "https://buffaloironworks.com/event/ripe/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "funk-n-waffles-syr-2026-12-17-free-show-colin-aberdeen",
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "city": "Syracuse, NY",
-      "region": "SYR",
-      "date": "2026-12-17",
-      "artist": "FREE SHOW - Colin Aberdeen",
-      "ticket_url": "https://www.ticketweb.com/event/free-show-colin-funk-n-waffles-tickets/14437824?REFID=clientsitewp",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "anthology-roc-2026-12-18-joywave-presents-joy-2-the-world-2026-ni",
-      "venue_id": "anthology-roc",
-      "venue_name": "Anthology",
-      "city": "Rochester, NY",
-      "region": "ROC",
-      "date": "2026-12-18",
-      "artist": "Joywave presents JOY 2 THE WORLD 2026 (Night 1)",
-      "ticket_url": "https://www.anthologylive.com/shows/joywave-presents-joy-2-the-world-2026-night-1-18-dec",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "iron-works-buf-2026-12-18-the-shakermakers-w-johnny-the-man-kids",
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "city": "Buffalo, NY",
-      "region": "BUF",
-      "date": "2026-12-18",
-      "artist": "The Shakermakers w/ Johnny & the Man Kids",
-      "ticket_url": "https://buffaloironworks.com/event/the-shakermakers-w-johnny-the-man-kids/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "funk-n-waffles-syr-2026-12-18-pat-tato-the-baked-potatoes-part-time-ge",
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "city": "Syracuse, NY",
-      "region": "SYR",
-      "date": "2026-12-18",
-      "artist": "PAT TATO & THE BAKED POTATOES + PART TIME GENIUS + HIGH PINES",
-      "ticket_url": "https://www.ticketweb.com/event/pat-tato-the-baked-funk-n-waffles-tickets/14380744?REFID=clientsitewp",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "three-heads-roc-2026-12-18-fri-december-18-a-girl-named-genny",
-      "venue_id": "three-heads-roc",
-      "venue_name": "Three Heads Brewing",
-      "city": "Rochester, NY",
-      "region": "ROC",
-      "date": "2026-12-18",
-      "artist": "Fri. December 18 A Girl Named Genny",
-      "ticket_url": "https://www.facebook.com/events/29322124994139620",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "anthology-roc-2026-12-19-joywave-presents-joy-2-the-world-2026-ni",
-      "venue_id": "anthology-roc",
-      "venue_name": "Anthology",
-      "city": "Rochester, NY",
-      "region": "ROC",
-      "date": "2026-12-19",
-      "artist": "Joywave presents JOY 2 THE WORLD 2026 (Night 2)",
-      "ticket_url": "https://www.anthologylive.com/shows/joywave-presents-joy-2-the-world-2026-night-2-19-dec",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "iron-works-buf-2026-12-19-driftwood-w-folkfaces",
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "city": "Buffalo, NY",
-      "region": "BUF",
-      "date": "2026-12-19",
-      "artist": "Driftwood w/ Folkfaces",
-      "ticket_url": "https://buffaloironworks.com/event/driftwood-3/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "funk-n-waffles-syr-2026-12-19-stars-over-everest",
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "city": "Syracuse, NY",
-      "region": "SYR",
-      "date": "2026-12-19",
-      "artist": "Stars Over Everest",
-      "ticket_url": "https://www.ticketweb.com/event/stars-over-everest-funk-n-waffles-tickets/14402044?REFERRAL_ID=tmfeed?REFID=clientsitewp",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "montage-roc-2026-12-19-montage-jingle-jam",
-      "venue_id": "montage-roc",
-      "venue_name": "The Montage Music Hall",
-      "city": "Rochester, NY",
-      "region": "ROC",
-      "date": "2026-12-19",
-      "artist": "MONTAGE JINGLE JAM",
-      "ticket_url": "https://www.rocentevents.com/event/montage-jingle-jam/montage-music-hall/rochester-new-york/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "three-heads-roc-2026-12-19-sat-december-19-the-reasonable-hour-danc",
-      "venue_id": "three-heads-roc",
-      "venue_name": "Three Heads Brewing",
-      "city": "Rochester, NY",
-      "region": "ROC",
-      "date": "2026-12-19",
-      "artist": "Sat. December 19 The Reasonable Hour Dance Party",
-      "ticket_url": "https://threeheadsbrewing.com/events/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "babeville-buf-2026-12-20-american-football-with-she-s-green",
-      "venue_id": "babeville-buf",
-      "venue_name": "Babeville (Asbury Hall)",
-      "city": "Buffalo, NY",
-      "region": "BUF",
-      "date": "2026-12-20",
-      "artist": "American Football with She's Green",
-      "ticket_url": "https://babevillebuffalo.com/events/american-football/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "iron-works-buf-2026-12-20-photo-city-presents-end-of-the-world-par",
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "city": "Buffalo, NY",
-      "region": "BUF",
-      "date": "2026-12-20",
-      "artist": "Photo City Presents: End Of The World Party 2026 – Feat: Until I Wake",
-      "ticket_url": "https://buffaloironworks.com/event/photo-city-presents-end-of-the-world-party-2026-feat-until-i-wake/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "funk-n-waffles-syr-2026-12-20-jazz-jam",
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "city": "Syracuse, NY",
-      "region": "SYR",
-      "date": "2026-12-20",
-      "artist": "Jazz Jam",
-      "ticket_url": "https://www.ticketweb.com/event/jazz-jam-funk-n-waffles-tickets/14700643?REFID=clientsitewp",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "funk-n-waffles-syr-2026-12-20-open-mic-hosted-by-attamizk-friends",
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "city": "Syracuse, NY",
-      "region": "SYR",
-      "date": "2026-12-20",
-      "artist": "Open mic hosted by Attamizk & friends",
-      "ticket_url": "https://www.ticketweb.com/event/open-mic-hosted-by-attamizk-funk-n-waffles-tickets/14734083?REFID=clientsitewp",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "funk-n-waffles-syr-2026-12-21-dead-night-w-lady-in-red",
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "city": "Syracuse, NY",
-      "region": "SYR",
-      "date": "2026-12-21",
-      "artist": "'DEAD NIGHT w/ Lady in Red",
-      "ticket_url": "https://www.ticketweb.com/event/dead-night-w-lady-in-funk-n-waffles-tickets/14409054?REFID=clientsitewp",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "funk-n-waffles-syr-2026-12-26-ky-mcclinton-free-show",
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "city": "Syracuse, NY",
-      "region": "SYR",
-      "date": "2026-12-26",
-      "artist": "KY MCCLINTON - Free Show!",
-      "ticket_url": "https://www.ticketweb.com/event/ky-mcclinton-free-funk-n-waffles-tickets/14393094?REFID=clientsitewp",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "three-heads-roc-2026-12-26-sat-december-26-eric-carlin-s-half-dead",
-      "venue_id": "three-heads-roc",
-      "venue_name": "Three Heads Brewing",
-      "city": "Rochester, NY",
-      "region": "ROC",
-      "date": "2026-12-26",
-      "artist": "Sat. December 26 Eric Carlin’s Half-Dead",
-      "ticket_url": "https://www.facebook.com/events/1122084264126949",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "funk-n-waffles-syr-2026-12-27-jazz-jam",
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "city": "Syracuse, NY",
-      "region": "SYR",
-      "date": "2026-12-27",
-      "artist": "Jazz Jam",
-      "ticket_url": "https://www.ticketweb.com/event/jazz-jam-funk-n-waffles-tickets/14700433?REFID=clientsitewp",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "funk-n-waffles-syr-2026-12-27-open-mic-hosted-by-attamizk-friends",
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "city": "Syracuse, NY",
-      "region": "SYR",
-      "date": "2026-12-27",
-      "artist": "Open mic hosted by Attamizk & friends",
-      "ticket_url": "https://www.ticketweb.com/event/open-mic-hosted-by-attamizk-funk-n-waffles-tickets/14734303?REFID=clientsitewp",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "funk-n-waffles-syr-2026-12-28-dead-night-w-pearly-baker-s-best",
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "city": "Syracuse, NY",
-      "region": "SYR",
-      "date": "2026-12-28",
-      "artist": "'DEAD NIGHT w/ Pearly Baker's Best",
-      "ticket_url": "https://www.ticketweb.com/event/dead-night-w-pearly-bakers-funk-n-waffles-tickets/14409064?REFID=clientsitewp",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "anthology-roc-2026-12-31-nye-at-anthology-w-giant-panda-guerilla-",
-      "venue_id": "anthology-roc",
-      "venue_name": "Anthology",
-      "city": "Rochester, NY",
-      "region": "ROC",
-      "date": "2026-12-31",
-      "artist": "NYE at Anthology w/ Giant Panda Guerilla Dub Squad, Double Tiger, Felix Free, Ricochet Red",
-      "ticket_url": "https://www.anthologylive.com/shows/nye-at-anthology-w-giant-panda-guerilla-dub-squad-double-tiger-felix-free-ricochet-red-31-dec",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "iron-works-buf-2026-12-31-se2-silent-disco-presents-nye-silent-dis",
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "city": "Buffalo, NY",
-      "region": "BUF",
-      "date": "2026-12-31",
-      "artist": "SE2 Silent Disco Presents: NYE Silent Disco",
-      "ticket_url": "https://buffaloironworks.com/event/se2-silent-disco-presents-nye-silent-disco/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "funk-n-waffles-syr-2026-12-31-nye-w-small-batch",
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "city": "Syracuse, NY",
-      "region": "SYR",
-      "date": "2026-12-31",
-      "artist": "NYE w/ SMALL BATCH",
-      "ticket_url": "https://www.ticketweb.com/event/nye-w-small-batch-funk-n-waffles-tickets/15059563?REFID=clientsitewp",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "three-heads-roc-2026-12-31-thurs-december-31-nye-with-dial-up",
-      "venue_id": "three-heads-roc",
-      "venue_name": "Three Heads Brewing",
-      "city": "Rochester, NY",
-      "region": "ROC",
-      "date": "2026-12-31",
-      "artist": "Thurs. December 31 NYE with Dial Up",
-      "ticket_url": "https://threeheadsbrewing.com/events/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "iron-works-buf-2027-01-01-smells-like-dave-grohl-90s-new-years-par",
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "city": "Buffalo, NY",
-      "region": "BUF",
-      "date": "2027-01-01",
-      "artist": "Smells Like Dave Grohl – 90s New Years Party",
-      "ticket_url": "https://buffaloironworks.com/event/smells-like-dave-grohl-90s-new-years-party/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "iron-works-buf-2027-01-02-spongerave-buffalo",
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "city": "Buffalo, NY",
-      "region": "BUF",
-      "date": "2027-01-02",
-      "artist": "Spongerave Buffalo",
-      "ticket_url": "https://buffaloironworks.com/event/spongerave-buffalo/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "funk-n-waffles-syr-2027-01-02-t-3-w-s-g-tbd",
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "city": "Syracuse, NY",
-      "region": "SYR",
-      "date": "2027-01-02",
-      "artist": "T.3 w/s/g TBD",
-      "ticket_url": "https://www.ticketweb.com/event/t3-wsg-tbd-funk-n-waffles-tickets/14396314?REFID=clientsitewp",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "montage-roc-2027-01-02-away-message",
-      "venue_id": "montage-roc",
-      "venue_name": "The Montage Music Hall",
-      "city": "Rochester, NY",
-      "region": "ROC",
-      "date": "2027-01-02",
-      "artist": "AWAY MESSAGE",
-      "ticket_url": "https://www.rocentevents.com/event/away-message/montage-music-hall/rochester-new-york/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "funk-n-waffles-syr-2027-01-04-dead-night-w-timbers-of-fennario",
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "city": "Syracuse, NY",
-      "region": "SYR",
-      "date": "2027-01-04",
-      "artist": "'DEAD NIGHT w/ Timbers of Fennario",
-      "ticket_url": "https://www.ticketweb.com/event/dead-night-w-timbers-of-funk-n-waffles-tickets/15073773?REFID=clientsitewp",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "babeville-buf-2027-01-08-the-strictly-hip-january-residency-night",
-      "venue_id": "babeville-buf",
-      "venue_name": "Babeville (Asbury Hall)",
-      "city": "Buffalo, NY",
-      "region": "BUF",
-      "date": "2027-01-08",
-      "artist": "The Strictly Hip: January Residency Night 1",
-      "ticket_url": "https://babevillebuffalo.com/events/the-strictly-hip-january-residency-2027-night-1/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "iron-works-buf-2027-01-08-crystal-ship-tribute-to-the-doors",
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "city": "Buffalo, NY",
-      "region": "BUF",
-      "date": "2027-01-08",
-      "artist": "Crystal Ship – Tribute to The Doors",
-      "ticket_url": "https://buffaloironworks.com/event/crystal-ship-tribute-to-the-doors/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "funk-n-waffles-syr-2027-01-08-the-faux-paws",
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "city": "Syracuse, NY",
-      "region": "SYR",
-      "date": "2027-01-08",
-      "artist": "THE FAUX PAWS",
-      "ticket_url": "https://www.ticketweb.com/event/the-faux-paws-funk-n-waffles-tickets/15059583?REFID=clientsitewp",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "iron-works-buf-2027-01-09-spirit-of-the-bear-ramblewood",
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "city": "Buffalo, NY",
-      "region": "BUF",
-      "date": "2027-01-09",
-      "artist": "Spirit of the Bear & Ramblewood",
-      "ticket_url": "https://buffaloironworks.com/event/spirit-of-the-bear-ramblewood/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "funk-n-waffles-syr-2027-01-09-the-war-lovers-the-parasitix-w-s-g-the-r",
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "city": "Syracuse, NY",
-      "region": "SYR",
-      "date": "2027-01-09",
-      "artist": "THE WAR LOVERS + THE PARASITIX w/s/g The Results + Peace For The Kids",
-      "ticket_url": "https://www.ticketweb.com/event/the-war-lovers-the-funk-n-waffles-tickets/15073723?REFID=clientsitewp",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "montage-roc-2027-01-09-montage-live",
-      "venue_id": "montage-roc",
-      "venue_name": "The Montage Music Hall",
-      "city": "Rochester, NY",
-      "region": "ROC",
-      "date": "2027-01-09",
-      "artist": "MONTAGE LIVE",
-      "ticket_url": "https://www.rocentevents.com/event/montage-live-4/montage-music-hall/rochester-new-york/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "funk-n-waffles-syr-2027-01-11-dead-night-w-salt-city-getaway",
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "city": "Syracuse, NY",
-      "region": "SYR",
-      "date": "2027-01-11",
-      "artist": "'DEAD NIGHT w/ Salt City Getaway",
-      "ticket_url": "https://www.ticketweb.com/event/dead-night-w-salt-city-funk-n-waffles-tickets/15073763?REFID=clientsitewp",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "funk-n-waffles-syr-2027-01-12-albert-lee-w-s-g-the-cryers",
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "city": "Syracuse, NY",
-      "region": "SYR",
-      "date": "2027-01-12",
-      "artist": "ALBERT LEE w/s/g The Cryers",
-      "ticket_url": "https://www.ticketweb.com/event/albert-lee-wsg-the-cryers-funk-n-waffles-tickets/14409134?REFID=clientsitewp",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "babeville-buf-2027-01-13-bobby-rush-his-band",
-      "venue_id": "babeville-buf",
-      "venue_name": "Babeville (Asbury Hall)",
-      "city": "Buffalo, NY",
-      "region": "BUF",
-      "date": "2027-01-13",
-      "artist": "Bobby Rush & His Band",
-      "ticket_url": "https://babevillebuffalo.com/events/bobby-rush-his-band/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "funk-n-waffles-syr-2027-01-14-jon-spencer",
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "city": "Syracuse, NY",
-      "region": "SYR",
-      "date": "2027-01-14",
-      "artist": "Jon Spencer",
-      "ticket_url": "https://www.ticketweb.com/event/jon-spencer-funk-n-waffles-tickets/14344344?REFERRAL_ID=tmfeed?REFID=clientsitewp",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "montage-roc-2027-01-15-crossing-out-friends",
-      "venue_id": "montage-roc",
-      "venue_name": "The Montage Music Hall",
-      "city": "Rochester, NY",
-      "region": "ROC",
-      "date": "2027-01-15",
-      "artist": "CROSSING OUT & Friends",
-      "ticket_url": "https://www.rocentevents.com/event/crossing-out-friends/montage-music-hall/rochester-new-york/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "anthology-roc-2027-01-16-doro-pesch-of-warlock-w-s-g-bad-marriage",
-      "venue_id": "anthology-roc",
-      "venue_name": "Anthology",
-      "city": "Rochester, NY",
-      "region": "ROC",
-      "date": "2027-01-16",
-      "artist": "DORO PESCH of Warlock w/s/g Bad Marriage & Grave Sight",
-      "ticket_url": "https://www.anthologylive.com/shows/doro-pesch-of-warlock-w-s-g-bad-marriage-grave-sight-16-jan",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "montage-roc-2027-01-16-blockbusted",
-      "venue_id": "montage-roc",
-      "venue_name": "The Montage Music Hall",
-      "city": "Rochester, NY",
-      "region": "ROC",
-      "date": "2027-01-16",
-      "artist": "BLOCKBUSTED",
-      "ticket_url": "https://www.rocentevents.com/event/blockbusted/montage-music-hall/rochester-new-york/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "funk-n-waffles-syr-2027-01-18-dead-night-w-dead-friends",
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "city": "Syracuse, NY",
-      "region": "SYR",
-      "date": "2027-01-18",
-      "artist": "'DEAD NIGHT w/ Dead & Friends",
-      "ticket_url": "https://www.ticketweb.com/event/dead-night-w-dead-funk-n-waffles-tickets/15073743?REFID=clientsitewp",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "funk-n-waffles-syr-2027-01-21-the-grandstand-jockeys-plastic-sunface-a",
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "city": "Syracuse, NY",
-      "region": "SYR",
-      "date": "2027-01-21",
-      "artist": "THE GRANDSTAND JOCKEYS + PLASTIC SUNFACE + AMERIKAN PRIMITIVE",
-      "ticket_url": "https://www.ticketweb.com/event/the-grandstand-jockeys-plastic-funk-n-waffles-tickets/15059593?REFID=clientsitewp",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "funk-n-waffles-syr-2027-01-22-big-deep-ft-jordan-fairless-formerly-of-",
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "city": "Syracuse, NY",
-      "region": "SYR",
-      "date": "2027-01-22",
-      "artist": "BIG DEEP ft. Jordan Fairless formerly of Spafford and Weird Phishes",
-      "ticket_url": "https://www.ticketweb.com/event/big-deep-ft-jordan-fairless-funk-n-waffles-tickets/15073203?REFID=clientsitewp",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "funk-n-waffles-syr-2027-01-25-dead-night-w-the-bog-brothers",
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "city": "Syracuse, NY",
-      "region": "SYR",
-      "date": "2027-01-25",
-      "artist": "'DEAD NIGHT w/ The Bog Brothers",
-      "ticket_url": "https://www.ticketweb.com/event/dead-night-w-the-bog-funk-n-waffles-tickets/15073733?REFID=clientsitewp",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "iron-works-buf-2027-01-26-boys-go-to-jupiter-w-thesaurus-rex",
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "city": "Buffalo, NY",
-      "region": "BUF",
-      "date": "2027-01-26",
-      "artist": "Boys Go To Jupiter w/ Thesaurus Rex",
-      "ticket_url": "https://buffaloironworks.com/event/boys-go-to-jupiter-w-thesaurus-rex/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "iron-works-buf-2027-01-29-cruel-summer-a-live-band-tribute-to-tayl",
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "city": "Buffalo, NY",
-      "region": "BUF",
-      "date": "2027-01-29",
-      "artist": "Cruel Summer: A Live Band Tribute to Taylor Swift",
-      "ticket_url": "https://buffaloironworks.com/event/cruel-summer-a-live-band-tribute-to-taylor-swift-2/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "funk-n-waffles-syr-2027-01-30-photo-city-presents-the-three-stone-city",
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "city": "Syracuse, NY",
-      "region": "SYR",
-      "date": "2027-01-30",
-      "artist": "PHOTO CITY PRESENTS: The Three + Stone City Saints + The Flashing Astonishers",
-      "ticket_url": "https://www.ticketweb.com/event/photo-city-presents-the-three-funk-n-waffles-tickets/14446514?REFID=clientsitewp",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "babeville-buf-2027-01-31-tommy-emmanuel-cgp-w-special-guest-jack-",
-      "venue_id": "babeville-buf",
-      "venue_name": "Babeville (Asbury Hall)",
-      "city": "Buffalo, NY",
-      "region": "BUF",
-      "date": "2027-01-31",
-      "artist": "Tommy Emmanuel, CGP w. special guest Jack Schneider",
-      "ticket_url": "https://babevillebuffalo.com/events/tommy-emmanuel-cgp-w-special-guest-jack-schneider/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "montage-roc-2027-02-05-silent-disco",
-      "venue_id": "montage-roc",
-      "venue_name": "The Montage Music Hall",
-      "city": "Rochester, NY",
-      "region": "ROC",
-      "date": "2027-02-05",
-      "artist": "Silent Disco",
-      "ticket_url": "https://www.rocentevents.com/event/silent-disco-2/montage-music-hall/rochester-new-york/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "funk-n-waffles-syr-2027-02-07-that-1-guy-salty-snacks-tour",
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "city": "Syracuse, NY",
-      "region": "SYR",
-      "date": "2027-02-07",
-      "artist": "THAT 1 GUY - Salty Snacks Tour",
-      "ticket_url": "https://www.ticketweb.com/event/that-1-guy-funk-n-waffles-tickets/14413494?REFID=clientsitewp",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "iron-works-buf-2027-02-12-joey-harkum",
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "city": "Buffalo, NY",
-      "region": "BUF",
-      "date": "2027-02-12",
-      "artist": "Joey Harkum",
-      "ticket_url": "https://buffaloironworks.com/event/joey-harkum-2/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "iron-works-buf-2027-02-18-night-zero-w-mjt",
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "city": "Buffalo, NY",
-      "region": "BUF",
-      "date": "2027-02-18",
-      "artist": "Night Zero w/ MJT",
-      "ticket_url": "https://buffaloironworks.com/event/night-zero-w-mjt/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "iron-works-buf-2027-02-19-capyac-the-gum-tour",
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "city": "Buffalo, NY",
-      "region": "BUF",
-      "date": "2027-02-19",
-      "artist": "CAPYAC: The Gum Tour",
-      "ticket_url": "https://buffaloironworks.com/event/capyac-the-gum-tour/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "montage-roc-2027-02-19-heated-rivalry",
-      "venue_id": "montage-roc",
-      "venue_name": "The Montage Music Hall",
-      "city": "Rochester, NY",
-      "region": "ROC",
-      "date": "2027-02-19",
-      "artist": "HEATED RIVALRY",
-      "ticket_url": "https://www.rocentevents.com/event/heated-rivalry/montage-music-hall/rochester-new-york/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "iron-works-buf-2027-02-20-twenty6-productions-presents-saxsquatch-",
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "city": "Buffalo, NY",
-      "region": "BUF",
-      "date": "2027-02-20",
-      "artist": "Twenty6 Productions Presents: Saxsquatch w/ Britt. at Town Ballroom – Night 1",
-      "ticket_url": "https://buffaloironworks.com/event/twenty6-productions-presents-saxsquatch-at-town-ballroom-night-1/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "funk-n-waffles-syr-2027-02-20-night-zero",
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "city": "Syracuse, NY",
-      "region": "SYR",
-      "date": "2027-02-20",
-      "artist": "NIGHT ZERO",
-      "ticket_url": "https://www.ticketweb.com/event/night-zero-funk-n-waffles-tickets/15073783?REFID=clientsitewp",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "iron-works-buf-2027-02-21-twenty6-productions-presents-saxsquatch-",
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "city": "Buffalo, NY",
-      "region": "BUF",
-      "date": "2027-02-21",
-      "artist": "Twenty6 Productions Presents: Saxsquatch at Town Ballroom – Night 2",
-      "ticket_url": "https://buffaloironworks.com/event/twenty6-productions-presents-saxsquatch-at-town-ballroom-night-2/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "iron-works-buf-2027-02-27-divorced-dad-rock-night-the-soundtrack-o",
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "city": "Buffalo, NY",
-      "region": "BUF",
-      "date": "2027-02-27",
-      "artist": "Divorced Dad Rock Night – The Soundtrack of Separation",
-      "ticket_url": "https://buffaloironworks.com/event/divorced-dad-rock-night-the-soundtrack-of-separation/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "montage-roc-2027-02-27-knb",
-      "venue_id": "montage-roc",
-      "venue_name": "The Montage Music Hall",
-      "city": "Rochester, NY",
-      "region": "ROC",
-      "date": "2027-02-27",
-      "artist": "KNB",
-      "ticket_url": "https://www.rocentevents.com/event/knb/montage-music-hall/rochester-new-york/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "iron-works-buf-2027-03-06-lazlo-hollyfeld-plays-lcd-soundsystem",
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "city": "Buffalo, NY",
-      "region": "BUF",
-      "date": "2027-03-06",
-      "artist": "Lazlo Hollyfeld Plays LCD Soundsystem",
-      "ticket_url": "https://buffaloironworks.com/event/lazlo-hollyfeld-plays-lcd-soundsystem/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "montage-roc-2027-03-06-nu-metal-festival",
-      "venue_id": "montage-roc",
-      "venue_name": "The Montage Music Hall",
-      "city": "Rochester, NY",
-      "region": "ROC",
-      "date": "2027-03-06",
-      "artist": "NU METAL FESTIVAL",
-      "ticket_url": "https://www.rocentevents.com/event/nu-metal-festival/montage-music-hall/rochester-new-york/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "iron-works-buf-2027-03-13-koo-koo",
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "city": "Buffalo, NY",
-      "region": "BUF",
-      "date": "2027-03-13",
-      "artist": "Koo Koo",
-      "ticket_url": "https://buffaloironworks.com/event/koo-koo/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "iron-works-buf-2027-03-18-hogslop-string-band-hannah-marie-kelley-",
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "city": "Buffalo, NY",
-      "region": "BUF",
-      "date": "2027-03-18",
-      "artist": "Hogslop String Band / Hannah Marie Kelley / Roy Caudill",
-      "ticket_url": "https://buffaloironworks.com/event/hogslop-string-band/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "iron-works-buf-2027-03-24-before-we-burn-it-down-nickelback-pre-co",
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "city": "Buffalo, NY",
-      "region": "BUF",
-      "date": "2027-03-24",
-      "artist": "BEFORE WE BURN IT DOWN | Nickelback Pre-Concert Party",
-      "ticket_url": "https://buffaloironworks.com/event/before-we-burn-it-down-nickelback-pre-concert-party/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "anthology-roc-2027-03-26-danielle-ponder-everything-has-changed-t",
-      "venue_id": "anthology-roc",
-      "venue_name": "Anthology",
-      "city": "Rochester, NY",
-      "region": "ROC",
-      "date": "2027-03-26",
-      "artist": "Danielle Ponder: EVERYTHING HAS CHANGED TOUR Night 1",
-      "ticket_url": "https://www.anthologylive.com/shows/danielle-ponder-everything-has-changed-tour-night-1-26-mar",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "anthology-roc-2027-03-27-danielle-ponder-everything-has-changed-t",
-      "venue_id": "anthology-roc",
-      "venue_name": "Anthology",
-      "city": "Rochester, NY",
-      "region": "ROC",
-      "date": "2027-03-27",
-      "artist": "Danielle Ponder: EVERYTHING HAS CHANGED TOUR Night 2",
-      "ticket_url": "https://www.anthologylive.com/shows/danielle-ponder-everything-has-changed-tour-night-2-27-mar",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "montage-roc-2027-04-02-la-guns",
-      "venue_id": "montage-roc",
-      "venue_name": "The Montage Music Hall",
-      "city": "Rochester, NY",
-      "region": "ROC",
-      "date": "2027-04-02",
-      "artist": "LA GUNS",
-      "ticket_url": "https://www.rocentevents.com/event/la-guns/montage-music-hall/rochester-new-york/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "iron-works-buf-2027-04-03-robert-jon-the-wreck",
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "city": "Buffalo, NY",
-      "region": "BUF",
-      "date": "2027-04-03",
-      "artist": "Robert Jon & The Wreck",
-      "ticket_url": "https://buffaloironworks.com/event/robert-jon-the-wreck/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "iron-works-buf-2027-04-08-carbon-leaf-wolves-at-the-door-tour",
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "city": "Buffalo, NY",
-      "region": "BUF",
-      "date": "2027-04-08",
-      "artist": "Carbon Leaf: Wolves At The Door Tour",
-      "ticket_url": "https://buffaloironworks.com/event/carbon-leaf-wolves-at-the-door-tour/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "funk-n-waffles-syr-2027-04-10-millington",
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "city": "Syracuse, NY",
-      "region": "SYR",
-      "date": "2027-04-10",
-      "artist": "Millington",
-      "ticket_url": "https://www.ticketweb.com/event/millington-funk-n-waffles-tickets/14416024?REFERRAL_ID=tmfeed?REFID=clientsitewp",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "montage-roc-2027-04-10-dead-again-issues",
-      "venue_id": "montage-roc",
-      "venue_name": "The Montage Music Hall",
-      "city": "Rochester, NY",
-      "region": "ROC",
-      "date": "2027-04-10",
-      "artist": "DEAD AGAIN & ISSUES",
-      "ticket_url": "https://www.rocentevents.com/event/dead-again-issues/montage-music-hall/rochester-new-york/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "iron-works-buf-2027-04-30-the-seven-wonders",
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "city": "Buffalo, NY",
-      "region": "BUF",
-      "date": "2027-04-30",
-      "artist": "The Seven Wonders",
-      "ticket_url": "https://buffaloironworks.com/event/the-seven-wonders-2/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "cmac-canandaigua-2027-06-05-teddy-swims",
-      "venue_id": "cmac-canandaigua",
-      "venue_name": "CMAC",
-      "city": "Canandaigua, NY",
-      "region": "HOMER / FINGER LAKES",
-      "date": "2027-06-05",
-      "artist": "TEDDY SWIMS",
-      "ticket_url": "https://www.cmacevents.com/event/teddyswims/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "cmac-canandaigua-2027-06-06-darius-rucker",
-      "venue_id": "cmac-canandaigua",
-      "venue_name": "CMAC",
-      "city": "Canandaigua, NY",
-      "region": "HOMER / FINGER LAKES",
-      "date": "2027-06-06",
-      "artist": "DARIUS RUCKER",
-      "ticket_url": "https://www.cmacevents.com/event/dariusrucker26/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "cmac-canandaigua-2027-06-20-bleachers",
-      "venue_id": "cmac-canandaigua",
-      "venue_name": "CMAC",
-      "city": "Canandaigua, NY",
-      "region": "HOMER / FINGER LAKES",
-      "date": "2027-06-20",
-      "artist": "BLEACHERS",
-      "ticket_url": "https://www.cmacevents.com/event/bleachers/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "cmac-canandaigua-2027-06-26-chicago",
-      "venue_id": "cmac-canandaigua",
-      "venue_name": "CMAC",
-      "city": "Canandaigua, NY",
-      "region": "HOMER / FINGER LAKES",
-      "date": "2027-06-26",
-      "artist": "CHICAGO",
-      "ticket_url": "https://www.cmacevents.com/event/chicago26/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "cmac-canandaigua-2027-07-01-jack-johnson-sold-out",
-      "venue_id": "cmac-canandaigua",
-      "venue_name": "CMAC",
-      "city": "Canandaigua, NY",
-      "region": "HOMER / FINGER LAKES",
-      "date": "2027-07-01",
-      "artist": "JACK JOHNSON: SOLD OUT",
-      "ticket_url": "https://www.cmacevents.com/event/jackjohnson/",
-      "sold_out": true,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "cmac-canandaigua-2027-07-02-rpo-red-white-boom",
-      "venue_id": "cmac-canandaigua",
-      "venue_name": "CMAC",
-      "city": "Canandaigua, NY",
-      "region": "HOMER / FINGER LAKES",
-      "date": "2027-07-02",
-      "artist": "RPO: Red, White, & Boom!",
-      "ticket_url": "https://www.cmacevents.com/event/redwhiteboom/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "cmac-canandaigua-2027-07-11-dierks-bentley",
-      "venue_id": "cmac-canandaigua",
-      "venue_name": "CMAC",
-      "city": "Canandaigua, NY",
-      "region": "HOMER / FINGER LAKES",
-      "date": "2027-07-11",
-      "artist": "DIERKS BENTLEY",
-      "ticket_url": "https://www.cmacevents.com/event/dierks26/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "iron-works-buf-2027-07-17-calling-of-the-outlaws",
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "city": "Buffalo, NY",
-      "region": "BUF",
-      "date": "2027-07-17",
-      "artist": "Calling of the Outlaws",
-      "ticket_url": "https://buffaloironworks.com/event/calling-of-the-outlaws/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "cmac-canandaigua-2027-07-18-death-cab-for-cutie",
-      "venue_id": "cmac-canandaigua",
-      "venue_name": "CMAC",
-      "city": "Canandaigua, NY",
-      "region": "HOMER / FINGER LAKES",
-      "date": "2027-07-18",
-      "artist": "DEATH CAB FOR CUTIE",
-      "ticket_url": "https://www.cmacevents.com/event/deathcab/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "cmac-canandaigua-2027-07-21-caamp",
-      "venue_id": "cmac-canandaigua",
-      "venue_name": "CMAC",
-      "city": "Canandaigua, NY",
-      "region": "HOMER / FINGER LAKES",
-      "date": "2027-07-21",
-      "artist": "Caamp",
-      "ticket_url": "https://www.cmacevents.com/event/caamp/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "cmac-canandaigua-2027-07-25-alison-krauss-union-station",
-      "venue_id": "cmac-canandaigua",
-      "venue_name": "CMAC",
-      "city": "Canandaigua, NY",
-      "region": "HOMER / FINGER LAKES",
-      "date": "2027-07-25",
-      "artist": "ALISON KRAUSS & UNION STATION",
-      "ticket_url": "https://www.cmacevents.com/event/alisonkrauss/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "cmac-canandaigua-2027-07-29-the-red-clay-strays",
-      "venue_id": "cmac-canandaigua",
-      "venue_name": "CMAC",
-      "city": "Canandaigua, NY",
-      "region": "HOMER / FINGER LAKES",
-      "date": "2027-07-29",
-      "artist": "THE RED CLAY STRAYS",
-      "ticket_url": "https://www.cmacevents.com/event/redclaystrays/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "cmac-canandaigua-2027-07-29-upcoming-shows",
-      "venue_id": "cmac-canandaigua",
-      "venue_name": "CMAC",
-      "city": "Canandaigua, NY",
-      "region": "HOMER / FINGER LAKES",
-      "date": "2027-07-29",
-      "artist": "UPCOMING SHOWS!",
-      "ticket_url": "https://www.cmacevents.com/event/redclaystrays/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "cmac-canandaigua-2027-07-31-ella-langley-sold-out",
-      "venue_id": "cmac-canandaigua",
-      "venue_name": "CMAC",
-      "city": "Canandaigua, NY",
-      "region": "HOMER / FINGER LAKES",
-      "date": "2027-07-31",
-      "artist": "ELLA LANGLEY — SOLD OUT",
-      "ticket_url": "https://www.cmacevents.com/event/ellalangley/",
-      "sold_out": true,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "cmac-canandaigua-2027-08-08-zach-top",
-      "venue_id": "cmac-canandaigua",
-      "venue_name": "CMAC",
-      "city": "Canandaigua, NY",
-      "region": "HOMER / FINGER LAKES",
-      "date": "2027-08-08",
-      "artist": "ZACH TOP",
-      "ticket_url": "https://www.cmacevents.com/event/zachtop/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "cmac-canandaigua-2027-08-09-blues-traveler-and-gin-blossoms",
-      "venue_id": "cmac-canandaigua",
-      "venue_name": "CMAC",
-      "city": "Canandaigua, NY",
-      "region": "HOMER / FINGER LAKES",
-      "date": "2027-08-09",
-      "artist": "BLUES TRAVELER AND GIN BLOSSOMS",
-      "ticket_url": "https://www.cmacevents.com/event/bluestraveler_ginblossoms/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "cmac-canandaigua-2027-08-18-josh-groban",
-      "venue_id": "cmac-canandaigua",
-      "venue_name": "CMAC",
-      "city": "Canandaigua, NY",
-      "region": "HOMER / FINGER LAKES",
-      "date": "2027-08-18",
-      "artist": "JOSH GROBAN",
-      "ticket_url": "https://www.cmacevents.com/event/joshgroban/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "cmac-canandaigua-2027-08-20-brandi-carlile",
-      "venue_id": "cmac-canandaigua",
-      "venue_name": "CMAC",
-      "city": "Canandaigua, NY",
-      "region": "HOMER / FINGER LAKES",
-      "date": "2027-08-20",
-      "artist": "BRANDI CARLILE",
-      "ticket_url": "https://www.cmacevents.com/event/brandi26/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "cmac-canandaigua-2027-08-22-sublime",
-      "venue_id": "cmac-canandaigua",
-      "venue_name": "CMAC",
-      "city": "Canandaigua, NY",
-      "region": "HOMER / FINGER LAKES",
-      "date": "2027-08-22",
-      "artist": "SUBLIME",
-      "ticket_url": "https://www.cmacevents.com/event/sublime26/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "cmac-canandaigua-2027-08-26-luke-bryan",
-      "venue_id": "cmac-canandaigua",
-      "venue_name": "CMAC",
-      "city": "Canandaigua, NY",
-      "region": "HOMER / FINGER LAKES",
-      "date": "2027-08-26",
-      "artist": "LUKE BRYAN",
-      "ticket_url": "https://www.cmacevents.com/event/lukebryan26/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "cmac-canandaigua-2027-09-01-jerry-garcia-symphonic-celebration",
-      "venue_id": "cmac-canandaigua",
-      "venue_name": "CMAC",
-      "city": "Canandaigua, NY",
-      "region": "HOMER / FINGER LAKES",
-      "date": "2027-09-01",
-      "artist": "JERRY GARCIA SYMPHONIC CELEBRATION",
-      "ticket_url": "https://www.cmacevents.com/event/jgsc/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "cmac-canandaigua-2027-09-05-john-fogerty-and-steve-winwood",
-      "venue_id": "cmac-canandaigua",
-      "venue_name": "CMAC",
-      "city": "Canandaigua, NY",
-      "region": "HOMER / FINGER LAKES",
-      "date": "2027-09-05",
-      "artist": "JOHN FOGERTY AND STEVE WINWOOD",
-      "ticket_url": "https://www.cmacevents.com/event/fogerty_winwood/",
-      "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
-    }
-  ]
-}
+[
+  {
+    "venue": "Anthology",
+    "city": "Rochester, NY",
+    "title": "Dec1212:30 pm11th Annual Kringle Krawl For A CauseBuy TicketsMore Info",
+    "url": "https://www.anthologylive.com/shows/11th-annual-kringle-krawl-for-a-cause-12-dec"
+  },
+  {
+    "venue": "Anthology",
+    "city": "Rochester, NY",
+    "title": "11th Annual Kringle Krawl For A Cause",
+    "url": "https://www.anthologylive.com/shows"
+  },
+  {
+    "venue": "Anthology",
+    "city": "Rochester, NY",
+    "title": "Dec188:00 pmJoywave presents JOY 2 THE WORLD 2026 (Night 1)Buy TicketsMore Info",
+    "url": "https://www.anthologylive.com/shows/joywave-presents-joy-2-the-world-2026-night-1-18-dec"
+  },
+  {
+    "venue": "Anthology",
+    "city": "Rochester, NY",
+    "title": "Joywave presents JOY 2 THE WORLD 2026 (Night 1)",
+    "url": "https://www.anthologylive.com/shows"
+  },
+  {
+    "venue": "Anthology",
+    "city": "Rochester, NY",
+    "title": "Dec198:00 pmJoywave presents JOY 2 THE WORLD 2026 (Night 2)Buy TicketsMore Info",
+    "url": "https://www.anthologylive.com/shows/joywave-presents-joy-2-the-world-2026-night-2-19-dec"
+  },
+  {
+    "venue": "Anthology",
+    "city": "Rochester, NY",
+    "title": "Joywave presents JOY 2 THE WORLD 2026 (Night 2)",
+    "url": "https://www.anthologylive.com/shows"
+  },
+  {
+    "venue": "Anthology",
+    "city": "Rochester, NY",
+    "title": "Dec318:00 pmNYE at Anthology w/ Giant Panda Guerilla Dub Squad, Double Tiger, Felix Free, Ricochet RedBuy TicketsMore Info",
+    "url": "https://www.anthologylive.com/shows/nye-at-anthology-w-giant-panda-guerilla-dub-squad-double-tiger-felix-free-ricochet-red-31-dec"
+  },
+  {
+    "venue": "Anthology",
+    "city": "Rochester, NY",
+    "title": "NYE at Anthology w/ Giant Panda Guerilla Dub Squad, Double Tiger, Felix Free, Ricochet Red",
+    "url": "https://www.anthologylive.com/shows"
+  },
+  {
+    "venue": "Anthology",
+    "city": "Rochester, NY",
+    "title": "Jan167:00 pmDORO PESCH of Warlock w/s/g Bad Marriage & Grave SightBuy TicketsMore Info",
+    "url": "https://www.anthologylive.com/shows/doro-pesch-of-warlock-w-s-g-bad-marriage-grave-sight-16-jan"
+  },
+  {
+    "venue": "Anthology",
+    "city": "Rochester, NY",
+    "title": "DORO PESCH of Warlock w/s/g Bad Marriage & Grave Sight",
+    "url": "https://www.anthologylive.com/shows"
+  },
+  {
+    "venue": "Anthology",
+    "city": "Rochester, NY",
+    "title": "Mar268:00 pmDanielle Ponder: EVERYTHING HAS CHANGED TOUR Night 1Buy TicketsMore Info",
+    "url": "https://www.anthologylive.com/shows/danielle-ponder-everything-has-changed-tour-night-1-26-mar"
+  },
+  {
+    "venue": "Anthology",
+    "city": "Rochester, NY",
+    "title": "Danielle Ponder: EVERYTHING HAS CHANGED TOUR Night 1",
+    "url": "https://www.anthologylive.com/shows"
+  },
+  {
+    "venue": "Anthology",
+    "city": "Rochester, NY",
+    "title": "Mar278:00 pmDanielle Ponder: EVERYTHING HAS CHANGED TOUR Night 2Buy TicketsMore Info",
+    "url": "https://www.anthologylive.com/shows/danielle-ponder-everything-has-changed-tour-night-2-27-mar"
+  },
+  {
+    "venue": "Anthology",
+    "city": "Rochester, NY",
+    "title": "Danielle Ponder: EVERYTHING HAS CHANGED TOUR Night 2",
+    "url": "https://www.anthologylive.com/shows"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "Calendar",
+    "url": "https://ironsmokedistillery.com/calendar/"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "Products",
+    "url": "https://ironsmokedistillery.com/products/"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "Straight Bourbon",
+    "url": "https://ironsmokedistillery.com/straight-bourbon-whiskey/"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "Limited Release: CASKet Strength",
+    "url": "https://ironsmokedistillery.com/casket-strength-straight-bourbon/"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "Special Reserve",
+    "url": "https://ironsmokedistillery.com/special-reserve-single-barrel/"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "Special Reserve Single Barrel",
+    "url": "https://ironsmokedistillery.com/special-reserve-single-barrel-2/"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "Double\u00a0Oaked",
+    "url": "https://ironsmokedistillery.com/double-oaked/"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "Apple Pie",
+    "url": "https://ironsmokedistillery.com/rattlesnake-rosie-apple-pie-whiskey/"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "Maple Bacon",
+    "url": "https://ironsmokedistillery.com/rattlesnake-rosie-maple-bacon-whiskey/"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "Chocolate PB Pie Bourbon Cream",
+    "url": "https://ironsmokedistillery.com/rattlesnake-rosies-chocolate-peanut-butter-pie-bourbon-cream/"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "Grandpa Joe\u2019s Manhattan",
+    "url": "https://buyironsmoke.com/products/grandpa-joes-manhattan"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "Pura Vida Hot Honey Whiskey",
+    "url": "https://ironsmokedistillery.com/pura-vida-hot-honey-whiskey/"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "GG Guice",
+    "url": "https://buyironsmoke.com/products/gg-guice-bourbon-whiskey-750ml"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "Iron Smoke Rock The Barrel",
+    "url": "https://ironsmokedistillery.com/iron-smoke-rock-the-barrel/"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "Shop",
+    "url": "https://ironsmokedistillery.com/find-near-you/"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "Find Near You",
+    "url": "https://ironsmokedistillery.com/find-near-you/"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "Buy Online",
+    "url": "https://buyironsmoke.com/pages/collections"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "Merch",
+    "url": "http://merch.ironsmokedistillery.com"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "About",
+    "url": "https://ironsmokedistillery.com/about/"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "Our Story",
+    "url": "https://ironsmokedistillery.com/about/#about-story"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "Distillery",
+    "url": "https://ironsmokedistillery.com/distillery/"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "Awards",
+    "url": "https://ironsmokedistillery.com/about/#about-awards"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "Gallery",
+    "url": "https://ironsmokedistillery.com/about/#about-gallery"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "Contact",
+    "url": "https://ironsmokedistillery.com/contact/"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "Donation Requests",
+    "url": "https://ironsmokedistillery.com/donations/"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "Parking",
+    "url": "https://ironsmokedistillery.com/parking/"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "Join Our Crew",
+    "url": "https://ironsmokedistillery.com/join-our-crew/"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "Visit",
+    "url": "https://ironsmokedistillery.com/visit/"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "Hours & Tours",
+    "url": "https://ironsmokedistillery.com/visit/#watering-room"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "Cocktails",
+    "url": "https://ironsmokedistillery.com/cocktails/"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "Views Navigation",
+    "url": "https://ironsmokedistillery.com/events/list/?shortcode=49150f70"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "Event Views Navigation",
+    "url": "https://ironsmokedistillery.com/events/list/?shortcode=49150f70"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "List",
+    "url": "https://ironsmokedistillery.com/events/list/?shortcode=49150f70"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "Month",
+    "url": "https://ironsmokedistillery.com/events/month/?shortcode=49150f70"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "Day",
+    "url": "https://ironsmokedistillery.com/events/today/?shortcode=49150f70"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "Photo",
+    "url": "https://ironsmokedistillery.com/events/photo/?shortcode=49150f70"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "Week",
+    "url": "https://ironsmokedistillery.com/events/week/?shortcode=49150f70"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "Map",
+    "url": "https://ironsmokedistillery.com/events/map/?shortcode=49150f70"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "Summary",
+    "url": "https://ironsmokedistillery.com/events/summary/?shortcode=49150f70"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "November 2026",
+    "url": "https://ironsmokedistillery.com/calendar/"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "M80\u2019s",
+    "url": "https://ironsmokedistillery.com/event/m80s-7/"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "Croon Tunes by Rich Greene: Acoustic",
+    "url": "https://ironsmokedistillery.com/event/croon-tuunes-by-rich-greene-acoustic-2/"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "December 2026",
+    "url": "https://ironsmokedistillery.com/calendar/"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "Monthly Smartphone Music Trivia",
+    "url": "https://ironsmokedistillery.com/event/monthly-smartttphone-music-trivia/"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "Live Band Karaoke \u2013 Sing with a live Rockstar Band!",
+    "url": "https://ironsmokedistillery.com/event/live-band-karaoke-sing-with-a-live-rockstar-band-5/"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "Rusty Nickel",
+    "url": "https://ironsmokedistillery.com/event/rusty-nickel/"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "Claudia Hoyser and Candy",
+    "url": "https://ironsmokedistillery.com/event/claudia-hoyser-and-candy/"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "ROC ACADEMY",
+    "url": "https://ironsmokedistillery.com/event/roc-academy-week-2/"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "Acoustic Session: Dallas Greene",
+    "url": "https://ironsmokedistillery.com/event/acoustic-session-dallas-greene/"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "Acoustic Session: Josh Ketchum",
+    "url": "https://ironsmokedistillery.com/event/acoustic-session-josh-kechum/"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "Dial Up",
+    "url": "https://ironsmokedistillery.com/event/dial-upp/"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "BB DANG",
+    "url": "https://ironsmokedistillery.com/event/bb-dang-3/"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "Acoustic Sunset Sessions: Griffin Wiegel",
+    "url": "https://ironsmokedistillery.com/event/acoustic-session-griffin-wiegell/"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "Silver Arrow Band",
+    "url": "https://ironsmokedistillery.com/event/silver-arrow-band/"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "PreviousEvents",
+    "url": "https://ironsmokedistillery.com/events/list/?pagename=calendar&shortcode=49150f70&eventDisplay=past"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "Today",
+    "url": "https://ironsmokedistillery.com/events/list/?pagename=calendar&shortcode=49150f70"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "Google Calendar",
+    "url": "https://www.google.com/calendar/render?cid=webcal%3A%2F%2Fironsmokedistillery.com%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "iCalendar",
+    "url": "webcal://ironsmokedistillery.com/?post_type=tribe_events&ical=1&eventDisplay=list"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "Outlook 365",
+    "url": "https://outlook.office.com/owa?path=/calendar/action/compose&rru=addsubscription&url=webcal%3A%2F%2Fironsmokedistillery.com%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist&name=Iron+Smoke+Distillery+Events+\u2013+Iron+Smoke+Distillery"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "Outlook Live",
+    "url": "https://outlook.live.com/owa?path=/calendar/action/compose&rru=addsubscription&url=webcal%3A%2F%2Fironsmokedistillery.com%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist&name=Iron+Smoke+Distillery+Events+\u2013+Iron+Smoke+Distillery"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "Export .ics file",
+    "url": "https://ironsmokedistillery.com/events/list/?shortcode=49150f70&ical=1"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "Export Outlook .ics file",
+    "url": "https://ironsmokedistillery.com/events/list/?shortcode=49150f70&outlook-ical=1#038;ical=1"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "Book an Event",
+    "url": "mailto:skully@ironsmokedistillery.com"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "Online Ordering of Whiskey",
+    "url": "mailto:info@fullcirclecommercesolutions.com,%20skully@ironsmokedistillery.com"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "Book Your Band",
+    "url": "mailto:booking@ironsmokedistillery.com"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "Carry Iron Smoke Distillery Products",
+    "url": "mailto:skully@ironsmokedistillery.com"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "General Inquiries",
+    "url": "mailto:skully@ironsmokedistillery.com"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "MERCH",
+    "url": "https://ironsmokedistillery.com/merch/"
+  },
+  {
+    "venue": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "title": "(585) 388-7584",
+    "url": "tel:(585)%20388-7584"
+  },
+  {
+    "venue": "The Montage Music Hall",
+    "city": "Rochester, NY",
+    "title": "HOME",
+    "url": "https://www.rocentevents.com/home/"
+  },
+  {
+    "venue": "The Montage Music Hall",
+    "city": "Rochester, NY",
+    "title": "EVENTS",
+    "url": "https://www.rocentevents.com/events/"
+  },
+  {
+    "venue": "The Montage Music Hall",
+    "city": "Rochester, NY",
+    "title": "ABOUT",
+    "url": "https://www.rocentevents.com/about/"
+  },
+  {
+    "venue": "The Montage Music Hall",
+    "city": "Rochester, NY",
+    "title": "VENUES",
+    "url": "https://www.rocentevents.com/venues/"
+  },
+  {
+    "venue": "The Montage Music Hall",
+    "city": "Rochester, NY",
+    "title": "STORE",
+    "url": "https://www.rocentevents.com/store/"
+  },
+  {
+    "venue": "The Montage Music Hall",
+    "city": "Rochester, NY",
+    "title": "OPPORTUNITIES",
+    "url": "https://www.rocentevents.com/opportunities/"
+  },
+  {
+    "venue": "The Montage Music Hall",
+    "city": "Rochester, NY",
+    "title": "CALENDAR",
+    "url": "https://www.rocentevents.com/events/"
+  },
+  {
+    "venue": "The Montage Music Hall",
+    "city": "Rochester, NY",
+    "title": "GALLERY",
+    "url": "https://www.rocentevents.com/gallery/"
+  },
+  {
+    "venue": "The Montage Music Hall",
+    "city": "Rochester, NY",
+    "title": "MERCH STORE",
+    "url": "https://www.rocentevents.com/store/"
+  },
+  {
+    "venue": "The Montage Music Hall",
+    "city": "Rochester, NY",
+    "title": "TECH INFO",
+    "url": "https://www.rocentevents.com/tech-info/"
+  },
+  {
+    "venue": "The Montage Music Hall",
+    "city": "Rochester, NY",
+    "title": "Filter Events",
+    "url": "https://www.rocentevents.com/events/#collapsedOne"
+  },
+  {
+    "venue": "The Montage Music Hall",
+    "city": "Rochester, NY",
+    "title": "Bit Brigade Performs \u201cThe Legend Of Zelda\u201d + \u201cCastlevania\u201d + \u201cTetris\u201d LIVE",
+    "url": "https://www.rocentevents.com/event/bit-brigade-performs-the-legend-of-zelda-castlevania-tetris-live/montage-music-hall/rochester-new-york/"
+  },
+  {
+    "venue": "The Montage Music Hall",
+    "city": "Rochester, NY",
+    "title": "Montage Music Hall",
+    "url": "https://www.rocentevents.com/venue/montage-music-hall/"
+  },
+  {
+    "venue": "The Montage Music Hall",
+    "city": "Rochester, NY",
+    "title": "Distant, Heavy//Hitter, Torn Open, Katywentmissing, Squelching",
+    "url": "https://www.rocentevents.com/event/distant-heavy-hitter-torn-open-katywentmissing-squelching/montage-music-hall/rochester-new-york/"
+  },
+  {
+    "venue": "The Montage Music Hall",
+    "city": "Rochester, NY",
+    "title": "TRSH with Adjust The Sails, Dear Maryanne, Dear Cincinnati",
+    "url": "https://www.rocentevents.com/event/trsh-with-adjust-the-sails-dear-maryanne-dear-cincinnati/montage-music-hall/rochester-new-york/"
+  },
+  {
+    "venue": "The Montage Music Hall",
+    "city": "Rochester, NY",
+    "title": "HOLIDAY HAVOK",
+    "url": "https://www.rocentevents.com/event/holiday-havok-2/montage-music-hall/rochester-new-york/"
+  },
+  {
+    "venue": "The Montage Music Hall",
+    "city": "Rochester, NY",
+    "title": "RSVP",
+    "url": "https://www.facebook.com/events/3627314764103537/"
+  },
+  {
+    "venue": "The Montage Music Hall",
+    "city": "Rochester, NY",
+    "title": "NU METAL MADNESS",
+    "url": "https://www.rocentevents.com/event/nu-metal-madness/montage-music-hall/rochester-new-york/"
+  },
+  {
+    "venue": "The Montage Music Hall",
+    "city": "Rochester, NY",
+    "title": "MONTAGE JINGLE JAM",
+    "url": "https://www.rocentevents.com/event/montage-jingle-jam/montage-music-hall/rochester-new-york/"
+  },
+  {
+    "venue": "The Montage Music Hall",
+    "city": "Rochester, NY",
+    "title": "AWAY MESSAGE",
+    "url": "https://www.rocentevents.com/event/away-message/montage-music-hall/rochester-new-york/"
+  },
+  {
+    "venue": "The Montage Music Hall",
+    "city": "Rochester, NY",
+    "title": "MONTAGE LIVE",
+    "url": "https://www.rocentevents.com/event/montage-live-4/montage-music-hall/rochester-new-york/"
+  },
+  {
+    "venue": "The Montage Music Hall",
+    "city": "Rochester, NY",
+    "title": "CROSSING OUT & Friends",
+    "url": "https://www.rocentevents.com/event/crossing-out-friends/montage-music-hall/rochester-new-york/"
+  },
+  {
+    "venue": "The Montage Music Hall",
+    "city": "Rochester, NY",
+    "title": "BLOCKBUSTED",
+    "url": "https://www.rocentevents.com/event/blockbusted/montage-music-hall/rochester-new-york/"
+  },
+  {
+    "venue": "The Montage Music Hall",
+    "city": "Rochester, NY",
+    "title": "Silent Disco",
+    "url": "https://www.rocentevents.com/event/silent-disco-2/montage-music-hall/rochester-new-york/"
+  },
+  {
+    "venue": "The Montage Music Hall",
+    "city": "Rochester, NY",
+    "title": "HEATED RIVALRY",
+    "url": "https://www.rocentevents.com/event/heated-rivalry/montage-music-hall/rochester-new-york/"
+  },
+  {
+    "venue": "The Montage Music Hall",
+    "city": "Rochester, NY",
+    "title": "KNB",
+    "url": "https://www.rocentevents.com/event/knb/montage-music-hall/rochester-new-york/"
+  },
+  {
+    "venue": "The Montage Music Hall",
+    "city": "Rochester, NY",
+    "title": "NU METAL FESTIVAL",
+    "url": "https://www.rocentevents.com/event/nu-metal-festival/montage-music-hall/rochester-new-york/"
+  },
+  {
+    "venue": "The Montage Music Hall",
+    "city": "Rochester, NY",
+    "title": "LA GUNS",
+    "url": "https://www.rocentevents.com/event/la-guns/montage-music-hall/rochester-new-york/"
+  },
+  {
+    "venue": "The Montage Music Hall",
+    "city": "Rochester, NY",
+    "title": "DEAD AGAIN & ISSUES",
+    "url": "https://www.rocentevents.com/event/dead-again-issues/montage-music-hall/rochester-new-york/"
+  },
+  {
+    "venue": "Three Heads Brewing",
+    "city": "Rochester, NY",
+    "title": "Home",
+    "url": "https://threeheadsbrewing.com/"
+  },
+  {
+    "venue": "Three Heads Brewing",
+    "city": "Rochester, NY",
+    "title": "About",
+    "url": "https://threeheadsbrewing.com/about/"
+  },
+  {
+    "venue": "Three Heads Brewing",
+    "city": "Rochester, NY",
+    "title": "Beers",
+    "url": "https://threeheadsbrewing.com/beers/"
+  },
+  {
+    "venue": "Three Heads Brewing",
+    "city": "Rochester, NY",
+    "title": "Events",
+    "url": "https://threeheadsbrewing.com/events/"
+  },
+  {
+    "venue": "Three Heads Brewing",
+    "city": "Rochester, NY",
+    "title": "Hours & Directions",
+    "url": "https://threeheadsbrewing.com/contact/"
+  },
+  {
+    "venue": "Three Heads Brewing",
+    "city": "Rochester, NY",
+    "title": "Shop",
+    "url": "https://shop.threeheadsbrewing.com/"
+  },
+  {
+    "venue": "Three Heads Brewing",
+    "city": "Rochester, NY",
+    "title": "Fri. November 27Into the Now",
+    "url": "https://www.facebook.com/events/2352605762236742"
+  },
+  {
+    "venue": "Three Heads Brewing",
+    "city": "Rochester, NY",
+    "title": "Sat. November 28The Wildflower Revolution",
+    "url": "https://www.facebook.com/events/2352605762236742"
+  },
+  {
+    "venue": "Three Heads Brewing",
+    "city": "Rochester, NY",
+    "title": "Fri. December 4Left-Handed 2nd Baseman",
+    "url": "https://www.facebook.com/events/1669957174664858"
+  },
+  {
+    "venue": "Three Heads Brewing",
+    "city": "Rochester, NY",
+    "title": "Sat. December 5Moving Mountains",
+    "url": "https://www.facebook.com/events/1678256980554924"
+  },
+  {
+    "venue": "Three Heads Brewing",
+    "city": "Rochester, NY",
+    "title": "Fri. December 11Farmhouse Welcome:  Americana Tribute to Phish",
+    "url": "https://www.facebook.com/events/1676876007489696"
+  },
+  {
+    "venue": "Three Heads Brewing",
+    "city": "Rochester, NY",
+    "title": "Sat. December 12The Nasty Flyers",
+    "url": "https://www.facebook.com/events/3654348338061019"
+  },
+  {
+    "venue": "Three Heads Brewing",
+    "city": "Rochester, NY",
+    "title": "Fri. December 18A Girl Named Genny",
+    "url": "https://www.facebook.com/events/29322124994139620"
+  },
+  {
+    "venue": "Three Heads Brewing",
+    "city": "Rochester, NY",
+    "title": "Sat. December 19The Reasonable Hour Dance Party",
+    "url": "https://threeheadsbrewing.com/events/"
+  },
+  {
+    "venue": "Three Heads Brewing",
+    "city": "Rochester, NY",
+    "title": "Sat. December 26Eric Carlin\u2019s Half-Dead",
+    "url": "https://www.facebook.com/events/1122084264126949"
+  },
+  {
+    "venue": "Three Heads Brewing",
+    "city": "Rochester, NY",
+    "title": "Thurs. December 31NYE with Dial Up",
+    "url": "https://threeheadsbrewing.com/events/"
+  },
+  {
+    "venue": "Three Heads Brewing",
+    "city": "Rochester, NY",
+    "title": "Tues. December 1Biggie Trivia",
+    "url": "https://threeheadsbrewing.com/events/"
+  },
+  {
+    "venue": "Lovin' Cup",
+    "city": "Rochester, NY",
+    "title": "Menu",
+    "url": "https://lovincup.com/menu/"
+  },
+  {
+    "venue": "Lovin' Cup",
+    "city": "Rochester, NY",
+    "title": "Live Music",
+    "url": "https://lovincup.com/events/"
+  },
+  {
+    "venue": "Lovin' Cup",
+    "city": "Rochester, NY",
+    "title": "Your Event",
+    "url": "https://lovincup.com/special-events/"
+  },
+  {
+    "venue": "Lovin' Cup",
+    "city": "Rochester, NY",
+    "title": "Catering",
+    "url": "https://lovincup.com/product-list/"
+  },
+  {
+    "venue": "Lovin' Cup",
+    "city": "Rochester, NY",
+    "title": "About",
+    "url": "https://lovincup.com/events/"
+  },
+  {
+    "venue": "Lovin' Cup",
+    "city": "Rochester, NY",
+    "title": "About Us",
+    "url": "https://lovincup.com/about-us/"
+  },
+  {
+    "venue": "Lovin' Cup",
+    "city": "Rochester, NY",
+    "title": "The Crew",
+    "url": "https://lovincup.com/the-crew/"
+  },
+  {
+    "venue": "Lovin' Cup",
+    "city": "Rochester, NY",
+    "title": "Merch",
+    "url": "https://lovincup.com/product-category/merch/"
+  },
+  {
+    "venue": "Lovin' Cup",
+    "city": "Rochester, NY",
+    "title": "Meat Sauce",
+    "url": "https://lovincup.com/chef-james-bourbon-meat-sauce/"
+  },
+  {
+    "venue": "Lovin' Cup",
+    "city": "Rochester, NY",
+    "title": "$0.000Cart",
+    "url": "https://lovincup.com/events/"
+  },
+  {
+    "venue": "Lovin' Cup",
+    "city": "Rochester, NY",
+    "title": "Events Search and Views Navigation",
+    "url": "https://lovincup.com/events/list/"
+  },
+  {
+    "venue": "Lovin' Cup",
+    "city": "Rochester, NY",
+    "title": "Event Views Navigation",
+    "url": "https://lovincup.com/events/list/"
+  },
+  {
+    "venue": "Lovin' Cup",
+    "city": "Rochester, NY",
+    "title": "List",
+    "url": "https://lovincup.com/events/list/"
+  },
+  {
+    "venue": "Lovin' Cup",
+    "city": "Rochester, NY",
+    "title": "Month",
+    "url": "https://lovincup.com/events/month/"
+  },
+  {
+    "venue": "Lovin' Cup",
+    "city": "Rochester, NY",
+    "title": "Day",
+    "url": "https://lovincup.com/events/today/"
+  },
+  {
+    "venue": "Lovin' Cup",
+    "city": "Rochester, NY",
+    "title": "November 2026",
+    "url": "https://lovincup.com/events/"
+  },
+  {
+    "venue": "Lovin' Cup",
+    "city": "Rochester, NY",
+    "title": "THE SMITHS etc (Tribute to The Smiths)",
+    "url": "https://lovincup.com/event/the-smiths-etc-tribute-to-the-smiths/"
+  },
+  {
+    "venue": "Lovin' Cup",
+    "city": "Rochester, NY",
+    "title": "Continue readingTHE SMITHS etc (Tribute to The Smiths)",
+    "url": "https://lovincup.com/event/the-smiths-etc-tribute-to-the-smiths/"
+  },
+  {
+    "venue": "Lovin' Cup",
+    "city": "Rochester, NY",
+    "title": "Bill Kirchen\u00e2\u0080\u0099s Honky Tonk Holiday Show: presented by Bop Shop Records",
+    "url": "https://lovincup.com/event/bill-kirchens-honky-tonk-holiday-show-presented-by-bop-shop-records/"
+  },
+  {
+    "venue": "Lovin' Cup",
+    "city": "Rochester, NY",
+    "title": "Continue readingBill Kirchen\u00e2\u0080\u0099s Honky Tonk Holiday Show: presented by Bop Shop Records",
+    "url": "https://lovincup.com/event/bill-kirchens-honky-tonk-holiday-show-presented-by-bop-shop-records/"
+  },
+  {
+    "venue": "Lovin' Cup",
+    "city": "Rochester, NY",
+    "title": "CLOSED FOR A PRIVATE EVENT AFTER 6PM",
+    "url": "https://lovincup.com/event/closed-for-a-private-event-after-6pm/"
+  },
+  {
+    "venue": "Lovin' Cup",
+    "city": "Rochester, NY",
+    "title": "Continue readingCLOSED FOR A PRIVATE EVENT AFTER 6PM",
+    "url": "https://lovincup.com/event/closed-for-a-private-event-after-6pm/"
+  },
+  {
+    "venue": "Lovin' Cup",
+    "city": "Rochester, NY",
+    "title": "December 2026",
+    "url": "https://lovincup.com/events/"
+  },
+  {
+    "venue": "Lovin' Cup",
+    "city": "Rochester, NY",
+    "title": "OPEN MIC NIGHT",
+    "url": "https://lovincup.com/series/open-mic-night-2/"
+  },
+  {
+    "venue": "Lovin' Cup",
+    "city": "Rochester, NY",
+    "title": "Continue readingOPEN MIC NIGHT",
+    "url": "https://lovincup.com/event/open-mic-night-21/2026-12-08/"
+  },
+  {
+    "venue": "Lovin' Cup",
+    "city": "Rochester, NY",
+    "title": "RIT Popular Music Collective Night ft. Avoca, Stand in Place, The Second Places & Fruit of Our Labor",
+    "url": "https://lovincup.com/event/rit-popular-music-collective-night-5/"
+  },
+  {
+    "venue": "Lovin' Cup",
+    "city": "Rochester, NY",
+    "title": "Continue readingRIT Popular Music Collective Night ft. Avoca, Stand in Place, The Second Places & Fruit of Our Labor",
+    "url": "https://lovincup.com/event/rit-popular-music-collective-night-5/"
+  },
+  {
+    "venue": "Lovin' Cup",
+    "city": "Rochester, NY",
+    "title": "\u201cSame Holiday Show, Different Title!\u201d",
+    "url": "https://lovincup.com/event/same-holiday-show-different-title-3/"
+  },
+  {
+    "venue": "Lovin' Cup",
+    "city": "Rochester, NY",
+    "title": "Continue reading\u201cSame Holiday Show, Different Title!\u201d",
+    "url": "https://lovincup.com/event/same-holiday-show-different-title-3/"
+  },
+  {
+    "venue": "Lovin' Cup",
+    "city": "Rochester, NY",
+    "title": "\u00e2\u0080\u009cGEEKS WHO DRINK\u00e2\u0080\u009d TRIVIA NIGHT",
+    "url": "https://lovincup.com/series/geeks-who-drink-trivia-night/"
+  },
+  {
+    "venue": "Lovin' Cup",
+    "city": "Rochester, NY",
+    "title": "AN IRISH CHRISTMAS with John Doyle, Cathie Ryan, and Mick McAuley",
+    "url": "https://lovincup.com/event/an-irish-christmas-with-john-doyle-cathie-ryan-and-mick-mcauley/"
+  },
+  {
+    "venue": "Lovin' Cup",
+    "city": "Rochester, NY",
+    "title": "Continue readingAN IRISH CHRISTMAS with John Doyle, Cathie Ryan, and Mick McAuley",
+    "url": "https://lovincup.com/event/an-irish-christmas-with-john-doyle-cathie-ryan-and-mick-mcauley/"
+  },
+  {
+    "venue": "Lovin' Cup",
+    "city": "Rochester, NY",
+    "title": "Kelley\u2019s Heroes Presents: Wilco Etc.",
+    "url": "https://lovincup.com/event/kelleys-heroes-presents-wilco-etc/"
+  },
+  {
+    "venue": "Lovin' Cup",
+    "city": "Rochester, NY",
+    "title": "Continue readingKelley\u2019s Heroes Presents: Wilco Etc.",
+    "url": "https://lovincup.com/event/kelleys-heroes-presents-wilco-etc/"
+  },
+  {
+    "venue": "Lovin' Cup",
+    "city": "Rochester, NY",
+    "title": "PreviousEvents",
+    "url": "https://lovincup.com/events/list/?eventDisplay=past"
+  },
+  {
+    "venue": "Lovin' Cup",
+    "city": "Rochester, NY",
+    "title": "Today",
+    "url": "https://lovincup.com/events/list/"
+  },
+  {
+    "venue": "Lovin' Cup",
+    "city": "Rochester, NY",
+    "title": "NextEvents",
+    "url": "https://lovincup.com/events/list/page/2/"
+  },
+  {
+    "venue": "Lovin' Cup",
+    "city": "Rochester, NY",
+    "title": "Google Calendar",
+    "url": "https://www.google.com/calendar/render?cid=webcal%3A%2F%2Flovincup.com%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist"
+  },
+  {
+    "venue": "Lovin' Cup",
+    "city": "Rochester, NY",
+    "title": "iCalendar",
+    "url": "webcal://lovincup.com/?post_type=tribe_events&ical=1&eventDisplay=list"
+  },
+  {
+    "venue": "Lovin' Cup",
+    "city": "Rochester, NY",
+    "title": "Outlook 365",
+    "url": "https://outlook.office.com/owa?path=/calendar/action/compose&rru=addsubscription&url=webcal%3A%2F%2Flovincup.com%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist&name=Lovin'+Cup+Events+-+Lovin'+Cup"
+  },
+  {
+    "venue": "Lovin' Cup",
+    "city": "Rochester, NY",
+    "title": "Outlook Live",
+    "url": "https://outlook.live.com/owa?path=/calendar/action/compose&rru=addsubscription&url=webcal%3A%2F%2Flovincup.com%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist&name=Lovin'+Cup+Events+-+Lovin'+Cup"
+  },
+  {
+    "venue": "Lovin' Cup",
+    "city": "Rochester, NY",
+    "title": "Export .ics file",
+    "url": "https://lovincup.com/events/list/?ical=1"
+  },
+  {
+    "venue": "Lovin' Cup",
+    "city": "Rochester, NY",
+    "title": "Export Outlook .ics file",
+    "url": "https://lovincup.com/events/list/?outlook-ical=1"
+  },
+  {
+    "venue": "Lovin' Cup",
+    "city": "Rochester, NY",
+    "title": "585.292.9940",
+    "url": "tel:5852929940"
+  },
+  {
+    "venue": "Lovin' Cup",
+    "city": "Rochester, NY",
+    "title": "[email\u00a0protected]",
+    "url": "https://lovincup.com/cdn-cgi/l/email-protection#543d3a323b14383b223d3a3721247a373b39"
+  },
+  {
+    "venue": "Lovin' Cup",
+    "city": "Rochester, NY",
+    "title": "300 Park Point Drive Rochester, NY 14623",
+    "url": "https://www.google.com/maps/place/300+Park+Point+Dr,+Rochester,+NY+14623,+USA/@43.0921625,-77.6585746,17z/data=!3m1!4b1!4m5!3m4!1s0x89d14c8320460f13:0xb817bed0715b6efb!8m2!3d43.0921586!4d-77.6563859"
+  },
+  {
+    "venue": "Lovin' Cup",
+    "city": "Rochester, NY",
+    "title": "Join The Lovin\u2019Cup Team",
+    "url": "https://lovincup.com/join-the-team/"
+  },
+  {
+    "venue": "Lovin' Cup",
+    "city": "Rochester, NY",
+    "title": "Contact Us",
+    "url": "https://lovincup.com/contact-us/"
+  },
+  {
+    "venue": "Lovin' Cup",
+    "city": "Rochester, NY",
+    "title": "Facebook",
+    "url": "https://www.facebook.com/LovinCupBistro"
+  },
+  {
+    "venue": "Lovin' Cup",
+    "city": "Rochester, NY",
+    "title": "Instagram",
+    "url": "https://www.instagram.com/lovincuproc/"
+  },
+  {
+    "venue": "Lovin' Cup",
+    "city": "Rochester, NY",
+    "title": "Twitter",
+    "url": "https://twitter.com/lovincuproc"
+  },
+  {
+    "venue": "Babeville (Asbury Hall)",
+    "city": "Buffalo, NY",
+    "title": "Events Calendar",
+    "url": "https://babevillebuffalo.com/events/"
+  },
+  {
+    "venue": "Babeville (Asbury Hall)",
+    "city": "Buffalo, NY",
+    "title": "Venues",
+    "url": "https://www.babevillebuffalo.com/events/venues/"
+  },
+  {
+    "venue": "Babeville (Asbury Hall)",
+    "city": "Buffalo, NY",
+    "title": "Bookings & Rentals",
+    "url": "https://www.babevillebuffalo.com/bookings-rentals/"
+  },
+  {
+    "venue": "Babeville (Asbury Hall)",
+    "city": "Buffalo, NY",
+    "title": "About Babeville",
+    "url": "https://babevillebuffalo.com/about-babeville/"
+  },
+  {
+    "venue": "Babeville (Asbury Hall)",
+    "city": "Buffalo, NY",
+    "title": "Buffalo Chamber Players",
+    "url": "https://www.buffalochamberplayers.org/"
+  },
+  {
+    "venue": "Babeville (Asbury Hall)",
+    "city": "Buffalo, NY",
+    "title": "Buffalo Philharmonic Chorus",
+    "url": "https://bpchorus.org/"
+  },
+  {
+    "venue": "Babeville (Asbury Hall)",
+    "city": "Buffalo, NY",
+    "title": "Buffalo String Works",
+    "url": "https://www.buffalostringworks.org/"
+  },
+  {
+    "venue": "Babeville (Asbury Hall)",
+    "city": "Buffalo, NY",
+    "title": "Hallwalls Contemporary Arts Center",
+    "url": "https://babevillebuffalo.com/about-babeville/hallwalls-contemporary-arts-center/"
+  },
+  {
+    "venue": "Babeville (Asbury Hall)",
+    "city": "Buffalo, NY",
+    "title": "Los Artistas Del Barrio",
+    "url": "https://babevillebuffalo.com/about-babeville/los-artistas-del-barrio/"
+  },
+  {
+    "venue": "Babeville (Asbury Hall)",
+    "city": "Buffalo, NY",
+    "title": "Starlight Studio and Art Gallery",
+    "url": "https://babevillebuffalo.com/starlight-studio-and-art-gallery/"
+  },
+  {
+    "venue": "Babeville (Asbury Hall)",
+    "city": "Buffalo, NY",
+    "title": "Timeline",
+    "url": "https://babevillebuffalo.com/about-babeville/timeline/"
+  },
+  {
+    "venue": "Babeville (Asbury Hall)",
+    "city": "Buffalo, NY",
+    "title": "History & Architecture",
+    "url": "https://babevillebuffalo.com/about-babeville/history-architecture/"
+  },
+  {
+    "venue": "Babeville (Asbury Hall)",
+    "city": "Buffalo, NY",
+    "title": "Directions",
+    "url": "https://babevillebuffalo.com/directions/"
+  },
+  {
+    "venue": "Babeville (Asbury Hall)",
+    "city": "Buffalo, NY",
+    "title": "Hours",
+    "url": "https://babevillebuffalo.com/hours/"
+  },
+  {
+    "venue": "Babeville (Asbury Hall)",
+    "city": "Buffalo, NY",
+    "title": "Contact Info",
+    "url": "https://babevillebuffalo.com/contact-info/"
+  },
+  {
+    "venue": "Babeville (Asbury Hall)",
+    "city": "Buffalo, NY",
+    "title": "The Mid-Week Vibe XLIX",
+    "url": "https://babevillebuffalo.com/events/the-mid-week-vibe-xlix/"
+  },
+  {
+    "venue": "Babeville (Asbury Hall)",
+    "city": "Buffalo, NY",
+    "title": "The Buffalodown: Home for the Holidays, benefiting Compass House",
+    "url": "https://babevillebuffalo.com/events/the-buffalodown-home-for-the-holidays-benefiting-compass-house/"
+  },
+  {
+    "venue": "Babeville (Asbury Hall)",
+    "city": "Buffalo, NY",
+    "title": "Ariella & Nicolaas",
+    "url": "https://babevillebuffalo.com/events/ariella-nicolaas/"
+  },
+  {
+    "venue": "Babeville (Asbury Hall)",
+    "city": "Buffalo, NY",
+    "title": "Junior Jerry Jam Holiday Market Shakedown Street with Big Martha",
+    "url": "https://babevillebuffalo.com/events/junior-jerry-jam-holiday-market-shakedown-street/"
+  },
+  {
+    "venue": "Babeville (Asbury Hall)",
+    "city": "Buffalo, NY",
+    "title": "Chris Trapper",
+    "url": "https://babevillebuffalo.com/events/chris-trapper-13/"
+  },
+  {
+    "venue": "Babeville (Asbury Hall)",
+    "city": "Buffalo, NY",
+    "title": "Nikki & Timothy Chooi: Double",
+    "url": "https://babevillebuffalo.com/events/nikki-timothy-chooi-double/"
+  },
+  {
+    "venue": "Babeville (Asbury Hall)",
+    "city": "Buffalo, NY",
+    "title": "Musicians of Buffalo: Christmas Rocks Concert",
+    "url": "https://babevillebuffalo.com/events/musicians-of-buffalo-christmas-rocks-concert-3/"
+  },
+  {
+    "venue": "Babeville (Asbury Hall)",
+    "city": "Buffalo, NY",
+    "title": "American Football with She's Green",
+    "url": "https://babevillebuffalo.com/events/american-football/"
+  },
+  {
+    "venue": "Babeville (Asbury Hall)",
+    "city": "Buffalo, NY",
+    "title": "The Strictly Hip: January Residency Night 1",
+    "url": "https://babevillebuffalo.com/events/the-strictly-hip-january-residency-2027-night-1/"
+  },
+  {
+    "venue": "Babeville (Asbury Hall)",
+    "city": "Buffalo, NY",
+    "title": "Bobby Rush & His Band",
+    "url": "https://babevillebuffalo.com/events/bobby-rush-his-band/"
+  },
+  {
+    "venue": "Babeville (Asbury Hall)",
+    "city": "Buffalo, NY",
+    "title": "Privacy Policy",
+    "url": "https://babevillebuffalo.com/privacy-policy/"
+  },
+  {
+    "venue": "Babeville (Asbury Hall)",
+    "city": "Buffalo, NY",
+    "title": "Terms of Use",
+    "url": "https://babevillebuffalo.com/terms-of-use/"
+  },
+  {
+    "venue": "Babeville (Asbury Hall)",
+    "city": "Buffalo, NY",
+    "title": "FAQs",
+    "url": "https://babevillebuffalo.com/faqs/"
+  },
+  {
+    "venue": "Babeville (Asbury Hall)",
+    "city": "Buffalo, NY",
+    "title": "Join the eList",
+    "url": "https://www.babevillebuffalo.com/events/"
+  },
+  {
+    "venue": "Babeville (Asbury Hall)",
+    "city": "Buffalo, NY",
+    "title": "Facebook",
+    "url": "https://www.facebook.com/babeville"
+  },
+  {
+    "venue": "Babeville (Asbury Hall)",
+    "city": "Buffalo, NY",
+    "title": "Instagram",
+    "url": "https://www.instagram.com/babevillebuffalo/"
+  },
+  {
+    "venue": "Babeville (Asbury Hall)",
+    "city": "Buffalo, NY",
+    "title": "Twitter",
+    "url": "https://twitter.com/BabevilleNY"
+  },
+  {
+    "venue": "Babeville (Asbury Hall)",
+    "city": "Buffalo, NY",
+    "title": "YouTube",
+    "url": "https://www.youtube.com/c/BabevilleBuffalo"
+  },
+  {
+    "venue": "Babeville (Asbury Hall)",
+    "city": "Buffalo, NY",
+    "title": "Home",
+    "url": "https://babevillebuffalo.com/"
+  },
+  {
+    "venue": "Babeville (Asbury Hall)",
+    "city": "Buffalo, NY",
+    "title": "Hallwalls",
+    "url": "http://www.hallwalls.org"
+  },
+  {
+    "venue": "Babeville (Asbury Hall)",
+    "city": "Buffalo, NY",
+    "title": "Los Artistas del Barrio",
+    "url": "https://www.ladbbuffalo.com/"
+  },
+  {
+    "venue": "Babeville (Asbury Hall)",
+    "city": "Buffalo, NY",
+    "title": "Starlight Studio",
+    "url": "https://www.starlightstudio.org/"
+  },
+  {
+    "venue": "Babeville (Asbury Hall)",
+    "city": "Buffalo, NY",
+    "title": "Teen Reality Theater",
+    "url": "https://ppmoxie.org/trt/"
+  },
+  {
+    "venue": "Babeville (Asbury Hall)",
+    "city": "Buffalo, NY",
+    "title": "NIVA",
+    "url": "https://www.nivassoc.org/"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "Event Calendar",
+    "url": "https://buffaloironworks.com/events-calendar/"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "Season Pass",
+    "url": "https://buffaloironworks.com/season-pass/"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "Private Events",
+    "url": "https://buffaloironworks.com/private-events/"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "Venue",
+    "url": "https://buffaloironworks.com/venue/"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "Food",
+    "url": "https://buffaloironworks.com/food/"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "FAQ",
+    "url": "https://buffaloironworks.com/faq/"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "Directions",
+    "url": "https://buffaloironworks.com/directions/"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "Contact",
+    "url": "https://buffaloironworks.com/contact/"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "Mural Contest",
+    "url": "https://buffaloironworks.com/mural-contest/"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "Views Navigation",
+    "url": "https://buffaloironworks.com/events/list/?shortcode=24f53d40"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "Event Views Navigation",
+    "url": "https://buffaloironworks.com/events/list/?shortcode=24f53d40"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "List",
+    "url": "https://buffaloironworks.com/events/list/?shortcode=24f53d40"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "November 2026",
+    "url": "https://buffaloironworks.com/events/"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "Mack Geiger w/ Trey Pendley",
+    "url": "https://buffaloironworks.com/event/mack-geiger/"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "Workingman\u2019s Dead",
+    "url": "https://buffaloironworks.com/event/workingmans-dead-19/"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "December 2026",
+    "url": "https://buffaloironworks.com/events/"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "Mihali w/ Stone Throwers",
+    "url": "https://buffaloironworks.com/event/mihali/"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "The Hip Experience",
+    "url": "https://buffaloironworks.com/event/the-hip-experience-7/"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "Tom From Myspace \u2013 2000s Night w/ Dad Vibes",
+    "url": "https://buffaloironworks.com/event/tom-from-myspace-2000s-night-w-dad-vibes/"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "Santas of Swig",
+    "url": "https://buffaloironworks.com/event/santas-of-swig-2/"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "Fireside Collective w/ The Rollin\u2019 Rust",
+    "url": "https://buffaloironworks.com/event/fireside-collective/"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "Letter to Elise w/ TJ Zindle & The Sure Things and Adelaide",
+    "url": "https://buffaloironworks.com/event/letter-to-elise-w-tj-zindle-the-sure-things-and-adelaide/"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "Project X-Mas",
+    "url": "https://buffaloironworks.com/event/project-x-mas/"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "Give Her a Fighting Chance Benefit \u2013 Help Mary John Fight Wilson\u2019s Disease",
+    "url": "https://buffaloironworks.com/event/give-her-a-fighting-chance-benefit-help-mary-john-fight-wilsons-disease/"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "Ripe w/ The Sideways",
+    "url": "https://buffaloironworks.com/event/ripe/"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "The Shakermakers w/ Johnny & the Man Kids",
+    "url": "https://buffaloironworks.com/event/the-shakermakers-w-johnny-the-man-kids/"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "Driftwood w/ Folkfaces",
+    "url": "https://buffaloironworks.com/event/driftwood-3/"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "Photo City Presents: End Of The World Party 2026 \u2013 Feat: Until I Wake",
+    "url": "https://buffaloironworks.com/event/photo-city-presents-end-of-the-world-party-2026-feat-until-i-wake/"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "SE2 Silent Disco Presents: NYE Silent Disco",
+    "url": "https://buffaloironworks.com/event/se2-silent-disco-presents-nye-silent-disco/"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "January 2027",
+    "url": "https://buffaloironworks.com/events/"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "Smells Like Dave Grohl \u2013 90s New Years Party",
+    "url": "https://buffaloironworks.com/event/smells-like-dave-grohl-90s-new-years-party/"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "Spongerave Buffalo",
+    "url": "https://buffaloironworks.com/event/spongerave-buffalo/"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "Crystal Ship \u2013 Tribute to The Doors",
+    "url": "https://buffaloironworks.com/event/crystal-ship-tribute-to-the-doors/"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "Spirit of the Bear & Ramblewood",
+    "url": "https://buffaloironworks.com/event/spirit-of-the-bear-ramblewood/"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "Boys Go To Jupiter w/ Thesaurus Rex",
+    "url": "https://buffaloironworks.com/event/boys-go-to-jupiter-w-thesaurus-rex/"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "Cruel Summer: A Live Band Tribute to Taylor Swift",
+    "url": "https://buffaloironworks.com/event/cruel-summer-a-live-band-tribute-to-taylor-swift-2/"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "February 2027",
+    "url": "https://buffaloironworks.com/events/"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "Joey Harkum",
+    "url": "https://buffaloironworks.com/event/joey-harkum-2/"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "Night Zero w/ MJT",
+    "url": "https://buffaloironworks.com/event/night-zero-w-mjt/"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "CAPYAC: The Gum Tour",
+    "url": "https://buffaloironworks.com/event/capyac-the-gum-tour/"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "Twenty6 Productions Presents: Saxsquatch w/ Britt. at Town Ballroom \u2013 Night 1",
+    "url": "https://buffaloironworks.com/event/twenty6-productions-presents-saxsquatch-at-town-ballroom-night-1/"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "Twenty6 Productions Presents: Saxsquatch at Town Ballroom \u2013 Night 2",
+    "url": "https://buffaloironworks.com/event/twenty6-productions-presents-saxsquatch-at-town-ballroom-night-2/"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "Divorced Dad Rock Night \u2013 The Soundtrack of Separation",
+    "url": "https://buffaloironworks.com/event/divorced-dad-rock-night-the-soundtrack-of-separation/"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "March 2027",
+    "url": "https://buffaloironworks.com/events/"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "Lazlo Hollyfeld Plays LCD Soundsystem",
+    "url": "https://buffaloironworks.com/event/lazlo-hollyfeld-plays-lcd-soundsystem/"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "Koo Koo",
+    "url": "https://buffaloironworks.com/event/koo-koo/"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "Hogslop String Band / Hannah Marie Kelley / Roy Caudill",
+    "url": "https://buffaloironworks.com/event/hogslop-string-band/"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "BEFORE WE BURN IT DOWN | Nickelback Pre-Concert Party",
+    "url": "https://buffaloironworks.com/event/before-we-burn-it-down-nickelback-pre-concert-party/"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "April 2027",
+    "url": "https://buffaloironworks.com/events/"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "Robert Jon & The Wreck",
+    "url": "https://buffaloironworks.com/event/robert-jon-the-wreck/"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "Carbon Leaf: Wolves At The Door Tour",
+    "url": "https://buffaloironworks.com/event/carbon-leaf-wolves-at-the-door-tour/"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "The Seven Wonders",
+    "url": "https://buffaloironworks.com/event/the-seven-wonders-2/"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "July 2027",
+    "url": "https://buffaloironworks.com/events/"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "Calling of the Outlaws",
+    "url": "https://buffaloironworks.com/event/calling-of-the-outlaws/"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "PreviousEvents",
+    "url": "https://buffaloironworks.com/events/list/?pagename=events-calendar&shortcode=24f53d40&eventDisplay=past"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "Today",
+    "url": "https://buffaloironworks.com/events/list/?pagename=events-calendar&shortcode=24f53d40"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "Google Calendar",
+    "url": "https://www.google.com/calendar/render?cid=webcal%3A%2F%2Fbuffaloironworks.com%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "iCalendar",
+    "url": "webcal://buffaloironworks.com/?post_type=tribe_events&ical=1&eventDisplay=list"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "Outlook 365",
+    "url": "https://outlook.office.com/owa?path=/calendar/action/compose&rru=addsubscription&url=webcal%3A%2F%2Fbuffaloironworks.com%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist&name=Buffalo+Iron+Works+Events+Calendar+-+Buffalo+Iron+Works"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "Outlook Live",
+    "url": "https://outlook.live.com/owa?path=/calendar/action/compose&rru=addsubscription&url=webcal%3A%2F%2Fbuffaloironworks.com%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist&name=Buffalo+Iron+Works+Events+Calendar+-+Buffalo+Iron+Works"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "Export .ics file",
+    "url": "https://buffaloironworks.com/events/list/?shortcode=24f53d40&ical=1"
+  },
+  {
+    "venue": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "title": "Export Outlook .ics file",
+    "url": "https://buffaloironworks.com/events/list/?shortcode=24f53d40&outlook-ical=1#038;ical=1"
+  },
+  {
+    "venue": "Funk 'n Waffles",
+    "city": "Syracuse, NY",
+    "title": "Food Menu",
+    "url": "https://funknwaffles.com/menu/"
+  },
+  {
+    "venue": "Funk 'n Waffles",
+    "city": "Syracuse, NY",
+    "title": "Events",
+    "url": "https://funknwaffles.com/events/"
+  },
+  {
+    "venue": "Funk 'n Waffles",
+    "city": "Syracuse, NY",
+    "title": "About",
+    "url": "https://funknwaffles.com/about/"
+  },
+  {
+    "venue": "Funk 'n Waffles",
+    "city": "Syracuse, NY",
+    "title": "Merch",
+    "url": "https://funk-n-waffles.myshopify.com/"
+  },
+  {
+    "venue": "Funk 'n Waffles",
+    "city": "Syracuse, NY",
+    "title": "Memberships",
+    "url": "https://www.patreon.com/funknwaffles"
+  },
+  {
+    "venue": "Funk 'n Waffles",
+    "city": "Syracuse, NY",
+    "title": "Location & Hours",
+    "url": "https://funknwaffles.com/location-hours/"
+  },
+  {
+    "venue": "Funk 'n Waffles",
+    "city": "Syracuse, NY",
+    "title": "RUHA w/s/g The Chops w/ Emma Derhak",
+    "url": "https://www.funknwaffles.com/events/"
+  },
+  {
+    "venue": "Funk 'n Waffles",
+    "city": "Syracuse, NY",
+    "title": "Jazz Jam",
+    "url": "https://www.funknwaffles.com/events/"
+  },
+  {
+    "venue": "Funk 'n Waffles",
+    "city": "Syracuse, NY",
+    "title": "Open mic hosted by Attamizk & friends",
+    "url": "https://www.funknwaffles.com/events/"
+  },
+  {
+    "venue": "Funk 'n Waffles",
+    "city": "Syracuse, NY",
+    "title": "DEAD NIGHT w/ Wolfman Jack",
+    "url": "https://www.funknwaffles.com/events/"
+  },
+  {
+    "venue": "Funk 'n Waffles",
+    "city": "Syracuse, NY",
+    "title": "SU RECORDS presents: ANTHONY MARTINELLI + MARLENE RODRIGUEZ w/s/g Maria Profili",
+    "url": "https://www.funknwaffles.com/events/"
+  },
+  {
+    "venue": "Funk 'n Waffles",
+    "city": "Syracuse, NY",
+    "title": "AMBER MARTIN & THE FRUIT STAND + LOVEDAY & THE SOIREE",
+    "url": "https://www.funknwaffles.com/events/"
+  },
+  {
+    "venue": "Funk 'n Waffles",
+    "city": "Syracuse, NY",
+    "title": "Annie In The Water + Fungkshui",
+    "url": "https://www.funknwaffles.com/events/"
+  },
+  {
+    "venue": "Funk 'n Waffles",
+    "city": "Syracuse, NY",
+    "title": "'DEAD NIGHT w/ Grateful Upstate Toodeloo",
+    "url": "https://www.funknwaffles.com/events/"
+  },
+  {
+    "venue": "Funk 'n Waffles",
+    "city": "Syracuse, NY",
+    "title": "HAYLEY JANE BAND + ORGAN FAIRCHILD",
+    "url": "https://www.funknwaffles.com/events/"
+  },
+  {
+    "venue": "Funk 'n Waffles",
+    "city": "Syracuse, NY",
+    "title": "THE NASTY FLYERS \u2022 A TRIBUTE TO PHISH",
+    "url": "https://www.funknwaffles.com/events/"
+  },
+  {
+    "venue": "Funk 'n Waffles",
+    "city": "Syracuse, NY",
+    "title": "DEAD MAN'S WALTZ - Triple Tribute To The Dead, Allmans & The Band",
+    "url": "https://www.funknwaffles.com/events/"
+  },
+  {
+    "venue": "Funk 'n Waffles",
+    "city": "Syracuse, NY",
+    "title": "POSSESSED BY PAUL JAMES + COLEMAN WILLIAMS",
+    "url": "https://www.funknwaffles.com/events/"
+  },
+  {
+    "venue": "Funk 'n Waffles",
+    "city": "Syracuse, NY",
+    "title": "'DEAD NIGHT w/ Half Past Dead",
+    "url": "https://www.funknwaffles.com/events/"
+  },
+  {
+    "venue": "Funk 'n Waffles",
+    "city": "Syracuse, NY",
+    "title": "FREE SHOW - Colin Aberdeen",
+    "url": "https://www.funknwaffles.com/events/"
+  },
+  {
+    "venue": "Funk 'n Waffles",
+    "city": "Syracuse, NY",
+    "title": "PAT TATO & THE BAKED POTATOES + PART TIME GENIUS + HIGH PINES",
+    "url": "https://www.funknwaffles.com/events/"
+  },
+  {
+    "venue": "Funk 'n Waffles",
+    "city": "Syracuse, NY",
+    "title": "Stars Over Everest",
+    "url": "https://www.funknwaffles.com/events/"
+  },
+  {
+    "venue": "Funk 'n Waffles",
+    "city": "Syracuse, NY",
+    "title": "'DEAD NIGHT w/ Lady in Red",
+    "url": "https://www.funknwaffles.com/events/"
+  },
+  {
+    "venue": "Funk 'n Waffles",
+    "city": "Syracuse, NY",
+    "title": "KY MCCLINTON - Free Show!",
+    "url": "https://www.funknwaffles.com/events/"
+  },
+  {
+    "venue": "Funk 'n Waffles",
+    "city": "Syracuse, NY",
+    "title": "'DEAD NIGHT w/ Pearly Baker's Best",
+    "url": "https://www.funknwaffles.com/events/"
+  },
+  {
+    "venue": "Funk 'n Waffles",
+    "city": "Syracuse, NY",
+    "title": "NYE w/ SMALL BATCH",
+    "url": "https://www.funknwaffles.com/events/"
+  },
+  {
+    "venue": "Funk 'n Waffles",
+    "city": "Syracuse, NY",
+    "title": "T.3 w/s/g TBD",
+    "url": "https://www.funknwaffles.com/events/"
+  },
+  {
+    "venue": "Funk 'n Waffles",
+    "city": "Syracuse, NY",
+    "title": "'DEAD NIGHT w/ Timbers of Fennario",
+    "url": "https://www.funknwaffles.com/events/"
+  },
+  {
+    "venue": "Funk 'n Waffles",
+    "city": "Syracuse, NY",
+    "title": "THE FAUX PAWS",
+    "url": "https://www.funknwaffles.com/events/"
+  },
+  {
+    "venue": "Funk 'n Waffles",
+    "city": "Syracuse, NY",
+    "title": "THE WAR LOVERS + THE PARASITIX w/s/g The Results + Peace For The Kids",
+    "url": "https://www.funknwaffles.com/events/"
+  },
+  {
+    "venue": "Funk 'n Waffles",
+    "city": "Syracuse, NY",
+    "title": "'DEAD NIGHT w/ Salt City Getaway",
+    "url": "https://www.funknwaffles.com/events/"
+  },
+  {
+    "venue": "Funk 'n Waffles",
+    "city": "Syracuse, NY",
+    "title": "ALBERT LEE w/s/g The Cryers",
+    "url": "https://www.funknwaffles.com/events/"
+  },
+  {
+    "venue": "Funk 'n Waffles",
+    "city": "Syracuse, NY",
+    "title": "Jon Spencer",
+    "url": "https://www.funknwaffles.com/events/"
+  },
+  {
+    "venue": "Funk 'n Waffles",
+    "city": "Syracuse, NY",
+    "title": "'DEAD NIGHT w/ Dead & Friends",
+    "url": "https://www.funknwaffles.com/events/"
+  },
+  {
+    "venue": "Funk 'n Waffles",
+    "city": "Syracuse, NY",
+    "title": "THE GRANDSTAND JOCKEYS + PLASTIC SUNFACE + AMERIKAN PRIMITIVE",
+    "url": "https://www.funknwaffles.com/events/"
+  },
+  {
+    "venue": "Funk 'n Waffles",
+    "city": "Syracuse, NY",
+    "title": "BIG DEEP ft. Jordan Fairless formerly of Spafford and Weird Phishes",
+    "url": "https://www.funknwaffles.com/events/"
+  },
+  {
+    "venue": "Funk 'n Waffles",
+    "city": "Syracuse, NY",
+    "title": "'DEAD NIGHT w/ The Bog Brothers",
+    "url": "https://www.funknwaffles.com/events/"
+  },
+  {
+    "venue": "Funk 'n Waffles",
+    "city": "Syracuse, NY",
+    "title": "PHOTO CITY PRESENTS: The Three + Stone City Saints + The Flashing Astonishers",
+    "url": "https://www.funknwaffles.com/events/"
+  },
+  {
+    "venue": "Funk 'n Waffles",
+    "city": "Syracuse, NY",
+    "title": "THAT 1 GUY - Salty Snacks Tour",
+    "url": "https://www.funknwaffles.com/events/"
+  },
+  {
+    "venue": "Funk 'n Waffles",
+    "city": "Syracuse, NY",
+    "title": "NIGHT ZERO",
+    "url": "https://www.funknwaffles.com/events/"
+  },
+  {
+    "venue": "Funk 'n Waffles",
+    "city": "Syracuse, NY",
+    "title": "Millington",
+    "url": "https://www.funknwaffles.com/events/"
+  },
+  {
+    "venue": "Funk 'n Waffles",
+    "city": "Syracuse, NY",
+    "title": "Get DownEat Up!",
+    "url": "tel:+13154741060"
+  },
+  {
+    "venue": "State Theatre of Ithaca",
+    "city": "Ithaca, NY",
+    "title": "Events",
+    "url": "https://stateofithaca.org/events/"
+  },
+  {
+    "venue": "State Theatre of Ithaca",
+    "city": "Ithaca, NY",
+    "title": "About",
+    "url": "https://stateofithaca.org/about/"
+  },
+  {
+    "venue": "State Theatre of Ithaca",
+    "city": "Ithaca, NY",
+    "title": "Mission, History & Restoration",
+    "url": "https://stateofithaca.org/about/"
+  },
+  {
+    "venue": "State Theatre of Ithaca",
+    "city": "Ithaca, NY",
+    "title": "Board & Staff",
+    "url": "https://stateofithaca.org/board-staff/"
+  },
+  {
+    "venue": "State Theatre of Ithaca",
+    "city": "Ithaca, NY",
+    "title": "Membership",
+    "url": "https://stateofithaca.org/membership/"
+  },
+  {
+    "venue": "State Theatre of Ithaca",
+    "city": "Ithaca, NY",
+    "title": "Visit Ithaca!",
+    "url": "https://stateofithaca.org/visit-ithaca/"
+  },
+  {
+    "venue": "State Theatre of Ithaca",
+    "city": "Ithaca, NY",
+    "title": "Info",
+    "url": "https://stateofithaca.org/events/#!"
+  },
+  {
+    "venue": "State Theatre of Ithaca",
+    "city": "Ithaca, NY",
+    "title": "Rent The Marquee!",
+    "url": "https://stateofithaca.org/rent-the-marquee/"
+  },
+  {
+    "venue": "State Theatre of Ithaca",
+    "city": "Ithaca, NY",
+    "title": "Secondary Ticketing Markets",
+    "url": "https://stateofithaca.org/secondary-ticketing-markets/"
+  },
+  {
+    "venue": "State Theatre of Ithaca",
+    "city": "Ithaca, NY",
+    "title": "Save Your Seat Search",
+    "url": "https://stateofithaca.org/save-your-seat/"
+  },
+  {
+    "venue": "State Theatre of Ithaca",
+    "city": "Ithaca, NY",
+    "title": "FAQ",
+    "url": "https://stateofithaca.org/faq/"
+  },
+  {
+    "venue": "State Theatre of Ithaca",
+    "city": "Ithaca, NY",
+    "title": "360 Virtual Tour",
+    "url": "https://stateofithaca.org/360-virtual-tour/"
+  },
+  {
+    "venue": "State Theatre of Ithaca",
+    "city": "Ithaca, NY",
+    "title": "Private Events",
+    "url": "https://stateofithaca.org/private-events/"
+  },
+  {
+    "venue": "State Theatre of Ithaca",
+    "city": "Ithaca, NY",
+    "title": "Gallery",
+    "url": "https://stateofithaca.org/gallery/"
+  },
+  {
+    "venue": "State Theatre of Ithaca",
+    "city": "Ithaca, NY",
+    "title": "Seating Chart",
+    "url": "https://stateofithaca.org/seating-chart/"
+  },
+  {
+    "venue": "State Theatre of Ithaca",
+    "city": "Ithaca, NY",
+    "title": "Box Office Policies",
+    "url": "https://stateofithaca.org/box-office-policies/"
+  },
+  {
+    "venue": "State Theatre of Ithaca",
+    "city": "Ithaca, NY",
+    "title": "House Rules",
+    "url": "https://stateofithaca.org/house-rules/"
+  },
+  {
+    "venue": "State Theatre of Ithaca",
+    "city": "Ithaca, NY",
+    "title": "Covid 19 Protocols",
+    "url": "https://stateofithaca.org/covid-19-protocols/"
+  },
+  {
+    "venue": "State Theatre of Ithaca",
+    "city": "Ithaca, NY",
+    "title": "Gift Shop",
+    "url": "https://stateofithaca.org/events/#!"
+  },
+  {
+    "venue": "State Theatre of Ithaca",
+    "city": "Ithaca, NY",
+    "title": "Merch",
+    "url": "http://www.stateshop.org/"
+  },
+  {
+    "venue": "State Theatre of Ithaca",
+    "city": "Ithaca, NY",
+    "title": "Gift Cards",
+    "url": "https://giftup.app/place-order/ec7ce0d7-71d1-49f5-9e24-9c99ade90016?platform=hosted"
+  },
+  {
+    "venue": "State Theatre of Ithaca",
+    "city": "Ithaca, NY",
+    "title": "Volunteer!",
+    "url": "https://stateofithaca.org/volunteer/"
+  },
+  {
+    "venue": "State Theatre of Ithaca",
+    "city": "Ithaca, NY",
+    "title": "Contact",
+    "url": "https://stateofithaca.org/contact/"
+  },
+  {
+    "venue": "State Theatre of Ithaca",
+    "city": "Ithaca, NY",
+    "title": "O Christmas Tea: A British Comedy",
+    "url": "https://www.tixr.com/groups/stateofithaca/events/o-christmas-tea-a-british-comedy-199844"
+  },
+  {
+    "venue": "State Theatre of Ithaca",
+    "city": "Ithaca, NY",
+    "title": "Christmas With the Celts",
+    "url": "https://www.tixr.com/groups/stateofithaca/events/christmas-with-the-celts-203755"
+  },
+  {
+    "venue": "State Theatre of Ithaca",
+    "city": "Ithaca, NY",
+    "title": "B\u00e9la Fleck: My Bluegrass Heart",
+    "url": "https://www.tixr.com/groups/stateofithaca/events/b-la-fleck-my-bluegrass-heart-195289"
+  },
+  {
+    "venue": "State Theatre of Ithaca",
+    "city": "Ithaca, NY",
+    "title": "Ithaca Ballet Presents: The Nutcracker (Friday 7:30)",
+    "url": "https://www.tixr.com/groups/stateofithaca/events/ithaca-ballet-presents-the-nutcracker-friday-7-30--210651"
+  },
+  {
+    "venue": "State Theatre of Ithaca",
+    "city": "Ithaca, NY",
+    "title": "Ithaca Ballet Presents: The Nutcracker (Saturday 3:00)",
+    "url": "https://www.tixr.com/groups/stateofithaca/events/ithaca-ballet-presents-the-nutcracker-saturday-3-00--210652"
+  },
+  {
+    "venue": "State Theatre of Ithaca",
+    "city": "Ithaca, NY",
+    "title": "Ithaca Ballet Presents: The Nutcracker (Sunday 3:00)",
+    "url": "https://www.tixr.com/groups/stateofithaca/events/ithaca-ballet-presents-the-nutcracker-sunday-3-00--210653"
+  },
+  {
+    "venue": "State Theatre of Ithaca",
+    "city": "Ithaca, NY",
+    "title": "Gillian Welch & David Rawlings Play Grateful Dead Acoustic Reckoning",
+    "url": "https://www.tixr.com/groups/stateofithaca/events/gillian-welch-david-rawlings-play-grateful-dead-acoustic-reckoning-206643"
+  },
+  {
+    "venue": "State Theatre of Ithaca",
+    "city": "Ithaca, NY",
+    "title": "The Machine Performs Pink Floyd",
+    "url": "https://www.tixr.com/groups/stateofithaca/events/the-machine-performs-pink-floyd-206571"
+  },
+  {
+    "venue": "State Theatre of Ithaca",
+    "city": "Ithaca, NY",
+    "title": "Ani DiFranco",
+    "url": "https://www.tixr.com/groups/stateofithaca/events/ani-difranco-213510"
+  },
+  {
+    "venue": "State Theatre of Ithaca",
+    "city": "Ithaca, NY",
+    "title": "Tig Notaro: Out of Nowhere",
+    "url": "https://www.tixr.com/groups/stateofithaca/events/tig-notaro-out-of-nowhere-209364"
+  },
+  {
+    "venue": "State Theatre of Ithaca",
+    "city": "Ithaca, NY",
+    "title": "The High Kings - The Power of the People 2027 Tour",
+    "url": "https://www.tixr.com/groups/stateofithaca/events/the-high-kings-the-power-of-the-people-2027-tour-205133"
+  },
+  {
+    "venue": "State Theatre of Ithaca",
+    "city": "Ithaca, NY",
+    "title": "Taste of Ireland",
+    "url": "https://www.tixr.com/groups/stateofithaca/events/taste-of-ireland-207631"
+  },
+  {
+    "venue": "State Theatre of Ithaca",
+    "city": "Ithaca, NY",
+    "title": "All Things Equal",
+    "url": "https://www.tixr.com/groups/stateofithaca/events/all-things-equal-206660"
+  },
+  {
+    "venue": "State Theatre of Ithaca",
+    "city": "Ithaca, NY",
+    "title": "Blackberry Smoke: All Over the Road Tour 2027",
+    "url": "https://www.tixr.com/groups/stateofithaca/events/blackberry-smoke-all-over-the-road-tour-2027-214567"
+  },
+  {
+    "venue": "State Theatre of Ithaca",
+    "city": "Ithaca, NY",
+    "title": "Kenny Wayne Shepherd Band - Ledbetter Heights 30th Anniversary Tour",
+    "url": "https://www.tixr.com/groups/stateofithaca/events/kenny-wayne-shepherd-band-ledbetter-heights-30th-anniversary-tour-205672"
+  },
+  {
+    "venue": "State Theatre of Ithaca",
+    "city": "Ithaca, NY",
+    "title": "A Conversation with Alison Roman: Food, Life, and Other Strong Opinions",
+    "url": "https://www.tixr.com/groups/stateofithaca/events/a-conversation-with-alison-roman-food-life-and-other-strong-opinions-209701"
+  },
+  {
+    "venue": "State Theatre of Ithaca",
+    "city": "Ithaca, NY",
+    "title": "Steve Hackett: Best Of Genesis & Solo Gems Tour",
+    "url": "https://www.tixr.com/groups/stateofithaca/events/steve-hackett-best-of-genesis-solo-gems-tour-209636"
+  },
+  {
+    "venue": "State Theatre of Ithaca",
+    "city": "Ithaca, NY",
+    "title": "Copyright 2021 - Ithaca State Theatre",
+    "url": "https://stateofithaca.org/events/"
+  },
+  {
+    "venue": "State Theatre of Ithaca",
+    "city": "Ithaca, NY",
+    "title": "Increase TextIncrease Text",
+    "url": "https://stateofithaca.org/events/"
+  },
+  {
+    "venue": "State Theatre of Ithaca",
+    "city": "Ithaca, NY",
+    "title": "Decrease TextDecrease Text",
+    "url": "https://stateofithaca.org/events/"
+  },
+  {
+    "venue": "State Theatre of Ithaca",
+    "city": "Ithaca, NY",
+    "title": "GrayscaleGrayscale",
+    "url": "https://stateofithaca.org/events/"
+  },
+  {
+    "venue": "State Theatre of Ithaca",
+    "city": "Ithaca, NY",
+    "title": "High ContrastHigh Contrast",
+    "url": "https://stateofithaca.org/events/"
+  },
+  {
+    "venue": "State Theatre of Ithaca",
+    "city": "Ithaca, NY",
+    "title": "Negative ContrastNegative Contrast",
+    "url": "https://stateofithaca.org/events/"
+  },
+  {
+    "venue": "State Theatre of Ithaca",
+    "city": "Ithaca, NY",
+    "title": "Light BackgroundLight Background",
+    "url": "https://stateofithaca.org/events/"
+  },
+  {
+    "venue": "State Theatre of Ithaca",
+    "city": "Ithaca, NY",
+    "title": "Links UnderlineLinks Underline",
+    "url": "https://stateofithaca.org/events/"
+  },
+  {
+    "venue": "State Theatre of Ithaca",
+    "city": "Ithaca, NY",
+    "title": "Readable FontReadable Font",
+    "url": "https://stateofithaca.org/events/"
+  },
+  {
+    "venue": "State Theatre of Ithaca",
+    "city": "Ithaca, NY",
+    "title": "ResetReset",
+    "url": "https://stateofithaca.org/events/"
+  },
+  {
+    "venue": "CMAC",
+    "city": "Canandaigua, NY",
+    "title": "Events & Tickets",
+    "url": "https://www.cmacevents.com/events-tickets/"
+  },
+  {
+    "venue": "CMAC",
+    "city": "Canandaigua, NY",
+    "title": "CMAC Experience",
+    "url": "https://www.cmacevents.com/cmac-experience/"
+  },
+  {
+    "venue": "CMAC",
+    "city": "Canandaigua, NY",
+    "title": "Venue Info",
+    "url": "https://www.cmacevents.com/cmac-venue/"
+  },
+  {
+    "venue": "CMAC",
+    "city": "Canandaigua, NY",
+    "title": "Sponsorship",
+    "url": "https://www.cmacevents.com/sponsorship/"
+  },
+  {
+    "venue": "CMAC",
+    "city": "Canandaigua, NY",
+    "title": "FAQs",
+    "url": "https://www.cmacevents.com/faq/"
+  },
+  {
+    "venue": "CMAC",
+    "city": "Canandaigua, NY",
+    "title": "In the News",
+    "url": "https://www.cmacevents.com/in-the-news/"
+  },
+  {
+    "venue": "CMAC",
+    "city": "Canandaigua, NY",
+    "title": "About",
+    "url": "https://www.cmacevents.com/about/"
+  },
+  {
+    "venue": "CMAC",
+    "city": "Canandaigua, NY",
+    "title": "Past Artists",
+    "url": "https://www.cmacevents.com/artist-gallery/"
+  },
+  {
+    "venue": "CMAC",
+    "city": "Canandaigua, NY",
+    "title": "Contact",
+    "url": "https://www.cmacevents.com/contact/"
+  },
+  {
+    "venue": "CMAC",
+    "city": "Canandaigua, NY",
+    "title": "THE RED CLAY STRAYS",
+    "url": "https://www.cmacevents.com/event/redclaystrays/"
+  },
+  {
+    "venue": "CMAC",
+    "city": "Canandaigua, NY",
+    "title": "TEDDY SWIMS",
+    "url": "https://www.cmacevents.com/event/teddyswims/"
+  },
+  {
+    "venue": "CMAC",
+    "city": "Canandaigua, NY",
+    "title": "DARIUS RUCKER",
+    "url": "https://www.cmacevents.com/event/dariusrucker26/"
+  },
+  {
+    "venue": "CMAC",
+    "city": "Canandaigua, NY",
+    "title": "BLEACHERS",
+    "url": "https://www.cmacevents.com/event/bleachers/"
+  },
+  {
+    "venue": "CMAC",
+    "city": "Canandaigua, NY",
+    "title": "CHICAGO",
+    "url": "https://www.cmacevents.com/event/chicago26/"
+  },
+  {
+    "venue": "CMAC",
+    "city": "Canandaigua, NY",
+    "title": "JACK JOHNSON: SOLD OUT",
+    "url": "https://www.cmacevents.com/event/jackjohnson/"
+  },
+  {
+    "venue": "CMAC",
+    "city": "Canandaigua, NY",
+    "title": "RPO: Red, White, & Boom!",
+    "url": "https://www.cmacevents.com/event/redwhiteboom/"
+  },
+  {
+    "venue": "CMAC",
+    "city": "Canandaigua, NY",
+    "title": "DIERKS BENTLEY",
+    "url": "https://www.cmacevents.com/event/dierks26/"
+  },
+  {
+    "venue": "CMAC",
+    "city": "Canandaigua, NY",
+    "title": "DEATH CAB FOR CUTIE",
+    "url": "https://www.cmacevents.com/event/deathcab/"
+  },
+  {
+    "venue": "CMAC",
+    "city": "Canandaigua, NY",
+    "title": "Caamp",
+    "url": "https://www.cmacevents.com/event/caamp/"
+  },
+  {
+    "venue": "CMAC",
+    "city": "Canandaigua, NY",
+    "title": "ALISON KRAUSS & UNION STATION",
+    "url": "https://www.cmacevents.com/event/alisonkrauss/"
+  },
+  {
+    "venue": "CMAC",
+    "city": "Canandaigua, NY",
+    "title": "ELLA LANGLEY \u2014 SOLD OUT",
+    "url": "https://www.cmacevents.com/event/ellalangley/"
+  },
+  {
+    "venue": "CMAC",
+    "city": "Canandaigua, NY",
+    "title": "ZACH TOP",
+    "url": "https://www.cmacevents.com/event/zachtop/"
+  },
+  {
+    "venue": "CMAC",
+    "city": "Canandaigua, NY",
+    "title": "BLUES TRAVELER AND GIN BLOSSOMS",
+    "url": "https://www.cmacevents.com/event/bluestraveler_ginblossoms/"
+  },
+  {
+    "venue": "CMAC",
+    "city": "Canandaigua, NY",
+    "title": "JOSH GROBAN",
+    "url": "https://www.cmacevents.com/event/joshgroban/"
+  },
+  {
+    "venue": "CMAC",
+    "city": "Canandaigua, NY",
+    "title": "BRANDI CARLILE",
+    "url": "https://www.cmacevents.com/event/brandi26/"
+  },
+  {
+    "venue": "CMAC",
+    "city": "Canandaigua, NY",
+    "title": "SUBLIME",
+    "url": "https://www.cmacevents.com/event/sublime26/"
+  },
+  {
+    "venue": "CMAC",
+    "city": "Canandaigua, NY",
+    "title": "LUKE BRYAN",
+    "url": "https://www.cmacevents.com/event/lukebryan26/"
+  },
+  {
+    "venue": "CMAC",
+    "city": "Canandaigua, NY",
+    "title": "JERRY GARCIA SYMPHONIC CELEBRATION",
+    "url": "https://www.cmacevents.com/event/jgsc/"
+  },
+  {
+    "venue": "CMAC",
+    "city": "Canandaigua, NY",
+    "title": "JOHN FOGERTY AND STEVE WINWOOD",
+    "url": "https://www.cmacevents.com/event/fogerty_winwood/"
+  },
+  {
+    "venue": "CMAC",
+    "city": "Canandaigua, NY",
+    "title": "3355 Marvin Sands DriveCanandaigua, NY 14424",
+    "url": "https://www.google.com/maps/place/Cmac+Performing+Arts+Center/@42.8669256,-77.2461408,17z/data=!3m1!4b1!4m5!3m4!1s0x89d126e0f19b7b97:0x70f076c890bd8a8d!8m2!3d42.8669256!4d-77.2439521"
+  },
+  {
+    "venue": "CMAC",
+    "city": "Canandaigua, NY",
+    "title": "585-678-6938",
+    "url": "tel:585-678-6938"
+  },
+  {
+    "venue": "CMAC",
+    "city": "Canandaigua, NY",
+    "title": "[email\u00a0protected]",
+    "url": "https://www.cmacevents.com/cdn-cgi/l/email-protection"
+  }
+]
