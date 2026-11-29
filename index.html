@@ -442,13 +442,6 @@
 
     const DAYS = ["SUN", "MON", "TUE", "WED", "THU", "FRI", "SAT"];
 
-    function isDateOnlyTitle(title) {
-      if (!title) return true;
-      const clean = title.trim().toLowerCase();
-      return /^(monday|tuesday|wednesday|thursday|friday|saturday|sunday|january|february|march|april|may|june|july|august|september|october|november|december|jan|feb|mar|apr|jun|jul|aug|sep|oct|nov|dec)\b/i.test(clean)
-        && clean.length < 32;
-    }
-
     function alphaSortKey(name) {
       return name.replace(/^the\s+/i, "").trim().toLowerCase();
     }
@@ -509,11 +502,11 @@
 
     function render() {
       const root = document.getElementById("listings-root");
-      const todayIso = new Date().toISOString().slice(0, 10);
+      const now = new Date();
+      const todayIso = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
 
       const filtered = allEvents.filter(ev => {
         if (ev.date < todayIso) return false;
-        if (isDateOnlyTitle(ev.artist)) return false;
         if (selectedRegion !== "ALL" && ev.region !== selectedRegion) return false;
         if (onlyFavorites && !favorites.has(ev.venue_id)) return false;
         if (onlyNew && !ev.is_new) return false;
@@ -623,7 +616,7 @@
         allEvents = data.events || [];
         const updatedDate = data.updated_at ? new Date(data.updated_at).toLocaleDateString() : "TODAY";
         const activeVenueCount = new Set(
-          allEvents.filter(e => !isDateOnlyTitle(e.artist)).map(e => e.venue_id)
+          allEvents.map(e => e.venue_id)
         ).size;
         statusEl.textContent = `LAST UPDATED: ${updatedDate} — ${activeVenueCount} ACTIVE VENUES`;
         render();
