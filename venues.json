@@ -4,8 +4,11 @@
     "name": "Water Street Music Hall",
     "city": "Rochester, NY",
     "region": "ROC",
-    "calendar_url": "https://www.eventbrite.com/d/ny--rochester/water-street-music-hall/",
-    "parser": "generic",
+    "calendar_url": "https://www.rocentevents.com/events/",
+    "linkcards": {
+      "link": "a[href*='/event/']",
+      "venue_filter": "Water Street Music Hall"
+    },
     "active": true
   },
   {
@@ -14,7 +17,9 @@
     "city": "Rochester, NY",
     "region": "ROC",
     "calendar_url": "https://www.anthologylive.com/shows",
-    "parser": "webflow_anthology",
+    "linkcards": {
+      "link": "a[href*='/shows/']"
+    },
     "active": true
   },
   {
@@ -23,7 +28,6 @@
     "city": "Fairport, NY",
     "region": "ROC",
     "calendar_url": "https://ironsmokedistillery.com/calendar/",
-    "parser": "generic",
     "active": true
   },
   {
@@ -32,8 +36,7 @@
     "city": "Rochester, NY",
     "region": "ROC",
     "calendar_url": "https://www.eventbrite.com/d/ny--rochester/photo-city-music-hall/",
-    "parser": "generic",
-    "active": true
+    "active": false
   },
   {
     "id": "montage-roc",
@@ -41,7 +44,10 @@
     "city": "Rochester, NY",
     "region": "ROC",
     "calendar_url": "https://www.rocentevents.com/events/",
-    "parser": "generic",
+    "linkcards": {
+      "link": "a[href*='/event/']",
+      "venue_filter": "Montage Music Hall"
+    },
     "active": true
   },
   {
@@ -50,7 +56,6 @@
     "city": "Rochester, NY",
     "region": "ROC",
     "calendar_url": "https://threeheadsbrewing.com/events/",
-    "parser": "generic",
     "active": true
   },
   {
@@ -59,7 +64,6 @@
     "city": "Rochester, NY",
     "region": "ROC",
     "calendar_url": "https://rbtl.org/events/",
-    "parser": "generic",
     "active": true
   },
   {
@@ -68,7 +72,6 @@
     "city": "Rochester, NY",
     "region": "ROC",
     "calendar_url": "https://lovincup.com/events/",
-    "parser": "generic",
     "active": true
   },
   {
@@ -77,7 +80,6 @@
     "city": "Rochester, NY",
     "region": "ROC",
     "calendar_url": "https://www.ticketweb.com/venue/the-bug-jar-rochester-ny/163365",
-    "parser": "generic",
     "active": true
   },
   {
@@ -86,7 +88,6 @@
     "city": "Buffalo, NY",
     "region": "BUF",
     "calendar_url": "https://www.babevillebuffalo.com/events/",
-    "parser": "generic",
     "active": true
   },
   {
@@ -95,7 +96,6 @@
     "city": "Buffalo, NY",
     "region": "BUF",
     "calendar_url": "https://buffaloironworks.com/events/",
-    "parser": "generic",
     "active": true
   },
   {
@@ -104,7 +104,6 @@
     "city": "Buffalo, NY",
     "region": "BUF",
     "calendar_url": "https://www.electriccitybuffalo.com/events/",
-    "parser": "generic",
     "active": true
   },
   {
@@ -113,7 +112,6 @@
     "city": "Syracuse, NY",
     "region": "SYR",
     "calendar_url": "https://www.funknwaffles.com/events/",
-    "parser": "generic",
     "active": true
   },
   {
@@ -122,7 +120,6 @@
     "city": "Homer, NY",
     "region": "HOMER / FINGER LAKES",
     "calendar_url": "https://www.center4art.org/concerts-events-calendar/",
-    "parser": "generic",
     "active": true
   },
   {
@@ -131,7 +128,6 @@
     "city": "Ithaca, NY",
     "region": "HOMER / FINGER LAKES",
     "calendar_url": "https://stateofithaca.org/events/",
-    "parser": "generic",
     "active": true
   },
   {
@@ -140,7 +136,6 @@
     "city": "Canandaigua, NY",
     "region": "HOMER / FINGER LAKES",
     "calendar_url": "https://www.cmacevents.com/events",
-    "parser": "generic",
     "active": true
   }
 ]
