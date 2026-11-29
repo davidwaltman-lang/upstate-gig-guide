@@ -8,6 +8,143 @@
     "parser": "generic",
     "active": true
   },
+  [
+  {
+    "id": "water-street-roc",
+    "name": "Water Street Music Hall",
+    "city": "Rochester, NY",
+    "region": "ROC",
+    "calendar_url": "https://www.eventbrite.com/d/ny--rochester/water-street-music-hall/",
+    "parser": "generic",
+    "active": true
+  },
+  {
+    "id": "anthology-roc",
+    "name": "Anthology",
+    "city": "Rochester, NY",
+    "region": "ROC",
+    "calendar_url": "https://www.anthologylive.com/shows",
+    "parser": "webflow_anthology",
+    "active": true
+  },
+  {
+    "id": "iron-smoke-roc",
+    "name": "Iron Smoke Distillery",
+    "city": "Fairport, NY",
+    "region": "ROC",
+    "calendar_url": "https://ironsmokedistillery.com/calendar/",
+    "parser": "generic",
+    "active": true
+  },
+  {
+    "id": "photo-city-roc",
+    "name": "Photo City Music Hall",
+    "city": "Rochester, NY",
+    "region": "ROC",
+    "calendar_url": "https://www.eventbrite.com/d/ny--rochester/photo-city-music-hall/",
+    "parser": "generic",
+    "active": true
+  },
+  {
+    "id": "montage-roc",
+    "name": "The Montage Music Hall",
+    "city": "Rochester, NY",
+    "region": "ROC",
+    "calendar_url": "https://www.rocentevents.com/events/",
+    "parser": "generic",
+    "active": true
+  },
+  {
+    "id": "three-heads-roc",
+    "name": "Three Heads Brewing",
+    "city": "Rochester, NY",
+    "region": "ROC",
+    "calendar_url": "https://threeheadsbrewing.com/events/",
+    "parser": "generic",
+    "active": true
+  },
+  {
+    "id": "lovin-cup-roc",
+    "name": "Lovin' Cup",
+    "city": "Rochester, NY",
+    "region": "ROC",
+    "calendar_url": "https://lovincup.com/events/",
+    "parser": "generic",
+    "active": true
+  },
+  {
+    "id": "bug-jar-roc",
+    "name": "The Bug Jar",
+    "city": "Rochester, NY",
+    "region": "ROC",
+    "calendar_url": "https://www.ticketweb.com/venue/the-bug-jar-rochester-ny/163365",
+    "parser": "generic",
+    "active": true
+  },
+  {
+    "id": "babeville-buf",
+    "name": "Babeville (Asbury Hall)",
+    "city": "Buffalo, NY",
+    "region": "BUF",
+    "calendar_url": "https://www.babevillebuffalo.com/events/",
+    "parser": "generic",
+    "active": true
+  },
+  {
+    "id": "iron-works-buf",
+    "name": "Buffalo Iron Works",
+    "city": "Buffalo, NY",
+    "region": "BUF",
+    "calendar_url": "https://buffaloironworks.com/events/",
+    "parser": "generic",
+    "active": true
+  },
+  {
+    "id": "electric-city-buf",
+    "name": "Electric City",
+    "city": "Buffalo, NY",
+    "region": "BUF",
+    "calendar_url": "https://www.electriccitybuffalo.com/events/",
+    "parser": "generic",
+    "active": true
+  },
+  {
+    "id": "funk-n-waffles-syr",
+    "name": "Funk 'n Waffles",
+    "city": "Syracuse, NY",
+    "region": "SYR",
+    "calendar_url": "https://www.funknwaffles.com/events/",
+    "parser": "generic",
+    "active": true
+  },
+  {
+    "id": "homer-center",
+    "name": "Center for the Arts of Homer",
+    "city": "Homer, NY",
+    "region": "HOMER / FINGER LAKES",
+    "calendar_url": "https://www.center4art.org/concerts-events-calendar/",
+    "parser": "generic",
+    "active": true
+  },
+  {
+    "id": "state-theatre-ithaca",
+    "name": "State Theatre of Ithaca",
+    "city": "Ithaca, NY",
+    "region": "HOMER / FINGER LAKES",
+    "calendar_url": "https://stateofithaca.org/events/",
+    "parser": "generic",
+    "active": true
+  },
+  {
+    "id": "cmac-canandaigua",
+    "name": "CMAC",
+    "city": "Canandaigua, NY",
+    "region": "HOMER / FINGER LAKES",
+    "calendar_url": "https://www.cmacevents.com/events",
+    "parser": "generic",
+    "active": true
+  }
+]
   {
     "id": "anthology-roc",
     "name": "Anthology",
