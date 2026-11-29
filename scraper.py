@@ -35,7 +35,7 @@ def is_valid_title(title: str) -> bool:
     if clean.lower() in NOISE_TITLES:
         return False
     
-    # Reject strings that are just calendar dates
+    # Strictly reject strings that are just calendar dates
     lower_clean = clean.lower()
     date_words = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday", 
                   "january", "february", "march", "april", "may", "june", "july", "august", 
@@ -89,26 +89,61 @@ def build_event(venue: dict, date_iso: str, title: str, ticket_url: str) -> dict
         "sold_out": "SOLD OUT" in clean_title.upper()
     }
 
-def extract_ticketweb_events(soup: BeautifulSoup, venue: dict) -> list[dict]:
+def extract_bugjar_events(soup: BeautifulSoup, venue: dict) -> list[dict]:
     found = []
     seen = set()
-    # TicketWeb specific event row structure
-    for item in soup.select(".tw-event-item, [class*='event-item'], article"):
+    # Target Bug Jar's specific article/post containers
+    for item in soup.select("article, .post, .event, div"):
         text = item.get_text(" | ", strip=True)
         date_iso = infer_iso_date(text)
         if not date_iso:
             continue
         
-        # Specifically target TicketWeb's artist name element class if present
-        title_el = item.select_one(".tw-name, .event-name, h3, h4, a[href*='event']")
-        if not title_el:
-            continue
-            
-        title = title_el.get_text(" ", strip=True)
-        if not is_valid_title(title):
+        # Gather all text elements in this block, filtering out dates and noise
+        candidates = []
+        for el in item.find_all(["h2", "h3", "h4", "a", "p", "strong"]):
+            t_text = el.get_text(" ", strip=True)
+            if is_valid_title(t_text) and not infer_iso_date(t_text):
+                candidates.append(t_text)
+                
+        # Pick the best valid title candidate that isn't a date string
+        title = ""
+        for c in candidates:
+            if len(c) > 3 and not any(day in c.lower() for day in ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"]):
+                title = c
+                break
+                
+        if not title:
             continue
 
         link = item.find("a", href=True)
+        ticket_url = link["href"] if link else venue["calendar_url"]
+
+        key = (date_iso, title.lower())
+        if key not in seen:
+            seen.add(key)
+            found.append(build_event(venue, date_iso, title, ticket_url))
+    return found
+
+def extract_generic_cards(soup: BeautifulSoup, venue: dict) -> list[dict]:
+    found = []
+    seen = set()
+    for card in soup.select("article, .event, .show, .concert, [class*='event'], [class*='show'], div"):
+        text = card.get_text(" | ", strip=True)
+        if len(text) < 10 or len(text) > 800:
+            continue
+        date_iso = infer_iso_date(text)
+        if not date_iso:
+            continue
+
+        heading = card.find(["h1", "h2", "h3", "h4", "strong"])
+        if not heading:
+            continue
+        title = heading.get_text(" ", strip=True)
+        if not is_valid_title(title):
+            continue
+
+        link = card.find("a", href=re.compile(r"ticket|eventbrite|etix|tixr|show|event", re.I)) or card.find("a", href=True)
         ticket_url = link["href"] if link else venue["calendar_url"]
 
         key = (date_iso, title.lower())
@@ -125,30 +160,12 @@ def scrape_venue(venue: dict) -> list[dict]:
         soup = BeautifulSoup(resp.text, "html.parser")
 
         found = []
-        if "ticketweb.com" in venue["calendar_url"]:
-            found = extract_ticketweb_events(soup, venue)
+        if venue["id"] == "bug-jar-roc":
+            found = extract_bugjar_events(soup, venue)
             
         if not found:
-            # Generic fallback for other venues
-            selectors = ["article", ".event-item", "[class*='event']", "li", "div"]
-            for item in soup.select(", ".join(selectors)):
-                text = item.get_text(" | ", strip=True)
-                date_iso = infer_iso_date(text)
-                if not date_iso:
-                    continue
-                title_el = item.find(["h3", "h4", "strong", "a"])
-                if not title_el:
-                    continue
-                title = title_el.get_text(" ", strip=True)
-                if not is_valid_title(title):
-                    continue
-                link = item.find("a", href=True)
-                ticket_url = link["href"] if link else venue["calendar_url"]
-                key = (date_iso, title.lower())
-                if key not in seen if 'seen' in locals() else set():
-                    pass
-                found.append(build_event(venue, date_iso, title, ticket_url))
-
+            found = extract_generic_cards(soup, venue)
+            
         return found
     except Exception as exc:
         print(f"[WARN] Failed scraping {venue['name']}: {exc}")
