@@ -56,7 +56,11 @@
     "city": "Rochester, NY",
     "region": "ROC",
     "calendar_url": "https://threeheadsbrewing.com/events/",
-    "active": true
+    "active": true,
+    "css": {
+      "item": "h2",
+      "strip_date": true
+    }
   },
   {
     "id": "auditorium-theatre-roc",
@@ -88,7 +92,12 @@
     "city": "Buffalo, NY",
     "region": "BUF",
     "calendar_url": "https://www.babevillebuffalo.com/events/",
-    "active": true
+    "active": true,
+    "linkcards": {
+      "link": "a[href*='/events/']"
+    },
+    "page_param": "pno",
+    "max_pages": 4
   },
   {
     "id": "iron-works-buf",
@@ -112,7 +121,10 @@
     "city": "Syracuse, NY",
     "region": "SYR",
     "calendar_url": "https://www.funknwaffles.com/events/",
-    "active": true
+    "active": true,
+    "linkcards": {
+      "link": "a[href*='ticketweb.com/event/']"
+    }
   },
   {
     "id": "homer-center",
@@ -136,6 +148,10 @@
     "city": "Canandaigua, NY",
     "region": "HOMER / FINGER LAKES",
     "calendar_url": "https://www.cmacevents.com/events",
-    "active": true
+    "active": true,
+    "linkcards": {
+      "link": "a[href*='/event/']",
+      "stop_at": "Past Events"
+    }
   }
 ]
