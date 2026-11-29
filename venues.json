@@ -54,11 +54,11 @@
     "active": true
   },
   {
-    "id": "kodak-center-roc",
-    "name": "Kodak Center",
+    "id": "auditorium-theatre-roc",
+    "name": "West Herr Auditorium Theatre",
     "city": "Rochester, NY",
     "region": "ROC",
-    "calendar_url": "https://www.kodakcenter.com/events/concerts",
+    "calendar_url": "https://rbtl.org/events/",
     "parser": "generic",
     "active": true
   },
