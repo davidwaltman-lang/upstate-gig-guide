@@ -3,7 +3,6 @@ import requests
 from bs4 import BeautifulSoup
 from urllib.parse import urljoin
 
-# Standard browser headers to prevent 403 Forbidden blocks across all venues
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
 }
@@ -26,35 +25,40 @@ def scrape_generic(venue):
             return events
         
         soup = BeautifulSoup(response.text, "html.parser")
+        seen_titles = set()
         
-        # Look for event cards or list containers
-        for item in soup.find_all(['article', 'div', 'li'], class_=lambda c: c and any(k in c.lower() for k in ['event', 'show', 'gig', 'concert', 'item'])):
-            title_tag = item.find(['h2', 'h3', 'h4', 'a'])
-            if title_tag:
-                title = title_tag.get_text(strip=True)
-                link_tag = item.find('a', href=True) or (title_tag if title_tag.name == 'a' else None)
-                link = urljoin(url, link_tag['href']) if link_tag and link_tag.has_attr('href') else url
+        # Look for anchor tags that look like event links or headings
+        for tag in soup.find_all(['a', 'h2', 'h3', 'h4']):
+            text = tag.get_text(strip=True)
+            if not text or len(text) < 3:
+                continue
                 
-                if title and len(title) > 2 and title.lower() not in ['tickets', 'buy tickets', 'more info']:
-                    events.append({
-                        "venue": venue["name"],
-                        "city": venue["city"],
-                        "title": title,
-                        "url": link
-                    })
+            # Filter out common UI boilerplate text
+            skip_words = ['tickets', 'buy tickets', 'calendar', 'home', 'contact', 'menu', 'about', 'faq', 'privacy', 'terms']
+            if text.lower() in skip_words:
+                continue
+                
+            # If it's a link, try to grab its href
+            link = url
+            if tag.name == 'a' and tag.has_attr('href'):
+                link = urljoin(url, tag['href'])
+            elif tag.find_parent('a', href=True):
+                link = urljoin(url, tag.find_parent('a')['href'])
+
+            if text not in seen_titles:
+                seen_titles.add(text)
+                events.append({
+                    "venue": venue["name"],
+                    "city": venue["city"],
+                    "title": text,
+                    "url": link
+                })
         
-        # Deduplicate events by title for this venue
-        unique_events = {e['title']: e for e in events}.values()
-        results = list(unique_events)
-        print(f"[INFO] {venue['name']}: {len(results)} events parsed")
-        return results
+        print(f"[INFO] {venue['name']}: {len(events)} events parsed")
+        return events
     except Exception as e:
         print(f"[WARN] Failed scraping {venue['name']}: {e}")
         return []
-
-def scrape_custom_venue_a(venue):
-    # Placeholder if a specific venue needs bespoke BeautifulSoup rules later
-    return scrape_generic(venue)
 
 def main():
     venues = load_venues()
@@ -63,18 +67,9 @@ def main():
     for venue in venues:
         if not venue.get("active", True):
             continue
-            
-        parser_type = venue.get("parser", "generic")
-        
-        # Route to specific parsers based on venues.json config
-        if parser_type == "custom_a":
-            venue_events = scrape_custom_venue_a(venue)
-        else:
-            venue_events = scrape_generic(venue)
-            
+        venue_events = scrape_generic(venue)
         all_events.extend(venue_events)
             
-    # Save output to events.json
     with open("events.json", "w") as f:
         json.dump(all_events, f, indent=2)
         
