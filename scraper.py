@@ -10,54 +10,63 @@ HEADERS = {
 def load_venues():
     try:
         with open("venues.json", "r") as f:
-            return json.load(f)
+            venues = json.load(f)
+            print(f"[INFO] Loaded {len(venues)} venues from venues.json")
+            return venues
     except Exception as e:
         print(f"[ERROR] Could not load venues.json: {e}")
         return []
 
-def scrape_generic(venue):
+def scrape_venue(venue):
     events = []
-    url = venue["calendar_url"]
+    url = venue.get("calendar_url")
+    name = venue.get("name", "Unknown Venue")
+    
+    if not url:
+        print(f"[WARN] Venue '{name}' has no calendar_url")
+        return events
+
     try:
+        print(f"[DEBUG] Fetching {name} at {url}...")
         response = requests.get(url, headers=HEADERS, timeout=15)
+        print(f"[DEBUG] {name} status code: {response.status_code}, HTML length: {len(response.text)}")
+        
         if response.status_code != 200:
-            print(f"[WARN] Failed scraping {venue['name']}: Status {response.status_code}")
+            print(f"[WARN] Failed scraping {name}: Status {response.status_code}")
             return events
         
         soup = BeautifulSoup(response.text, "html.parser")
-        seen_titles = set()
         
-        # Look for anchor tags that look like event links or headings
-        for tag in soup.find_all(['a', 'h2', 'h3', 'h4']):
-            text = tag.get_text(strip=True)
-            if not text or len(text) < 3:
-                continue
+        # Grab all links on the page as a baseline test
+        links = soup.find_all('a', href=True)
+        print(f"[DEBUG] Found {len(links)} total links on {name} page")
+        
+        for a in links:
+            text = a.get_text(strip=True)
+            href = a['href']
+            
+            # Look for anything with event-like keywords or reasonable length
+            if text and len(text) > 4:
+                skip_words = ['home', 'about', 'contact', 'menu', 'privacy', 'terms', 'calendar', 'tickets']
+                if text.lower() in skip_words:
+                    continue
                 
-            # Filter out common UI boilerplate text
-            skip_words = ['tickets', 'buy tickets', 'calendar', 'home', 'contact', 'menu', 'about', 'faq', 'privacy', 'terms']
-            if text.lower() in skip_words:
-                continue
-                
-            # If it's a link, try to grab its href
-            link = url
-            if tag.name == 'a' and tag.has_attr('href'):
-                link = urljoin(url, tag['href'])
-            elif tag.find_parent('a', href=True):
-                link = urljoin(url, tag.find_parent('a')['href'])
-
-            if text not in seen_titles:
-                seen_titles.add(text)
+                event_url = urljoin(url, href)
                 events.append({
-                    "venue": venue["name"],
-                    "city": venue["city"],
+                    "venue": name,
+                    "city": venue.get("city", "Rochester, NY"),
                     "title": text,
-                    "url": link
+                    "url": event_url
                 })
         
-        print(f"[INFO] {venue['name']}: {len(events)} events parsed")
-        return events
+        # Deduplicate by title
+        unique = {e['title']: e for e in events}.values()
+        results = list(unique)
+        print(f"[INFO] {name}: Successfully parsed {len(results)} events")
+        return results
+
     except Exception as e:
-        print(f"[WARN] Failed scraping {venue['name']}: {e}")
+        print(f"[ERROR] Exception while scraping {name}: {e}")
         return []
 
 def main():
@@ -66,14 +75,15 @@ def main():
     
     for venue in venues:
         if not venue.get("active", True):
+            print(f"[INFO] Skipping inactive venue: {venue.get('name')}")
             continue
-        venue_events = scrape_generic(venue)
+        venue_events = scrape_venue(venue)
         all_events.extend(venue_events)
             
     with open("events.json", "w") as f:
         json.dump(all_events, f, indent=2)
         
-    print(f"[DONE] Saved {len(all_events)} active shows across all venues.")
+    print(f"[DONE] Total saved events: {len(all_events)}")
 
 if __name__ == "__main__":
     main()
