@@ -13,13 +13,16 @@ first one that yields valid events:
                (best for sites with no structured data). Config:
                "linkcards": {"link": "a[href*='/event/']", "venue_filter": "Montage Music Hall"}
 
+    linkcards options: "stop_at": "Past Events" (ignore links after that heading)
+
 Debug a venue:  python scrape_events.py --inspect <venue-id>
 
 Optional per-venue keys in venues.json:
   "method": "tribe" | "jsonld" | "html" | "css"     (force one source)
   "api_url": "https://.../wp-json/tribe/events/v1/events"
   "css": {"item": ".card", "title": "h3", "date": "time", "link": "a",
-          "strip_date": true}
+          "strip_date": true}     ("title" may be omitted when the item itself is the title)
+  "page_param": "pno", "max_pages": 4    (also fetch ?pno=2, ?pno=3... for css/linkcards)
 
 If a venue returns nothing, its events from the previous events.json are kept
 so a broken site never makes a venue vanish. A per-venue report is written to
@@ -63,7 +66,10 @@ TEXT_DATE = re.compile(
     rf"\b({MONTHS})(?![a-z])\.?\s*(\d{{1,2}})(?:st|nd|rd|th)?(?!\d)(?:,?\s*(\d{{4}}))?", re.I)
 NUM_DATE = re.compile(r"\b(\d{1,2})/(\d{1,2})(?:/(\d{2,4}))?\b")
 WALLCLOCK = re.compile(r"(\d{4})-(\d{2})-(\d{2})(?:[T ](\d{2}):(\d{2}))?")
-DOW_PREFIX = re.compile(r"^(?:mon|tue|tues|wed|thu|thur|thurs|fri|sat|sun)[a-z]*\.?[\s,.\-–:]*", re.I)
+WEEKDAYS = r"(?:mon(?:day)?|tue(?:s(?:day)?)?|wed(?:nesday)?|thu(?:r(?:s(?:day)?)?)?|fri(?:day)?|sat(?:urday)?|sun(?:day)?)"
+WEEKDAY_BEFORE = re.compile(rf"\b({WEEKDAYS})\b\.?,?\s*$", re.I)
+STRIP_DATE = re.compile(rf"(?:\b{WEEKDAYS}\b\.?,?\s*)?{TEXT_DATE.pattern}", re.I)
+WEEKDAY_NUM = {"mon": 0, "tue": 1, "wed": 2, "thu": 3, "fri": 4, "sat": 5, "sun": 6}
 
 
 # ----------------------------------------------------------------- helpers
@@ -105,10 +111,31 @@ def _infer(month, day, year, today):
         return None
 
 
+def _infer_weekday(month, day, weekday, today):
+    """Year whose month/day falls on this weekday, nearest to today."""
+    best = None
+    for y in (today.year - 1, today.year, today.year + 1):
+        try:
+            c = date(y, month, day)
+        except ValueError:
+            continue
+        if c.weekday() == weekday and (best is None or abs((c - today).days) < abs((best - today).days)):
+            best = c
+    return best
+
+
 def parse_text_date(text, today):
-    m = TEXT_DATE.search(text or "")
+    text = text or ""
+    m = TEXT_DATE.search(text)
     if m:
-        return _infer(MONTH_NUM[m.group(1)[:3].lower()], int(m.group(2)), m.group(3), today)
+        month, day = MONTH_NUM[m.group(1)[:3].lower()], int(m.group(2))
+        if not m.group(3):
+            w = WEEKDAY_BEFORE.search(text[max(0, m.start() - 12):m.start()])
+            if w:
+                d = _infer_weekday(month, day, WEEKDAY_NUM[w.group(1)[:3].lower()], today)
+                if d:
+                    return d
+        return _infer(month, day, m.group(3), today)
     m = NUM_DATE.search(text or "")
     if m:
         return _infer(int(m.group(1)), int(m.group(2)), m.group(3), today)
@@ -221,7 +248,8 @@ def scrape_html(soup, base):
 def scrape_css(venue, soup, base, today):
     cfg, out = venue["css"], []
     for item in soup.select(cfg["item"]):
-        t = item.select_one(cfg["title"])
+        sel_t = cfg.get("title")
+        t = item if not sel_t or sel_t == "self" else item.select_one(sel_t)
         if t is None:
             continue
         title = t.get_text(" ", strip=True)
@@ -236,8 +264,8 @@ def scrape_css(venue, soup, base, today):
         else:
             d = parse_text_date(item.get_text(" ", strip=True), today)
         if cfg.get("strip_date"):
-            title = DOW_PREFIX.sub("", TEXT_DATE.sub("", title, count=1).strip())
-            title = re.sub(r"^[\s.,:\-–]+", "", title)
+            title = STRIP_DATE.sub("", title, count=1)
+            title = re.sub(r"^[\s.,:\-–|]+|[\s.,:\-–|]+$", "", title)
         link = item.select_one(cfg["link"]) if cfg.get("link") else (t if t.name == "a" else item)
         out.append((title, d, tm, href(link, base)))
     return out
@@ -300,7 +328,15 @@ def scrape_linkcards(venue, soup, base, today):
     sel = cfg["link"]
     flt = (cfg.get("venue_filter") or venue.get("venue_filter") or "").lower()
     out, seen = [], set()
-    for a in soup.select(sel):
+    anchors = soup.select(sel)
+    stop = (cfg.get("stop_at") or "").lower()
+    if stop:  # ignore everything after a heading such as "Past Events"
+        marker = soup.find(lambda t: t.name in ("h1", "h2", "h3", "h4", "h5", "h6")
+                           and clean_text(t.get_text(" ")).lower().startswith(stop))
+        if marker is not None:
+            before = {id(x) for x in marker.find_all_previous()}
+            anchors = [a for a in anchors if id(a) in before]
+    for a in anchors:
         card = find_card(a, sel, today)
         if card is None or id(card) in seen:
             continue
@@ -391,10 +427,21 @@ def run_method(method, venue, cache, today):
         return scrape_jsonld(soup, base)
     if method == "html":
         return scrape_html(soup, base)
-    if method == "css":
-        return scrape_css(venue, soup, base, today)
-    if method == "linkcards":
-        return scrape_linkcards(venue, soup, base, today)
+    if method in ("css", "linkcards"):
+        scraper = scrape_css if method == "css" else scrape_linkcards
+        rows = scraper(venue, soup, base, today)
+        param = venue.get("page_param")
+        for n in range(2, venue.get("max_pages", 5) + 1) if param else []:
+            url = f"{base}{'&' if '?' in base else '?'}{param}={n}"
+            try:
+                page = BeautifulSoup(decode(fetch(url)), "html.parser")
+            except Exception:
+                break
+            new = [r for r in scraper(venue, page, base, today) if r not in rows]
+            if not new:
+                break
+            rows.extend(new)
+        return rows
     raise ValueError(f"unknown method {method!r}")
 
 
