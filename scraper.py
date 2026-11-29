@@ -35,7 +35,6 @@ def is_valid_title(title: str) -> bool:
     if clean.lower() in NOISE_TITLES:
         return False
     
-    # ULTIMATE SAFEGUARD: If the title itself is just a date format, reject it completely
     lower = clean.lower()
     date_patterns = [
         r"^(monday|tuesday|wednesday|thursday|friday|saturday|sunday)",
@@ -46,15 +45,6 @@ def is_valid_title(title: str) -> bool:
     if any(re.search(pat, lower) for pat in date_patterns):
         return False
         
-    return True
-    
-    # Strictly reject strings that are just calendar dates
-    lower_clean = clean.lower()
-    date_words = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday", 
-                  "january", "february", "march", "april", "may", "june", "july", "august", 
-                  "september", "october", "november", "december"]
-    if any(day in lower_clean for day in ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"]) and any(month in lower_clean for month in date_words):
-        return False
     return True
 
 def infer_iso_date(text: str) -> str | None:
@@ -102,24 +92,70 @@ def build_event(venue: dict, date_iso: str, title: str, ticket_url: str) -> dict
         "sold_out": "SOLD OUT" in clean_title.upper()
     }
 
+def extract_eventbrite_events(soup: BeautifulSoup, venue: dict) -> list[dict]:
+    found = []
+    seen = set()
+    # Eventbrite search results use specific card structures and JSON-LD blocks
+    for script in soup.find_all("script", type="application/ld+json"):
+        try:
+            data = json.loads(script.string or "")
+            items = data if isinstance(data, list) else [data]
+            for item in items:
+                if item.get("@type") == "ItemList" and "itemListElement" in item:
+                    for element in item["itemListElement"]:
+                        ev = element.get("item", {})
+                        if ev.get("@type") == "Event":
+                            name = ev.get("name")
+                            start_date = ev.get("startDate")
+                            url = ev.get("url")
+                            if name and start_date:
+                                date_iso = start_date[:10]
+                                if is_valid_title(name):
+                                    key = (date_iso, name.lower())
+                                    if key not in seen:
+                                        seen.add(key)
+                                        found.append(build_event(venue, date_iso, name, url))
+        except Exception:
+            continue
+
+    # Fallback HTML scan for Eventbrite listing cards if JSON-LD is empty
+    if not found:
+        for card in soup.select("div[class*='event-card'], article, div.search-main-content__events-list > div"):
+            text = card.get_text(" | ", strip=True)
+            date_iso = infer_iso_date(text)
+            if not date_iso:
+                continue
+            heading = card.find(["h2", "h3", "h4", "a"])
+            if not heading:
+                continue
+            title = heading.get_text(" ", strip=True)
+            if not is_valid_title(title):
+                continue
+            link = card.find("a", href=True)
+            ticket_url = link["href"] if link else venue["calendar_url"]
+
+            key = (date_iso, title.lower())
+            if key not in seen:
+                seen.add(key)
+                found.append(build_event(venue, date_iso, title, ticket_url))
+                
+    return found
+
 def extract_bugjar_events(soup: BeautifulSoup, venue: dict) -> list[dict]:
     found = []
     seen = set()
-    # Target Bug Jar's specific article/post containers
     for item in soup.select("article, .post, .event, div"):
         text = item.get_text(" | ", strip=True)
         date_iso = infer_iso_date(text)
         if not date_iso:
             continue
         
-        # Gather all text elements in this block, filtering out dates and noise
         candidates = []
         for el in item.find_all(["h2", "h3", "h4", "a", "p", "strong"]):
             t_text = el.get_text(" ", strip=True)
             if is_valid_title(t_text) and not infer_iso_date(t_text):
                 candidates.append(t_text)
                 
-        # Pick the best valid title candidate that isn't a date string
         title = ""
         for c in candidates:
             if len(c) > 3 and not any(day in c.lower() for day in ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"]):
@@ -173,7 +209,9 @@ def scrape_venue(venue: dict) -> list[dict]:
         soup = BeautifulSoup(resp.text, "html.parser")
 
         found = []
-        if venue["id"] == "bug-jar-roc":
+        if venue["id"] in ["water-street-roc", "photo-city-roc"]:
+            found = extract_eventbrite_events(soup, venue)
+        elif venue["id"] == "bug-jar-roc":
             found = extract_bugjar_events(soup, venue)
             
         if not found:
