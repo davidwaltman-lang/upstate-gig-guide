@@ -68,7 +68,8 @@
     "city": "Rochester, NY",
     "region": "ROC",
     "calendar_url": "https://rbtl.org/events/",
-    "active": true
+    "active": false,
+    "note": "rbtl.org returns 403 to scripts. Needs another source (e.g. Ticketmaster API)."
   },
   {
     "id": "lovin-cup-roc",
@@ -84,7 +85,8 @@
     "city": "Rochester, NY",
     "region": "ROC",
     "calendar_url": "https://www.ticketweb.com/venue/the-bug-jar-rochester-ny/163365",
-    "active": true
+    "active": true,
+    "note": "TicketWeb works from a home connection but blocks GitHub's servers (HTTP 530)."
   },
   {
     "id": "babeville-buf",
@@ -113,7 +115,8 @@
     "city": "Buffalo, NY",
     "region": "BUF",
     "calendar_url": "https://www.electriccitybuffalo.com/events/",
-    "active": true
+    "active": false,
+    "note": "Old domain is parked. Tickets are on AXS, which returns 403 to scripts."
   },
   {
     "id": "funk-n-waffles-syr",
@@ -132,7 +135,8 @@
     "city": "Homer, NY",
     "region": "HOMER / FINGER LAKES",
     "calendar_url": "https://www.center4art.org/concerts-events-calendar/",
-    "active": true
+    "active": false,
+    "note": "Site drops script connections; tickets are on Tixr, which returns 403."
   },
   {
     "id": "state-theatre-ithaca",
