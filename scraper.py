@@ -21,6 +21,8 @@ Test any address: python scrape_events.py --inspect https://example.com/events
 Optional per-venue keys in venues.json:
   "method": "tribe" | "jsonld" | "html" | "css"     (force one source)
   "api_url": "https://.../wp-json/tribe/events/v1/events"
+  "ticketmaster": {"venue_id": "KovZ...", "classification": "music"}   (needs env TICKETMASTER_API_KEY;
+                    find ids with: python scrape_events.py --find-venue "History" CA)
   "calendar_id": "abc123@group.calendar.google.com"   (public Google Calendar; or "ical_url": "https://.../x.ics")
   "exclude": ["trivia", "open mic"]     (skip titles containing any of these words)
   "css": {"item": ".card", "title": "h3", "date": "time", "link": "a",
@@ -33,6 +35,7 @@ scrape_report.json.
 """
 import html
 import json
+import os
 import re
 import sys
 from datetime import date, datetime, timedelta, timezone
@@ -358,6 +361,72 @@ def scrape_ical(venue, today):
     return out
 
 
+TM_BASE = "https://app.ticketmaster.com/discovery/v2"
+
+
+def _tm_get(path, params):
+    """Ticketmaster call that never leaks the API key into error messages/logs."""
+    try:
+        r = requests.get(f"{TM_BASE}/{path}", params=params, headers=HEADERS, timeout=TIMEOUT)
+        r.raise_for_status()
+        return r.json()
+    except requests.HTTPError as e:
+        raise ValueError(f"Ticketmaster API HTTP {e.response.status_code}") from None
+    except (requests.RequestException, ValueError) as e:
+        raise ValueError(f"Ticketmaster request failed ({type(e).__name__})") from None
+
+
+def scrape_ticketmaster(venue, today):
+    """Ticketmaster Discovery API. Needs env var TICKETMASTER_API_KEY.
+    Config: "ticketmaster": {"venue_id": "KovZ...", "classification": "music"}"""
+    key = os.environ.get("TICKETMASTER_API_KEY")
+    if not key:
+        raise ValueError("TICKETMASTER_API_KEY is not set")
+    cfg = venue["ticketmaster"]
+    params = {"apikey": key, "venueId": cfg["venue_id"], "size": 200, "sort": "date,asc",
+              "startDateTime": today.isoformat() + "T00:00:00Z", "page": 0}
+    if cfg.get("classification"):
+        params["classificationName"] = cfg["classification"]
+    out = []
+    for _ in range(5):
+        data = _tm_get("events.json", params)
+        for ev in (data.get("_embedded") or {}).get("events", []):
+            dates = ev.get("dates") or {}
+            start = dates.get("start") or {}
+            if (dates.get("status") or {}).get("code", "").lower() in ("cancelled", "canceled", "postponed"):
+                continue
+            if start.get("dateTBA") or start.get("dateTBD") or not start.get("localDate"):
+                continue
+            stamp = start["localDate"] + (("T" + start["localTime"]) if start.get("localTime") else "")
+            d, tm = parse_wallclock(stamp)
+            out.append((ev.get("name"), d, tm, ev.get("url")))
+        if params["page"] + 1 >= (data.get("page") or {}).get("totalPages", 1):
+            break
+        params["page"] += 1
+    return out
+
+
+def find_ticketmaster_venue(keyword, country=None):
+    key = os.environ.get("TICKETMASTER_API_KEY")
+    if not key:
+        sys.exit("Set your key first, e.g.:  TICKETMASTER_API_KEY=yourkey python3 scrape_events.py --find-venue History CA")
+    params = {"apikey": key, "keyword": keyword, "size": 10}
+    if country:
+        params["countryCode"] = country
+    try:
+        data = _tm_get("venues.json", params)
+    except ValueError as e:
+        sys.exit(str(e))
+    venues = (data.get("_embedded") or {}).get("venues", [])
+    if not venues:
+        sys.exit("No venues found.")
+    for v in venues:
+        city = (v.get("city") or {}).get("name", "")
+        state = (v.get("state") or {}).get("stateCode", "")
+        street = (v.get("address") or {}).get("line1", "")
+        print(f'{v["id"]}  |  {v.get("name")}  |  {city} {state}  |  {street}')
+
+
 def find_time(text):
     m = (re.search(r"show:?\s*(\d{1,2})(?::(\d{2}))?\s*([ap])\.?m", text, re.I)
          or re.search(r"\b(\d{1,2})(?::(\d{2}))?\s*([ap])\.?m\b", text, re.I))
@@ -517,6 +586,8 @@ def inspect_venue(venue_id, today):
 
 # ----------------------------------------------------------------- pipeline
 def run_method(method, venue, cache, today):
+    if method == "ticketmaster":
+        return scrape_ticketmaster(venue, today)
     if method == "ical":
         return scrape_ical(venue, today)
     if method == "tribe":
@@ -586,6 +657,8 @@ def validate(rows, venue, today):
 def scrape_venue(venue, today):
     if venue.get("method"):
         order = [venue["method"]]
+    elif venue.get("ticketmaster"):
+        order = ["ticketmaster"]
     elif venue.get("ical_url") or venue.get("calendar_id"):
         order = ["ical"]
     else:
@@ -612,6 +685,8 @@ def main():
     # GitHub runs on UTC. Use US Eastern time so tonight's shows aren't dropped after ~7pm.
     now_et = utc_to_eastern(datetime.now(timezone.utc).replace(tzinfo=None))
     today = now_et.date()
+    if len(sys.argv) >= 3 and sys.argv[1] == "--find-venue":
+        return find_ticketmaster_venue(sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else None)
     if len(sys.argv) == 3 and sys.argv[1] == "--inspect":
         return inspect_venue(sys.argv[2], today)
     try:
