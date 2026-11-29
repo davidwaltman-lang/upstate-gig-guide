@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T18:37:58.866031",
+  "updated_at": "2026-11-29T18:45:32.384392",
   "events": [
     {
       "venue_id": "funk-n-waffles-syr",
@@ -141,7 +141,7 @@
       "date": "2026-12-02",
       "time": "7:30 PM",
       "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/o-christmas-tea-a-british-comedy-199844",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -306,7 +306,7 @@
       "date": "2026-12-05",
       "time": "7:30 PM",
       "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/christmas-with-the-celts-203755",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -383,7 +383,7 @@
       "date": "2026-12-06",
       "time": "7:30 PM",
       "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/b-la-fleck-my-bluegrass-heart-195289",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -581,7 +581,7 @@
       "date": "2026-12-11",
       "time": "7:30 PM",
       "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/ithaca-ballet-presents-the-nutcracker-friday-7-30--210651",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -856,7 +856,7 @@
       "date": "2026-12-17",
       "time": "7:30 PM",
       "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/gillian-welch-david-rawlings-play-grateful-dead-acoustic-reckoning-206643",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1527,7 +1527,7 @@
       "date": "2027-01-22",
       "time": "8:00 PM",
       "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/the-machine-performs-pink-floyd-206571",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1626,7 +1626,7 @@
       "date": "2027-02-02",
       "time": "7:30 PM",
       "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/ani-difranco-213510",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1758,7 +1758,7 @@
       "date": "2027-02-20",
       "time": "7:00 PM",
       "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/tig-notaro-out-of-nowhere-209364",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1912,7 +1912,7 @@
       "date": "2027-03-09",
       "time": "7:30 PM",
       "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/the-high-kings-the-power-of-the-people-2027-tour-205133",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2011,7 +2011,7 @@
       "date": "2027-03-18",
       "time": "8:00 PM",
       "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/blackberry-smoke-all-over-the-road-tour-2027-214567",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2231,7 +2231,7 @@
       "date": "2027-04-29",
       "time": "8:00 PM",
       "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/steve-hackett-best-of-genesis-solo-gems-tour-209636",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
