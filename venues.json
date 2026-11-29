@@ -54,7 +54,6 @@
     "active": true
   },
   {
-{
     "id": "bug-jar-roc",
     "name": "The Bug Jar",
     "city": "Rochester, NY",
@@ -62,7 +61,6 @@
     "calendar_url": "https://www.ticketweb.com/venue/the-bug-jar-rochester-ny/163365",
     "parser": "generic",
     "active": true
-  }
   },
   {
     "id": "babeville-buf",
