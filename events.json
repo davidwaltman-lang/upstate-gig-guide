@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T14:01:58.482737",
+  "updated_at": "2026-11-29T14:36:29.123868",
   "events": [
     {
       "venue_id": "funk-n-waffles-syr",
@@ -43,6 +43,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://lovincup.com/event/bill-kirchens-honky-tonk-holiday-show-presented-by-bop-shop-records/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "region": "BUF",
+      "artist": "JKYL & HYDE",
+      "date": "2026-11-29",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.etix.com/ticket/p/45716414/jkyl-hyde-buffalo-town-ballroom-buffalony?partner_id=100",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -143,6 +154,17 @@
       "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/o-christmas-tea-a-british-comedy-199844",
       "is_new": false,
       "sold_out": false
+    },
+    {
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "region": "BUF",
+      "artist": "Dexter and The Moonrocks",
+      "date": "2026-12-02",
+      "time": "7:00 PM",
+      "ticket_url": "https://townballroom.com/event/dexter-and-the-moonrocks-2/town-ballroom/buffalo-new-york/",
+      "is_new": true,
+      "sold_out": true
     },
     {
       "venue_id": "babeville-buf",
@@ -266,6 +288,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "region": "BUF",
+      "artist": "Aqueous [Night 1]",
+      "date": "2026-12-04",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.etix.com/ticket/p/62062124/aqueous-night-1-buffalo-town-ballroom-buffalony?partner_id=100",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "iron-works-buf",
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
@@ -341,6 +374,17 @@
       "ticket_url": "https://www.facebook.com/events/1678256980554924",
       "is_new": false,
       "sold_out": false
+    },
+    {
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "region": "BUF",
+      "artist": "Aqueous [Night 2]",
+      "date": "2026-12-05",
+      "time": "7:00 PM",
+      "ticket_url": "https://townballroom.com/event/aqueous-night-2/town-ballroom/buffalo-new-york/",
+      "is_new": true,
+      "sold_out": true
     },
     {
       "venue_id": "babeville-buf",
@@ -483,6 +527,17 @@
       "time": "8:00 PM",
       "ticket_url": "https://lovincup.com/event/an-irish-christmas-with-john-doyle-cathie-ryan-and-mick-mcauley/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "region": "BUF",
+      "artist": "Daily Bread",
+      "date": "2026-12-09",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.etix.com/ticket/p/70472928/daily-breadvanishing-point-tour-buffalo-town-ballroom-buffalony?partner_id=100",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -640,6 +695,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "region": "BUF",
+      "artist": "Willie Nile and His Band",
+      "date": "2026-12-11",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.etix.com/ticket/p/48688520/willie-nile-and-his-band-buffalo-town-ballroom-buffalony?partner_id=100",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "anthology-roc",
       "venue_name": "Anthology",
       "region": "ROC",
@@ -747,6 +813,17 @@
       "time": null,
       "ticket_url": "https://www.facebook.com/events/3654348338061019",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "region": "BUF",
+      "artist": "Strummerville 25: A Tribute to Joe Strummer and The Clash",
+      "date": "2026-12-12",
+      "time": "6:30 PM",
+      "ticket_url": "https://www.etix.com/ticket/p/52169813/strummerville-25a-tribute-to-joe-strummer-and-the-clash-buffalo-town-ballroom-buffalony?partner_id=100",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -1168,6 +1245,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "region": "BUF",
+      "artist": "Dave Matthews Tribute Band – Dangerous Hours 2026 NYE Run",
+      "date": "2026-12-26",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.etix.com/ticket/p/31143932/dave-matthews-tribute-band-dangerous-hours-2026-nye-run-buffalo-town-ballroom-buffalony?partner_id=100",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "funk-n-waffles-syr",
       "venue_name": "Funk 'n Waffles",
       "region": "SYR",
@@ -1300,6 +1388,28 @@
       "sold_out": false
     },
     {
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "region": "BUF",
+      "artist": "MERSIV 2-NIGHT PACKAGES",
+      "date": "2026-12-31",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.etix.com/ticket/k/25649503/mersiv-2night-packages-buffalo-town-ballroom-buffalony?partner_id=100",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "region": "BUF",
+      "artist": "Mersiv – New Years Eve",
+      "date": "2026-12-31",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.etix.com/ticket/p/90628556/mersiv-new-years-eve-buffalo-town-ballroom-buffalony?partner_id=100",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "iron-works-buf",
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
@@ -1308,6 +1418,17 @@
       "time": "8:00 PM",
       "ticket_url": "https://buffaloironworks.com/event/smells-like-dave-grohl-90s-new-years-party/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "region": "BUF",
+      "artist": "Mersiv – New Years Day",
+      "date": "2027-01-01",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.etix.com/ticket/p/58598817/mersiv-new-years-day-buffalo-town-ballroom-buffalony?partner_id=100",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -1341,6 +1462,17 @@
       "time": "6:00 PM",
       "ticket_url": "https://www.rocentevents.com/event/away-message/montage-music-hall/rochester-new-york/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "region": "BUF",
+      "artist": "King Buffalo & Handsome Jack",
+      "date": "2027-01-02",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.etix.com/ticket/p/63969508/king-buffalo-handsome-jack-buffalo-town-ballroom-buffalony?partner_id=100",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -1641,6 +1773,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "region": "BUF",
+      "artist": "Donna The Buffalo",
+      "date": "2027-01-22",
+      "time": "12:00 AM",
+      "ticket_url": "https://www.etix.com/ticket/p/62925793/an-evening-with-donna-the-buffalo-buffalo-town-ballroom-buffalony?partner_id=100",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "bug-jar-roc",
       "venue_name": "The Bug Jar",
       "region": "ROC",
@@ -1693,6 +1836,28 @@
       "time": "8:00 PM",
       "ticket_url": "https://buffaloironworks.com/event/boys-go-to-jupiter-w-thesaurus-rex/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "region": "BUF",
+      "artist": "Trampled By Turtles",
+      "date": "2027-01-27",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.etix.com/ticket/p/93253123/trampled-by-turtles-buffalo-town-ballroom-buffalony?partner_id=100",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "region": "BUF",
+      "artist": "ZINGARA: The Aliens Are Making Sounds Tour",
+      "date": "2027-01-28",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.etix.com/ticket/p/41142154/zingarathe-aliens-are-making-sounds-tour-buffalo-town-ballroom-buffalony?partner_id=100",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -1773,6 +1938,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "region": "BUF",
+      "artist": "Badfish – A Tribute To Sublime",
+      "date": "2027-02-03",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.etix.com/ticket/p/98168285/badfish-a-tribute-to-sublime-buffalo-town-ballroom-buffalony?partner_id=100",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "babeville-buf",
       "venue_name": "Babeville (Asbury Hall)",
       "region": "BUF",
@@ -1806,6 +1982,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "region": "BUF",
+      "artist": "LEVEL UP: The Ritual Tour",
+      "date": "2027-02-06",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.etix.com/ticket/p/48162764/level-upthe-ritual-tour-buffalo-town-ballroom-buffalony?partner_id=100",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "funk-n-waffles-syr",
       "venue_name": "Funk 'n Waffles",
       "region": "SYR",
@@ -1814,6 +2001,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/that-1-guy-funk-n-waffles-tickets/14413494?REFID=clientsitewp",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "region": "BUF",
+      "artist": "UMPHREY’S McGEE – Fresh Cut 2027",
+      "date": "2027-02-07",
+      "time": "6:30 PM",
+      "ticket_url": "https://www.etix.com/ticket/p/39487921/umphreys-mcgee-fresh-cut-2027-buffalo-town-ballroom-buffalony?partner_id=100",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -1828,6 +2026,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "region": "BUF",
+      "artist": "Liquid Stranger",
+      "date": "2027-02-11",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.etix.com/ticket/p/99977901/liquid-strangerelectric-helix-buffalo-town-ballroom-buffalony?partner_id=100",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "iron-works-buf",
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
@@ -1836,6 +2045,39 @@
       "time": "8:00 PM",
       "ticket_url": "https://buffaloironworks.com/event/joey-harkum-2/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "region": "BUF",
+      "artist": "The Trews 2-Night Pass",
+      "date": "2027-02-12",
+      "time": null,
+      "ticket_url": "https://www.etix.com/ticket/k/11404733/the-trews-2night-pass-buffalo-town-ballroom-buffalony?partner_id=100",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "region": "BUF",
+      "artist": "The Trews [Night 1]",
+      "date": "2027-02-12",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.etix.com/ticket/p/39169796/the-trews-night-1-buffalo-town-ballroom-buffalony?partner_id=100",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "region": "BUF",
+      "artist": "The Trews [Night 2]",
+      "date": "2027-02-13",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.etix.com/ticket/p/53158929/the-trews-night-2-buffalo-town-ballroom-buffalony?partner_id=100",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -1927,6 +2169,28 @@
       "sold_out": false
     },
     {
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "region": "BUF",
+      "artist": "Saxsquatch 2-Night Pass",
+      "date": "2027-02-20",
+      "time": null,
+      "ticket_url": "https://www.etix.com/ticket/k/19366106/saxsquatch-2night-pass-buffalo-town-ballroom-buffalony?partner_id=100",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "region": "BUF",
+      "artist": "Saxsquatch – The Conspiracy Theory Tour [Night 1]",
+      "date": "2027-02-20",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.etix.com/ticket/p/66788330/saxsquatch-the-conspiracy-theory-tour-night-1-buffalo-town-ballroom-buffalony?partner_id=100",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "iron-works-buf",
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
@@ -1935,6 +2199,17 @@
       "time": "8:00 PM",
       "ticket_url": "https://buffaloironworks.com/event/twenty6-productions-presents-saxsquatch-at-town-ballroom-night-2/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "region": "BUF",
+      "artist": "Saxsquatch – The Conspiracy Theory Tour [Night 2]",
+      "date": "2027-02-21",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.etix.com/ticket/p/47629489/saxsquatch-the-conspiracy-theory-tour-night-2-buffalo-town-ballroom-buffalony?partner_id=100",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -1982,6 +2257,28 @@
       "sold_out": false
     },
     {
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "region": "BUF",
+      "artist": "Rare Americans",
+      "date": "2027-02-24",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.etix.com/ticket/p/99440472/rare-americans-buffalo-town-ballroom-buffalony?partner_id=100",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "region": "BUF",
+      "artist": "Come Back To Earth: Mac Miller Live Band Tribute",
+      "date": "2027-02-26",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.etix.com/ticket/p/72428357/come-back-to-earthmac-miller-live-band-tribute-buffalo-town-ballroom-buffalony?partner_id=100",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "iron-works-buf",
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
@@ -2001,6 +2298,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://www.rocentevents.com/event/knb/montage-music-hall/rochester-new-york/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "region": "BUF",
+      "artist": "Babyfxce E – The Xperience Tour",
+      "date": "2027-02-28",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.etix.com/ticket/p/65906648/babyfxce-e-the-xperience-tour-buffalo-town-ballroom-buffalony?partner_id=100",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -2312,6 +2620,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "region": "BUF",
+      "artist": "Sevendust – 30 Years of Dust",
+      "date": "2027-04-05",
+      "time": "6:00 PM",
+      "ticket_url": "https://www.etix.com/ticket/p/74576992/sevendust-30-years-of-dust-buffalo-town-ballroom-buffalony?partner_id=100",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "iron-works-buf",
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
@@ -2320,6 +2639,17 @@
       "time": "8:00 PM",
       "ticket_url": "https://buffaloironworks.com/event/carbon-leaf-wolves-at-the-door-tour/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "region": "BUF",
+      "artist": "An Evening With LOTUS",
+      "date": "2027-04-08",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.etix.com/ticket/p/45435415/an-evening-with-lotus-buffalo-town-ballroom-buffalony?partner_id=100",
+      "is_new": true,
       "sold_out": false
     },
     {
