@@ -1,161 +1,362 @@
+#!/usr/bin/env python3
+"""
+Upstate Gig Guide scraper.
+
+For each venue in venues.json it tries these sources, in order, and uses the
+first one that yields valid events:
+
+  1. tribe   - WordPress "The Events Calendar" REST API (/wp-json/tribe/events/v1/events)
+  2. jsonld  - schema.org Event data embedded in the page
+  3. html    - <time datetime=...> elements, title taken from the nearest heading
+  4. css     - explicit selectors you provide per venue (use for odd sites)
+
+Optional per-venue keys in venues.json:
+  "method": "tribe" | "jsonld" | "html" | "css"     (force one source)
+  "api_url": "https://.../wp-json/tribe/events/v1/events"
+  "css": {"item": ".card", "title": "h3", "date": "time", "link": "a",
+          "strip_date": true}
+
+If a venue returns nothing, its events from the previous events.json are kept
+so a broken site never makes a venue vanish. A per-venue report is written to
+scrape_report.json.
+"""
+import html
 import json
+import re
+import sys
+from datetime import date, datetime, timedelta
+from urllib.parse import urljoin, urlparse
+
 import requests
 from bs4 import BeautifulSoup
-from urllib.parse import urljoin
-from datetime import datetime
-import re
 
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
-    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
-    "Accept-Language": "en-US,en;q=0.9"
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+                  "(KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+    "Accept": "text/html,application/xhtml+xml,application/json;q=0.9,*/*;q=0.8",
+    "Accept-Language": "en-US,en;q=0.9",
+}
+TIMEOUT = 20
+MAX_TITLE_LEN = 120
+HORIZON_DAYS = 400
+
+# Exact-match (case-insensitive) titles that are never real events.
+BAD_TITLES = {
+    "home", "about", "contact", "menu", "events", "event", "calendar",
+    "events calendar", "event calendar", "month", "photo", "summary", "list",
+    "day", "week", "map", "today", "more info", "tickets", "buy tickets",
+    "events & tickets", "all events", "view all", "continue reading",
+    "read more", "filter events", "search",
 }
 
-# Strict blacklist for any UI boilerplate, site layout, or navigation text
-UI_BLACKLIST = {
-    'home', 'about', 'contact', 'menu', 'privacy', 'terms', 'calendar', 
-    'tickets', 'buy tickets', 'all events', 'skip to main content', 'skip to content', 
-    'close search', 'event calendar', 'season pass', 'private events', 
-    'bookings & rentals', 'venue info', 'products', 'straight bourbon',
-    'special reserve', 'double oaked', 'apple pie', 'maple bourbon', 'beers', 
-    'hours & directions', 'facebook', 'instagram', 'email us', 'call us', 
-    'board & staff', 'membership', 'visit ithaca', 'mission, history & restoration',
-    'our crew', 'catering', 'your event', 'order online', 'order now', 'merch',
-    'memberships', 'location & hours', 'sponsorship', 'in the news', 'past artists',
-    'cmac experience', 'opportunities', 'store', 'venues', 'directions', 'mural contest',
-    'list', 'today', 'live music', 'rent the theatre', 'box office', 'gift cards', 
-    'virtual tour', 'accessibility', 'ticketing markets', 'closed for a private event',
-    'open mic night', 'bourbon tastings', 'wine\'s', 'cask strength', 'x-twitter',
-    'babeville twitter', 'filter events', 'rochester entertainment', 'please enter your age',
-    'what\'s happening at the beer garden', 'our location', 'beer garden hours',
-    'more info', 'events & tickets', 'events', 'month', 'photo', 'summary', 'tickets info',
-    'buy ticketsmore info'
-}
+MONTHS = (r"(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|June?|July?|"
+          r"Aug(?:ust)?|Sep(?:t(?:ember)?)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)")
+MONTH_NUM = {m: i + 1 for i, m in enumerate(
+    ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"])}
+# (?![a-z]) instead of \b so "DEC12" works but "MARTINELLI 12" does not.
+TEXT_DATE = re.compile(
+    rf"\b({MONTHS})(?![a-z])\.?\s*(\d{{1,2}})(?:st|nd|rd|th)?(?!\d)(?:,?\s*(\d{{4}}))?", re.I)
+NUM_DATE = re.compile(r"\b(\d{1,2})/(\d{1,2})(?:/(\d{2,4}))?\b")
+WALLCLOCK = re.compile(r"(\d{4})-(\d{2})-(\d{2})(?:[T ](\d{2}):(\d{2}))?")
+DOW_PREFIX = re.compile(r"^(?:mon|tue|tues|wed|thu|thur|thurs|fri|sat|sun)[a-z]*\.?[\s,.\-–:]*", re.I)
 
-def load_venues():
-    try:
-        with open("venues.json", "r") as f:
-            return json.load(f)
-    except Exception as e:
-        print(f"[ERROR] Could not load venues.json: {e}")
-        return []
 
-def clean_and_parse_event(text, url):
-    """Clean smashed text strings, extract date, and format artist name"""
-    if not text or len(text) < 4:
+# ----------------------------------------------------------------- helpers
+def clean_text(s):
+    s = html.unescape(s or "").replace("\xa0", " ")
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def fmt_time(h, m):
+    if h == 0 and m == 0:
+        return None  # almost always an "all day"/no-time placeholder
+    return f"{h % 12 or 12}:{m:02d} {'AM' if h < 12 else 'PM'}"
+
+
+def parse_wallclock(s):
+    """'2026-12-02T20:00:00-05:00' -> (date, '8:00 PM'). Timezone is ignored on
+    purpose: venue sites publish local wall-clock time."""
+    m = WALLCLOCK.search(s or "")
+    if not m:
         return None, None
+    y, mo, d, h, mi = m.groups()
+    try:
+        dt = date(int(y), int(mo), int(d))
+    except ValueError:
+        return None, None
+    return dt, (fmt_time(int(h), int(mi)) if h else None)
 
-    # Remove jammed-together UI words at the end
-    cleaned = re.sub(r'(BUY TICKETS|TICKETS|MORE INFO|CORE INFO).*$', '', text, flags=re.IGNORECASE).strip()
-    
-    # Try to extract month and day (e.g., "DEC 12", "DECEMBER 12", "JAN 7")
-    date_match = re.search(r'(JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC)[A-Z]*\s*0?(\d{1,2})', cleaned, re.IGNORECASE)
-    
-    event_date = None
-    if date_match:
+
+def _infer(month, day, year, today):
+    try:
+        if year:
+            y = int(year)
+            return date(y + 2000 if y < 100 else y, month, day)
+        c = date(today.year, month, day)
+        if c < today - timedelta(days=30):
+            c = date(today.year + 1, month, day)
+        return c
+    except ValueError:
+        return None
+
+
+def parse_text_date(text, today):
+    m = TEXT_DATE.search(text or "")
+    if m:
+        return _infer(MONTH_NUM[m.group(1)[:3].lower()], int(m.group(2)), m.group(3), today)
+    m = NUM_DATE.search(text or "")
+    if m:
+        return _infer(int(m.group(1)), int(m.group(2)), m.group(3), today)
+    return None
+
+
+def decode(resp):
+    try:
+        return resp.content.decode("utf-8")
+    except UnicodeDecodeError:
+        return resp.content.decode(resp.apparent_encoding or "latin-1", errors="replace")
+
+
+def fetch(url, **kw):
+    r = requests.get(url, headers=HEADERS, timeout=TIMEOUT, **kw)
+    r.raise_for_status()
+    return r
+
+
+def href(el, base):
+    if el is None:
+        return None
+    a = el if el.name == "a" else (el.find("a", href=True) or el.find_parent("a"))
+    if a is not None and a.get("href") and not a["href"].startswith(("#", "javascript:")):
+        return urljoin(base, a["href"])
+    return None
+
+
+# ----------------------------------------------------------------- sources
+# Each returns a list of (title, date, time_or_None, url_or_None) tuples.
+def scrape_tribe(venue, today):
+    base = venue.get("api_url")
+    if not base:
+        p = urlparse(venue["calendar_url"])
+        base = f"{p.scheme}://{p.netloc}/wp-json/tribe/events/v1/events"
+    params = {"per_page": 50, "start_date": today.isoformat(), "page": 1}
+    out = []
+    for _ in range(10):  # safety cap on pages
+        data = fetch(base, params=params).json()
+        if not isinstance(data, dict) or "events" not in data:
+            raise ValueError("not a Tribe API response")
+        for ev in data["events"]:
+            d, tm = parse_wallclock(ev.get("start_date", ""))
+            if ev.get("all_day"):
+                tm = None
+            out.append((ev.get("title"), d, tm, ev.get("website") or ev.get("url")))
+        if not data.get("next_rest_url"):
+            break
+        params["page"] += 1
+    return out
+
+
+def _jsonld_nodes(soup):
+    for tag in soup.find_all("script", type="application/ld+json"):
         try:
-            m_str, d_str = date_match.groups()
-            cur_year = datetime.now().year
-            # If month is Jan/Feb and we are in Nov/Dec, it's next year
-            if datetime.now().month >= 11 and m_str.upper() in ['JAN', 'FEB']:
-                cur_year += 1
-            
-            parsed_dt = datetime.strptime(f"{m_str} {d_str} {cur_year}", "%b %d %Y" if len(m_str) == 3 else "%B %d %Y")
-            event_date = parsed_dt.strftime("%Y-%m-%d")
-            
-            # Strip the date part out of the artist title string so it looks clean
-            cleaned = cleaned.replace(date_match.group(0), "").strip()
-        except:
-            pass
+            data = json.loads(tag.string or tag.get_text())
+        except ValueError:
+            continue
+        stack = [data]
+        while stack:
+            node = stack.pop()
+            if isinstance(node, list):
+                stack.extend(node)
+            elif isinstance(node, dict):
+                yield node
+                for key in ("@graph", "itemListElement", "item", "subEvent"):
+                    if key in node:
+                        stack.append(node[key])
 
-    # Clean up leading/trailing junk characters or timestamps like "12:30 PM"
-    cleaned = re.sub(r'^\d{1,2}:\d{2}\s*(PM|AM)?', '', cleaned, flags=re.IGNORECASE).strip()
-    cleaned = re.sub(r'^[A-Z]{3}\s*\d{1,2}\s*', '', cleaned).strip() # remove leading date codes like DEC12
-    cleaned = re.sub(r'^[:\-–\s]+|[:\-–\s]+$', '', cleaned).strip()
 
-    if not cleaned or cleaned.lower() in UI_BLACKLIST or len(cleaned) < 3:
-        return None, None
+def scrape_jsonld(soup, base):
+    out = []
+    for n in _jsonld_nodes(soup):
+        types = n.get("@type", [])
+        types = [types] if isinstance(types, str) else types
+        if not any("Event" in t for t in types if isinstance(t, str)):
+            continue
+        d, tm = parse_wallclock(str(n.get("startDate", "")))
+        offers = n.get("offers")
+        if isinstance(offers, list):
+            offers = offers[0] if offers else None
+        url = (offers or {}).get("url") if isinstance(offers, dict) else None
+        url = url or n.get("url")
+        out.append((n.get("name"), d, tm, urljoin(base, url) if url else None))
+    return out
 
-    return cleaned, event_date
 
-def scrape_venue(venue):
-    events = []
-    url = venue.get("calendar_url")
-    name = venue.get("name", "Unknown Venue")
-    venue_id = venue.get("id", name.lower().replace(" ", "-"))
-    region = venue.get("region", "ROC")
-    
-    if not url:
-        return events
+def scrape_html(soup, base):
+    out, seen = [], set()
+    for t in soup.find_all("time", attrs={"datetime": True}):
+        d, tm = parse_wallclock(t["datetime"])
+        if not d:
+            continue
+        node, heading = t, None
+        for _ in range(6):  # smallest ancestor that contains a heading = the card
+            node = node.parent
+            if node is None:
+                break
+            heading = node.find(["h1", "h2", "h3", "h4", "h5"])
+            if heading and clean_text(heading.get_text(" ")):
+                break
+            heading = None
+        if heading is None or id(heading) in seen:
+            continue
+        seen.add(id(heading))
+        out.append((heading.get_text(" ", strip=True), d, tm, href(heading, base) or href(node, base)))
+    return out
 
-    try:
-        response = requests.get(url, headers=HEADERS, timeout=15)
-        if response.status_code != 200:
-            print(f"[WARN] Failed scraping {name}: Status {response.status_code}")
-            return events
-        
-        soup = BeautifulSoup(response.text, "html.parser")
-        seen_titles = set()
-        today_iso = datetime.now().strftime("%Y-%m-%d")
-        
-        # Target specific content elements or links
-        candidates = soup.find_all(['a', 'h3', 'h4', 'div'], class_=re.compile('event|show|title|gig', re.I))
-        if not candidates:
-            candidates = soup.find_all('a', href=True)
 
-        for el in candidates:
-            a_tag = el if el.name == 'a' else (el.find('a', href=True) or el.parent if el.parent and el.parent.name == 'a' else None)
-            raw_text = el.get_text(strip=True)
-            
-            artist, event_date = clean_and_parse_event(raw_text, url)
-            if not artist or not event_date:
-                continue
+def scrape_css(venue, soup, base, today):
+    cfg, out = venue["css"], []
+    for item in soup.select(cfg["item"]):
+        t = item.select_one(cfg["title"])
+        if t is None:
+            continue
+        title = t.get_text(" ", strip=True)
+        d = tm = None
+        if cfg.get("date"):
+            de = item.select_one(cfg["date"])
+            if de is not None:
+                if de.get("datetime"):
+                    d, tm = parse_wallclock(de["datetime"])
+                else:
+                    d = parse_text_date(de.get_text(" ", strip=True), today)
+        else:
+            d = parse_text_date(item.get_text(" ", strip=True), today)
+        if cfg.get("strip_date"):
+            title = DOW_PREFIX.sub("", TEXT_DATE.sub("", title, count=1).strip())
+            title = re.sub(r"^[\s.,:\-–]+", "", title)
+        link = item.select_one(cfg["link"]) if cfg.get("link") else (t if t.name == "a" else item)
+        out.append((title, d, tm, href(link, base)))
+    return out
 
-            # Must be today or in the future
-            if event_date < today_iso:
-                continue
 
-            if artist not in seen_titles:
-                seen_titles.add(artist)
-                event_url = urljoin(url, a_tag['href']) if a_tag and a_tag.has_attr('href') else url
-                
-                events.append({
-                    "venue_id": venue_id,
-                    "venue_name": name,
-                    "region": region,
-                    "artist": artist,
-                    "date": event_date,
-                    "ticket_url": event_url,
-                    "is_new": False,
-                    "sold_out": False
-                })
-        
-        print(f"[INFO] {name}: Successfully parsed {len(events)} clean events")
-        return events
+# ----------------------------------------------------------------- pipeline
+def run_method(method, venue, cache, today):
+    if method == "tribe":
+        return scrape_tribe(venue, today)
+    if "soup" not in cache:
+        cache["soup"] = BeautifulSoup(decode(fetch(venue["calendar_url"])), "html.parser")
+    soup, base = cache["soup"], venue["calendar_url"]
+    if method == "jsonld":
+        return scrape_jsonld(soup, base)
+    if method == "html":
+        return scrape_html(soup, base)
+    if method == "css":
+        return scrape_css(venue, soup, base, today)
+    raise ValueError(f"unknown method {method!r}")
 
-    except Exception as e:
-        print(f"[ERROR] Exception while scraping {name}: {e}")
-        return []
+
+def validate(rows, venue, today):
+    vid = venue.get("id") or venue["name"].lower().replace(" ", "-")
+    horizon = today + timedelta(days=HORIZON_DAYS)
+    out, seen = [], set()
+    for title, d, tm, url in rows:
+        title = clean_text(title)
+        sold_out = bool(re.search(r"\bsold[\s-]*out\b", title, re.I))
+        title = re.sub(r"[\s\-–:|]*\bsold[\s-]*out\b[\s\-–:|]*", " ", title, flags=re.I).strip()
+        if not title or len(title) < 3 or len(title) > MAX_TITLE_LEN:
+            continue
+        if title.lower() in BAD_TITLES:
+            continue
+        if d is None or d < today or d > horizon:
+            continue
+        key = (d, title.lower())
+        if key in seen:
+            continue
+        seen.add(key)
+        out.append({
+            "venue_id": vid,
+            "venue_name": venue["name"],
+            "region": venue.get("region", "ROC"),
+            "artist": title,
+            "date": d.isoformat(),
+            "time": tm,
+            "ticket_url": url or venue.get("calendar_url"),
+            "is_new": False,
+            "sold_out": sold_out,
+        })
+    return out
+
+
+def scrape_venue(venue, today):
+    if venue.get("method"):
+        order = [venue["method"]]
+    else:
+        order = ["css"] if venue.get("css") else ["tribe", "jsonld", "html"]
+    cache = {}
+    for method in order:
+        try:
+            events = validate(run_method(method, venue, cache, today), venue, today)
+        except Exception as e:
+            print(f"  [{venue['name']}] {method}: failed ({type(e).__name__}: {e})")
+            continue
+        if events:
+            return method, events
+        print(f"  [{venue['name']}] {method}: 0 valid events")
+    return None, []
+
+
+def ev_key(e):
+    return f"{e['venue_id']}|{e['date']}|{e['artist'].lower()}"
+
 
 def main():
-    venues = load_venues()
-    all_events = []
-    
-    for venue in venues:
-        if not venue.get("active", True):
+    today = date.today()
+    try:
+        venues = json.load(open("venues.json"))
+    except Exception as e:
+        sys.exit(f"[ERROR] Could not load venues.json: {e}")
+
+    try:
+        prev = json.load(open("events.json")).get("events", [])
+    except Exception:
+        prev = []
+    prev_keys = {ev_key(e) for e in prev}
+    prev_by_venue = {}
+    for e in prev:
+        prev_by_venue.setdefault(e["venue_id"], []).append(e)
+
+    all_events, report = [], {}
+    for v in venues:
+        if not v.get("active", True):
             continue
-        venue_events = scrape_venue(venue)
-        all_events.extend(venue_events)
-            
-    output = {
-        "updated_at": datetime.now().isoformat(),
-        "events": all_events
-    }
-    
-    with open("events.json", "w") as f:
-        json.dump(output, f, indent=2)
-        
-    print(f"[DONE] Total saved events: {len(all_events)}")
+        vid = v.get("id") or v["name"].lower().replace(" ", "-")
+        print(f"[SCRAPE] {v['name']}")
+        method, events = scrape_venue(v, today)
+        status = "ok"
+        if events:
+            if prev_keys:  # first-ever run: don't flag everything as new
+                for e in events:
+                    e["is_new"] = ev_key(e) not in prev_keys
+        else:
+            cached = [e for e in prev_by_venue.get(vid, []) if e["date"] >= today.isoformat()]
+            for e in cached:
+                e["is_new"] = False
+            events, status = cached, ("cached" if cached else "NEEDS ATTENTION")
+        report[vid] = {"name": v["name"], "method": method, "count": len(events), "status": status}
+        print(f"  -> {len(events)} events via {method} [{status}]")
+        all_events.extend(events)
+
+    all_events.sort(key=lambda e: (e["date"], e["venue_name"], e["artist"]))
+    with open("events.json", "w", encoding="utf-8") as f:
+        json.dump({"updated_at": datetime.now().isoformat(), "events": all_events},
+                  f, indent=2, ensure_ascii=False)
+    with open("scrape_report.json", "w", encoding="utf-8") as f:
+        json.dump(report, f, indent=2)
+
+    print(f"\n[DONE] {len(all_events)} events")
+    for vid, r in report.items():
+        if r["status"] != "ok":
+            print(f"  ! {r['name']}: {r['status']}")
+
 
 if __name__ == "__main__":
     main()
