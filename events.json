@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T18:45:32.384392",
+  "updated_at": "2026-11-29T18:54:09.798598",
   "events": [
     {
       "venue_id": "funk-n-waffles-syr",
@@ -233,6 +233,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "bug-jar-roc",
+      "venue_name": "The Bug Jar",
+      "region": "ROC",
+      "artist": "FUZZROD & LEUS ZEUS: Hillside Toy Donation Event!",
+      "date": "2026-12-04",
+      "time": null,
+      "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "montage-roc",
       "venue_name": "The Montage Music Hall",
       "region": "ROC",
@@ -307,6 +318,17 @@
       "time": "7:30 PM",
       "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/christmas-with-the-celts-203755",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "bug-jar-roc",
+      "venue_name": "The Bug Jar",
+      "region": "ROC",
+      "artist": "TBA",
+      "date": "2026-12-05",
+      "time": null,
+      "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -585,6 +607,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "bug-jar-roc",
+      "venue_name": "The Bug Jar",
+      "region": "ROC",
+      "artist": "TWO NIGHTS of CARPOOL",
+      "date": "2026-12-11",
+      "time": null,
+      "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "montage-roc",
       "venue_name": "The Montage Music Hall",
       "region": "ROC",
@@ -681,6 +714,17 @@
       "time": "3:00 PM",
       "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/ithaca-ballet-presents-the-nutcracker-saturday-3-00--210652",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "bug-jar-roc",
+      "venue_name": "The Bug Jar",
+      "region": "ROC",
+      "artist": "EARLY SHOW TBA",
+      "date": "2026-12-12",
+      "time": null,
+      "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -904,6 +948,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "bug-jar-roc",
+      "venue_name": "The Bug Jar",
+      "region": "ROC",
+      "artist": "FIVE DOLLAR FRIDAY: Tenderfoot / All Our Friends / Painless Painless",
+      "date": "2026-12-18",
+      "time": null,
+      "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "three-heads-roc",
       "venue_name": "Three Heads Brewing",
       "region": "ROC",
@@ -956,6 +1011,17 @@
       "time": "1:00 PM",
       "ticket_url": "https://lovincup.com/event/roc-star-academy-holiday-concert/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "bug-jar-roc",
+      "venue_name": "The Bug Jar",
+      "region": "ROC",
+      "artist": "9mm Mouthwash / Dying Fleshing / Bus Stop Abortion",
+      "date": "2026-12-19",
+      "time": null,
+      "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -1066,6 +1132,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://lovincup.com/event/open-mic-night-21/2026-12-22/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "bug-jar-roc",
+      "venue_name": "The Bug Jar",
+      "region": "ROC",
+      "artist": "CLOSED",
+      "date": "2026-12-25",
+      "time": null,
+      "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -1201,6 +1278,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "bug-jar-roc",
+      "venue_name": "The Bug Jar",
+      "region": "ROC",
+      "artist": "NYE Cuntstruction Zone ft. Boy Jr + Drag Show & more!",
+      "date": "2026-12-31",
+      "time": null,
+      "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "three-heads-roc",
       "venue_name": "Three Heads Brewing",
       "region": "ROC",
@@ -1308,6 +1396,17 @@
       "time": "8:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/the-faux-paws-funk-n-waffles-tickets/15059583?REFID=clientsitewp",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "bug-jar-roc",
+      "venue_name": "The Bug Jar",
+      "region": "ROC",
+      "artist": "tba",
+      "date": "2027-01-08",
+      "time": null,
+      "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -1531,6 +1630,39 @@
       "sold_out": false
     },
     {
+      "venue_id": "bug-jar-roc",
+      "venue_name": "The Bug Jar",
+      "region": "ROC",
+      "artist": "tba",
+      "date": "2027-01-22",
+      "time": null,
+      "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
+      "venue_id": "bug-jar-roc",
+      "venue_name": "The Bug Jar",
+      "region": "ROC",
+      "artist": "2pm: HEAVY METAL STEVE BIRTHDAY MATINEE",
+      "date": "2027-01-23",
+      "time": null,
+      "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
+      "venue_id": "bug-jar-roc",
+      "venue_name": "The Bug Jar",
+      "region": "ROC",
+      "artist": "7pm: The Safety Buddies Community Event",
+      "date": "2027-01-23",
+      "time": null,
+      "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "funk-n-waffles-syr",
       "venue_name": "Funk 'n Waffles",
       "region": "SYR",
@@ -1586,6 +1718,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "bug-jar-roc",
+      "venue_name": "The Bug Jar",
+      "region": "ROC",
+      "artist": "tba",
+      "date": "2027-01-29",
+      "time": null,
+      "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "funk-n-waffles-syr",
       "venue_name": "Funk 'n Waffles",
       "region": "SYR",
@@ -1638,6 +1781,17 @@
       "time": null,
       "ticket_url": "https://tixr.com/e/203959",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "bug-jar-roc",
+      "venue_name": "The Bug Jar",
+      "region": "ROC",
+      "artist": "tba",
+      "date": "2027-02-05",
+      "time": null,
+      "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -1762,6 +1916,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "bug-jar-roc",
+      "venue_name": "The Bug Jar",
+      "region": "ROC",
+      "artist": "tba",
+      "date": "2027-02-20",
+      "time": null,
+      "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "iron-works-buf",
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
@@ -1803,6 +1968,17 @@
       "time": null,
       "ticket_url": "https://tixr.com/e/211326",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "bug-jar-roc",
+      "venue_name": "The Bug Jar",
+      "region": "ROC",
+      "artist": "Tba",
+      "date": "2027-02-24",
+      "time": null,
+      "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -2169,6 +2345,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "bug-jar-roc",
+      "venue_name": "The Bug Jar",
+      "region": "ROC",
+      "artist": "tba",
+      "date": "2027-04-10",
+      "time": null,
+      "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "montage-roc",
       "venue_name": "The Montage Music Hall",
       "region": "ROC",
@@ -2199,6 +2386,28 @@
       "time": null,
       "ticket_url": "https://tixr.com/e/206933",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "bug-jar-roc",
+      "venue_name": "The Bug Jar",
+      "region": "ROC",
+      "artist": "TBA",
+      "date": "2027-04-16",
+      "time": null,
+      "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
+      "venue_id": "bug-jar-roc",
+      "venue_name": "The Bug Jar",
+      "region": "ROC",
+      "artist": "Tba",
+      "date": "2027-04-17",
+      "time": null,
+      "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -2254,6 +2463,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://lovincup.com/event/geeks-who-drink-trivia-night-new-starting-time-7pm/2027-05-03/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "bug-jar-roc",
+      "venue_name": "The Bug Jar",
+      "region": "ROC",
+      "artist": "Tba",
+      "date": "2027-05-08",
+      "time": null,
+      "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -2320,6 +2540,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://lovincup.com/event/geeks-who-drink-trivia-night-new-starting-time-7pm/2027-05-31/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "bug-jar-roc",
+      "venue_name": "The Bug Jar",
+      "region": "ROC",
+      "artist": "tba",
+      "date": "2027-06-03",
+      "time": null,
+      "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
+      "is_new": true,
       "sold_out": false
     },
     {
