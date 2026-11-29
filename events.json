@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T17:59:25.469283",
+  "updated_at": "2026-11-29T18:37:58.866031",
   "events": [
     {
       "venue_id": "funk-n-waffles-syr",
@@ -9,7 +9,7 @@
       "date": "2026-11-29",
       "time": "3:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/jazz-jam-funk-n-waffles-tickets/14700693?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -20,7 +20,7 @@
       "date": "2026-11-29",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-hosted-by-attamizk-funk-n-waffles-tickets/14734233?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -53,17 +53,6 @@
       "date": "2026-11-30",
       "time": "7:30 PM",
       "ticket_url": "https://www.ticketweb.com/event/dead-night-w-wolfman-jack-funk-n-waffles-tickets/15059603?REFID=clientsitewp",
-      "is_new": true,
-      "sold_out": false
-    },
-    {
-      "venue_id": "lovin-cup-roc",
-      "venue_name": "Lovin' Cup",
-      "region": "ROC",
-      "artist": "CLOSED FOR A PRIVATE EVENT AFTER 6PM",
-      "date": "2026-11-30",
-      "time": "6:00 PM",
-      "ticket_url": "https://lovincup.com/event/closed-for-a-private-event-after-6pm/",
       "is_new": false,
       "sold_out": false
     },
@@ -97,7 +86,7 @@
       "date": "2026-12-01",
       "time": null,
       "ticket_url": "https://threeheadsbrewing.com/events/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -108,7 +97,7 @@
       "date": "2026-12-02",
       "time": null,
       "ticket_url": "https://tixr.com/e/213888",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -145,6 +134,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "state-theatre-ithaca",
+      "venue_name": "State Theatre of Ithaca",
+      "region": "HOMER / FINGER LAKES",
+      "artist": "O Christmas Tea: A British Comedy",
+      "date": "2026-12-02",
+      "time": "7:30 PM",
+      "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/o-christmas-tea-a-british-comedy-199844",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "babeville-buf",
       "venue_name": "Babeville (Asbury Hall)",
       "region": "BUF",
@@ -152,7 +152,7 @@
       "date": "2026-12-03",
       "time": null,
       "ticket_url": "https://tixr.com/e/213262",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -163,7 +163,7 @@
       "date": "2026-12-03",
       "time": "8:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/su-records-presents-anthony-martinelli-funk-n-waffles-tickets/14418974?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -178,17 +178,6 @@
       "sold_out": false
     },
     {
-      "venue_id": "state-theatre-ithaca",
-      "venue_name": "State Theatre of Ithaca",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "O Christmas Tea: A British Comedy",
-      "date": "2026-12-03",
-      "time": "12:30 AM",
-      "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/o-christmas-tea-a-british-comedy-199844",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
       "venue_id": "babeville-buf",
       "venue_name": "Babeville (Asbury Hall)",
       "region": "BUF",
@@ -196,7 +185,7 @@
       "date": "2026-12-04",
       "time": null,
       "ticket_url": "https://tixr.com/e/213863",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -218,7 +207,7 @@
       "date": "2026-12-04",
       "time": "8:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/amber-martin-the-fruit-funk-n-waffles-tickets/14370444?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -262,7 +251,7 @@
       "date": "2026-12-04",
       "time": null,
       "ticket_url": "https://www.facebook.com/events/1669957174664858",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -284,7 +273,7 @@
       "date": "2026-12-05",
       "time": "8:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/annie-in-the-water-funk-n-waffles-tickets/14280024?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -310,6 +299,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "state-theatre-ithaca",
+      "venue_name": "State Theatre of Ithaca",
+      "region": "HOMER / FINGER LAKES",
+      "artist": "Christmas With the Celts",
+      "date": "2026-12-05",
+      "time": "7:30 PM",
+      "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/christmas-with-the-celts-203755",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "three-heads-roc",
       "venue_name": "Three Heads Brewing",
       "region": "ROC",
@@ -317,7 +317,7 @@
       "date": "2026-12-05",
       "time": null,
       "ticket_url": "https://www.facebook.com/events/1678256980554924",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -328,7 +328,7 @@
       "date": "2026-12-06",
       "time": null,
       "ticket_url": "https://tixr.com/e/215114",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -350,7 +350,7 @@
       "date": "2026-12-06",
       "time": "3:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/jazz-jam-funk-n-waffles-tickets/14700663?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -361,7 +361,7 @@
       "date": "2026-12-06",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-hosted-by-attamizk-funk-n-waffles-tickets/14734333?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -379,11 +379,11 @@
       "venue_id": "state-theatre-ithaca",
       "venue_name": "State Theatre of Ithaca",
       "region": "HOMER / FINGER LAKES",
-      "artist": "Christmas With the Celts",
+      "artist": "Béla Fleck: My Bluegrass Heart",
       "date": "2026-12-06",
-      "time": "12:30 AM",
-      "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/christmas-with-the-celts-203755",
-      "is_new": false,
+      "time": "7:30 PM",
+      "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/b-la-fleck-my-bluegrass-heart-195289",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -394,7 +394,7 @@
       "date": "2026-12-07",
       "time": "7:30 PM",
       "ticket_url": "https://www.ticketweb.com/event/dead-night-w-grateful-upstate-funk-n-waffles-tickets/14409024?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -405,17 +405,6 @@
       "date": "2026-12-07",
       "time": "7:00 PM",
       "ticket_url": "https://lovincup.com/event/geeks-who-drink-trivia-night-new-starting-time-7pm/2026-12-07/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "state-theatre-ithaca",
-      "venue_name": "State Theatre of Ithaca",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "Béla Fleck: My Bluegrass Heart",
-      "date": "2026-12-07",
-      "time": "12:30 AM",
-      "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/b-la-fleck-my-bluegrass-heart-195289",
       "is_new": false,
       "sold_out": false
     },
@@ -482,7 +471,7 @@
       "date": "2026-12-10",
       "time": null,
       "ticket_url": "https://tixr.com/e/213815",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -504,7 +493,7 @@
       "date": "2026-12-10",
       "time": "8:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/hayley-jane-band-organ-funk-n-waffles-tickets/14307964?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -537,7 +526,7 @@
       "date": "2026-12-11",
       "time": null,
       "ticket_url": "https://tixr.com/e/209718",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -559,7 +548,7 @@
       "date": "2026-12-11",
       "time": "8:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/the-nasty-flyers-a-funk-n-waffles-tickets/14370644?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -585,6 +574,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "state-theatre-ithaca",
+      "venue_name": "State Theatre of Ithaca",
+      "region": "HOMER / FINGER LAKES",
+      "artist": "Ithaca Ballet Presents: The Nutcracker (Friday 7:30)",
+      "date": "2026-12-11",
+      "time": "7:30 PM",
+      "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/ithaca-ballet-presents-the-nutcracker-friday-7-30--210651",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "montage-roc",
       "venue_name": "The Montage Music Hall",
       "region": "ROC",
@@ -603,7 +603,7 @@
       "date": "2026-12-11",
       "time": null,
       "ticket_url": "https://www.facebook.com/events/1676876007489696",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -625,7 +625,7 @@
       "date": "2026-12-12",
       "time": null,
       "ticket_url": "https://tixr.com/e/208179",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -647,7 +647,7 @@
       "date": "2026-12-12",
       "time": "8:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/dead-mans-waltz-funk-n-waffles-tickets/14327904?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -676,20 +676,9 @@
       "venue_id": "state-theatre-ithaca",
       "venue_name": "State Theatre of Ithaca",
       "region": "HOMER / FINGER LAKES",
-      "artist": "Ithaca Ballet Presents: The Nutcracker (Friday 7:30)",
-      "date": "2026-12-12",
-      "time": "12:30 AM",
-      "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/ithaca-ballet-presents-the-nutcracker-friday-7-30--210651",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "state-theatre-ithaca",
-      "venue_name": "State Theatre of Ithaca",
-      "region": "HOMER / FINGER LAKES",
       "artist": "Ithaca Ballet Presents: The Nutcracker (Saturday 3:00)",
       "date": "2026-12-12",
-      "time": "8:00 PM",
+      "time": "3:00 PM",
       "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/ithaca-ballet-presents-the-nutcracker-saturday-3-00--210652",
       "is_new": false,
       "sold_out": false
@@ -713,7 +702,7 @@
       "date": "2026-12-12",
       "time": null,
       "ticket_url": "https://www.facebook.com/events/3654348338061019",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -735,7 +724,7 @@
       "date": "2026-12-13",
       "time": "3:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/jazz-jam-funk-n-waffles-tickets/14700473?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -746,7 +735,7 @@
       "date": "2026-12-13",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/possessed-by-paul-james-funk-n-waffles-tickets/14327894?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -777,7 +766,7 @@
       "region": "HOMER / FINGER LAKES",
       "artist": "Ithaca Ballet Presents: The Nutcracker (Sunday 3:00)",
       "date": "2026-12-13",
-      "time": "8:00 PM",
+      "time": "3:00 PM",
       "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/ithaca-ballet-presents-the-nutcracker-sunday-3-00--210653",
       "is_new": false,
       "sold_out": false
@@ -790,7 +779,7 @@
       "date": "2026-12-14",
       "time": "7:30 PM",
       "ticket_url": "https://www.ticketweb.com/event/dead-night-w-half-past-funk-n-waffles-tickets/14409034?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -845,7 +834,7 @@
       "date": "2026-12-17",
       "time": "8:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/free-show-colin-funk-n-waffles-tickets/14437824?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -857,6 +846,17 @@
       "time": "8:00 PM",
       "ticket_url": "https://lovincup.com/event/salsa-night-hosted-by-dj-salsero-holiday-special/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "state-theatre-ithaca",
+      "venue_name": "State Theatre of Ithaca",
+      "region": "HOMER / FINGER LAKES",
+      "artist": "Gillian Welch & David Rawlings Play Grateful Dead Acoustic Reckoning",
+      "date": "2026-12-17",
+      "time": "7:30 PM",
+      "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/gillian-welch-david-rawlings-play-grateful-dead-acoustic-reckoning-206643",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -889,7 +889,7 @@
       "date": "2026-12-18",
       "time": "8:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/pat-tato-the-baked-funk-n-waffles-tickets/14380744?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -904,17 +904,6 @@
       "sold_out": false
     },
     {
-      "venue_id": "state-theatre-ithaca",
-      "venue_name": "State Theatre of Ithaca",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "Gillian Welch & David Rawlings Play Grateful Dead Acoustic Reckoning",
-      "date": "2026-12-18",
-      "time": "12:30 AM",
-      "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/gillian-welch-david-rawlings-play-grateful-dead-acoustic-reckoning-206643",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
       "venue_id": "three-heads-roc",
       "venue_name": "Three Heads Brewing",
       "region": "ROC",
@@ -922,7 +911,7 @@
       "date": "2026-12-18",
       "time": null,
       "ticket_url": "https://www.facebook.com/events/29322124994139620",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -955,7 +944,7 @@
       "date": "2026-12-19",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/stars-over-everest-funk-n-waffles-tickets/14402044?REFERRAL_ID=tmfeed?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -988,7 +977,7 @@
       "date": "2026-12-19",
       "time": null,
       "ticket_url": "https://threeheadsbrewing.com/events/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -999,7 +988,7 @@
       "date": "2026-12-20",
       "time": null,
       "ticket_url": "https://tixr.com/e/192447",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1021,7 +1010,7 @@
       "date": "2026-12-20",
       "time": "3:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/jazz-jam-funk-n-waffles-tickets/14700643?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1032,7 +1021,7 @@
       "date": "2026-12-20",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-hosted-by-attamizk-funk-n-waffles-tickets/14734083?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1054,7 +1043,7 @@
       "date": "2026-12-21",
       "time": "7:30 PM",
       "ticket_url": "https://www.ticketweb.com/event/dead-night-w-lady-in-funk-n-waffles-tickets/14409054?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1080,17 +1069,6 @@
       "sold_out": false
     },
     {
-      "venue_id": "lovin-cup-roc",
-      "venue_name": "Lovin' Cup",
-      "region": "ROC",
-      "artist": "CLOSED FOR THE HOLIDAYS",
-      "date": "2026-12-24",
-      "time": null,
-      "ticket_url": "https://lovincup.com/event/closed-for-the-holidays/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
       "venue_id": "funk-n-waffles-syr",
       "venue_name": "Funk 'n Waffles",
       "region": "SYR",
@@ -1098,7 +1076,7 @@
       "date": "2026-12-26",
       "time": "8:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/ky-mcclinton-free-funk-n-waffles-tickets/14393094?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1109,7 +1087,7 @@
       "date": "2026-12-26",
       "time": null,
       "ticket_url": "https://www.facebook.com/events/1122084264126949",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1120,7 +1098,7 @@
       "date": "2026-12-27",
       "time": "3:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/jazz-jam-funk-n-waffles-tickets/14700433?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1131,7 +1109,7 @@
       "date": "2026-12-27",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-hosted-by-attamizk-funk-n-waffles-tickets/14734303?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1153,7 +1131,7 @@
       "date": "2026-12-28",
       "time": "7:30 PM",
       "ticket_url": "https://www.ticketweb.com/event/dead-night-w-pearly-bakers-funk-n-waffles-tickets/14409064?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1208,7 +1186,7 @@
       "date": "2026-12-31",
       "time": "9:30 PM",
       "ticket_url": "https://www.ticketweb.com/event/nye-w-small-batch-funk-n-waffles-tickets/15059563?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1230,7 +1208,7 @@
       "date": "2026-12-31",
       "time": null,
       "ticket_url": "https://threeheadsbrewing.com/events/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1263,7 +1241,7 @@
       "date": "2027-01-02",
       "time": "8:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/t3-wsg-tbd-funk-n-waffles-tickets/14396314?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1285,7 +1263,7 @@
       "date": "2027-01-04",
       "time": "7:30 PM",
       "ticket_url": "https://www.ticketweb.com/event/dead-night-w-timbers-of-funk-n-waffles-tickets/15073773?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1307,7 +1285,7 @@
       "date": "2027-01-08",
       "time": null,
       "ticket_url": "https://tixr.com/e/216161",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1329,7 +1307,7 @@
       "date": "2027-01-08",
       "time": "8:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/the-faux-paws-funk-n-waffles-tickets/15059583?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1351,7 +1329,7 @@
       "date": "2027-01-09",
       "time": "8:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/the-war-lovers-the-funk-n-waffles-tickets/15073723?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1384,7 +1362,7 @@
       "date": "2027-01-11",
       "time": "7:30 PM",
       "ticket_url": "https://www.ticketweb.com/event/dead-night-w-salt-city-funk-n-waffles-tickets/15073763?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1406,7 +1384,7 @@
       "date": "2027-01-12",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/albert-lee-wsg-the-cryers-funk-n-waffles-tickets/14409134?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1417,7 +1395,7 @@
       "date": "2027-01-13",
       "time": null,
       "ticket_url": "https://tixr.com/e/216005",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1428,7 +1406,7 @@
       "date": "2027-01-14",
       "time": "8:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/jon-spencer-funk-n-waffles-tickets/14344344?REFERRAL_ID=tmfeed?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1439,7 +1417,7 @@
       "date": "2027-01-15",
       "time": null,
       "ticket_url": "https://tixr.com/e/216167",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1483,7 +1461,7 @@
       "date": "2027-01-18",
       "time": "7:30 PM",
       "ticket_url": "https://www.ticketweb.com/event/dead-night-w-dead-funk-n-waffles-tickets/15073743?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1505,7 +1483,7 @@
       "date": "2027-01-21",
       "time": null,
       "ticket_url": "https://tixr.com/e/206941",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1516,7 +1494,7 @@
       "date": "2027-01-21",
       "time": "8:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/the-grandstand-jockeys-plastic-funk-n-waffles-tickets/15059593?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1527,7 +1505,7 @@
       "date": "2027-01-22",
       "time": null,
       "ticket_url": "https://tixr.com/e/216170",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1538,7 +1516,7 @@
       "date": "2027-01-22",
       "time": "8:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/big-deep-ft-jordan-fairless-funk-n-waffles-tickets/15073203?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1546,10 +1524,10 @@
       "venue_name": "State Theatre of Ithaca",
       "region": "HOMER / FINGER LAKES",
       "artist": "The Machine Performs Pink Floyd",
-      "date": "2027-01-23",
-      "time": "1:00 AM",
+      "date": "2027-01-22",
+      "time": "8:00 PM",
       "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/the-machine-performs-pink-floyd-206571",
-      "is_new": false,
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -1560,7 +1538,7 @@
       "date": "2027-01-25",
       "time": "7:30 PM",
       "ticket_url": "https://www.ticketweb.com/event/dead-night-w-the-bog-funk-n-waffles-tickets/15073733?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1593,7 +1571,7 @@
       "date": "2027-01-29",
       "time": null,
       "ticket_url": "https://tixr.com/e/216173",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1615,7 +1593,7 @@
       "date": "2027-01-30",
       "time": "8:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/photo-city-presents-the-three-funk-n-waffles-tickets/14446514?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1626,7 +1604,7 @@
       "date": "2027-01-31",
       "time": null,
       "ticket_url": "https://babevillebuffalo.com/events/tommy-emmanuel-cgp-w-special-guest-jack-schneider/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1645,10 +1623,10 @@
       "venue_name": "State Theatre of Ithaca",
       "region": "HOMER / FINGER LAKES",
       "artist": "Ani DiFranco",
-      "date": "2027-02-03",
-      "time": "12:30 AM",
+      "date": "2027-02-02",
+      "time": "7:30 PM",
       "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/ani-difranco-213510",
-      "is_new": false,
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -1659,7 +1637,7 @@
       "date": "2027-02-05",
       "time": null,
       "ticket_url": "https://tixr.com/e/203959",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1681,7 +1659,7 @@
       "date": "2027-02-07",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/that-1-guy-funk-n-waffles-tickets/14413494?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1769,6 +1747,17 @@
       "date": "2027-02-20",
       "time": "8:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/night-zero-funk-n-waffles-tickets/15073783?REFID=clientsitewp",
+      "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "state-theatre-ithaca",
+      "venue_name": "State Theatre of Ithaca",
+      "region": "HOMER / FINGER LAKES",
+      "artist": "Tig Notaro: Out of Nowhere",
+      "date": "2027-02-20",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/tig-notaro-out-of-nowhere-209364",
       "is_new": true,
       "sold_out": false
     },
@@ -1784,17 +1773,6 @@
       "sold_out": false
     },
     {
-      "venue_id": "state-theatre-ithaca",
-      "venue_name": "State Theatre of Ithaca",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "Tig Notaro: Out of Nowhere",
-      "date": "2027-02-21",
-      "time": null,
-      "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/tig-notaro-out-of-nowhere-209364",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
       "venue_id": "babeville-buf",
       "venue_name": "Babeville (Asbury Hall)",
       "region": "BUF",
@@ -1802,7 +1780,7 @@
       "date": "2027-02-22",
       "time": null,
       "ticket_url": "https://tixr.com/e/206947",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1824,7 +1802,7 @@
       "date": "2027-02-23",
       "time": null,
       "ticket_url": "https://tixr.com/e/211326",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1890,7 +1868,7 @@
       "date": "2027-03-07",
       "time": null,
       "ticket_url": "https://tixr.com/e/209174",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1912,7 +1890,7 @@
       "date": "2027-03-09",
       "time": null,
       "ticket_url": "https://tixr.com/e/214877",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1927,6 +1905,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "state-theatre-ithaca",
+      "venue_name": "State Theatre of Ithaca",
+      "region": "HOMER / FINGER LAKES",
+      "artist": "The High Kings - The Power of the People 2027 Tour",
+      "date": "2027-03-09",
+      "time": "7:30 PM",
+      "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/the-high-kings-the-power-of-the-people-2027-tour-205133",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "babeville-buf",
       "venue_name": "Babeville (Asbury Hall)",
       "region": "BUF",
@@ -1934,7 +1923,7 @@
       "date": "2027-03-10",
       "time": null,
       "ticket_url": "https://tixr.com/e/206936",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1945,17 +1934,6 @@
       "date": "2027-03-10",
       "time": "8:00 PM",
       "ticket_url": "https://lovincup.com/event/old-blind-dogs-2/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "state-theatre-ithaca",
-      "venue_name": "State Theatre of Ithaca",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "The High Kings - The Power of the People 2027 Tour",
-      "date": "2027-03-10",
-      "time": "12:30 AM",
-      "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/the-high-kings-the-power-of-the-people-2027-tour-205133",
       "is_new": false,
       "sold_out": false
     },
@@ -1976,7 +1954,7 @@
       "region": "HOMER / FINGER LAKES",
       "artist": "Taste of Ireland",
       "date": "2027-03-14",
-      "time": "7:30 PM",
+      "time": "3:30 PM",
       "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/taste-of-ireland-207631",
       "is_new": false,
       "sold_out": false
@@ -1998,7 +1976,7 @@
       "region": "HOMER / FINGER LAKES",
       "artist": "All Things Equal",
       "date": "2027-03-16",
-      "time": "11:30 PM",
+      "time": "7:30 PM",
       "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/all-things-equal-206660",
       "is_new": false,
       "sold_out": false
@@ -2011,7 +1989,7 @@
       "date": "2027-03-17",
       "time": null,
       "ticket_url": "https://tixr.com/e/206801",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2030,10 +2008,10 @@
       "venue_name": "State Theatre of Ithaca",
       "region": "HOMER / FINGER LAKES",
       "artist": "Blackberry Smoke: All Over the Road Tour 2027",
-      "date": "2027-03-19",
-      "time": null,
+      "date": "2027-03-18",
+      "time": "8:00 PM",
       "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/blackberry-smoke-all-over-the-road-tour-2027-214567",
-      "is_new": false,
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -2055,7 +2033,7 @@
       "date": "2027-03-23",
       "time": null,
       "ticket_url": "https://tixr.com/e/214188",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2088,7 +2066,7 @@
       "date": "2027-03-26",
       "time": null,
       "ticket_url": "https://tixr.com/e/215130",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2119,7 +2097,7 @@
       "region": "HOMER / FINGER LAKES",
       "artist": "Kenny Wayne Shepherd Band - Ledbetter Heights 30th Anniversary Tour",
       "date": "2027-03-29",
-      "time": "11:30 PM",
+      "time": "7:30 PM",
       "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/kenny-wayne-shepherd-band-ledbetter-heights-30th-anniversary-tour-205672",
       "is_new": false,
       "sold_out": false
@@ -2176,7 +2154,7 @@
       "date": "2027-04-10",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/millington-funk-n-waffles-tickets/14416024?REFERRAL_ID=tmfeed?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2185,7 +2163,7 @@
       "region": "HOMER / FINGER LAKES",
       "artist": "A Conversation with Alison Roman: Food, Life, and Other Strong Opinions",
       "date": "2027-04-10",
-      "time": "11:30 PM",
+      "time": "7:30 PM",
       "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/a-conversation-with-alison-roman-food-life-and-other-strong-opinions-209701",
       "is_new": false,
       "sold_out": false
@@ -2220,7 +2198,7 @@
       "date": "2027-04-14",
       "time": null,
       "ticket_url": "https://tixr.com/e/206933",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2246,6 +2224,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "state-theatre-ithaca",
+      "venue_name": "State Theatre of Ithaca",
+      "region": "HOMER / FINGER LAKES",
+      "artist": "Steve Hackett: Best Of Genesis & Solo Gems Tour",
+      "date": "2027-04-29",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/steve-hackett-best-of-genesis-solo-gems-tour-209636",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "iron-works-buf",
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
@@ -2253,17 +2242,6 @@
       "date": "2027-04-30",
       "time": "8:00 PM",
       "ticket_url": "https://buffaloironworks.com/event/the-seven-wonders-2/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "state-theatre-ithaca",
-      "venue_name": "State Theatre of Ithaca",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "Steve Hackett: Best Of Genesis & Solo Gems Tour",
-      "date": "2027-04-30",
-      "time": null,
-      "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/steve-hackett-best-of-genesis-solo-gems-tour-209636",
       "is_new": false,
       "sold_out": false
     },
@@ -2297,7 +2275,7 @@
       "date": "2027-05-12",
       "time": null,
       "ticket_url": "https://tixr.com/e/206802",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2319,7 +2297,7 @@
       "date": "2027-05-19",
       "time": null,
       "ticket_url": "https://tixr.com/e/206938",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2451,7 +2429,7 @@
       "date": "2027-07-29",
       "time": null,
       "ticket_url": "https://www.cmacevents.com/event/redclaystrays/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
