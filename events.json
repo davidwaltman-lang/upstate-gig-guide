@@ -1,120 +1,8 @@
 {
-  "updated_at": "2026-11-28T23:56:59.775903+00:00",
-  "total_events": 141,
-  "new_today": 0,
+  "updated_at": "2026-11-29T01:00:55.233710+00:00",
+  "total_events": 176,
+  "new_today": 44,
   "events": [
-    {
-      "id": "iron-works-buf-2026-11-28-workingman-s-dead",
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "city": "Buffalo, NY",
-      "region": "BUF",
-      "date": "2026-11-28",
-      "artist": "Workingman’s Dead",
-      "ticket_url": "https://buffaloironworks.com/event/workingmans-dead-19/",
-      "sold_out": false,
-      "first_seen": "2026-11-28"
-    },
-    {
-      "id": "funk-n-waffles-syr-2026-11-28-ruha-w-s-g-the-chops-w-emma-derhak",
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "city": "Syracuse, NY",
-      "region": "SYR",
-      "date": "2026-11-28",
-      "artist": "RUHA w/s/g The Chops w/ Emma Derhak",
-      "ticket_url": "https://www.ticketweb.com/event/ruha-wsg-the-chops-w-funk-n-waffles-tickets/14383754?REFID=clientsitewp",
-      "sold_out": false,
-      "first_seen": "2026-11-28"
-    },
-    {
-      "id": "funk-n-waffles-syr-2026-11-28-skip-to-content",
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "city": "Syracuse, NY",
-      "region": "SYR",
-      "date": "2026-11-28",
-      "artist": "Skip to content",
-      "ticket_url": "https://www.funknwaffles.com/events/#main",
-      "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
-    },
-    {
-      "id": "iron-smoke-roc-2026-11-28-m80-s",
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "city": "Fairport, NY",
-      "region": "ROC",
-      "date": "2026-11-28",
-      "artist": "M80’s",
-      "ticket_url": "https://ironsmokedistillery.com/event/m80s-7/",
-      "sold_out": false,
-      "first_seen": "2026-11-28"
-    },
-    {
-      "id": "iron-smoke-roc-2026-11-28-november-2026",
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "city": "Fairport, NY",
-      "region": "ROC",
-      "date": "2026-11-28",
-      "artist": "November 2026",
-      "ticket_url": "https://ironsmokedistillery.com/event/m80s-7/",
-      "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
-    },
-    {
-      "id": "iron-smoke-roc-2026-11-28-sideshow-calendar",
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "city": "Fairport, NY",
-      "region": "ROC",
-      "date": "2026-11-28",
-      "artist": "Sideshow Calendar",
-      "ticket_url": "https://ironsmokedistillery.com/events/list/?shortcode=49150f70",
-      "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
-    },
-    {
-      "id": "lovin-cup-roc-2026-11-28-november-2026",
-      "venue_id": "lovin-cup-roc",
-      "venue_name": "Lovin' Cup",
-      "city": "Rochester, NY",
-      "region": "ROC",
-      "date": "2026-11-28",
-      "artist": "November 2026",
-      "ticket_url": "https://lovincup.com/event/the-smiths-etc-tribute-to-the-smiths/",
-      "sold_out": false,
-      "first_seen": "2026-11-28",
-      "is_new": true
-    },
-    {
-      "id": "lovin-cup-roc-2026-11-28-the-smiths-etc-tribute-to-the-smiths",
-      "venue_id": "lovin-cup-roc",
-      "venue_name": "Lovin' Cup",
-      "city": "Rochester, NY",
-      "region": "ROC",
-      "date": "2026-11-28",
-      "artist": "THE SMITHS etc (Tribute to The Smiths)",
-      "ticket_url": "https://lovincup.com/event/the-smiths-etc-tribute-to-the-smiths/",
-      "sold_out": false,
-      "first_seen": "2026-11-28"
-    },
-    {
-      "id": "bug-jar-roc-2026-11-28-saturday-november-28th",
-      "venue_id": "bug-jar-roc",
-      "venue_name": "The Bug Jar",
-      "city": "Rochester, NY",
-      "region": "ROC",
-      "date": "2026-11-28",
-      "artist": "SATURDAY NOVEMBER 28TH",
-      "ticket_url": "https://www.ticketweb.com/event/sevared-fest-extremely-rotten-the-bug-jar-tickets/14386154?theme=bugjar",
-      "sold_out": false,
-      "first_seen": "2026-11-28"
-    },
     {
       "id": "funk-n-waffles-syr-2026-11-29-jazz-jam",
       "venue_id": "funk-n-waffles-syr",
@@ -309,6 +197,32 @@
       "first_seen": "2026-11-28"
     },
     {
+      "id": "photo-city-roc-2026-12-03-dj-roulette-rochester-ny",
+      "venue_id": "photo-city-roc",
+      "venue_name": "Photo City Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-03",
+      "artist": "DJ Roulette - Rochester, NY",
+      "ticket_url": "https://www.eventbrite.com/e/dj-roulette-rochester-ny-tickets-2002430490501",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
+    },
+    {
+      "id": "water-street-roc-2026-12-03-dj-roulette-rochester-ny",
+      "venue_id": "water-street-roc",
+      "venue_name": "Water Street Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-03",
+      "artist": "DJ Roulette - Rochester, NY",
+      "ticket_url": "https://www.eventbrite.com/e/dj-roulette-rochester-ny-tickets-2002430490501",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
+    },
+    {
       "id": "babeville-buf-2026-12-04-ariella-nicolaas",
       "venue_id": "babeville-buf",
       "venue_name": "Babeville (Asbury Hall)",
@@ -369,6 +283,19 @@
       "first_seen": "2026-11-28"
     },
     {
+      "id": "photo-city-roc-2026-12-04-root-shock-annie-in-the-water-fungkshui-",
+      "venue_id": "photo-city-roc",
+      "venue_name": "Photo City Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-04",
+      "artist": "Root Shock, Annie In The Water, & Fungkshui - Rochester, NY",
+      "ticket_url": "https://www.eventbrite.com/e/root-shock-annie-in-the-water-fungkshui-rochester-ny-tickets-1996459268415",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
+    },
+    {
       "id": "bug-jar-roc-2026-12-04-friday-december-4th",
       "venue_id": "bug-jar-roc",
       "venue_name": "The Bug Jar",
@@ -379,6 +306,45 @@
       "ticket_url": "https://www.ticketweb.com/event/hillside-special-santa-toy-drive-the-bug-jar-tickets/15065033?theme=bugjar",
       "sold_out": false,
       "first_seen": "2026-11-28"
+    },
+    {
+      "id": "bug-jar-roc-2026-12-04-hillside-special-santa-toy-drive-ft-fuzz",
+      "venue_id": "bug-jar-roc",
+      "venue_name": "The Bug Jar",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-04",
+      "artist": "HILLSIDE SPECIAL SANTA Toy Drive ft. Fuzzrod & Leus Zeus HILLSIDE SPECIAL SANTA Toy Drive ft. Fuzzrod & Leus Zeus",
+      "ticket_url": "https://www.ticketweb.com/venue/the-bug-jar-rochester-ny/163365",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
+    },
+    {
+      "id": "water-street-roc-2026-12-04-groovefest-2026",
+      "venue_id": "water-street-roc",
+      "venue_name": "Water Street Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-04",
+      "artist": "GrooveFest 2026",
+      "ticket_url": "https://www.eventbrite.com/e/groovefest-2026-tickets-2004393188985",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
+    },
+    {
+      "id": "water-street-roc-2026-12-04-root-shock-annie-in-the-water-fungkshui-",
+      "venue_id": "water-street-roc",
+      "venue_name": "Water Street Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-04",
+      "artist": "Root Shock, Annie In The Water, & Fungkshui - Rochester, NY",
+      "ticket_url": "https://www.eventbrite.com/e/root-shock-annie-in-the-water-fungkshui-rochester-ny-tickets-1996459268415",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
     },
     {
       "id": "iron-works-buf-2026-12-05-tom-from-myspace-2000s-night-w-dad-vibes",
@@ -429,6 +395,19 @@
       "first_seen": "2026-11-28"
     },
     {
+      "id": "bug-jar-roc-2026-12-05-big-b-s-bday-bash-ft-murphy-s-law-the-go",
+      "venue_id": "bug-jar-roc",
+      "venue_name": "The Bug Jar",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-05",
+      "artist": "Big B's BDAY Bash ft. Murphy's Law / The Goons / Who Decides / Urban Strike",
+      "ticket_url": "https://www.ticketweb.com/venue/the-bug-jar-rochester-ny/163365",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
+    },
+    {
       "id": "bug-jar-roc-2026-12-05-saturday-december-5th",
       "venue_id": "bug-jar-roc",
       "venue_name": "The Bug Jar",
@@ -439,6 +418,32 @@
       "ticket_url": "https://www.ticketweb.com/event/big-bs-bday-bash-ft-the-bug-jar-tickets/14446614?theme=bugjar",
       "sold_out": false,
       "first_seen": "2026-11-28"
+    },
+    {
+      "id": "water-street-roc-2026-12-05-krampus-ball-2026",
+      "venue_id": "water-street-roc",
+      "venue_name": "Water Street Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-05",
+      "artist": "Krampus Ball - 2026",
+      "ticket_url": "https://www.eventbrite.com/e/krampus-ball-2026-tickets-2004806070926",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
+    },
+    {
+      "id": "water-street-roc-2026-12-05-sophie-b-hawkins-ft-gay-men-s-chorus-of-",
+      "venue_id": "water-street-roc",
+      "venue_name": "Water Street Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-05",
+      "artist": "Sophie B. Hawkins ft Gay Men's Chorus of Rochester wsg Teressa Wilcox",
+      "ticket_url": "https://www.eventbrite.com/e/sophie-b-hawkins-ft-gay-mens-chorus-of-rochester-wsg-teressa-wilcox-tickets-1991741164439",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
     },
     {
       "id": "babeville-buf-2026-12-06-junior-jerry-jam-holiday-market-shakedow",
@@ -621,6 +626,19 @@
       "first_seen": "2026-11-28"
     },
     {
+      "id": "photo-city-roc-2026-12-10-men-without-hats-rochester-ny",
+      "venue_id": "photo-city-roc",
+      "venue_name": "Photo City Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-10",
+      "artist": "Men Without Hats - Rochester, NY",
+      "ticket_url": "https://www.eventbrite.com/e/men-without-hats-rochester-ny-tickets-1998449545387",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
+    },
+    {
       "id": "babeville-buf-2026-12-11-nikki-timothy-chooi-double",
       "venue_id": "babeville-buf",
       "venue_name": "Babeville (Asbury Hall)",
@@ -667,6 +685,32 @@
       "ticket_url": "https://ironsmokedistillery.com/event/dial-upp/",
       "sold_out": false,
       "first_seen": "2026-11-28"
+    },
+    {
+      "id": "photo-city-roc-2026-12-11-darude-rochester-ny",
+      "venue_id": "photo-city-roc",
+      "venue_name": "Photo City Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-11",
+      "artist": "Darude - Rochester, NY",
+      "ticket_url": "https://www.eventbrite.com/e/darude-rochester-ny-tickets-2003296414503",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
+    },
+    {
+      "id": "bug-jar-roc-2026-12-11-night-one-carpool-holiday-weekend-night-",
+      "venue_id": "bug-jar-roc",
+      "venue_name": "The Bug Jar",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-11",
+      "artist": "NIGHT ONE: CARPOOL HOLIDAY WEEKEND NIGHT ONE: CARPOOL HOLIDAY WEEKEND",
+      "ticket_url": "https://www.ticketweb.com/venue/the-bug-jar-rochester-ny/163365",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
     },
     {
       "id": "babeville-buf-2026-12-12-musicians-of-buffalo-christmas-rocks-con",
@@ -717,6 +761,58 @@
       "first_seen": "2026-11-28"
     },
     {
+      "id": "photo-city-roc-2026-12-12-9mm-mouthwash-christmas-show-photo-city-",
+      "venue_id": "photo-city-roc",
+      "venue_name": "Photo City Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-12",
+      "artist": "9MM Mouthwash - Christmas Show @ Photo City Music Hall",
+      "ticket_url": "https://www.eventbrite.com/e/9mm-mouthwash-christmas-show-photo-city-music-hall-tickets-2002812938413",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
+    },
+    {
+      "id": "photo-city-roc-2026-12-12-gothic-underground-a-night-of-live-elect",
+      "venue_id": "photo-city-roc",
+      "venue_name": "Photo City Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-12",
+      "artist": "Gothic Underground - A Night of Live Electronic Performances",
+      "ticket_url": "https://www.eventbrite.com/e/gothic-underground-a-night-of-live-electronic-performances-tickets-1993348115874",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
+    },
+    {
+      "id": "bug-jar-roc-2026-12-12-night-two-carpool-holiday-weekend-night-",
+      "venue_id": "bug-jar-roc",
+      "venue_name": "The Bug Jar",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-12",
+      "artist": "NIGHT TWO: CARPOOL HOLIDAY WEEKEND NIGHT TWO: CARPOOL HOLIDAY WEEKEND",
+      "ticket_url": "https://www.ticketweb.com/venue/the-bug-jar-rochester-ny/163365",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
+    },
+    {
+      "id": "water-street-roc-2026-12-12-9mm-mouthwash-christmas-show-photo-city-",
+      "venue_id": "water-street-roc",
+      "venue_name": "Water Street Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-12",
+      "artist": "9MM Mouthwash - Christmas Show @ Photo City Music Hall",
+      "ticket_url": "https://www.eventbrite.com/e/9mm-mouthwash-christmas-show-photo-city-music-hall-tickets-2002812938413",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
+    },
+    {
       "id": "iron-works-buf-2026-12-13-give-her-a-fighting-chance-benefit-help-",
       "venue_id": "iron-works-buf",
       "venue_name": "Buffalo Iron Works",
@@ -763,6 +859,19 @@
       "ticket_url": "https://ironsmokedistillery.com/event/acoustic-session-griffin-wiegell/",
       "sold_out": false,
       "first_seen": "2026-11-28"
+    },
+    {
+      "id": "photo-city-roc-2026-12-13-shred-fest-2026-guitarist-showcase-roche",
+      "venue_id": "photo-city-roc",
+      "venue_name": "Photo City Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-13",
+      "artist": "Shred Fest 2026 (Guitarist Showcase) - Rochester, NY",
+      "ticket_url": "https://www.eventbrite.com/e/shred-fest-2026-guitarist-showcase-rochester-ny-tickets-2002941461830",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
     },
     {
       "id": "funk-n-waffles-syr-2026-12-14-dead-night-w-half-past-dead",
@@ -837,6 +946,45 @@
       "first_seen": "2026-11-28"
     },
     {
+      "id": "water-street-roc-2026-12-18-1916-rochester-ny",
+      "venue_id": "water-street-roc",
+      "venue_name": "Water Street Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-18",
+      "artist": "1916 - Rochester, NY",
+      "ticket_url": "https://www.eventbrite.com/e/1916-rochester-ny-tickets-2002959010318",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
+    },
+    {
+      "id": "water-street-roc-2026-12-18-flames-dot-malik",
+      "venue_id": "water-street-roc",
+      "venue_name": "Water Street Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-18",
+      "artist": "Flames Dot Malik",
+      "ticket_url": "https://www.eventbrite.com/e/flames-dot-malik-tickets-2004605435821",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
+    },
+    {
+      "id": "water-street-roc-2026-12-18-ugly-sweater-christmas-silent-disco-at-m",
+      "venue_id": "water-street-roc",
+      "venue_name": "Water Street Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-18",
+      "artist": "UGLY SWEATER Christmas Silent Disco at Montage Music Hall! (Rochester) - 12/18/26",
+      "ticket_url": "https://www.eventbrite.com/e/ugly-sweater-christmas-silent-disco-at-montage-music-hall-rochester-121826-tickets-1997854449439",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
+    },
+    {
       "id": "iron-works-buf-2026-12-19-driftwood-w-folkfaces",
       "venue_id": "iron-works-buf",
       "venue_name": "Buffalo Iron Works",
@@ -859,6 +1007,32 @@
       "ticket_url": "https://www.ticketweb.com/event/stars-over-everest-funk-n-waffles-tickets/14402044?REFERRAL_ID=tmfeed?REFID=clientsitewp",
       "sold_out": false,
       "first_seen": "2026-11-28"
+    },
+    {
+      "id": "photo-city-roc-2026-12-19-come-back-to-earth-a-live-mac-miller-tri",
+      "venue_id": "photo-city-roc",
+      "venue_name": "Photo City Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-19",
+      "artist": "Come Back To Earth - A Live Mac Miller Tribute @ Photo City Music Hall",
+      "ticket_url": "https://www.eventbrite.com/e/come-back-to-earth-a-live-mac-miller-tribute-photo-city-music-hall-tickets-2003296724430",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
+    },
+    {
+      "id": "water-street-roc-2026-12-19-come-back-to-earth-a-live-mac-miller-tri",
+      "venue_id": "water-street-roc",
+      "venue_name": "Water Street Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-19",
+      "artist": "Come Back To Earth - A Live Mac Miller Tribute @ Photo City Music Hall",
+      "ticket_url": "https://www.eventbrite.com/e/come-back-to-earth-a-live-mac-miller-tribute-photo-city-music-hall-tickets-2003296724430",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
     },
     {
       "id": "babeville-buf-2026-12-20-american-football-with-she-s-green",
@@ -909,6 +1083,19 @@
       "first_seen": "2026-11-28"
     },
     {
+      "id": "photo-city-roc-2026-12-20-herbitual-konsumption-crossing-out-struc",
+      "venue_id": "photo-city-roc",
+      "venue_name": "Photo City Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-20",
+      "artist": "Herbitual Konsumption, Crossing Out, Structural Defect, & more!",
+      "ticket_url": "https://www.eventbrite.com/e/herbitual-konsumption-crossing-out-structural-defect-more-tickets-2003310474557",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
+    },
+    {
       "id": "funk-n-waffles-syr-2026-12-21-dead-night-w-lady-in-red",
       "venue_id": "funk-n-waffles-syr",
       "venue_name": "Funk 'n Waffles",
@@ -921,6 +1108,19 @@
       "first_seen": "2026-11-28"
     },
     {
+      "id": "photo-city-roc-2026-12-23-the-naughty-list-party-2000-s-hits-all-n",
+      "venue_id": "photo-city-roc",
+      "venue_name": "Photo City Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-23",
+      "artist": "The Naughty List Party : 2000's Hits All Night! - Rochester, NY",
+      "ticket_url": "https://www.eventbrite.com/e/the-naughty-list-party-2000s-hits-all-night-rochester-ny-tickets-2004789718014",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
+    },
+    {
       "id": "funk-n-waffles-syr-2026-12-26-ky-mcclinton-free-show",
       "venue_id": "funk-n-waffles-syr",
       "venue_name": "Funk 'n Waffles",
@@ -931,6 +1131,32 @@
       "ticket_url": "https://www.ticketweb.com/event/ky-mcclinton-free-funk-n-waffles-tickets/14393094?REFID=clientsitewp",
       "sold_out": false,
       "first_seen": "2026-11-28"
+    },
+    {
+      "id": "photo-city-roc-2026-12-26-emo-night-rochester",
+      "venue_id": "photo-city-roc",
+      "venue_name": "Photo City Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-26",
+      "artist": "Emo Night - Rochester",
+      "ticket_url": "https://www.eventbrite.com/e/emo-night-rochester-tickets-2004132443087",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
+    },
+    {
+      "id": "water-street-roc-2026-12-26-i-love-r-b-party",
+      "venue_id": "water-street-roc",
+      "venue_name": "Water Street Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-26",
+      "artist": "I Love R&B Party",
+      "ticket_url": "https://www.eventbrite.com/e/i-love-rb-party-tickets-2004676258654",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
     },
     {
       "id": "funk-n-waffles-syr-2026-12-27-jazz-jam",
@@ -957,6 +1183,32 @@
       "first_seen": "2026-11-28"
     },
     {
+      "id": "photo-city-roc-2026-12-27-silent-edm-festival-6-0-photo-city-music",
+      "venue_id": "photo-city-roc",
+      "venue_name": "Photo City Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-27",
+      "artist": "Silent EDM Festival 6.0 @ Photo City Music Hall",
+      "ticket_url": "https://www.eventbrite.com/e/silent-edm-festival-60-photo-city-music-hall-tickets-2003608838973",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
+    },
+    {
+      "id": "water-street-roc-2026-12-27-silent-edm-festival-6-0-photo-city-music",
+      "venue_id": "water-street-roc",
+      "venue_name": "Water Street Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-27",
+      "artist": "Silent EDM Festival 6.0 @ Photo City Music Hall",
+      "ticket_url": "https://www.eventbrite.com/e/silent-edm-festival-60-photo-city-music-hall-tickets-2003608838973",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
+    },
+    {
       "id": "funk-n-waffles-syr-2026-12-28-dead-night-w-pearly-baker-s-best",
       "venue_id": "funk-n-waffles-syr",
       "venue_name": "Funk 'n Waffles",
@@ -967,6 +1219,19 @@
       "ticket_url": "https://www.ticketweb.com/event/dead-night-w-pearly-bakers-funk-n-waffles-tickets/14409064?REFID=clientsitewp",
       "sold_out": false,
       "first_seen": "2026-11-28"
+    },
+    {
+      "id": "photo-city-roc-2026-12-30-winter-wonderland-2010-s-hits-party-roch",
+      "venue_id": "photo-city-roc",
+      "venue_name": "Photo City Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-30",
+      "artist": "Winter Wonderland : 2010's Hits Party! - Rochester, NY",
+      "ticket_url": "https://www.eventbrite.com/e/winter-wonderland-2010s-hits-party-rochester-ny-tickets-2004789814302",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
     },
     {
       "id": "iron-works-buf-2026-12-31-se2-silent-disco-presents-nye-silent-dis",
@@ -991,6 +1256,19 @@
       "ticket_url": "https://www.ticketweb.com/event/nye-w-small-batch-funk-n-waffles-tickets/15059563?REFID=clientsitewp",
       "sold_out": false,
       "first_seen": "2026-11-28"
+    },
+    {
+      "id": "bug-jar-roc-2026-12-31-nye-cuntstruction-zone-ft-boy-jr-drag-sh",
+      "venue_id": "bug-jar-roc",
+      "venue_name": "The Bug Jar",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-31",
+      "artist": "NYE Cuntstruction Zone ft. BOY JR + Drag Show & more! NYE Cuntstruction Zone ft. BOY JR + Drag Show & more!",
+      "ticket_url": "https://www.ticketweb.com/venue/the-bug-jar-rochester-ny/163365",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
     },
     {
       "id": "iron-works-buf-2027-01-01-smells-like-dave-grohl-90s-new-years-par",
@@ -1027,6 +1305,58 @@
       "ticket_url": "https://www.ticketweb.com/event/t3-wsg-tbd-funk-n-waffles-tickets/14396314?REFID=clientsitewp",
       "sold_out": false,
       "first_seen": "2026-11-28"
+    },
+    {
+      "id": "photo-city-roc-2027-01-02-black-out-rave-rochester-ny",
+      "venue_id": "photo-city-roc",
+      "venue_name": "Photo City Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2027-01-02",
+      "artist": "Black Out Rave - Rochester, NY",
+      "ticket_url": "https://www.eventbrite.com/e/black-out-rave-rochester-ny-tickets-2003916069909",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
+    },
+    {
+      "id": "water-street-roc-2027-01-02-black-out-rave-rochester-ny",
+      "venue_id": "water-street-roc",
+      "venue_name": "Water Street Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2027-01-02",
+      "artist": "Black Out Rave - Rochester, NY",
+      "ticket_url": "https://www.eventbrite.com/e/black-out-rave-rochester-ny-tickets-2003916069909",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
+    },
+    {
+      "id": "water-street-roc-2027-01-02-v-cianni-friends",
+      "venue_id": "water-street-roc",
+      "venue_name": "Water Street Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2027-01-02",
+      "artist": "V. Cianni & Friends",
+      "ticket_url": "https://www.eventbrite.com/e/v-cianni-friends-tickets-2005148847179",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
+    },
+    {
+      "id": "photo-city-roc-2027-01-03-low-end-legends-2027-day-1-rochester-ny",
+      "venue_id": "photo-city-roc",
+      "venue_name": "Photo City Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2027-01-03",
+      "artist": "Low End Legends 2027 (day 1) - Rochester, NY",
+      "ticket_url": "https://www.eventbrite.com/e/low-end-legends-2027-day-1-rochester-ny-tickets-2003609031549",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
     },
     {
       "id": "funk-n-waffles-syr-2027-01-04-dead-night-w-timbers-of-fennario",
@@ -1075,6 +1405,19 @@
       "ticket_url": "https://www.ticketweb.com/event/the-faux-paws-funk-n-waffles-tickets/15059583?REFID=clientsitewp",
       "sold_out": false,
       "first_seen": "2026-11-28"
+    },
+    {
+      "id": "water-street-roc-2027-01-08-silent-disco-pajama-party-at-montage-mus",
+      "venue_id": "water-street-roc",
+      "venue_name": "Water Street Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2027-01-08",
+      "artist": "Silent Disco PAJAMA PARTY at Montage Music Hall! (Rochester) - 1/8/27",
+      "ticket_url": "https://www.eventbrite.com/e/silent-disco-pajama-party-at-montage-music-hall-rochester-1827-tickets-2002831865023",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
     },
     {
       "id": "iron-works-buf-2027-01-09-spirit-of-the-bear-ramblewood",
@@ -1147,6 +1490,58 @@
       "ticket_url": "https://www.ticketweb.com/event/jon-spencer-funk-n-waffles-tickets/14344344?REFERRAL_ID=tmfeed?REFID=clientsitewp",
       "sold_out": false,
       "first_seen": "2026-11-28"
+    },
+    {
+      "id": "photo-city-roc-2027-01-16-silent-disco-rochester-ny",
+      "venue_id": "photo-city-roc",
+      "venue_name": "Photo City Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2027-01-16",
+      "artist": "Silent Disco - Rochester, NY",
+      "ticket_url": "https://www.eventbrite.com/e/silent-disco-rochester-ny-tickets-1998919850081",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
+    },
+    {
+      "id": "water-street-roc-2027-01-16-silent-disco-rochester-ny",
+      "venue_id": "water-street-roc",
+      "venue_name": "Water Street Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2027-01-16",
+      "artist": "Silent Disco - Rochester, NY",
+      "ticket_url": "https://www.eventbrite.com/e/silent-disco-rochester-ny-tickets-1998919850081",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
+    },
+    {
+      "id": "water-street-roc-2027-01-16-the-shakermakers-a-tribute-to-oasis-w-sp",
+      "venue_id": "water-street-roc",
+      "venue_name": "Water Street Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2027-01-16",
+      "artist": "The Shakermakers - A Tribute To Oasis w/ Special Guests The Stedwells",
+      "ticket_url": "https://www.eventbrite.com/e/the-shakermakers-a-tribute-to-oasis-w-special-guests-the-stedwells-tickets-2004093500609",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
+    },
+    {
+      "id": "photo-city-roc-2027-01-17-spearfish-guest-the-shut-ins-call-me-dis",
+      "venue_id": "photo-city-roc",
+      "venue_name": "Photo City Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2027-01-17",
+      "artist": "Spearfish Guest, The Shut-Ins, Call Me Disaster, A Million Lights, & more!",
+      "ticket_url": "https://www.eventbrite.com/e/spearfish-guest-the-shut-ins-call-me-disaster-a-million-lights-more-tickets-2004287163861",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
     },
     {
       "id": "funk-n-waffles-syr-2027-01-18-dead-night-w-dead-friends",
@@ -1233,6 +1628,19 @@
       "first_seen": "2026-11-28"
     },
     {
+      "id": "photo-city-roc-2027-01-30-must-die-rochester-ny",
+      "venue_id": "photo-city-roc",
+      "venue_name": "Photo City Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2027-01-30",
+      "artist": "MUST DIE! - Rochester, NY",
+      "ticket_url": "https://www.eventbrite.com/e/must-die-rochester-ny-tickets-2003686908481",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
+    },
+    {
       "id": "babeville-buf-2027-01-31-tommy-emmanuel-cgp-w-special-guest-jack-",
       "venue_id": "babeville-buf",
       "venue_name": "Babeville (Asbury Hall)",
@@ -1242,7 +1650,32 @@
       "artist": "Tommy Emmanuel, CGP w. special guest Jack Schneider",
       "ticket_url": "https://babevillebuffalo.com/events/tommy-emmanuel-cgp-w-special-guest-jack-schneider/",
       "sold_out": false,
-      "first_seen": "2026-11-28",
+      "first_seen": "2026-11-28"
+    },
+    {
+      "id": "photo-city-roc-2027-02-04-eyes-turn-blue-rosacea-act-iii-lennox-wt",
+      "venue_id": "photo-city-roc",
+      "venue_name": "Photo City Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2027-02-04",
+      "artist": "Eyes Turn Blue, Rosacea, Act III, Lennox WT, & more!",
+      "ticket_url": "https://www.eventbrite.com/e/eyes-turn-blue-rosacea-act-iii-lennox-wt-more-tickets-2005091944983",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
+    },
+    {
+      "id": "water-street-roc-2027-02-05-silent-disco-at-montage-music-hall-roche",
+      "venue_id": "water-street-roc",
+      "venue_name": "Water Street Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2027-02-05",
+      "artist": "Silent Disco at Montage Music Hall! (Rochester) - 2/5/27",
+      "ticket_url": "https://www.eventbrite.com/e/silent-disco-at-montage-music-hall-rochester-2527-tickets-2002939930249",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
       "is_new": true
     },
     {
@@ -1366,6 +1799,19 @@
       "first_seen": "2026-11-28"
     },
     {
+      "id": "water-street-roc-2027-03-16-alex-cameron-with-josh-da-costa",
+      "venue_id": "water-street-roc",
+      "venue_name": "Water Street Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2027-03-16",
+      "artist": "Alex Cameron with Josh Da Costa",
+      "ticket_url": "https://www.eventbrite.com/e/alex-cameron-with-josh-da-costa-tickets-2003441617810",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
+    },
+    {
       "id": "iron-works-buf-2027-03-18-hogslop-string-band-hannah-marie-kelley-",
       "venue_id": "iron-works-buf",
       "venue_name": "Buffalo Iron Works",
@@ -1424,6 +1870,19 @@
       "ticket_url": "https://www.ticketweb.com/event/millington-funk-n-waffles-tickets/14416024?REFERRAL_ID=tmfeed?REFID=clientsitewp",
       "sold_out": false,
       "first_seen": "2026-11-28"
+    },
+    {
+      "id": "water-street-roc-2027-04-20-ty-segall",
+      "venue_id": "water-street-roc",
+      "venue_name": "Water Street Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2027-04-20",
+      "artist": "Ty Segall",
+      "ticket_url": "https://www.eventbrite.com/e/ty-segall-tickets-2004662300906",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
     },
     {
       "id": "iron-works-buf-2027-04-30-the-seven-wonders",
