@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T14:36:29.123868",
+  "updated_at": "2026-11-29T15:12:20.130726",
   "events": [
     {
       "venue_id": "funk-n-waffles-syr",
@@ -29,7 +29,7 @@
       "region": "ROC",
       "artist": "Croon Tunes by Rich Greene: Acoustic",
       "date": "2026-11-29",
-      "time": "7:30 PM",
+      "time": "3:30 PM",
       "ticket_url": "https://ironsmokedistillery.com/event/croon-tuunes-by-rich-greene-acoustic-2/",
       "is_new": false,
       "sold_out": false
@@ -53,7 +53,7 @@
       "date": "2026-11-29",
       "time": "7:00 PM",
       "ticket_url": "https://www.etix.com/ticket/p/45716414/jkyl-hyde-buffalo-town-ballroom-buffalony?partner_id=100",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -65,6 +65,17 @@
       "time": "7:30 PM",
       "ticket_url": "https://www.ticketweb.com/event/dead-night-w-wolfman-jack-funk-n-waffles-tickets/15059603?REFID=clientsitewp",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "homer-center",
+      "venue_name": "Center for the Arts of Homer",
+      "region": "HOMER / FINGER LAKES",
+      "artist": "CANCELLED: Open Mic Night!",
+      "date": "2026-12-01",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.center4art.org/uncategorized/open-mic-night/",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -163,7 +174,7 @@
       "date": "2026-12-02",
       "time": "7:00 PM",
       "ticket_url": "https://townballroom.com/event/dexter-and-the-moonrocks-2/town-ballroom/buffalo-new-york/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": true
     },
     {
@@ -175,6 +186,17 @@
       "time": null,
       "ticket_url": "https://tixr.com/e/213262",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "homer-center",
+      "venue_name": "Center for the Arts of Homer",
+      "region": "HOMER / FINGER LAKES",
+      "artist": "CONCERT: Livingston Taylor",
+      "date": "2026-12-03",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.tixr.com/groups/center4art/events/livingston-taylor-202391",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -219,6 +241,17 @@
       "time": "8:00 PM",
       "ticket_url": "https://buffaloironworks.com/event/the-hip-experience-7/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "homer-center",
+      "venue_name": "Center for the Arts of Homer",
+      "region": "HOMER / FINGER LAKES",
+      "artist": "CONCERT: Trevor Hall",
+      "date": "2026-12-04",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.tixr.com/groups/center4art/events/an-evening-with-trevor-hall-210665",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -295,7 +328,7 @@
       "date": "2026-12-04",
       "time": "7:00 PM",
       "ticket_url": "https://www.etix.com/ticket/p/62062124/aqueous-night-1-buffalo-town-ballroom-buffalony?partner_id=100",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -307,6 +340,17 @@
       "time": "8:00 PM",
       "ticket_url": "https://buffaloironworks.com/event/tom-from-myspace-2000s-night-w-dad-vibes/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "homer-center",
+      "venue_name": "Center for the Arts of Homer",
+      "region": "HOMER / FINGER LAKES",
+      "artist": "CONCERT: Slambovian Circus of Dreams",
+      "date": "2026-12-05",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.google.com/url?q=https://www.tixr.com/groups/center4art/events/the-slambovian-circus-of-dreams-182654&amp;sa=D&amp;source=calendar&amp;usd=2&amp;usg=AOvVaw2I5-KB3P5YOMfvD35PJOv3",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -383,7 +427,7 @@
       "date": "2026-12-05",
       "time": "7:00 PM",
       "ticket_url": "https://townballroom.com/event/aqueous-night-2/town-ballroom/buffalo-new-york/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": true
     },
     {
@@ -406,6 +450,17 @@
       "time": "1:00 PM",
       "ticket_url": "https://buffaloironworks.com/event/santas-of-swig-2/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "homer-center",
+      "venue_name": "Center for the Arts of Homer",
+      "region": "HOMER / FINGER LAKES",
+      "artist": "Christmas Live in CNY!",
+      "date": "2026-12-06",
+      "time": "2:00 PM",
+      "ticket_url": "https://www.tixr.com/.../christmas-live-in-cny--208252",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -453,6 +508,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "homer-center",
+      "venue_name": "Center for the Arts of Homer",
+      "region": "HOMER / FINGER LAKES",
+      "artist": "CONCERT: Welcome to Nightvale: - Murder Night in Blood Forest",
+      "date": "2026-12-07",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.tixr.com/groups/center4art/events/welcome-to-night-vale-musical-guest-al-olender-200767",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "funk-n-waffles-syr",
       "venue_name": "Funk 'n Waffles",
       "region": "SYR",
@@ -483,6 +549,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://www.rocentevents.com/event/distant-heavy-hitter-torn-open-katywentmissing-squelching/montage-music-hall/rochester-new-york/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "homer-center",
+      "venue_name": "Center for the Arts of Homer",
+      "region": "HOMER / FINGER LAKES",
+      "artist": "CONCERT: Fred Tackett and Scott Sharrard of Little Feat",
+      "date": "2026-12-08",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.tixr.com/groups/center4art/events/fred-tackett-scott-sharrard-from-little-feat--202751",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -537,7 +614,7 @@
       "date": "2026-12-09",
       "time": "8:00 PM",
       "ticket_url": "https://www.etix.com/ticket/p/70472928/daily-breadvanishing-point-tour-buffalo-town-ballroom-buffalony?partner_id=100",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -560,6 +637,17 @@
       "time": "8:00 PM",
       "ticket_url": "https://buffaloironworks.com/event/fireside-collective/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "homer-center",
+      "venue_name": "Center for the Arts of Homer",
+      "region": "HOMER / FINGER LAKES",
+      "artist": "CONCERT: Sue Foley Band w. GA-20",
+      "date": "2026-12-10",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.tixr.com/groups/center4art/events/sue-foley-ga-20-together-for-the-holidays-196586",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -615,6 +703,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://buffaloironworks.com/event/letter-to-elise-w-tj-zindle-the-sure-things-and-adelaide/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "homer-center",
+      "venue_name": "Center for the Arts of Homer",
+      "region": "HOMER / FINGER LAKES",
+      "artist": "CONCERT: Lez Zeppelin: The Song Remains The Same - 50th Anniversary Celebration",
+      "date": "2026-12-11",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.tixr.com/groups/center4art/events/lez-zeppelin-the-song-remains-the-same-50th-anniversary-celebration-195284",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -702,7 +801,7 @@
       "date": "2026-12-11",
       "time": "7:00 PM",
       "ticket_url": "https://www.etix.com/ticket/p/48688520/willie-nile-and-his-band-buffalo-town-ballroom-buffalony?partner_id=100",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -736,6 +835,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://buffaloironworks.com/event/project-x-mas/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "homer-center",
+      "venue_name": "Center for the Arts of Homer",
+      "region": "HOMER / FINGER LAKES",
+      "artist": "The 7th Annual Village Jingle - Presented by Jo March",
+      "date": "2026-12-12",
+      "time": "7:30 PM",
+      "ticket_url": "https://tixr.com/e/214823",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -823,7 +933,7 @@
       "date": "2026-12-12",
       "time": "6:30 PM",
       "ticket_url": "https://www.etix.com/ticket/p/52169813/strummerville-25a-tribute-to-joe-strummer-and-the-clash-buffalo-town-ballroom-buffalony?partner_id=100",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -835,6 +945,17 @@
       "time": "12:00 PM",
       "ticket_url": "https://buffaloironworks.com/event/give-her-a-fighting-chance-benefit-help-mary-john-fight-wilsons-disease/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "homer-center",
+      "venue_name": "Center for the Arts of Homer",
+      "region": "HOMER / FINGER LAKES",
+      "artist": "CONCERT: Mary Fahl - Wintersongs - Full Band Holiday Show!",
+      "date": "2026-12-13",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.tixr.com/groups/center4art/events/mary-fahl-wintersongs-full-band-holiday-show--202612",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -912,6 +1033,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://lovincup.com/event/geeks-who-drink-trivia-night-new-starting-time-7pm/2026-12-14/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "homer-center",
+      "venue_name": "Center for the Arts of Homer",
+      "region": "HOMER / FINGER LAKES",
+      "artist": "CANCELLED: Open Mic Night!",
+      "date": "2026-12-15",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.center4art.org/uncategorized/open-mic-night/",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -1000,6 +1132,17 @@
       "time": "8:00 PM",
       "ticket_url": "https://buffaloironworks.com/event/the-shakermakers-w-johnny-the-man-kids/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "homer-center",
+      "venue_name": "Center for the Arts of Homer",
+      "region": "HOMER / FINGER LAKES",
+      "artist": "CONCERT: Driftwood",
+      "date": "2026-12-18",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.tixr.com/groups/center4art/events/driftwood-202388",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -1252,7 +1395,7 @@
       "date": "2026-12-26",
       "time": "7:00 PM",
       "ticket_url": "https://www.etix.com/ticket/p/31143932/dave-matthews-tribute-band-dangerous-hours-2026-nye-run-buffalo-town-ballroom-buffalony?partner_id=100",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1395,7 +1538,7 @@
       "date": "2026-12-31",
       "time": "8:00 PM",
       "ticket_url": "https://www.etix.com/ticket/k/25649503/mersiv-2night-packages-buffalo-town-ballroom-buffalony?partner_id=100",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1406,7 +1549,7 @@
       "date": "2026-12-31",
       "time": "8:00 PM",
       "ticket_url": "https://www.etix.com/ticket/p/90628556/mersiv-new-years-eve-buffalo-town-ballroom-buffalony?partner_id=100",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1428,7 +1571,7 @@
       "date": "2027-01-01",
       "time": "8:00 PM",
       "ticket_url": "https://www.etix.com/ticket/p/58598817/mersiv-new-years-day-buffalo-town-ballroom-buffalony?partner_id=100",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1472,7 +1615,7 @@
       "date": "2027-01-02",
       "time": "7:00 PM",
       "ticket_url": "https://www.etix.com/ticket/p/63969508/king-buffalo-handsome-jack-buffalo-town-ballroom-buffalony?partner_id=100",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1495,6 +1638,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://lovincup.com/event/geeks-who-drink-trivia-night-new-starting-time-7pm/2027-01-04/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "homer-center",
+      "venue_name": "Center for the Arts of Homer",
+      "region": "HOMER / FINGER LAKES",
+      "artist": "CONCERT: Deer Tick",
+      "date": "2027-01-06",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.tixr.com/groups/center4art/events/deer-tick-214861",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -1674,6 +1828,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "homer-center",
+      "venue_name": "Center for the Arts of Homer",
+      "region": "HOMER / FINGER LAKES",
+      "artist": "CONCERT: G. Love & Special Sauce - Yeah, It's That Easy 30th Anniversary Tour",
+      "date": "2027-01-16",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.tixr.com/groups/center4art/events/g-love-special-sauce-yeah-it-s-that-easy-30th-anniversary-tour-206529",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "montage-roc",
       "venue_name": "The Montage Music Hall",
       "region": "ROC",
@@ -1780,6 +1945,17 @@
       "date": "2027-01-22",
       "time": "12:00 AM",
       "ticket_url": "https://www.etix.com/ticket/p/62925793/an-evening-with-donna-the-buffalo-buffalo-town-ballroom-buffalony?partner_id=100",
+      "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "homer-center",
+      "venue_name": "Center for the Arts of Homer",
+      "region": "HOMER / FINGER LAKES",
+      "artist": "CONCERT: Donna The Buffalo",
+      "date": "2027-01-23",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.tixr.com/groups/center4art/events/donna-the-buffalo-203839",
       "is_new": true,
       "sold_out": false
     },
@@ -1846,7 +2022,7 @@
       "date": "2027-01-27",
       "time": "7:00 PM",
       "ticket_url": "https://www.etix.com/ticket/p/93253123/trampled-by-turtles-buffalo-town-ballroom-buffalony?partner_id=100",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1857,7 +2033,7 @@
       "date": "2027-01-28",
       "time": "8:00 PM",
       "ticket_url": "https://www.etix.com/ticket/p/41142154/zingarathe-aliens-are-making-sounds-tour-buffalo-town-ballroom-buffalony?partner_id=100",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1891,6 +2067,17 @@
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "homer-center",
+      "venue_name": "Center for the Arts of Homer",
+      "region": "HOMER / FINGER LAKES",
+      "artist": "CONCERT: Larry Campbell & Teresa Williams",
+      "date": "2027-01-30",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.tixr.com/groups/center4art/events/larry-campbell-teresa-williams-210282",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -1938,6 +2125,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "homer-center",
+      "venue_name": "Center for the Arts of Homer",
+      "region": "HOMER / FINGER LAKES",
+      "artist": "CONCERT: On A Winter's Night: featuring Cliff Eberhardt, John Gorka, Lucy Kaplansky, Patty Larkin",
+      "date": "2027-02-03",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.tixr.com/groups/center4art/events/on-a-winter-s-night-188838",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "town-ballroom-buf",
       "venue_name": "Town Ballroom",
       "region": "BUF",
@@ -1945,7 +2143,7 @@
       "date": "2027-02-03",
       "time": "7:00 PM",
       "ticket_url": "https://www.etix.com/ticket/p/98168285/badfish-a-tribute-to-sublime-buffalo-town-ballroom-buffalony?partner_id=100",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1982,6 +2180,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "homer-center",
+      "venue_name": "Center for the Arts of Homer",
+      "region": "HOMER / FINGER LAKES",
+      "artist": "CONCERT: DakhaBrakha",
+      "date": "2027-02-06",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.tixr.com/groups/center4art/events/dakhabrakha-211678",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "town-ballroom-buf",
       "venue_name": "Town Ballroom",
       "region": "BUF",
@@ -1989,7 +2198,7 @@
       "date": "2027-02-06",
       "time": "8:00 PM",
       "ticket_url": "https://www.etix.com/ticket/p/48162764/level-upthe-ritual-tour-buffalo-town-ballroom-buffalony?partner_id=100",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2011,7 +2220,7 @@
       "date": "2027-02-07",
       "time": "6:30 PM",
       "ticket_url": "https://www.etix.com/ticket/p/39487921/umphreys-mcgee-fresh-cut-2027-buffalo-town-ballroom-buffalony?partner_id=100",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2026,6 +2235,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "homer-center",
+      "venue_name": "Center for the Arts of Homer",
+      "region": "HOMER / FINGER LAKES",
+      "artist": "CONCERT: Lucinda Williams & Her Band",
+      "date": "2027-02-09",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.tixr.com/groups/center4art/events/lucinda-williams-and-her-band-213487",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "town-ballroom-buf",
       "venue_name": "Town Ballroom",
       "region": "BUF",
@@ -2033,7 +2253,7 @@
       "date": "2027-02-11",
       "time": "8:00 PM",
       "ticket_url": "https://www.etix.com/ticket/p/99977901/liquid-strangerelectric-helix-buffalo-town-ballroom-buffalony?partner_id=100",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2055,7 +2275,7 @@
       "date": "2027-02-12",
       "time": null,
       "ticket_url": "https://www.etix.com/ticket/k/11404733/the-trews-2night-pass-buffalo-town-ballroom-buffalony?partner_id=100",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2066,7 +2286,7 @@
       "date": "2027-02-12",
       "time": "7:00 PM",
       "ticket_url": "https://www.etix.com/ticket/p/39169796/the-trews-night-1-buffalo-town-ballroom-buffalony?partner_id=100",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2077,7 +2297,7 @@
       "date": "2027-02-13",
       "time": "7:00 PM",
       "ticket_url": "https://www.etix.com/ticket/p/53158929/the-trews-night-2-buffalo-town-ballroom-buffalony?partner_id=100",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2089,6 +2309,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://lovincup.com/event/geeks-who-drink-trivia-night-new-starting-time-7pm/2027-02-15/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "homer-center",
+      "venue_name": "Center for the Arts of Homer",
+      "region": "HOMER / FINGER LAKES",
+      "artist": "CONCERT: Buena Vista Social Orchestra",
+      "date": "2027-02-16",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.tixr.com/groups/center4art/events/the-buena-vista-orchestra-212227",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -2176,7 +2407,7 @@
       "date": "2027-02-20",
       "time": null,
       "ticket_url": "https://www.etix.com/ticket/k/19366106/saxsquatch-2night-pass-buffalo-town-ballroom-buffalony?partner_id=100",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2187,7 +2418,7 @@
       "date": "2027-02-20",
       "time": "7:00 PM",
       "ticket_url": "https://www.etix.com/ticket/p/66788330/saxsquatch-the-conspiracy-theory-tour-night-1-buffalo-town-ballroom-buffalony?partner_id=100",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2209,7 +2440,7 @@
       "date": "2027-02-21",
       "time": "7:00 PM",
       "ticket_url": "https://www.etix.com/ticket/p/47629489/saxsquatch-the-conspiracy-theory-tour-night-2-buffalo-town-ballroom-buffalony?partner_id=100",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2246,6 +2477,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "homer-center",
+      "venue_name": "Center for the Arts of Homer",
+      "region": "HOMER / FINGER LAKES",
+      "artist": "CONCERT: Clay Aiken - Rewind Tour 2027",
+      "date": "2027-02-24",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.tixr.com/groups/center4art/events/clay-aiken-rewind-tour-2027-207302",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "bug-jar-roc",
       "venue_name": "The Bug Jar",
       "region": "ROC",
@@ -2264,6 +2506,17 @@
       "date": "2027-02-24",
       "time": "7:00 PM",
       "ticket_url": "https://www.etix.com/ticket/p/99440472/rare-americans-buffalo-town-ballroom-buffalony?partner_id=100",
+      "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "homer-center",
+      "venue_name": "Center for the Arts of Homer",
+      "region": "HOMER / FINGER LAKES",
+      "artist": "CONCERT: The Smithereens",
+      "date": "2027-02-26",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.tixr.com/groups/center4art/events/the-smithereens-205322",
       "is_new": true,
       "sold_out": false
     },
@@ -2275,7 +2528,7 @@
       "date": "2027-02-26",
       "time": "7:00 PM",
       "ticket_url": "https://www.etix.com/ticket/p/72428357/come-back-to-earthmac-miller-live-band-tribute-buffalo-town-ballroom-buffalony?partner_id=100",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2308,7 +2561,7 @@
       "date": "2027-02-28",
       "time": "7:00 PM",
       "ticket_url": "https://www.etix.com/ticket/p/65906648/babyfxce-e-the-xperience-tour-buffalo-town-ballroom-buffalony?partner_id=100",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2320,6 +2573,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://lovincup.com/event/geeks-who-drink-trivia-night-new-starting-time-7pm/2027-03-01/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "homer-center",
+      "venue_name": "Center for the Arts of Homer",
+      "region": "HOMER / FINGER LAKES",
+      "artist": "CONCERT: The Secret Sisters",
+      "date": "2027-03-05",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.tixr.com/groups/center4art/events/the-secret-sisters-214851",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -2353,6 +2617,17 @@
       "time": null,
       "ticket_url": "https://tixr.com/e/209174",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "homer-center",
+      "venue_name": "Center for the Arts of Homer",
+      "region": "HOMER / FINGER LAKES",
+      "artist": "CONCERT: Wishbone Ash",
+      "date": "2027-03-07",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.tixr.com/groups/center4art/events/wishbone-ash-time-was-tour-2027-211685",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -2411,6 +2686,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "homer-center",
+      "venue_name": "Center for the Arts of Homer",
+      "region": "HOMER / FINGER LAKES",
+      "artist": "CONCERT: Iron & Wine Solo Acoustic",
+      "date": "2027-03-10",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.tixr.com/groups/center4art/events/iron-wine-solo-acoustic-2027-214870",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "lovin-cup-roc",
       "venue_name": "Lovin' Cup",
       "region": "ROC",
@@ -2430,6 +2716,17 @@
       "time": "12:00 PM",
       "ticket_url": "https://buffaloironworks.com/event/koo-koo/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "homer-center",
+      "venue_name": "Center for the Arts of Homer",
+      "region": "HOMER / FINGER LAKES",
+      "artist": "CONCERT: Spyro Gyra",
+      "date": "2027-03-13",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.tixr.com/groups/center4art/events/spyro-gyra-211018",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -2499,6 +2796,28 @@
       "sold_out": false
     },
     {
+      "venue_id": "homer-center",
+      "venue_name": "Center for the Arts of Homer",
+      "region": "HOMER / FINGER LAKES",
+      "artist": "CONCERT: The Iguanas",
+      "date": "2027-03-20",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.tixr.com/groups/center4art/events/the-iguanas-214542",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
+      "venue_id": "homer-center",
+      "venue_name": "Center for the Arts of Homer",
+      "region": "HOMER / FINGER LAKES",
+      "artist": "CONCERT: Avi Kaplan (of Pentatonix)",
+      "date": "2027-03-22",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.tixr.com/groups/center4art/events/avi-kaplan-down-the-divine-tour-with-special-guest-jaguar-sun-214675",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "lovin-cup-roc",
       "venue_name": "Lovin' Cup",
       "region": "ROC",
@@ -2529,6 +2848,17 @@
       "time": "3:30 PM",
       "ticket_url": "https://buffaloironworks.com/event/before-we-burn-it-down-nickelback-pre-concert-party/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "homer-center",
+      "venue_name": "Center for the Arts of Homer",
+      "region": "HOMER / FINGER LAKES",
+      "artist": "CONCERT: Big Big Train",
+      "date": "2027-03-25",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.tixr.com/groups/center4art/events/big-big-train-the-woodcut-other-stories-usa-tour-211951",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -2587,6 +2917,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "homer-center",
+      "venue_name": "Center for the Arts of Homer",
+      "region": "HOMER / FINGER LAKES",
+      "artist": "CONCERT: Robert Jon & The Wreck",
+      "date": "2027-04-02",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.tixr.com/groups/center4art/events/robert-jon-the-wreck-206016",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "montage-roc",
       "venue_name": "The Montage Music Hall",
       "region": "ROC",
@@ -2627,7 +2968,7 @@
       "date": "2027-04-05",
       "time": "6:00 PM",
       "ticket_url": "https://www.etix.com/ticket/p/74576992/sevendust-30-years-of-dust-buffalo-town-ballroom-buffalony?partner_id=100",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2649,7 +2990,7 @@
       "date": "2027-04-08",
       "time": "7:00 PM",
       "ticket_url": "https://www.etix.com/ticket/p/45435415/an-evening-with-lotus-buffalo-town-ballroom-buffalony?partner_id=100",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2716,6 +3057,17 @@
       "time": null,
       "ticket_url": "https://tixr.com/e/206933",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "homer-center",
+      "venue_name": "Center for the Arts of Homer",
+      "region": "HOMER / FINGER LAKES",
+      "artist": "CONCERT: Sons of Cream",
+      "date": "2027-04-15",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.tixr.com/groups/center4art/events/sons-of-cream-kofi-baker-malcolm-bruce-rob-johnson-208793",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -2826,6 +3178,17 @@
       "time": null,
       "ticket_url": "https://tixr.com/e/206802",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "homer-center",
+      "venue_name": "Center for the Arts of Homer",
+      "region": "HOMER / FINGER LAKES",
+      "artist": "CONCERT: Clap Your Hands Say Yeah",
+      "date": "2027-05-12",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.tixr.com/groups/center4art/events/clap-your-hands-say-yeah-211467",
+      "is_new": true,
       "sold_out": false
     },
     {
