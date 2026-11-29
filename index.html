@@ -571,8 +571,22 @@
       root.innerHTML = `<div class="venue-grid">${cardsHtml}</div>`;
     }
 
-    async function loadEvents() {
+async function loadEvents() {
       const statusEl = document.getElementById("status-text");
       try {
-        const res = await fetch(`events.json?t=${Date.now()}`);
-        if (!res.ok
+        // Replace with your actual GitHub Pages URL or absolute path to events.json
+        const res = await fetch(`https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_REPO_NAME/main/events.json?t=${Date.now()}`);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+        allEvents = data.events || [];
+        const updatedDate = data.updated_at ? new Date(data.updated_at).toLocaleDateString() : "TODAY";
+        const activeVenueCount = new Set(
+          allEvents.filter(e => !isDateOnlyTitle(e.artist)).map(e => e.venue_id)
+        ).size;
+        statusEl.textContent = `LAST UPDATED: ${updatedDate} — ${activeVenueCount} ACTIVE VENUES`;
+        render();
+      } catch (err) {
+        statusEl.textContent = "ERROR LOADING EVENTS FEED.";
+        console.error(err);
+      }
+    }
