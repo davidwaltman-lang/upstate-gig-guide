@@ -35,7 +35,7 @@ import html
 import json
 import re
 import sys
-from datetime import date, datetime, timedelta
+from datetime import date, datetime, timedelta, timezone
 from datetime import time as dtime
 from urllib.parse import quote, urljoin, urlparse
 
@@ -609,7 +609,9 @@ def ev_key(e):
 
 
 def main():
-    today = date.today()
+    # GitHub runs on UTC. Use US Eastern time so tonight's shows aren't dropped after ~7pm.
+    now_et = utc_to_eastern(datetime.now(timezone.utc).replace(tzinfo=None))
+    today = now_et.date()
     if len(sys.argv) == 3 and sys.argv[1] == "--inspect":
         return inspect_venue(sys.argv[2], today)
     try:
@@ -649,7 +651,7 @@ def main():
 
     all_events.sort(key=lambda e: (e["date"], e["venue_name"], e["artist"]))
     with open("events.json", "w", encoding="utf-8") as f:
-        json.dump({"updated_at": datetime.now().isoformat(), "events": all_events},
+        json.dump({"updated_at": now_et.isoformat(), "events": all_events},
                   f, indent=2, ensure_ascii=False)
     with open("scrape_report.json", "w", encoding="utf-8") as f:
         json.dump(report, f, indent=2)
