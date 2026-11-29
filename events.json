@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T03:21:05.728850",
+  "updated_at": "2026-11-29T17:07:34.321598",
   "events": [
     {
       "venue_id": "anthology-roc",
@@ -75,26 +75,6 @@
       "venue_id": "iron-smoke-roc",
       "venue_name": "Iron Smoke Distillery",
       "region": "ROC",
-      "artist": "Sideshow Calendar",
-      "date": "2026-11-29",
-      "ticket_url": "https://ironsmokedistillery.com/events/list/?shortcode=49150f70",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "region": "ROC",
-      "artist": "M80\u2019s",
-      "date": "2026-11-29",
-      "ticket_url": "https://ironsmokedistillery.com/event/m80s-7/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "region": "ROC",
       "artist": "Croon Tunes by Rich Greene: Acoustic",
       "date": "2026-11-29",
       "ticket_url": "https://ironsmokedistillery.com/event/croon-tuunes-by-rich-greene-acoustic-2/",
@@ -106,7 +86,7 @@
       "venue_name": "Iron Smoke Distillery",
       "region": "ROC",
       "artist": "Monthly Smartphone Music Trivia",
-      "date": "2026-11-29",
+      "date": "2026-12-01",
       "ticket_url": "https://ironsmokedistillery.com/event/monthly-smartttphone-music-trivia/",
       "is_new": false,
       "sold_out": false
@@ -116,7 +96,7 @@
       "venue_name": "Iron Smoke Distillery",
       "region": "ROC",
       "artist": "Live Band Karaoke \u2013 Sing with a live Rockstar Band!",
-      "date": "2026-11-29",
+      "date": "2026-12-02",
       "ticket_url": "https://ironsmokedistillery.com/event/live-band-karaoke-sing-with-a-live-rockstar-band-5/",
       "is_new": false,
       "sold_out": false
@@ -126,7 +106,7 @@
       "venue_name": "Iron Smoke Distillery",
       "region": "ROC",
       "artist": "Rusty Nickel",
-      "date": "2026-11-29",
+      "date": "2026-12-03",
       "ticket_url": "https://ironsmokedistillery.com/event/rusty-nickel/",
       "is_new": false,
       "sold_out": false
@@ -136,8 +116,8 @@
       "venue_name": "Iron Smoke Distillery",
       "region": "ROC",
       "artist": "Claudia Hoyser and Candy",
-      "date": "2026-11-29",
-      "ticket_url": "https://ironsmokedistillery.com/event/claudia-hoyser-and-candy/",
+      "date": "2026-12-04",
+      "ticket_url": "https://www.facebook.com/share/1EjNVsPiwW/",
       "is_new": false,
       "sold_out": false
     },
@@ -146,7 +126,7 @@
       "venue_name": "Iron Smoke Distillery",
       "region": "ROC",
       "artist": "ROC ACADEMY",
-      "date": "2026-11-29",
+      "date": "2026-12-05",
       "ticket_url": "https://ironsmokedistillery.com/event/roc-academy-week-2/",
       "is_new": false,
       "sold_out": false
@@ -156,7 +136,7 @@
       "venue_name": "Iron Smoke Distillery",
       "region": "ROC",
       "artist": "Acoustic Session: Dallas Greene",
-      "date": "2026-11-29",
+      "date": "2026-12-08",
       "ticket_url": "https://ironsmokedistillery.com/event/acoustic-session-dallas-greene/",
       "is_new": false,
       "sold_out": false
@@ -166,7 +146,7 @@
       "venue_name": "Iron Smoke Distillery",
       "region": "ROC",
       "artist": "Acoustic Session: Josh Ketchum",
-      "date": "2026-11-29",
+      "date": "2026-12-09",
       "ticket_url": "https://ironsmokedistillery.com/event/acoustic-session-josh-kechum/",
       "is_new": false,
       "sold_out": false
@@ -176,7 +156,7 @@
       "venue_name": "Iron Smoke Distillery",
       "region": "ROC",
       "artist": "Dial Up",
-      "date": "2026-11-29",
+      "date": "2026-12-11",
       "ticket_url": "https://ironsmokedistillery.com/event/dial-upp/",
       "is_new": false,
       "sold_out": false
@@ -186,7 +166,7 @@
       "venue_name": "Iron Smoke Distillery",
       "region": "ROC",
       "artist": "BB DANG",
-      "date": "2026-11-29",
+      "date": "2026-12-12",
       "ticket_url": "https://ironsmokedistillery.com/event/bb-dang-3/",
       "is_new": false,
       "sold_out": false
@@ -196,7 +176,7 @@
       "venue_name": "Iron Smoke Distillery",
       "region": "ROC",
       "artist": "Acoustic Sunset Sessions: Griffin Wiegel",
-      "date": "2026-11-29",
+      "date": "2026-12-13",
       "ticket_url": "https://ironsmokedistillery.com/event/acoustic-session-griffin-wiegell/",
       "is_new": false,
       "sold_out": false
@@ -206,428 +186,8 @@
       "venue_name": "Iron Smoke Distillery",
       "region": "ROC",
       "artist": "Silver Arrow Band",
-      "date": "2026-11-29",
+      "date": "2026-12-15",
       "ticket_url": "https://ironsmokedistillery.com/event/silver-arrow-band/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "region": "ROC",
-      "artist": "Limited Release: CASKet Strength",
-      "date": "2026-11-29",
-      "ticket_url": "https://ironsmokedistillery.com/casket-strength-straight-bourbon/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "region": "ROC",
-      "artist": "Special Reserve Single Barrel",
-      "date": "2026-11-29",
-      "ticket_url": "https://ironsmokedistillery.com/special-reserve-single-barrel-2/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "region": "ROC",
-      "artist": "Double\u00a0Oaked",
-      "date": "2026-11-29",
-      "ticket_url": "https://ironsmokedistillery.com/double-oaked/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "region": "ROC",
-      "artist": "Chocolate PB Pie Bourbon Cream",
-      "date": "2026-11-29",
-      "ticket_url": "https://ironsmokedistillery.com/rattlesnake-rosies-chocolate-peanut-butter-pie-bourbon-cream/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "region": "ROC",
-      "artist": "Grandpa Joe\u2019s Manhattan",
-      "date": "2026-11-29",
-      "ticket_url": "https://buyironsmoke.com/products/grandpa-joes-manhattan",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "region": "ROC",
-      "artist": "Pura Vida Hot Honey Whiskey",
-      "date": "2026-11-29",
-      "ticket_url": "https://ironsmokedistillery.com/pura-vida-hot-honey-whiskey/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "region": "ROC",
-      "artist": "GG Guice",
-      "date": "2026-11-29",
-      "ticket_url": "https://buyironsmoke.com/products/gg-guice-bourbon-whiskey-750ml",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "region": "ROC",
-      "artist": "Iron Smoke Rock The Barrel",
-      "date": "2026-11-29",
-      "ticket_url": "https://ironsmokedistillery.com/iron-smoke-rock-the-barrel/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "region": "ROC",
-      "artist": "Find Near You",
-      "date": "2026-11-29",
-      "ticket_url": "https://ironsmokedistillery.com/find-near-you/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "region": "ROC",
-      "artist": "Buy Online",
-      "date": "2026-11-29",
-      "ticket_url": "https://buyironsmoke.com/pages/collections",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "region": "ROC",
-      "artist": "Our Story",
-      "date": "2026-11-29",
-      "ticket_url": "https://ironsmokedistillery.com/about/#about-story",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "region": "ROC",
-      "artist": "Donation Requests",
-      "date": "2026-11-29",
-      "ticket_url": "https://ironsmokedistillery.com/donations/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "region": "ROC",
-      "artist": "Join Our Crew",
-      "date": "2026-11-29",
-      "ticket_url": "https://ironsmokedistillery.com/join-our-crew/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "region": "ROC",
-      "artist": "Hours & Tours",
-      "date": "2026-11-29",
-      "ticket_url": "https://ironsmokedistillery.com/visit/#watering-room",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "region": "ROC",
-      "artist": "November 2026",
-      "date": "2026-11-20",
-      "ticket_url": "https://ironsmokedistillery.com/calendar/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "region": "ROC",
-      "artist": "December 2026",
-      "date": "2026-12-20",
-      "ticket_url": "https://ironsmokedistillery.com/calendar/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "region": "ROC",
-      "artist": "Google Calendar",
-      "date": "2026-11-29",
-      "ticket_url": "https://www.google.com/calendar/render?cid=webcal%3A%2F%2Fironsmokedistillery.com%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "region": "ROC",
-      "artist": "Outlook 365",
-      "date": "2026-11-29",
-      "ticket_url": "https://outlook.office.com/owa?path=/calendar/action/compose&rru=addsubscription&url=webcal%3A%2F%2Fironsmokedistillery.com%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist&name=Iron+Smoke+Distillery+Events+\u2013+Iron+Smoke+Distillery",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "region": "ROC",
-      "artist": "Outlook Live",
-      "date": "2026-11-29",
-      "ticket_url": "https://outlook.live.com/owa?path=/calendar/action/compose&rru=addsubscription&url=webcal%3A%2F%2Fironsmokedistillery.com%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist&name=Iron+Smoke+Distillery+Events+\u2013+Iron+Smoke+Distillery",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "region": "ROC",
-      "artist": "Export .ics file",
-      "date": "2026-11-29",
-      "ticket_url": "https://ironsmokedistillery.com/events/list/?shortcode=49150f70&ical=1",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "region": "ROC",
-      "artist": "Export Outlook .ics file",
-      "date": "2026-11-29",
-      "ticket_url": "https://ironsmokedistillery.com/events/list/?shortcode=49150f70&outlook-ical=1#038;ical=1",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "region": "ROC",
-      "artist": "Book an Event",
-      "date": "2026-11-29",
-      "ticket_url": "mailto:skully@ironsmokedistillery.com",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "region": "ROC",
-      "artist": "Online Ordering of Whiskey",
-      "date": "2026-11-29",
-      "ticket_url": "mailto:info@fullcirclecommercesolutions.com,%20skully@ironsmokedistillery.com",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "region": "ROC",
-      "artist": "Book Your Band",
-      "date": "2026-11-29",
-      "ticket_url": "mailto:booking@ironsmokedistillery.com",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "region": "ROC",
-      "artist": "Carry Iron Smoke Distillery Products",
-      "date": "2026-11-29",
-      "ticket_url": "mailto:skully@ironsmokedistillery.com",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "region": "ROC",
-      "artist": "General Inquiries",
-      "date": "2026-11-29",
-      "ticket_url": "mailto:skully@ironsmokedistillery.com",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "region": "ROC",
-      "artist": "111 Parce Ave Suite 5B - Fairport, NY 14450",
-      "date": "2026-11-29",
-      "ticket_url": "https://ironsmokedistillery.com/calendar/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "region": "ROC",
-      "artist": "(585) 388-7584",
-      "date": "2026-11-29",
-      "ticket_url": "tel:(585)%20388-7584",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "region": "ROC",
-      "artist": "Event Views Navigation",
-      "date": "2026-11-29",
-      "ticket_url": "https://ironsmokedistillery.com/calendar/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "region": "ROC",
-      "artist": "*Cover due at Door.",
-      "date": "2026-11-29",
-      "ticket_url": "https://ironsmokedistillery.com/calendar/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "montage-roc",
-      "venue_name": "The Montage Music Hall",
-      "region": "ROC",
-      "artist": "VenueVenueMontage Music HallMontage Music HallWater Street Music HallGenreGenreAlternative/Indie RockArtsBenefitBluesClassic RockClassicalComedyCommunity EventConcertsCountryCover BandDanceElectronicEmoGospelGoth/ElectroGuitarHip-Hop/RapIndieJamJazzKonzertMetal/HardcoreMiscellaneousMusikNight LifePartyPopPop/RockProg RockPunkReggaeRockRockabillySkaSpecial EventsSymphonyMonthMonthJanuaryFebruaryMarchAprilMayJuneJulyAugustSeptemberOctoberNovemberDecemberJust Announced",
-      "date": "2026-11-29",
-      "ticket_url": "https://www.rocentevents.com/events/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "montage-roc",
-      "venue_name": "The Montage Music Hall",
-      "region": "ROC",
-      "artist": "MERCH STORE",
-      "date": "2026-11-29",
-      "ticket_url": "https://www.rocentevents.com/store/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "montage-roc",
-      "venue_name": "The Montage Music Hall",
-      "region": "ROC",
-      "artist": "TECH INFO",
-      "date": "2026-11-29",
-      "ticket_url": "https://www.rocentevents.com/tech-info/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "montage-roc",
-      "venue_name": "The Montage Music Hall",
-      "region": "ROC",
-      "artist": "Montage Music Hall",
-      "date": "2026-11-29",
-      "ticket_url": "https://www.rocentevents.com/events/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "montage-roc",
-      "venue_name": "The Montage Music Hall",
-      "region": "ROC",
-      "artist": "Water Street Music Hall",
-      "date": "2026-11-29",
-      "ticket_url": "https://www.rocentevents.com/events/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "montage-roc",
-      "venue_name": "The Montage Music Hall",
-      "region": "ROC",
-      "artist": "Alternative/Indie Rock",
-      "date": "2026-11-29",
-      "ticket_url": "https://www.rocentevents.com/events/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "montage-roc",
-      "venue_name": "The Montage Music Hall",
-      "region": "ROC",
-      "artist": "Classic Rock",
-      "date": "2026-11-29",
-      "ticket_url": "https://www.rocentevents.com/events/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "montage-roc",
-      "venue_name": "The Montage Music Hall",
-      "region": "ROC",
-      "artist": "Community Event",
-      "date": "2026-11-29",
-      "ticket_url": "https://www.rocentevents.com/events/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "montage-roc",
-      "venue_name": "The Montage Music Hall",
-      "region": "ROC",
-      "artist": "Cover Band",
-      "date": "2026-11-29",
-      "ticket_url": "https://www.rocentevents.com/events/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "montage-roc",
-      "venue_name": "The Montage Music Hall",
-      "region": "ROC",
-      "artist": "Night Life",
-      "date": "2026-11-29",
-      "ticket_url": "https://www.rocentevents.com/events/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "montage-roc",
-      "venue_name": "The Montage Music Hall",
-      "region": "ROC",
-      "artist": "Prog Rock",
-      "date": "2026-11-29",
-      "ticket_url": "https://www.rocentevents.com/events/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "montage-roc",
-      "venue_name": "The Montage Music Hall",
-      "region": "ROC",
-      "artist": "Special Events",
-      "date": "2026-11-29",
-      "ticket_url": "https://www.rocentevents.com/events/",
       "is_new": false,
       "sold_out": false
     },
@@ -637,7 +197,7 @@
       "region": "ROC",
       "artist": "Filter Events",
       "date": "2026-11-29",
-      "ticket_url": "https://www.rocentevents.com/events/#collapsedOne",
+      "ticket_url": "https://www.rocentevents.com/events/",
       "is_new": false,
       "sold_out": false
     },
@@ -648,106 +208,6 @@
       "artist": "Rochester Entertainment",
       "date": "2026-11-29",
       "ticket_url": "https://www.rocentevents.com/events/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "three-heads-roc",
-      "venue_name": "Three Heads Brewing",
-      "region": "ROC",
-      "artist": "Three Heads Brewing",
-      "date": "2026-11-29",
-      "ticket_url": "https://threeheadsbrewing.com/events/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "three-heads-roc",
-      "venue_name": "Three Heads Brewing",
-      "region": "ROC",
-      "artist": "186 Atlantic Ave, Rochester, New York",
-      "date": "2026-11-29",
-      "ticket_url": "https://goo.gl/maps/ASpkaPPGTgiw4u3AA",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "three-heads-roc",
-      "venue_name": "Three Heads Brewing",
-      "region": "ROC",
-      "artist": "585-244-1224",
-      "date": "2026-11-29",
-      "ticket_url": "tel:15852441224",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "three-heads-roc",
-      "venue_name": "Three Heads Brewing",
-      "region": "ROC",
-      "artist": "Monday2-9 PM",
-      "date": "2026-11-29",
-      "ticket_url": "https://threeheadsbrewing.com/events/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "three-heads-roc",
-      "venue_name": "Three Heads Brewing",
-      "region": "ROC",
-      "artist": "Tuesday2-9 PM",
-      "date": "2026-11-29",
-      "ticket_url": "https://threeheadsbrewing.com/events/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "three-heads-roc",
-      "venue_name": "Three Heads Brewing",
-      "region": "ROC",
-      "artist": "Wednesday2-9 PM",
-      "date": "2026-11-29",
-      "ticket_url": "https://threeheadsbrewing.com/events/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "three-heads-roc",
-      "venue_name": "Three Heads Brewing",
-      "region": "ROC",
-      "artist": "Thursday2-9 PM",
-      "date": "2026-11-29",
-      "ticket_url": "https://threeheadsbrewing.com/events/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "three-heads-roc",
-      "venue_name": "Three Heads Brewing",
-      "region": "ROC",
-      "artist": "Friday12-11 PM",
-      "date": "2026-11-29",
-      "ticket_url": "https://threeheadsbrewing.com/events/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "three-heads-roc",
-      "venue_name": "Three Heads Brewing",
-      "region": "ROC",
-      "artist": "Saturday12-11 PM",
-      "date": "2026-11-29",
-      "ticket_url": "https://threeheadsbrewing.com/events/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "three-heads-roc",
-      "venue_name": "Three Heads Brewing",
-      "region": "ROC",
-      "artist": "Sunday12 - 5 PM",
-      "date": "2026-11-29",
-      "ticket_url": "https://threeheadsbrewing.com/events/",
       "is_new": false,
       "sold_out": false
     },
@@ -795,17 +255,7 @@
       "venue_id": "lovin-cup-roc",
       "venue_name": "Lovin' Cup",
       "region": "ROC",
-      "artist": "THE SMITHS etc (Tribute to The Smiths)",
-      "date": "2026-11-29",
-      "ticket_url": "https://lovincup.com/event/the-smiths-etc-tribute-to-the-smiths/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "lovin-cup-roc",
-      "venue_name": "Lovin' Cup",
-      "region": "ROC",
-      "artist": "Bill Kirchen\u00e2\u0080\u0099s Honky Tonk Holiday Show: presented by Bop Shop Records",
+      "artist": "Bill Kirchen\u2019s Honky Tonk Holiday Show: presented by Bop Shop Records",
       "date": "2026-11-29",
       "ticket_url": "https://lovincup.com/event/bill-kirchens-honky-tonk-holiday-show-presented-by-bop-shop-records/",
       "is_new": false,
@@ -816,7 +266,7 @@
       "venue_name": "Lovin' Cup",
       "region": "ROC",
       "artist": "CLOSED FOR A PRIVATE EVENT AFTER 6PM",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "ticket_url": "https://lovincup.com/event/closed-for-a-private-event-after-6pm/",
       "is_new": false,
       "sold_out": false
@@ -826,7 +276,7 @@
       "venue_name": "Lovin' Cup",
       "region": "ROC",
       "artist": "OPEN MIC NIGHT",
-      "date": "2026-11-29",
+      "date": "2026-12-01",
       "ticket_url": "https://lovincup.com/event/open-mic-night-21/2026-12-01/",
       "is_new": false,
       "sold_out": false
@@ -835,8 +285,8 @@
       "venue_id": "lovin-cup-roc",
       "venue_name": "Lovin' Cup",
       "region": "ROC",
-      "artist": "RIT Popular Music Collective Night ft. Avoca, Stand in Place, The Second Places & Fruit of Our Labor",
-      "date": "2026-11-29",
+      "artist": "RIT Popular Music Collective Night ft. Avoca, Stand in Place, The Second Places &#038; Fruit of Our Labor",
+      "date": "2026-12-02",
       "ticket_url": "https://lovincup.com/event/rit-popular-music-collective-night-5/",
       "is_new": false,
       "sold_out": false
@@ -845,8 +295,8 @@
       "venue_id": "lovin-cup-roc",
       "venue_name": "Lovin' Cup",
       "region": "ROC",
-      "artist": "\u201cSame Holiday Show, Different Title!\u201d",
-      "date": "2026-11-29",
+      "artist": "&#8220;Same Holiday Show, Different Title!&#8221;",
+      "date": "2026-12-04",
       "ticket_url": "https://lovincup.com/event/same-holiday-show-different-title/",
       "is_new": false,
       "sold_out": false
@@ -855,8 +305,8 @@
       "venue_id": "lovin-cup-roc",
       "venue_name": "Lovin' Cup",
       "region": "ROC",
-      "artist": "\u00e2\u0080\u009cGEEKS WHO DRINK\u00e2\u0080\u009d TRIVIA NIGHT",
-      "date": "2026-11-29",
+      "artist": "\u201cGEEKS WHO DRINK\u201d TRIVIA NIGHT",
+      "date": "2026-12-07",
       "ticket_url": "https://lovincup.com/event/geeks-who-drink-trivia-night-new-starting-time-7pm/2026-12-07/",
       "is_new": false,
       "sold_out": false
@@ -866,7 +316,7 @@
       "venue_name": "Lovin' Cup",
       "region": "ROC",
       "artist": "AN IRISH CHRISTMAS with John Doyle, Cathie Ryan, and Mick McAuley",
-      "date": "2026-11-29",
+      "date": "2026-12-09",
       "ticket_url": "https://lovincup.com/event/an-irish-christmas-with-john-doyle-cathie-ryan-and-mick-mcauley/",
       "is_new": false,
       "sold_out": false
@@ -875,8 +325,8 @@
       "venue_id": "lovin-cup-roc",
       "venue_name": "Lovin' Cup",
       "region": "ROC",
-      "artist": "Kelley\u2019s Heroes Presents: Wilco Etc.",
-      "date": "2026-11-29",
+      "artist": "Kelley&#8217;s Heroes Presents: Wilco Etc.",
+      "date": "2026-12-10",
       "ticket_url": "https://lovincup.com/event/kelleys-heroes-presents-wilco-etc/",
       "is_new": false,
       "sold_out": false
@@ -885,329 +335,9 @@
       "venue_id": "lovin-cup-roc",
       "venue_name": "Lovin' Cup",
       "region": "ROC",
-      "artist": "About Us",
-      "date": "2026-11-29",
-      "ticket_url": "https://lovincup.com/about-us/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "lovin-cup-roc",
-      "venue_name": "Lovin' Cup",
-      "region": "ROC",
-      "artist": "The Crew",
-      "date": "2026-11-29",
-      "ticket_url": "https://lovincup.com/the-crew/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "lovin-cup-roc",
-      "venue_name": "Lovin' Cup",
-      "region": "ROC",
-      "artist": "Meat Sauce",
-      "date": "2026-11-29",
-      "ticket_url": "https://lovincup.com/chef-james-bourbon-meat-sauce/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "lovin-cup-roc",
-      "venue_name": "Lovin' Cup",
-      "region": "ROC",
-      "artist": "November 2026",
-      "date": "2026-11-20",
-      "ticket_url": "https://lovincup.com/events/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "lovin-cup-roc",
-      "venue_name": "Lovin' Cup",
-      "region": "ROC",
-      "artist": "December 2026",
-      "date": "2026-12-20",
-      "ticket_url": "https://lovincup.com/events/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "lovin-cup-roc",
-      "venue_name": "Lovin' Cup",
-      "region": "ROC",
-      "artist": "Google Calendar",
-      "date": "2026-11-29",
-      "ticket_url": "https://www.google.com/calendar/render?cid=webcal%3A%2F%2Flovincup.com%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "lovin-cup-roc",
-      "venue_name": "Lovin' Cup",
-      "region": "ROC",
-      "artist": "Outlook 365",
-      "date": "2026-11-29",
-      "ticket_url": "https://outlook.office.com/owa?path=/calendar/action/compose&rru=addsubscription&url=webcal%3A%2F%2Flovincup.com%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist&name=Lovin'+Cup+Events+-+Lovin'+Cup",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "lovin-cup-roc",
-      "venue_name": "Lovin' Cup",
-      "region": "ROC",
-      "artist": "Outlook Live",
-      "date": "2026-11-29",
-      "ticket_url": "https://outlook.live.com/owa?path=/calendar/action/compose&rru=addsubscription&url=webcal%3A%2F%2Flovincup.com%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist&name=Lovin'+Cup+Events+-+Lovin'+Cup",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "lovin-cup-roc",
-      "venue_name": "Lovin' Cup",
-      "region": "ROC",
-      "artist": "Export .ics file",
-      "date": "2026-11-29",
-      "ticket_url": "https://lovincup.com/events/list/?ical=1",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "lovin-cup-roc",
-      "venue_name": "Lovin' Cup",
-      "region": "ROC",
-      "artist": "Export Outlook .ics file",
-      "date": "2026-11-29",
-      "ticket_url": "https://lovincup.com/events/list/?outlook-ical=1",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "lovin-cup-roc",
-      "venue_name": "Lovin' Cup",
-      "region": "ROC",
-      "artist": "585.292.9940",
-      "date": "2026-11-29",
-      "ticket_url": "tel:5852929940",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "lovin-cup-roc",
-      "venue_name": "Lovin' Cup",
-      "region": "ROC",
-      "artist": "[email\u00a0protected]",
-      "date": "2026-11-29",
-      "ticket_url": "https://lovincup.com/cdn-cgi/l/email-protection#6c0d080d011f03190f152c00031a05020f191c420f030140495e5c0f000d150f0d1e1c090218091e2c00031a05020f191c420f0301",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "lovin-cup-roc",
-      "venue_name": "Lovin' Cup",
-      "region": "ROC",
-      "artist": "300 Park Point Drive Rochester, NY 14623",
-      "date": "2026-11-29",
-      "ticket_url": "https://www.google.com/maps/place/300+Park+Point+Dr,+Rochester,+NY+14623,+USA/@43.0921625,-77.6585746,17z/data=!3m1!4b1!4m5!3m4!1s0x89d14c8320460f13:0xb817bed0715b6efb!8m2!3d43.0921586!4d-77.6563859",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "lovin-cup-roc",
-      "venue_name": "Lovin' Cup",
-      "region": "ROC",
-      "artist": "Join The Lovin\u2019Cup Team",
-      "date": "2026-11-29",
-      "ticket_url": "https://lovincup.com/join-the-team/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "lovin-cup-roc",
-      "venue_name": "Lovin' Cup",
-      "region": "ROC",
-      "artist": "Contact Us",
-      "date": "2026-11-29",
-      "ticket_url": "https://lovincup.com/contact-us/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "lovin-cup-roc",
-      "venue_name": "Lovin' Cup",
-      "region": "ROC",
-      "artist": "Event Views Navigation",
-      "date": "2026-11-29",
-      "ticket_url": "https://lovincup.com/events/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "babeville-buf",
-      "venue_name": "Babeville (Asbury Hall)",
-      "region": "BUF",
-      "artist": "Events Calendar",
-      "date": "2026-11-29",
-      "ticket_url": "https://babevillebuffalo.com/events/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "babeville-buf",
-      "venue_name": "Babeville (Asbury Hall)",
-      "region": "BUF",
-      "artist": "About Babeville",
-      "date": "2026-11-29",
-      "ticket_url": "https://babevillebuffalo.com/about-babeville/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "babeville-buf",
-      "venue_name": "Babeville (Asbury Hall)",
-      "region": "BUF",
-      "artist": "Buffalo Chamber Players",
-      "date": "2026-11-29",
-      "ticket_url": "https://babevillebuffalo.com/about-babeville/buffalo-chamber-players/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "babeville-buf",
-      "venue_name": "Babeville (Asbury Hall)",
-      "region": "BUF",
-      "artist": "Buffalo Philharmonic Chorus",
-      "date": "2026-11-29",
-      "ticket_url": "https://babevillebuffalo.com/about-babeville/buffalo-philharmonic-chorus/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "babeville-buf",
-      "venue_name": "Babeville (Asbury Hall)",
-      "region": "BUF",
-      "artist": "Buffalo String Works",
-      "date": "2026-11-29",
-      "ticket_url": "https://babevillebuffalo.com/about-babeville/buffalo-string-works/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "babeville-buf",
-      "venue_name": "Babeville (Asbury Hall)",
-      "region": "BUF",
-      "artist": "Hallwalls Contemporary Arts Center",
-      "date": "2026-11-29",
-      "ticket_url": "https://babevillebuffalo.com/about-babeville/hallwalls-contemporary-arts-center/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "babeville-buf",
-      "venue_name": "Babeville (Asbury Hall)",
-      "region": "BUF",
-      "artist": "Los Artistas Del Barrio",
-      "date": "2026-11-29",
-      "ticket_url": "https://babevillebuffalo.com/about-babeville/los-artistas-del-barrio/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "babeville-buf",
-      "venue_name": "Babeville (Asbury Hall)",
-      "region": "BUF",
-      "artist": "Starlight Studio and Art Gallery",
-      "date": "2026-11-29",
-      "ticket_url": "https://babevillebuffalo.com/starlight-studio-and-art-gallery/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "babeville-buf",
-      "venue_name": "Babeville (Asbury Hall)",
-      "region": "BUF",
-      "artist": "History & Architecture",
-      "date": "2026-11-29",
-      "ticket_url": "https://babevillebuffalo.com/about-babeville/history-architecture/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "babeville-buf",
-      "venue_name": "Babeville (Asbury Hall)",
-      "region": "BUF",
-      "artist": "Contact Info",
-      "date": "2026-11-29",
-      "ticket_url": "https://babevillebuffalo.com/contact-info/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "babeville-buf",
-      "venue_name": "Babeville (Asbury Hall)",
-      "region": "BUF",
-      "artist": "Privacy Policy",
-      "date": "2026-11-29",
-      "ticket_url": "https://babevillebuffalo.com/privacy-policy/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "babeville-buf",
-      "venue_name": "Babeville (Asbury Hall)",
-      "region": "BUF",
-      "artist": "Terms of Use",
-      "date": "2026-11-29",
-      "ticket_url": "https://babevillebuffalo.com/terms-of-use/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "babeville-buf",
-      "venue_name": "Babeville (Asbury Hall)",
-      "region": "BUF",
-      "artist": "Join the eList",
-      "date": "2026-11-29",
-      "ticket_url": "https://www.babevillebuffalo.com/events/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "babeville-buf",
-      "venue_name": "Babeville (Asbury Hall)",
-      "region": "BUF",
-      "artist": "Los Artistas del Barrio",
-      "date": "2026-11-29",
-      "ticket_url": "https://www.ladbbuffalo.com/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "babeville-buf",
-      "venue_name": "Babeville (Asbury Hall)",
-      "region": "BUF",
-      "artist": "Starlight Studio",
-      "date": "2026-11-29",
-      "ticket_url": "https://www.starlightstudio.org/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "babeville-buf",
-      "venue_name": "Babeville (Asbury Hall)",
-      "region": "BUF",
-      "artist": "Teen Reality Theater",
-      "date": "2026-11-29",
-      "ticket_url": "https://ppmoxie.org/trt/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "babeville-buf",
-      "venue_name": "Babeville (Asbury Hall)",
-      "region": "BUF",
-      "artist": "Like Us On Facebook",
-      "date": "2026-11-29",
-      "ticket_url": "https://www.babevillebuffalo.com/events/",
+      "artist": "An Evening with Chris Beard",
+      "date": "2026-12-11",
+      "ticket_url": "https://lovincup.com/event/an-evening-with-chris-beard/",
       "is_new": false,
       "sold_out": false
     },
@@ -1226,7 +356,7 @@
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
       "artist": "Mack Geiger w/ Trey Pendley",
-      "date": "2026-11-29",
+      "date": "2026-11-27",
       "ticket_url": "https://buffaloironworks.com/event/mack-geiger/",
       "is_new": false,
       "sold_out": false
@@ -1235,8 +365,8 @@
       "venue_id": "iron-works-buf",
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
-      "artist": "Workingman\u2019s Dead",
-      "date": "2026-11-29",
+      "artist": "Workingman&#8217;s Dead",
+      "date": "2026-11-28",
       "ticket_url": "https://buffaloironworks.com/event/workingmans-dead-19/",
       "is_new": false,
       "sold_out": false
@@ -1246,7 +376,7 @@
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
       "artist": "Mihali w/ Stone Throwers",
-      "date": "2026-11-29",
+      "date": "2026-12-02",
       "ticket_url": "https://buffaloironworks.com/event/mihali/",
       "is_new": false,
       "sold_out": false
@@ -1256,7 +386,7 @@
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
       "artist": "The Hip Experience",
-      "date": "2026-11-29",
+      "date": "2026-12-04",
       "ticket_url": "https://buffaloironworks.com/event/the-hip-experience-7/",
       "is_new": false,
       "sold_out": false
@@ -1265,8 +395,8 @@
       "venue_id": "iron-works-buf",
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
-      "artist": "Tom From Myspace \u2013 2000s Night w/ Dad Vibes",
-      "date": "2026-11-29",
+      "artist": "Tom From Myspace &#8211; 2000s Night w/ Dad Vibes",
+      "date": "2026-12-05",
       "ticket_url": "https://buffaloironworks.com/event/tom-from-myspace-2000s-night-w-dad-vibes/",
       "is_new": false,
       "sold_out": false
@@ -1276,7 +406,7 @@
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
       "artist": "Santas of Swig",
-      "date": "2026-11-29",
+      "date": "2026-12-06",
       "ticket_url": "https://buffaloironworks.com/event/santas-of-swig-2/",
       "is_new": false,
       "sold_out": false
@@ -1286,7 +416,7 @@
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
       "artist": "Fireside Collective w/ The Rollin\u2019 Rust",
-      "date": "2026-11-29",
+      "date": "2026-12-10",
       "ticket_url": "https://buffaloironworks.com/event/fireside-collective/",
       "is_new": false,
       "sold_out": false
@@ -1295,8 +425,8 @@
       "venue_id": "iron-works-buf",
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
-      "artist": "Letter to Elise w/ TJ Zindle & The Sure Things and Adelaide",
-      "date": "2026-11-29",
+      "artist": "Letter to Elise w/ TJ Zindle &#038; The Sure Things and Adelaide",
+      "date": "2026-12-11",
       "ticket_url": "https://buffaloironworks.com/event/letter-to-elise-w-tj-zindle-the-sure-things-and-adelaide/",
       "is_new": false,
       "sold_out": false
@@ -1306,7 +436,7 @@
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
       "artist": "Project X-Mas",
-      "date": "2026-11-29",
+      "date": "2026-12-12",
       "ticket_url": "https://buffaloironworks.com/event/project-x-mas/",
       "is_new": false,
       "sold_out": false
@@ -1315,8 +445,8 @@
       "venue_id": "iron-works-buf",
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
-      "artist": "Give Her a Fighting Chance Benefit \u2013 Help Mary John Fight Wilson\u2019s Disease",
-      "date": "2026-11-29",
+      "artist": "Give Her a Fighting Chance Benefit &#8211; Help Mary John Fight Wilson&#8217;s Disease",
+      "date": "2026-12-13",
       "ticket_url": "https://buffaloironworks.com/event/give-her-a-fighting-chance-benefit-help-mary-john-fight-wilsons-disease/",
       "is_new": false,
       "sold_out": false
@@ -1326,7 +456,7 @@
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
       "artist": "Ripe w/ The Sideways",
-      "date": "2026-11-29",
+      "date": "2026-12-17",
       "ticket_url": "https://buffaloironworks.com/event/ripe/",
       "is_new": false,
       "sold_out": false
@@ -1335,8 +465,8 @@
       "venue_id": "iron-works-buf",
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
-      "artist": "The Shakermakers w/ Johnny & the Man Kids",
-      "date": "2026-11-29",
+      "artist": "The Shakermakers w/ Johnny &#038; the Man Kids",
+      "date": "2026-12-18",
       "ticket_url": "https://buffaloironworks.com/event/the-shakermakers-w-johnny-the-man-kids/",
       "is_new": false,
       "sold_out": false
@@ -1346,7 +476,7 @@
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
       "artist": "Driftwood w/ Folkfaces",
-      "date": "2026-11-29",
+      "date": "2026-12-19",
       "ticket_url": "https://buffaloironworks.com/event/driftwood-3/",
       "is_new": false,
       "sold_out": false
@@ -1355,8 +485,8 @@
       "venue_id": "iron-works-buf",
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
-      "artist": "Photo City Presents: End Of The World Party 2026 \u2013 Feat: Until I Wake",
-      "date": "2026-11-29",
+      "artist": "Photo City Presents: End Of The World Party 2026 &#8211; Feat: Until I Wake",
+      "date": "2026-12-20",
       "ticket_url": "https://buffaloironworks.com/event/photo-city-presents-end-of-the-world-party-2026-feat-until-i-wake/",
       "is_new": false,
       "sold_out": false
@@ -1366,7 +496,7 @@
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
       "artist": "SE2 Silent Disco Presents: NYE Silent Disco",
-      "date": "2026-11-29",
+      "date": "2026-12-31",
       "ticket_url": "https://buffaloironworks.com/event/se2-silent-disco-presents-nye-silent-disco/",
       "is_new": false,
       "sold_out": false
@@ -1375,8 +505,8 @@
       "venue_id": "iron-works-buf",
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
-      "artist": "Smells Like Dave Grohl \u2013 90s New Years Party",
-      "date": "2026-11-29",
+      "artist": "Smells Like Dave Grohl &#8211; 90s New Years Party",
+      "date": "2027-01-01",
       "ticket_url": "https://buffaloironworks.com/event/smells-like-dave-grohl-90s-new-years-party/",
       "is_new": false,
       "sold_out": false
@@ -1386,7 +516,7 @@
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
       "artist": "Spongerave Buffalo",
-      "date": "2026-11-29",
+      "date": "2027-01-02",
       "ticket_url": "https://buffaloironworks.com/event/spongerave-buffalo/",
       "is_new": false,
       "sold_out": false
@@ -1395,8 +525,8 @@
       "venue_id": "iron-works-buf",
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
-      "artist": "Crystal Ship \u2013 Tribute to The Doors",
-      "date": "2026-11-29",
+      "artist": "Crystal Ship &#8211; Tribute to The Doors",
+      "date": "2027-01-08",
       "ticket_url": "https://buffaloironworks.com/event/crystal-ship-tribute-to-the-doors/",
       "is_new": false,
       "sold_out": false
@@ -1405,8 +535,8 @@
       "venue_id": "iron-works-buf",
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
-      "artist": "Spirit of the Bear & Ramblewood",
-      "date": "2026-11-29",
+      "artist": "Spirit of the Bear &#038; Ramblewood",
+      "date": "2027-01-09",
       "ticket_url": "https://buffaloironworks.com/event/spirit-of-the-bear-ramblewood/",
       "is_new": false,
       "sold_out": false
@@ -1416,7 +546,7 @@
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
       "artist": "Boys Go To Jupiter w/ Thesaurus Rex",
-      "date": "2026-11-29",
+      "date": "2027-01-26",
       "ticket_url": "https://buffaloironworks.com/event/boys-go-to-jupiter-w-thesaurus-rex/",
       "is_new": false,
       "sold_out": false
@@ -1426,7 +556,7 @@
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
       "artist": "Cruel Summer: A Live Band Tribute to Taylor Swift",
-      "date": "2026-11-29",
+      "date": "2027-01-29",
       "ticket_url": "https://buffaloironworks.com/event/cruel-summer-a-live-band-tribute-to-taylor-swift-2/",
       "is_new": false,
       "sold_out": false
@@ -1436,7 +566,7 @@
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
       "artist": "Joey Harkum",
-      "date": "2026-11-29",
+      "date": "2027-02-12",
       "ticket_url": "https://buffaloironworks.com/event/joey-harkum-2/",
       "is_new": false,
       "sold_out": false
@@ -1446,7 +576,7 @@
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
       "artist": "Night Zero w/ MJT",
-      "date": "2026-11-29",
+      "date": "2027-02-18",
       "ticket_url": "https://buffaloironworks.com/event/night-zero-w-mjt/",
       "is_new": false,
       "sold_out": false
@@ -1456,7 +586,7 @@
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
       "artist": "CAPYAC: The Gum Tour",
-      "date": "2026-11-29",
+      "date": "2027-02-19",
       "ticket_url": "https://buffaloironworks.com/event/capyac-the-gum-tour/",
       "is_new": false,
       "sold_out": false
@@ -1465,8 +595,8 @@
       "venue_id": "iron-works-buf",
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
-      "artist": "Twenty6 Productions Presents: Saxsquatch w/ Britt. at Town Ballroom \u2013 Night 1",
-      "date": "2026-11-29",
+      "artist": "Twenty6 Productions Presents: Saxsquatch w/ Britt. at Town Ballroom &#8211; Night 1",
+      "date": "2027-02-20",
       "ticket_url": "https://buffaloironworks.com/event/twenty6-productions-presents-saxsquatch-at-town-ballroom-night-1/",
       "is_new": false,
       "sold_out": false
@@ -1475,8 +605,8 @@
       "venue_id": "iron-works-buf",
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
-      "artist": "Twenty6 Productions Presents: Saxsquatch at Town Ballroom \u2013 Night 2",
-      "date": "2026-11-29",
+      "artist": "Twenty6 Productions Presents: Saxsquatch at Town Ballroom &#8211; Night 2",
+      "date": "2027-02-21",
       "ticket_url": "https://buffaloironworks.com/event/twenty6-productions-presents-saxsquatch-at-town-ballroom-night-2/",
       "is_new": false,
       "sold_out": false
@@ -1485,8 +615,8 @@
       "venue_id": "iron-works-buf",
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
-      "artist": "Divorced Dad Rock Night \u2013 The Soundtrack of Separation",
-      "date": "2026-11-29",
+      "artist": "Divorced Dad Rock Night &#8211; The Soundtrack of Separation",
+      "date": "2027-02-27",
       "ticket_url": "https://buffaloironworks.com/event/divorced-dad-rock-night-the-soundtrack-of-separation/",
       "is_new": false,
       "sold_out": false
@@ -1496,7 +626,7 @@
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
       "artist": "Lazlo Hollyfeld Plays LCD Soundsystem",
-      "date": "2026-11-29",
+      "date": "2027-03-06",
       "ticket_url": "https://buffaloironworks.com/event/lazlo-hollyfeld-plays-lcd-soundsystem/",
       "is_new": false,
       "sold_out": false
@@ -1506,7 +636,7 @@
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
       "artist": "Koo Koo",
-      "date": "2026-11-29",
+      "date": "2027-03-13",
       "ticket_url": "https://buffaloironworks.com/event/koo-koo/",
       "is_new": false,
       "sold_out": false
@@ -1516,7 +646,7 @@
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
       "artist": "Hogslop String Band / Hannah Marie Kelley / Roy Caudill",
-      "date": "2026-11-29",
+      "date": "2027-03-18",
       "ticket_url": "https://buffaloironworks.com/event/hogslop-string-band/",
       "is_new": false,
       "sold_out": false
@@ -1526,7 +656,7 @@
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
       "artist": "BEFORE WE BURN IT DOWN | Nickelback Pre-Concert Party",
-      "date": "2026-11-29",
+      "date": "2027-03-24",
       "ticket_url": "https://buffaloironworks.com/event/before-we-burn-it-down-nickelback-pre-concert-party/",
       "is_new": false,
       "sold_out": false
@@ -1535,8 +665,8 @@
       "venue_id": "iron-works-buf",
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
-      "artist": "Robert Jon & The Wreck",
-      "date": "2026-11-29",
+      "artist": "Robert Jon &#038; The Wreck",
+      "date": "2027-04-03",
       "ticket_url": "https://buffaloironworks.com/event/robert-jon-the-wreck/",
       "is_new": false,
       "sold_out": false
@@ -1546,7 +676,7 @@
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
       "artist": "Carbon Leaf: Wolves At The Door Tour",
-      "date": "2026-11-29",
+      "date": "2027-04-08",
       "ticket_url": "https://buffaloironworks.com/event/carbon-leaf-wolves-at-the-door-tour/",
       "is_new": false,
       "sold_out": false
@@ -1556,7 +686,7 @@
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
       "artist": "The Seven Wonders",
-      "date": "2026-11-29",
+      "date": "2027-04-30",
       "ticket_url": "https://buffaloironworks.com/event/the-seven-wonders-2/",
       "is_new": false,
       "sold_out": false
@@ -1566,198 +696,8 @@
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
       "artist": "Calling of the Outlaws",
-      "date": "2026-11-29",
+      "date": "2027-07-17",
       "ticket_url": "https://buffaloironworks.com/event/calling-of-the-outlaws/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "region": "BUF",
-      "artist": "November 2026",
-      "date": "2026-11-20",
-      "ticket_url": "https://buffaloironworks.com/events/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "region": "BUF",
-      "artist": "December 2026",
-      "date": "2026-12-20",
-      "ticket_url": "https://buffaloironworks.com/events/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "region": "BUF",
-      "artist": "January 2027",
-      "date": "2026-01-20",
-      "ticket_url": "https://buffaloironworks.com/events/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "region": "BUF",
-      "artist": "February 2027",
-      "date": "2026-02-20",
-      "ticket_url": "https://buffaloironworks.com/events/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "region": "BUF",
-      "artist": "March 2027",
-      "date": "2026-03-20",
-      "ticket_url": "https://buffaloironworks.com/events/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "region": "BUF",
-      "artist": "April 2027",
-      "date": "2026-04-20",
-      "ticket_url": "https://buffaloironworks.com/events/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "region": "BUF",
-      "artist": "July 2027",
-      "date": "2026-07-20",
-      "ticket_url": "https://buffaloironworks.com/events/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "region": "BUF",
-      "artist": "Google Calendar",
-      "date": "2026-11-29",
-      "ticket_url": "https://www.google.com/calendar/render?cid=webcal%3A%2F%2Fbuffaloironworks.com%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "region": "BUF",
-      "artist": "Outlook 365",
-      "date": "2026-11-29",
-      "ticket_url": "https://outlook.office.com/owa?path=/calendar/action/compose&rru=addsubscription&url=webcal%3A%2F%2Fbuffaloironworks.com%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist&name=Buffalo+Iron+Works+Events+Calendar+-+Buffalo+Iron+Works",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "region": "BUF",
-      "artist": "Outlook Live",
-      "date": "2026-11-29",
-      "ticket_url": "https://outlook.live.com/owa?path=/calendar/action/compose&rru=addsubscription&url=webcal%3A%2F%2Fbuffaloironworks.com%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist&name=Buffalo+Iron+Works+Events+Calendar+-+Buffalo+Iron+Works",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "region": "BUF",
-      "artist": "Export .ics file",
-      "date": "2026-11-29",
-      "ticket_url": "https://buffaloironworks.com/events/list/?shortcode=24f53d40&ical=1",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "region": "BUF",
-      "artist": "Export Outlook .ics file",
-      "date": "2026-11-29",
-      "ticket_url": "https://buffaloironworks.com/events/list/?shortcode=24f53d40&outlook-ical=1#038;ical=1",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "region": "BUF",
-      "artist": "Event Views Navigation",
-      "date": "2026-11-29",
-      "ticket_url": "https://buffaloironworks.com/events/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "region": "BUF",
-      "artist": "Come Visit",
-      "date": "2026-11-29",
-      "ticket_url": "https://buffaloironworks.com/events/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "region": "BUF",
-      "artist": "Contact Us",
-      "date": "2026-11-29",
-      "ticket_url": "https://buffaloironworks.com/events/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "region": "SYR",
-      "artist": "Food Menu",
-      "date": "2026-11-29",
-      "ticket_url": "https://funknwaffles.com/menu/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "region": "SYR",
-      "artist": "RUHA w/s/g The Chops w/ Emma Derhak",
-      "date": "2026-11-29",
-      "ticket_url": "https://www.funknwaffles.com/events/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "region": "SYR",
-      "artist": "Jazz Jam",
-      "date": "2026-11-29",
-      "ticket_url": "https://www.funknwaffles.com/events/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "region": "SYR",
-      "artist": "Open mic hosted by Attamizk & friends",
-      "date": "2026-11-29",
-      "ticket_url": "https://www.funknwaffles.com/events/",
       "is_new": false,
       "sold_out": false
     },
@@ -1776,16 +716,6 @@
       "venue_name": "Funk 'n Waffles",
       "region": "SYR",
       "artist": "SU RECORDS presents: ANTHONY MARTINELLI + MARLENE RODRIGUEZ w/s/g Maria Profili",
-      "date": "2026-11-29",
-      "ticket_url": "https://www.funknwaffles.com/events/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "region": "SYR",
-      "artist": "AMBER MARTIN & THE FRUIT STAND + LOVEDAY & THE SOIREE",
       "date": "2026-11-29",
       "ticket_url": "https://www.funknwaffles.com/events/",
       "is_new": false,
@@ -1836,16 +766,6 @@
       "venue_name": "Funk 'n Waffles",
       "region": "SYR",
       "artist": "DEAD MAN'S WALTZ - Triple Tribute To The Dead, Allmans & The Band",
-      "date": "2026-11-29",
-      "ticket_url": "https://www.funknwaffles.com/events/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "region": "SYR",
-      "artist": "POSSESSED BY PAUL JAMES + COLEMAN WILLIAMS",
       "date": "2026-11-29",
       "ticket_url": "https://www.funknwaffles.com/events/",
       "is_new": false,
@@ -1972,301 +892,11 @@
       "sold_out": false
     },
     {
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "region": "SYR",
-      "artist": "'DEAD NIGHT w/ Salt City Getaway",
-      "date": "2026-11-29",
-      "ticket_url": "https://www.funknwaffles.com/events/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "region": "SYR",
-      "artist": "ALBERT LEE w/s/g The Cryers",
-      "date": "2026-11-29",
-      "ticket_url": "https://www.funknwaffles.com/events/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "region": "SYR",
-      "artist": "Jon Spencer",
-      "date": "2026-11-29",
-      "ticket_url": "https://www.funknwaffles.com/events/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "region": "SYR",
-      "artist": "'DEAD NIGHT w/ Dead & Friends",
-      "date": "2026-11-29",
-      "ticket_url": "https://www.funknwaffles.com/events/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "region": "SYR",
-      "artist": "THE GRANDSTAND JOCKEYS + PLASTIC SUNFACE + AMERIKAN PRIMITIVE",
-      "date": "2026-11-29",
-      "ticket_url": "https://www.funknwaffles.com/events/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "region": "SYR",
-      "artist": "BIG DEEP ft. Jordan Fairless formerly of Spafford and Weird Phishes",
-      "date": "2026-11-29",
-      "ticket_url": "https://www.funknwaffles.com/events/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "region": "SYR",
-      "artist": "'DEAD NIGHT w/ The Bog Brothers",
-      "date": "2026-11-29",
-      "ticket_url": "https://www.funknwaffles.com/events/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "region": "SYR",
-      "artist": "PHOTO CITY PRESENTS: The Three + Stone City Saints + The Flashing Astonishers",
-      "date": "2026-11-29",
-      "ticket_url": "https://www.funknwaffles.com/events/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "region": "SYR",
-      "artist": "THAT 1 GUY - Salty Snacks Tour",
-      "date": "2026-11-29",
-      "ticket_url": "https://www.funknwaffles.com/events/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "region": "SYR",
-      "artist": "NIGHT ZERO",
-      "date": "2026-11-29",
-      "ticket_url": "https://www.funknwaffles.com/events/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "state-theatre-ithaca",
-      "venue_name": "State Theatre of Ithaca",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "Visit Ithaca!",
-      "date": "2026-11-29",
-      "ticket_url": "https://stateofithaca.org/visit-ithaca/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "state-theatre-ithaca",
-      "venue_name": "State Theatre of Ithaca",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "Rent The Marquee!",
-      "date": "2026-11-29",
-      "ticket_url": "https://stateofithaca.org/rent-the-marquee/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "state-theatre-ithaca",
-      "venue_name": "State Theatre of Ithaca",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "Secondary Ticketing Markets",
-      "date": "2026-11-29",
-      "ticket_url": "https://stateofithaca.org/secondary-ticketing-markets/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "state-theatre-ithaca",
-      "venue_name": "State Theatre of Ithaca",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "Save Your Seat Search",
-      "date": "2026-11-29",
-      "ticket_url": "https://stateofithaca.org/save-your-seat/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "state-theatre-ithaca",
-      "venue_name": "State Theatre of Ithaca",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "360 Virtual Tour",
-      "date": "2026-11-29",
-      "ticket_url": "https://stateofithaca.org/360-virtual-tour/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "state-theatre-ithaca",
-      "venue_name": "State Theatre of Ithaca",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "Seating Chart",
-      "date": "2026-11-29",
-      "ticket_url": "https://stateofithaca.org/seating-chart/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "state-theatre-ithaca",
-      "venue_name": "State Theatre of Ithaca",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "Box Office Policies",
-      "date": "2026-11-29",
-      "ticket_url": "https://stateofithaca.org/box-office-policies/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "state-theatre-ithaca",
-      "venue_name": "State Theatre of Ithaca",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "House Rules",
-      "date": "2026-11-29",
-      "ticket_url": "https://stateofithaca.org/house-rules/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "state-theatre-ithaca",
-      "venue_name": "State Theatre of Ithaca",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "Covid 19 Protocols",
-      "date": "2026-11-29",
-      "ticket_url": "https://stateofithaca.org/covid-19-protocols/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "state-theatre-ithaca",
-      "venue_name": "State Theatre of Ithaca",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "Gift Shop",
-      "date": "2026-11-29",
-      "ticket_url": "https://stateofithaca.org/events/#!",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "state-theatre-ithaca",
-      "venue_name": "State Theatre of Ithaca",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "Gift Cards",
-      "date": "2026-11-29",
-      "ticket_url": "https://giftup.app/place-order/ec7ce0d7-71d1-49f5-9e24-9c99ade90016?platform=hosted",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "state-theatre-ithaca",
-      "venue_name": "State Theatre of Ithaca",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "Copyright 2021 - Ithaca State Theatre",
-      "date": "2026-11-29",
-      "ticket_url": "https://stateofithaca.org/events/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "state-theatre-ithaca",
-      "venue_name": "State Theatre of Ithaca",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "Increase TextIncrease Text",
-      "date": "2026-11-29",
-      "ticket_url": "https://stateofithaca.org/events/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "state-theatre-ithaca",
-      "venue_name": "State Theatre of Ithaca",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "Decrease TextDecrease Text",
-      "date": "2026-11-29",
-      "ticket_url": "https://stateofithaca.org/events/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "state-theatre-ithaca",
-      "venue_name": "State Theatre of Ithaca",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "High ContrastHigh Contrast",
-      "date": "2026-11-29",
-      "ticket_url": "https://stateofithaca.org/events/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "state-theatre-ithaca",
-      "venue_name": "State Theatre of Ithaca",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "Negative ContrastNegative Contrast",
-      "date": "2026-11-29",
-      "ticket_url": "https://stateofithaca.org/events/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "state-theatre-ithaca",
-      "venue_name": "State Theatre of Ithaca",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "Light BackgroundLight Background",
-      "date": "2026-11-29",
-      "ticket_url": "https://stateofithaca.org/events/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "state-theatre-ithaca",
-      "venue_name": "State Theatre of Ithaca",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "Links UnderlineLinks Underline",
-      "date": "2026-11-29",
-      "ticket_url": "https://stateofithaca.org/events/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "state-theatre-ithaca",
-      "venue_name": "State Theatre of Ithaca",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "Readable FontReadable Font",
-      "date": "2026-11-29",
-      "ticket_url": "https://stateofithaca.org/events/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
       "venue_id": "state-theatre-ithaca",
       "venue_name": "State Theatre of Ithaca",
       "region": "HOMER / FINGER LAKES",
       "artist": "O Christmas Tea: A British Comedy",
-      "date": "2026-11-29",
+      "date": "2026-12-03",
       "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/o-christmas-tea-a-british-comedy-199844",
       "is_new": false,
       "sold_out": false
@@ -2276,7 +906,7 @@
       "venue_name": "State Theatre of Ithaca",
       "region": "HOMER / FINGER LAKES",
       "artist": "Christmas With the Celts",
-      "date": "2026-11-29",
+      "date": "2026-12-06",
       "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/christmas-with-the-celts-203755",
       "is_new": false,
       "sold_out": false
@@ -2286,7 +916,7 @@
       "venue_name": "State Theatre of Ithaca",
       "region": "HOMER / FINGER LAKES",
       "artist": "B\u00e9la Fleck: My Bluegrass Heart",
-      "date": "2026-11-29",
+      "date": "2026-12-07",
       "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/b-la-fleck-my-bluegrass-heart-195289",
       "is_new": false,
       "sold_out": false
@@ -2296,7 +926,7 @@
       "venue_name": "State Theatre of Ithaca",
       "region": "HOMER / FINGER LAKES",
       "artist": "Ithaca Ballet Presents: The Nutcracker (Friday 7:30)",
-      "date": "2026-11-29",
+      "date": "2026-12-12",
       "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/ithaca-ballet-presents-the-nutcracker-friday-7-30--210651",
       "is_new": false,
       "sold_out": false
@@ -2306,7 +936,7 @@
       "venue_name": "State Theatre of Ithaca",
       "region": "HOMER / FINGER LAKES",
       "artist": "Ithaca Ballet Presents: The Nutcracker (Saturday 3:00)",
-      "date": "2026-11-29",
+      "date": "2026-12-12",
       "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/ithaca-ballet-presents-the-nutcracker-saturday-3-00--210652",
       "is_new": false,
       "sold_out": false
@@ -2316,7 +946,7 @@
       "venue_name": "State Theatre of Ithaca",
       "region": "HOMER / FINGER LAKES",
       "artist": "Ithaca Ballet Presents: The Nutcracker (Sunday 3:00)",
-      "date": "2026-11-29",
+      "date": "2026-12-13",
       "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/ithaca-ballet-presents-the-nutcracker-sunday-3-00--210653",
       "is_new": false,
       "sold_out": false
@@ -2325,8 +955,8 @@
       "venue_id": "state-theatre-ithaca",
       "venue_name": "State Theatre of Ithaca",
       "region": "HOMER / FINGER LAKES",
-      "artist": "Gillian Welch & David Rawlings Play Grateful Dead Acoustic Reckoning",
-      "date": "2026-11-29",
+      "artist": "Gillian Welch &amp; David Rawlings Play Grateful Dead Acoustic Reckoning",
+      "date": "2026-12-18",
       "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/gillian-welch-david-rawlings-play-grateful-dead-acoustic-reckoning-206643",
       "is_new": false,
       "sold_out": false
@@ -2336,7 +966,7 @@
       "venue_name": "State Theatre of Ithaca",
       "region": "HOMER / FINGER LAKES",
       "artist": "The Machine Performs Pink Floyd",
-      "date": "2026-11-29",
+      "date": "2027-01-23",
       "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/the-machine-performs-pink-floyd-206571",
       "is_new": false,
       "sold_out": false
@@ -2346,7 +976,7 @@
       "venue_name": "State Theatre of Ithaca",
       "region": "HOMER / FINGER LAKES",
       "artist": "Ani DiFranco",
-      "date": "2026-11-29",
+      "date": "2027-02-03",
       "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/ani-difranco-213510",
       "is_new": false,
       "sold_out": false
@@ -2356,7 +986,7 @@
       "venue_name": "State Theatre of Ithaca",
       "region": "HOMER / FINGER LAKES",
       "artist": "Tig Notaro: Out of Nowhere",
-      "date": "2026-11-29",
+      "date": "2027-02-21",
       "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/tig-notaro-out-of-nowhere-209364",
       "is_new": false,
       "sold_out": false
@@ -2366,7 +996,7 @@
       "venue_name": "State Theatre of Ithaca",
       "region": "HOMER / FINGER LAKES",
       "artist": "The High Kings - The Power of the People 2027 Tour",
-      "date": "2026-11-29",
+      "date": "2027-03-10",
       "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/the-high-kings-the-power-of-the-people-2027-tour-205133",
       "is_new": false,
       "sold_out": false
@@ -2376,7 +1006,7 @@
       "venue_name": "State Theatre of Ithaca",
       "region": "HOMER / FINGER LAKES",
       "artist": "Taste of Ireland",
-      "date": "2026-11-29",
+      "date": "2027-03-14",
       "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/taste-of-ireland-207631",
       "is_new": false,
       "sold_out": false
@@ -2386,7 +1016,7 @@
       "venue_name": "State Theatre of Ithaca",
       "region": "HOMER / FINGER LAKES",
       "artist": "All Things Equal",
-      "date": "2026-11-29",
+      "date": "2027-03-16",
       "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/all-things-equal-206660",
       "is_new": false,
       "sold_out": false
@@ -2396,7 +1026,7 @@
       "venue_name": "State Theatre of Ithaca",
       "region": "HOMER / FINGER LAKES",
       "artist": "Blackberry Smoke: All Over the Road Tour 2027",
-      "date": "2026-11-29",
+      "date": "2027-03-19",
       "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/blackberry-smoke-all-over-the-road-tour-2027-214567",
       "is_new": false,
       "sold_out": false
@@ -2406,7 +1036,7 @@
       "venue_name": "State Theatre of Ithaca",
       "region": "HOMER / FINGER LAKES",
       "artist": "Kenny Wayne Shepherd Band - Ledbetter Heights 30th Anniversary Tour",
-      "date": "2026-11-29",
+      "date": "2027-03-29",
       "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/kenny-wayne-shepherd-band-ledbetter-heights-30th-anniversary-tour-205672",
       "is_new": false,
       "sold_out": false
@@ -2416,7 +1046,7 @@
       "venue_name": "State Theatre of Ithaca",
       "region": "HOMER / FINGER LAKES",
       "artist": "A Conversation with Alison Roman: Food, Life, and Other Strong Opinions",
-      "date": "2026-11-29",
+      "date": "2027-04-10",
       "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/a-conversation-with-alison-roman-food-life-and-other-strong-opinions-209701",
       "is_new": false,
       "sold_out": false
@@ -2425,209 +1055,9 @@
       "venue_id": "state-theatre-ithaca",
       "venue_name": "State Theatre of Ithaca",
       "region": "HOMER / FINGER LAKES",
-      "artist": "Steve Hackett: Best Of Genesis & Solo Gems Tour",
-      "date": "2026-11-29",
+      "artist": "Steve Hackett: Best Of Genesis &amp; Solo Gems Tour",
+      "date": "2027-04-30",
       "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/steve-hackett-best-of-genesis-solo-gems-tour-209636",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "cmac-canandaigua",
-      "venue_name": "CMAC",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "THE RED CLAY STRAYS",
-      "date": "2026-11-29",
-      "ticket_url": "https://www.cmacevents.com/event/redclaystrays/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "cmac-canandaigua",
-      "venue_name": "CMAC",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "TEDDY SWIMS",
-      "date": "2026-11-29",
-      "ticket_url": "https://www.cmacevents.com/event/teddyswims/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "cmac-canandaigua",
-      "venue_name": "CMAC",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "DARIUS RUCKER",
-      "date": "2026-11-29",
-      "ticket_url": "https://www.cmacevents.com/event/dariusrucker26/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "cmac-canandaigua",
-      "venue_name": "CMAC",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "JACK JOHNSON: SOLD OUT",
-      "date": "2026-11-29",
-      "ticket_url": "https://www.cmacevents.com/event/jackjohnson/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "cmac-canandaigua",
-      "venue_name": "CMAC",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "RPO: Red, White, & Boom!",
-      "date": "2026-11-29",
-      "ticket_url": "https://www.cmacevents.com/event/redwhiteboom/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "cmac-canandaigua",
-      "venue_name": "CMAC",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "DIERKS BENTLEY",
-      "date": "2026-11-29",
-      "ticket_url": "https://www.cmacevents.com/event/dierks26/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "cmac-canandaigua",
-      "venue_name": "CMAC",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "DEATH CAB FOR CUTIE",
-      "date": "2026-11-29",
-      "ticket_url": "https://www.cmacevents.com/event/deathcab/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "cmac-canandaigua",
-      "venue_name": "CMAC",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "ALISON KRAUSS & UNION STATION",
-      "date": "2026-11-29",
-      "ticket_url": "https://www.cmacevents.com/event/alisonkrauss/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "cmac-canandaigua",
-      "venue_name": "CMAC",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "ELLA LANGLEY \u2014 SOLD OUT",
-      "date": "2026-11-29",
-      "ticket_url": "https://www.cmacevents.com/event/ellalangley/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "cmac-canandaigua",
-      "venue_name": "CMAC",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "ZACH TOP",
-      "date": "2026-11-29",
-      "ticket_url": "https://www.cmacevents.com/event/zachtop/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "cmac-canandaigua",
-      "venue_name": "CMAC",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "BLUES TRAVELER AND GIN BLOSSOMS",
-      "date": "2026-11-29",
-      "ticket_url": "https://www.cmacevents.com/event/bluestraveler_ginblossoms/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "cmac-canandaigua",
-      "venue_name": "CMAC",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "JOSH GROBAN",
-      "date": "2026-11-29",
-      "ticket_url": "https://www.cmacevents.com/event/joshgroban/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "cmac-canandaigua",
-      "venue_name": "CMAC",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "BRANDI CARLILE",
-      "date": "2026-11-29",
-      "ticket_url": "https://www.cmacevents.com/event/brandi26/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "cmac-canandaigua",
-      "venue_name": "CMAC",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "LUKE BRYAN",
-      "date": "2026-11-29",
-      "ticket_url": "https://www.cmacevents.com/event/lukebryan26/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "cmac-canandaigua",
-      "venue_name": "CMAC",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "JERRY GARCIA SYMPHONIC CELEBRATION",
-      "date": "2026-11-29",
-      "ticket_url": "https://www.cmacevents.com/event/jgsc/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "cmac-canandaigua",
-      "venue_name": "CMAC",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "JOHN FOGERTY AND STEVE WINWOOD",
-      "date": "2026-11-29",
-      "ticket_url": "https://www.cmacevents.com/event/fogerty_winwood/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "cmac-canandaigua",
-      "venue_name": "CMAC",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "Events & Tickets",
-      "date": "2026-11-29",
-      "ticket_url": "https://www.cmacevents.com/events-tickets/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "cmac-canandaigua",
-      "venue_name": "CMAC",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "3355 Marvin Sands DriveCanandaigua, NY 14424",
-      "date": "2026-11-29",
-      "ticket_url": "https://www.google.com/maps/place/Cmac+Performing+Arts+Center/@42.8669256,-77.2461408,17z/data=!3m1!4b1!4m5!3m4!1s0x89d126e0f19b7b97:0x70f076c890bd8a8d!8m2!3d42.8669256!4d-77.2439521",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "cmac-canandaigua",
-      "venue_name": "CMAC",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "585-678-6938",
-      "date": "2026-11-29",
-      "ticket_url": "tel:585-678-6938",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "cmac-canandaigua",
-      "venue_name": "CMAC",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "[email\u00a0protected]",
-      "date": "2026-11-29",
-      "ticket_url": "https://www.cmacevents.com/cdn-cgi/l/email-protection",
       "is_new": false,
       "sold_out": false
     },
