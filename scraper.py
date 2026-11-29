@@ -9,6 +9,11 @@ first one that yields valid events:
   2. jsonld  - schema.org Event data embedded in the page
   3. html    - <time datetime=...> elements, title taken from the nearest heading
   4. css     - explicit selectors you provide per venue (use for odd sites)
+  5. linkcards - finds event detail links, then the card around each one
+               (best for sites with no structured data). Config:
+               "linkcards": {"link": "a[href*='/event/']", "venue_filter": "Montage Music Hall"}
+
+Debug a venue:  python scrape_events.py --inspect <venue-id>
 
 Optional per-venue keys in venues.json:
   "method": "tribe" | "jsonld" | "html" | "css"     (force one source)
@@ -238,6 +243,143 @@ def scrape_css(venue, soup, base, today):
     return out
 
 
+def find_time(text):
+    m = (re.search(r"show:?\s*(\d{1,2})(?::(\d{2}))?\s*([ap])\.?m", text, re.I)
+         or re.search(r"\b(\d{1,2})(?::(\d{2}))?\s*([ap])\.?m\b", text, re.I))
+    if not m:
+        return None
+    h, mi = int(m.group(1)), int(m.group(2) or 0)
+    if not 1 <= h <= 12:
+        return None
+    return f"{h}:{mi:02d} {m.group(3).upper()}M"
+
+
+def find_card(a, sel, today):
+    """Climb from a detail-page link to the smallest ancestor that holds a date
+    but does not yet contain a *different* event link."""
+    node = a
+    for _ in range(7):
+        if node is None or node.name in ("body", "html", "[document]"):
+            return None
+        hrefs = {x.get("href") for x in node.select(sel)}
+        if node.name == "a" and node.get("href"):
+            hrefs.add(node.get("href"))
+        if len(hrefs) > 1:
+            return None
+        if parse_text_date(node.get_text(" ", strip=True), today):
+            return node
+        node = node.parent
+    return None
+
+
+def pick_title(card):
+    h = card.find(re.compile(r"^h[1-6]$"))
+    if h is not None and clean_text(h.get_text(" ")):
+        return h.get_text(" ", strip=True)
+    for s in card.stripped_strings:
+        s = clean_text(s)
+        if len(s) < 3 or s.lower().startswith("http"):
+            continue
+        if TEXT_DATE.search(s) and len(s) <= 20:
+            continue
+        if re.fullmatch(r"(?i)(buy tickets|more info|tickets|rsvp|sold out)", s):
+            continue
+        return s
+    return None
+
+
+def pick_ticket(card, base, fallback):
+    for a in card.find_all("a", href=True):
+        if re.search(r"\btickets?\b", a.get_text(" ", strip=True), re.I):
+            return urljoin(base, a["href"])
+    return fallback
+
+
+def scrape_linkcards(venue, soup, base, today):
+    cfg = venue["linkcards"]
+    sel = cfg["link"]
+    flt = (cfg.get("venue_filter") or venue.get("venue_filter") or "").lower()
+    out, seen = [], set()
+    for a in soup.select(sel):
+        card = find_card(a, sel, today)
+        if card is None or id(card) in seen:
+            continue
+        seen.add(id(card))
+        text = card.get_text(" ", strip=True)
+        if flt and flt not in text.lower():
+            continue
+        title = pick_title(card)
+        if not title:
+            continue
+        if card.find("img", alt=re.compile(r"sold\s*out", re.I)):
+            title += " SOLD OUT"
+        out.append((title, parse_text_date(text, today), find_time(text),
+                    pick_ticket(card, base, urljoin(base, a["href"]))))
+    return out
+
+
+def inspect_venue(venue_id, today):
+    from collections import Counter
+    venues = json.load(open("venues.json"))
+    v = next((x for x in venues if x.get("id") == venue_id), None)
+    if v is None:
+        sys.exit("Unknown id. Choices: " + ", ".join(x.get("id", "?") for x in venues))
+    url = v["calendar_url"]
+    print(f"== {v['name']}  {url}")
+    try:
+        r = fetch(url)
+    except Exception as e:
+        sys.exit(f"FETCH FAILED: {type(e).__name__}: {e}")
+    page = decode(r)
+    soup = BeautifulSoup(page, "html.parser")
+    fn = f"debug_{venue_id}.html"
+    with open(fn, "w", encoding="utf-8") as f:
+        f.write(page)
+    vis = len(soup.get_text(" ", strip=True))
+    print(f"HTTP {r.status_code}, {len(page):,} chars, saved to {fn}")
+    print(f"visible text: {vis:,} chars" + ("  <-- very little: probably built by JavaScript" if vis < 1500 else ""))
+    n_ld = len(scrape_jsonld(soup, url))
+    n_time = len(soup.find_all("time", attrs={"datetime": True}))
+    print(f"JSON-LD Event nodes: {n_ld}   <time datetime> tags: {n_time}")
+
+    cache = {"soup": soup}
+    print("\nValid events per method:")
+    for m in ("tribe", "jsonld", "html", "css", "linkcards"):
+        if m in ("css", "linkcards") and not v.get(m):
+            continue
+        try:
+            evs = validate(run_method(m, v, cache, today), v, today)
+            print(f"  {m:10s} {len(evs)}")
+            for e in evs[:3]:
+                print(f"      {e['date']} {e['time'] or '--':>8}  {e['artist']}")
+        except Exception as e:
+            print(f"  {m:10s} failed ({type(e).__name__}: {e})")
+
+    host = urlparse(url).netloc
+    pat, sample = Counter(), {}
+    for a in soup.find_all("a", href=True):
+        p = urlparse(urljoin(url, a["href"]))
+        parts = [x for x in p.path.split("/") if x]
+        if p.netloc != host or len(parts) < 2:
+            continue
+        seg = "/" + parts[0] + "/"
+        pat[seg] += 1
+        sample.setdefault(seg, a)
+    print("\nLink patterns (same-site links with a 2nd path segment, likely detail pages):")
+    for seg, c in pat.most_common(5):
+        print(f"  {c:4d} x {seg}   e.g. {sample[seg]['href']}")
+    for seg, c in pat.most_common(5):
+        if c < 3:
+            continue
+        sel = f"a[href*='{seg}']"
+        card = find_card(sample[seg], sel, today)
+        if card is not None:
+            print(f"\nFirst card found around {sel}:\n{str(card)[:1800]}")
+            break
+    else:
+        print("\n(no card with a date found around any link pattern)")
+
+
 # ----------------------------------------------------------------- pipeline
 def run_method(method, venue, cache, today):
     if method == "tribe":
@@ -251,13 +393,15 @@ def run_method(method, venue, cache, today):
         return scrape_html(soup, base)
     if method == "css":
         return scrape_css(venue, soup, base, today)
+    if method == "linkcards":
+        return scrape_linkcards(venue, soup, base, today)
     raise ValueError(f"unknown method {method!r}")
 
 
 def validate(rows, venue, today):
     vid = venue.get("id") or venue["name"].lower().replace(" ", "-")
     horizon = today + timedelta(days=HORIZON_DAYS)
-    out, seen = [], set()
+    out, seen = [], {}
     for title, d, tm, url in rows:
         title = clean_text(title)
         sold_out = bool(re.search(r"\bsold[\s-]*out\b", title, re.I))
@@ -270,9 +414,10 @@ def validate(rows, venue, today):
             continue
         key = (d, title.lower())
         if key in seen:
+            if tm and not seen[key]["time"]:
+                seen[key]["time"] = tm
             continue
-        seen.add(key)
-        out.append({
+        ev = {
             "venue_id": vid,
             "venue_name": venue["name"],
             "region": venue.get("region", "ROC"),
@@ -282,7 +427,9 @@ def validate(rows, venue, today):
             "ticket_url": url or venue.get("calendar_url"),
             "is_new": False,
             "sold_out": sold_out,
-        })
+        }
+        seen[key] = ev
+        out.append(ev)
     return out
 
 
@@ -290,7 +437,8 @@ def scrape_venue(venue, today):
     if venue.get("method"):
         order = [venue["method"]]
     else:
-        order = ["css"] if venue.get("css") else ["tribe", "jsonld", "html"]
+        order = (["linkcards"] if venue.get("linkcards") else
+                 ["css"] if venue.get("css") else ["tribe", "jsonld", "html"])
     cache = {}
     for method in order:
         try:
@@ -310,6 +458,8 @@ def ev_key(e):
 
 def main():
     today = date.today()
+    if len(sys.argv) == 3 and sys.argv[1] == "--inspect":
+        return inspect_venue(sys.argv[2], today)
     try:
         venues = json.load(open("venues.json"))
     except Exception as e:
