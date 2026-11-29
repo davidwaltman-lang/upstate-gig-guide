@@ -54,6 +54,15 @@
     "active": true
   },
   {
+    "id": "kodak-center-roc",
+    "name": "Kodak Center",
+    "city": "Rochester, NY",
+    "region": "ROC",
+    "calendar_url": "https://www.kodakcenter.com/events",
+    "parser": "generic",
+    "active": true
+  },
+  {
     "id": "lovin-cup-roc",
     "name": "Lovin' Cup",
     "city": "Rochester, NY",
