@@ -111,6 +111,20 @@
     "active": true
   },
   {
+    "id": "town-ballroom-buf",
+    "name": "Town Ballroom",
+    "city": "Buffalo, NY",
+    "region": "BUF",
+    "calendar_url": "https://townballroom.com/events/",
+    "linkcards": {
+      "link": "a[href*='/event/'][href*='/town-ballroom/']"
+    },
+    "exclude": [
+      "vip upgrade"
+    ],
+    "active": true
+  },
+  {
     "id": "electric-city-buf",
     "name": "Electric City",
     "city": "Buffalo, NY",
