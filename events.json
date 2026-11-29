@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-11-29T17:48:53.018701",
+  "updated_at": "2026-11-29T17:59:25.469283",
   "events": [
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "Jazz Jam",
+      "date": "2026-11-29",
+      "time": "3:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/jazz-jam-funk-n-waffles-tickets/14700693?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "Open mic hosted by Attamizk & friends",
+      "date": "2026-11-29",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-hosted-by-attamizk-funk-n-waffles-tickets/14734233?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
     {
       "venue_id": "iron-smoke-roc",
       "venue_name": "Iron Smoke Distillery",
@@ -21,6 +43,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://lovincup.com/event/bill-kirchens-honky-tonk-holiday-show-presented-by-bop-shop-records/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "DEAD NIGHT w/ Wolfman Jack",
+      "date": "2026-11-30",
+      "time": "7:30 PM",
+      "ticket_url": "https://www.ticketweb.com/event/dead-night-w-wolfman-jack-funk-n-waffles-tickets/15059603?REFID=clientsitewp",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -57,6 +90,28 @@
       "sold_out": false
     },
     {
+      "venue_id": "three-heads-roc",
+      "venue_name": "Three Heads Brewing",
+      "region": "ROC",
+      "artist": "Biggie Trivia",
+      "date": "2026-12-01",
+      "time": null,
+      "ticket_url": "https://threeheadsbrewing.com/events/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
+      "venue_id": "babeville-buf",
+      "venue_name": "Babeville (Asbury Hall)",
+      "region": "BUF",
+      "artist": "The Mid-Week Vibe XLIX",
+      "date": "2026-12-02",
+      "time": null,
+      "ticket_url": "https://tixr.com/e/213888",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "iron-works-buf",
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
@@ -90,6 +145,28 @@
       "sold_out": false
     },
     {
+      "venue_id": "babeville-buf",
+      "venue_name": "Babeville (Asbury Hall)",
+      "region": "BUF",
+      "artist": "The Buffalodown: Home for the Holidays, benefiting Compass House",
+      "date": "2026-12-03",
+      "time": null,
+      "ticket_url": "https://tixr.com/e/213262",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "SU RECORDS presents: ANTHONY MARTINELLI + MARLENE RODRIGUEZ w/s/g Maria Profili",
+      "date": "2026-12-03",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/su-records-presents-anthony-martinelli-funk-n-waffles-tickets/14418974?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "iron-smoke-roc",
       "venue_name": "Iron Smoke Distillery",
       "region": "ROC",
@@ -112,6 +189,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "babeville-buf",
+      "venue_name": "Babeville (Asbury Hall)",
+      "region": "BUF",
+      "artist": "Ariella & Nicolaas",
+      "date": "2026-12-04",
+      "time": null,
+      "ticket_url": "https://tixr.com/e/213863",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "iron-works-buf",
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
@@ -120,6 +208,17 @@
       "time": "8:00 PM",
       "ticket_url": "https://buffaloironworks.com/event/the-hip-experience-7/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "AMBER MARTIN & THE FRUIT STAND + LOVEDAY & THE SOIREE",
+      "date": "2026-12-04",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/amber-martin-the-fruit-funk-n-waffles-tickets/14370444?REFID=clientsitewp",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -156,6 +255,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "three-heads-roc",
+      "venue_name": "Three Heads Brewing",
+      "region": "ROC",
+      "artist": "Left-Handed 2nd Baseman",
+      "date": "2026-12-04",
+      "time": null,
+      "ticket_url": "https://www.facebook.com/events/1669957174664858",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "iron-works-buf",
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
@@ -164,6 +274,17 @@
       "time": "8:00 PM",
       "ticket_url": "https://buffaloironworks.com/event/tom-from-myspace-2000s-night-w-dad-vibes/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "Annie In The Water + Fungkshui",
+      "date": "2026-12-05",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/annie-in-the-water-funk-n-waffles-tickets/14280024?REFID=clientsitewp",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -189,6 +310,28 @@
       "sold_out": false
     },
     {
+      "venue_id": "three-heads-roc",
+      "venue_name": "Three Heads Brewing",
+      "region": "ROC",
+      "artist": "Moving Mountains",
+      "date": "2026-12-05",
+      "time": null,
+      "ticket_url": "https://www.facebook.com/events/1678256980554924",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
+      "venue_id": "babeville-buf",
+      "venue_name": "Babeville (Asbury Hall)",
+      "region": "BUF",
+      "artist": "Junior Jerry Jam Holiday Market Shakedown Street with Big Martha",
+      "date": "2026-12-06",
+      "time": null,
+      "ticket_url": "https://tixr.com/e/215114",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "iron-works-buf",
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
@@ -197,6 +340,28 @@
       "time": "1:00 PM",
       "ticket_url": "https://buffaloironworks.com/event/santas-of-swig-2/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "Jazz Jam",
+      "date": "2026-12-06",
+      "time": "3:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/jazz-jam-funk-n-waffles-tickets/14700663?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "Open mic hosted by Attamizk & friends",
+      "date": "2026-12-06",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-hosted-by-attamizk-funk-n-waffles-tickets/14734333?REFID=clientsitewp",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -219,6 +384,17 @@
       "time": "12:30 AM",
       "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/christmas-with-the-celts-203755",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "'DEAD NIGHT w/ Grateful Upstate Toodeloo",
+      "date": "2026-12-07",
+      "time": "7:30 PM",
+      "ticket_url": "https://www.ticketweb.com/event/dead-night-w-grateful-upstate-funk-n-waffles-tickets/14409024?REFID=clientsitewp",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -299,6 +475,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "babeville-buf",
+      "venue_name": "Babeville (Asbury Hall)",
+      "region": "BUF",
+      "artist": "Chris Trapper",
+      "date": "2026-12-10",
+      "time": null,
+      "ticket_url": "https://tixr.com/e/213815",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "iron-works-buf",
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
@@ -307,6 +494,17 @@
       "time": "8:00 PM",
       "ticket_url": "https://buffaloironworks.com/event/fireside-collective/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "HAYLEY JANE BAND + ORGAN FAIRCHILD",
+      "date": "2026-12-10",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/hayley-jane-band-organ-funk-n-waffles-tickets/14307964?REFID=clientsitewp",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -332,6 +530,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "babeville-buf",
+      "venue_name": "Babeville (Asbury Hall)",
+      "region": "BUF",
+      "artist": "Nikki & Timothy Chooi: Double",
+      "date": "2026-12-11",
+      "time": null,
+      "ticket_url": "https://tixr.com/e/209718",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "iron-works-buf",
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
@@ -340,6 +549,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://buffaloironworks.com/event/letter-to-elise-w-tj-zindle-the-sure-things-and-adelaide/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "THE NASTY FLYERS • A TRIBUTE TO PHISH",
+      "date": "2026-12-11",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/the-nasty-flyers-a-funk-n-waffles-tickets/14370644?REFID=clientsitewp",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -376,6 +596,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "three-heads-roc",
+      "venue_name": "Three Heads Brewing",
+      "region": "ROC",
+      "artist": "Farmhouse Welcome: Americana Tribute to Phish",
+      "date": "2026-12-11",
+      "time": null,
+      "ticket_url": "https://www.facebook.com/events/1676876007489696",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "anthology-roc",
       "venue_name": "Anthology",
       "region": "ROC",
@@ -387,6 +618,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "babeville-buf",
+      "venue_name": "Babeville (Asbury Hall)",
+      "region": "BUF",
+      "artist": "Musicians of Buffalo: Christmas Rocks Concert",
+      "date": "2026-12-12",
+      "time": null,
+      "ticket_url": "https://tixr.com/e/208179",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "iron-works-buf",
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
@@ -395,6 +637,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://buffaloironworks.com/event/project-x-mas/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "DEAD MAN'S WALTZ - Triple Tribute To The Dead, Allmans & The Band",
+      "date": "2026-12-12",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/dead-mans-waltz-funk-n-waffles-tickets/14327904?REFID=clientsitewp",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -453,6 +706,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "three-heads-roc",
+      "venue_name": "Three Heads Brewing",
+      "region": "ROC",
+      "artist": "The Nasty Flyers",
+      "date": "2026-12-12",
+      "time": null,
+      "ticket_url": "https://www.facebook.com/events/3654348338061019",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "iron-works-buf",
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
@@ -461,6 +725,28 @@
       "time": "12:00 PM",
       "ticket_url": "https://buffaloironworks.com/event/give-her-a-fighting-chance-benefit-help-mary-john-fight-wilsons-disease/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "Jazz Jam",
+      "date": "2026-12-13",
+      "time": "3:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/jazz-jam-funk-n-waffles-tickets/14700473?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "POSSESSED BY PAUL JAMES + COLEMAN WILLIAMS",
+      "date": "2026-12-13",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/possessed-by-paul-james-funk-n-waffles-tickets/14327894?REFID=clientsitewp",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -494,6 +780,17 @@
       "time": "8:00 PM",
       "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/ithaca-ballet-presents-the-nutcracker-sunday-3-00--210653",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "'DEAD NIGHT w/ Half Past Dead",
+      "date": "2026-12-14",
+      "time": "7:30 PM",
+      "ticket_url": "https://www.ticketweb.com/event/dead-night-w-half-past-funk-n-waffles-tickets/14409034?REFID=clientsitewp",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -541,6 +838,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "FREE SHOW - Colin Aberdeen",
+      "date": "2026-12-17",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/free-show-colin-funk-n-waffles-tickets/14437824?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "lovin-cup-roc",
       "venue_name": "Lovin' Cup",
       "region": "ROC",
@@ -574,6 +882,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "PAT TATO & THE BAKED POTATOES + PART TIME GENIUS + HIGH PINES",
+      "date": "2026-12-18",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/pat-tato-the-baked-funk-n-waffles-tickets/14380744?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "lovin-cup-roc",
       "venue_name": "Lovin' Cup",
       "region": "ROC",
@@ -593,6 +912,17 @@
       "time": "12:30 AM",
       "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/gillian-welch-david-rawlings-play-grateful-dead-acoustic-reckoning-206643",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "three-heads-roc",
+      "venue_name": "Three Heads Brewing",
+      "region": "ROC",
+      "artist": "A Girl Named Genny",
+      "date": "2026-12-18",
+      "time": null,
+      "ticket_url": "https://www.facebook.com/events/29322124994139620",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -618,6 +948,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "Stars Over Everest",
+      "date": "2026-12-19",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/stars-over-everest-funk-n-waffles-tickets/14402044?REFERRAL_ID=tmfeed?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "lovin-cup-roc",
       "venue_name": "Lovin' Cup",
       "region": "ROC",
@@ -640,6 +981,28 @@
       "sold_out": false
     },
     {
+      "venue_id": "three-heads-roc",
+      "venue_name": "Three Heads Brewing",
+      "region": "ROC",
+      "artist": "The Reasonable Hour Dance Party",
+      "date": "2026-12-19",
+      "time": null,
+      "ticket_url": "https://threeheadsbrewing.com/events/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
+      "venue_id": "babeville-buf",
+      "venue_name": "Babeville (Asbury Hall)",
+      "region": "BUF",
+      "artist": "American Football with She's Green",
+      "date": "2026-12-20",
+      "time": null,
+      "ticket_url": "https://tixr.com/e/192447",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "iron-works-buf",
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
@@ -651,6 +1014,28 @@
       "sold_out": false
     },
     {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "Jazz Jam",
+      "date": "2026-12-20",
+      "time": "3:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/jazz-jam-funk-n-waffles-tickets/14700643?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "Open mic hosted by Attamizk & friends",
+      "date": "2026-12-20",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-hosted-by-attamizk-funk-n-waffles-tickets/14734083?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "lovin-cup-roc",
       "venue_name": "Lovin' Cup",
       "region": "ROC",
@@ -659,6 +1044,17 @@
       "time": null,
       "ticket_url": "https://lovincup.com/event/closed-on-sunday/2026-12-20/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "'DEAD NIGHT w/ Lady in Red",
+      "date": "2026-12-21",
+      "time": "7:30 PM",
+      "ticket_url": "https://www.ticketweb.com/event/dead-night-w-lady-in-funk-n-waffles-tickets/14409054?REFID=clientsitewp",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -695,6 +1091,50 @@
       "sold_out": false
     },
     {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "KY MCCLINTON - Free Show!",
+      "date": "2026-12-26",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/ky-mcclinton-free-funk-n-waffles-tickets/14393094?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
+      "venue_id": "three-heads-roc",
+      "venue_name": "Three Heads Brewing",
+      "region": "ROC",
+      "artist": "Eric Carlin’s Half-Dead",
+      "date": "2026-12-26",
+      "time": null,
+      "ticket_url": "https://www.facebook.com/events/1122084264126949",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "Jazz Jam",
+      "date": "2026-12-27",
+      "time": "3:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/jazz-jam-funk-n-waffles-tickets/14700433?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "Open mic hosted by Attamizk & friends",
+      "date": "2026-12-27",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-hosted-by-attamizk-funk-n-waffles-tickets/14734303?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "lovin-cup-roc",
       "venue_name": "Lovin' Cup",
       "region": "ROC",
@@ -703,6 +1143,17 @@
       "time": null,
       "ticket_url": "https://lovincup.com/event/closed-on-sunday/2026-12-27/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "'DEAD NIGHT w/ Pearly Baker's Best",
+      "date": "2026-12-28",
+      "time": "7:30 PM",
+      "ticket_url": "https://www.ticketweb.com/event/dead-night-w-pearly-bakers-funk-n-waffles-tickets/14409064?REFID=clientsitewp",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -750,6 +1201,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "NYE w/ SMALL BATCH",
+      "date": "2026-12-31",
+      "time": "9:30 PM",
+      "ticket_url": "https://www.ticketweb.com/event/nye-w-small-batch-funk-n-waffles-tickets/15059563?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "lovin-cup-roc",
       "venue_name": "Lovin' Cup",
       "region": "ROC",
@@ -758,6 +1220,17 @@
       "time": "6:30 PM",
       "ticket_url": "https://lovincup.com/event/cool-club-the-lipker-sisters-new-years-eve-bash/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "three-heads-roc",
+      "venue_name": "Three Heads Brewing",
+      "region": "ROC",
+      "artist": "NYE with Dial Up",
+      "date": "2026-12-31",
+      "time": null,
+      "ticket_url": "https://threeheadsbrewing.com/events/",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -783,6 +1256,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "T.3 w/s/g TBD",
+      "date": "2027-01-02",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/t3-wsg-tbd-funk-n-waffles-tickets/14396314?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "montage-roc",
       "venue_name": "The Montage Music Hall",
       "region": "ROC",
@@ -791,6 +1275,17 @@
       "time": "6:00 PM",
       "ticket_url": "https://www.rocentevents.com/event/away-message/montage-music-hall/rochester-new-york/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "'DEAD NIGHT w/ Timbers of Fennario",
+      "date": "2027-01-04",
+      "time": "7:30 PM",
+      "ticket_url": "https://www.ticketweb.com/event/dead-night-w-timbers-of-funk-n-waffles-tickets/15073773?REFID=clientsitewp",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -805,6 +1300,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "babeville-buf",
+      "venue_name": "Babeville (Asbury Hall)",
+      "region": "BUF",
+      "artist": "The Strictly Hip: January Residency Night 1",
+      "date": "2027-01-08",
+      "time": null,
+      "ticket_url": "https://tixr.com/e/216161",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "iron-works-buf",
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
@@ -816,6 +1322,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "THE FAUX PAWS",
+      "date": "2027-01-08",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/the-faux-paws-funk-n-waffles-tickets/15059583?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "iron-works-buf",
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
@@ -824,6 +1341,17 @@
       "time": "8:00 PM",
       "ticket_url": "https://buffaloironworks.com/event/spirit-of-the-bear-ramblewood/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "THE WAR LOVERS + THE PARASITIX w/s/g The Results + Peace For The Kids",
+      "date": "2027-01-09",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/the-war-lovers-the-funk-n-waffles-tickets/15073723?REFID=clientsitewp",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -849,6 +1377,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "'DEAD NIGHT w/ Salt City Getaway",
+      "date": "2027-01-11",
+      "time": "7:30 PM",
+      "ticket_url": "https://www.ticketweb.com/event/dead-night-w-salt-city-funk-n-waffles-tickets/15073763?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "lovin-cup-roc",
       "venue_name": "Lovin' Cup",
       "region": "ROC",
@@ -857,6 +1396,50 @@
       "time": "7:00 PM",
       "ticket_url": "https://lovincup.com/event/geeks-who-drink-trivia-night-new-starting-time-7pm/2027-01-11/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "ALBERT LEE w/s/g The Cryers",
+      "date": "2027-01-12",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/albert-lee-wsg-the-cryers-funk-n-waffles-tickets/14409134?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
+      "venue_id": "babeville-buf",
+      "venue_name": "Babeville (Asbury Hall)",
+      "region": "BUF",
+      "artist": "Bobby Rush & His Band",
+      "date": "2027-01-13",
+      "time": null,
+      "ticket_url": "https://tixr.com/e/216005",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "Jon Spencer",
+      "date": "2027-01-14",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/jon-spencer-funk-n-waffles-tickets/14344344?REFERRAL_ID=tmfeed?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
+      "venue_id": "babeville-buf",
+      "venue_name": "Babeville (Asbury Hall)",
+      "region": "BUF",
+      "artist": "The Strictly Hip: January Residency Night 2",
+      "date": "2027-01-15",
+      "time": null,
+      "ticket_url": "https://tixr.com/e/216167",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -893,6 +1476,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "'DEAD NIGHT w/ Dead & Friends",
+      "date": "2027-01-18",
+      "time": "7:30 PM",
+      "ticket_url": "https://www.ticketweb.com/event/dead-night-w-dead-funk-n-waffles-tickets/15073743?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "lovin-cup-roc",
       "venue_name": "Lovin' Cup",
       "region": "ROC",
@@ -904,6 +1498,50 @@
       "sold_out": false
     },
     {
+      "venue_id": "babeville-buf",
+      "venue_name": "Babeville (Asbury Hall)",
+      "region": "BUF",
+      "artist": "Sawyer Fredericks",
+      "date": "2027-01-21",
+      "time": null,
+      "ticket_url": "https://tixr.com/e/206941",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "THE GRANDSTAND JOCKEYS + PLASTIC SUNFACE + AMERIKAN PRIMITIVE",
+      "date": "2027-01-21",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/the-grandstand-jockeys-plastic-funk-n-waffles-tickets/15059593?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
+      "venue_id": "babeville-buf",
+      "venue_name": "Babeville (Asbury Hall)",
+      "region": "BUF",
+      "artist": "The Strictly Hip: January Residency Night 3",
+      "date": "2027-01-22",
+      "time": null,
+      "ticket_url": "https://tixr.com/e/216170",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "BIG DEEP ft. Jordan Fairless formerly of Spafford and Weird Phishes",
+      "date": "2027-01-22",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/big-deep-ft-jordan-fairless-funk-n-waffles-tickets/15073203?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "state-theatre-ithaca",
       "venue_name": "State Theatre of Ithaca",
       "region": "HOMER / FINGER LAKES",
@@ -912,6 +1550,17 @@
       "time": "1:00 AM",
       "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/the-machine-performs-pink-floyd-206571",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "'DEAD NIGHT w/ The Bog Brothers",
+      "date": "2027-01-25",
+      "time": "7:30 PM",
+      "ticket_url": "https://www.ticketweb.com/event/dead-night-w-the-bog-funk-n-waffles-tickets/15073733?REFID=clientsitewp",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -937,6 +1586,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "babeville-buf",
+      "venue_name": "Babeville (Asbury Hall)",
+      "region": "BUF",
+      "artist": "The Strictly Hip: January Residency Night 4",
+      "date": "2027-01-29",
+      "time": null,
+      "ticket_url": "https://tixr.com/e/216173",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "iron-works-buf",
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
@@ -945,6 +1605,28 @@
       "time": "8:00 PM",
       "ticket_url": "https://buffaloironworks.com/event/cruel-summer-a-live-band-tribute-to-taylor-swift-2/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "PHOTO CITY PRESENTS: The Three + Stone City Saints + The Flashing Astonishers",
+      "date": "2027-01-30",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/photo-city-presents-the-three-funk-n-waffles-tickets/14446514?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
+      "venue_id": "babeville-buf",
+      "venue_name": "Babeville (Asbury Hall)",
+      "region": "BUF",
+      "artist": "Tommy Emmanuel, CGP w. special guest Jack Schneider",
+      "date": "2027-01-31",
+      "time": null,
+      "ticket_url": "https://babevillebuffalo.com/events/tommy-emmanuel-cgp-w-special-guest-jack-schneider/",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -970,6 +1652,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "babeville-buf",
+      "venue_name": "Babeville (Asbury Hall)",
+      "region": "BUF",
+      "artist": "Jessica Kirson",
+      "date": "2027-02-05",
+      "time": null,
+      "ticket_url": "https://tixr.com/e/203959",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "montage-roc",
       "venue_name": "The Montage Music Hall",
       "region": "ROC",
@@ -978,6 +1671,17 @@
       "time": "8:30 PM",
       "ticket_url": "https://www.rocentevents.com/event/silent-disco-2/montage-music-hall/rochester-new-york/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "THAT 1 GUY - Salty Snacks Tour",
+      "date": "2027-02-07",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/that-1-guy-funk-n-waffles-tickets/14413494?REFID=clientsitewp",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -1058,6 +1762,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "NIGHT ZERO",
+      "date": "2027-02-20",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/night-zero-funk-n-waffles-tickets/15073783?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "iron-works-buf",
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
@@ -1080,6 +1795,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "babeville-buf",
+      "venue_name": "Babeville (Asbury Hall)",
+      "region": "BUF",
+      "artist": "CHVRCHES: Live 2027",
+      "date": "2027-02-22",
+      "time": null,
+      "ticket_url": "https://tixr.com/e/206947",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "lovin-cup-roc",
       "venue_name": "Lovin' Cup",
       "region": "ROC",
@@ -1088,6 +1814,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://lovincup.com/event/geeks-who-drink-trivia-night-new-starting-time-7pm/2027-02-22/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "babeville-buf",
+      "venue_name": "Babeville (Asbury Hall)",
+      "region": "BUF",
+      "artist": "Aaron Lee Tasjan - Get Over It, Underdog Tour with special guest Ricki",
+      "date": "2027-02-23",
+      "time": null,
+      "ticket_url": "https://tixr.com/e/211326",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -1146,6 +1883,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "babeville-buf",
+      "venue_name": "Babeville (Asbury Hall)",
+      "region": "BUF",
+      "artist": "The Arcadian Wild",
+      "date": "2027-03-07",
+      "time": null,
+      "ticket_url": "https://tixr.com/e/209174",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "lovin-cup-roc",
       "venue_name": "Lovin' Cup",
       "region": "ROC",
@@ -1157,6 +1905,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "babeville-buf",
+      "venue_name": "Babeville (Asbury Hall)",
+      "region": "BUF",
+      "artist": "Iron & Wine- Solo Acoustic 2027",
+      "date": "2027-03-09",
+      "time": null,
+      "ticket_url": "https://tixr.com/e/214877",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "lovin-cup-roc",
       "venue_name": "Lovin' Cup",
       "region": "ROC",
@@ -1165,6 +1924,17 @@
       "time": "8:00 PM",
       "ticket_url": "https://lovincup.com/event/old-blind-dogs/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "babeville-buf",
+      "venue_name": "Babeville (Asbury Hall)",
+      "region": "BUF",
+      "artist": "Buffalo Chamber Players - Rites of Spring",
+      "date": "2027-03-10",
+      "time": null,
+      "ticket_url": "https://tixr.com/e/206936",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -1234,6 +2004,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "babeville-buf",
+      "venue_name": "Babeville (Asbury Hall)",
+      "region": "BUF",
+      "artist": "Bach & Brews: Spring (St. Paddy's Day edition)",
+      "date": "2027-03-17",
+      "time": null,
+      "ticket_url": "https://tixr.com/e/206801",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "iron-works-buf",
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
@@ -1267,6 +2048,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "babeville-buf",
+      "venue_name": "Babeville (Asbury Hall)",
+      "region": "BUF",
+      "artist": "Welcome to Night Vale: Attack of the Space People",
+      "date": "2027-03-23",
+      "time": null,
+      "ticket_url": "https://tixr.com/e/214188",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "iron-works-buf",
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
@@ -1286,6 +2078,17 @@
       "time": "8:00 PM",
       "ticket_url": "https://www.anthologylive.com/shows/danielle-ponder-everything-has-changed-tour-night-1-26-mar",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "babeville-buf",
+      "venue_name": "Babeville (Asbury Hall)",
+      "region": "BUF",
+      "artist": "Garret Elias",
+      "date": "2027-03-26",
+      "time": null,
+      "ticket_url": "https://tixr.com/e/215130",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -1366,6 +2169,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "Millington",
+      "date": "2027-04-10",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/millington-funk-n-waffles-tickets/14416024?REFERRAL_ID=tmfeed?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "state-theatre-ithaca",
       "venue_name": "State Theatre of Ithaca",
       "region": "HOMER / FINGER LAKES",
@@ -1396,6 +2210,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://lovincup.com/event/geeks-who-drink-trivia-night-new-starting-time-7pm/2027-04-12/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "babeville-buf",
+      "venue_name": "Babeville (Asbury Hall)",
+      "region": "BUF",
+      "artist": "Buffalo Chamber Players--A Night At The Movies",
+      "date": "2027-04-14",
+      "time": null,
+      "ticket_url": "https://tixr.com/e/206933",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -1465,6 +2290,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "babeville-buf",
+      "venue_name": "Babeville (Asbury Hall)",
+      "region": "BUF",
+      "artist": "Bach & Brews: Summer",
+      "date": "2027-05-12",
+      "time": null,
+      "ticket_url": "https://tixr.com/e/206802",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "lovin-cup-roc",
       "venue_name": "Lovin' Cup",
       "region": "ROC",
@@ -1473,6 +2309,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://lovincup.com/event/geeks-who-drink-trivia-night-new-starting-time-7pm/2027-05-17/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "babeville-buf",
+      "venue_name": "Babeville (Asbury Hall)",
+      "region": "BUF",
+      "artist": "Buffalo Chamber Players--Next Gen",
+      "date": "2027-05-19",
+      "time": null,
+      "ticket_url": "https://tixr.com/e/206938",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -1594,6 +2441,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://lovincup.com/event/geeks-who-drink-trivia-night-new-starting-time-7pm/2027-07-26/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "cmac-canandaigua",
+      "venue_name": "CMAC",
+      "region": "HOMER / FINGER LAKES",
+      "artist": "THE RED CLAY STRAYS",
+      "date": "2027-07-29",
+      "time": null,
+      "ticket_url": "https://www.cmacevents.com/event/redclaystrays/",
+      "is_new": true,
       "sold_out": false
     },
     {
