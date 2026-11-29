@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-29T01:05:38.677885+00:00",
-  "total_events": 194,
-  "new_today": 18,
+  "updated_at": "2026-11-29T01:32:23.941883+00:00",
+  "total_events": 220,
+  "new_today": 26,
   "events": [
     {
       "id": "funk-n-waffles-syr-2026-11-29-jazz-jam",
@@ -111,6 +111,32 @@
       "ticket_url": "https://lovincup.com/event/open-mic-night-21/2026-12-01/",
       "sold_out": false,
       "first_seen": "2026-11-28"
+    },
+    {
+      "id": "three-heads-roc-2026-12-01-tues-december-1-biggie-trivia",
+      "venue_id": "three-heads-roc",
+      "venue_name": "Three Heads Brewing",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-01",
+      "artist": "Tues. December 1 Biggie Trivia",
+      "ticket_url": "https://threeheadsbrewing.com/events/",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
+    },
+    {
+      "id": "three-heads-roc-2026-12-01-special-events",
+      "venue_id": "three-heads-roc",
+      "venue_name": "Three Heads Brewing",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-01",
+      "artist": "• SPECIAL EVENTS •",
+      "ticket_url": "https://threeheadsbrewing.com/events/",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
     },
     {
       "id": "babeville-buf-2026-12-02-events-calendar",
@@ -331,6 +357,32 @@
       "first_seen": "2026-11-29"
     },
     {
+      "id": "montage-roc-2026-12-04-bit-brigade-performs-the-legend-of-zelda",
+      "venue_id": "montage-roc",
+      "venue_name": "The Montage Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-04",
+      "artist": "Bit Brigade Performs “The Legend Of Zelda” + “Castlevania” + “Tetris” LIVE",
+      "ticket_url": "https://www.rocentevents.com/event/bit-brigade-performs-the-legend-of-zelda-castlevania-tetris-live/montage-music-hall/rochester-new-york/",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
+    },
+    {
+      "id": "three-heads-roc-2026-12-04-fri-december-4-left-handed-2nd-baseman",
+      "venue_id": "three-heads-roc",
+      "venue_name": "Three Heads Brewing",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-04",
+      "artist": "Fri. December 4 Left-Handed 2nd Baseman",
+      "ticket_url": "https://www.facebook.com/events/1669957174664858",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
+    },
+    {
       "id": "water-street-roc-2026-12-04-groovefest-2026",
       "venue_id": "water-street-roc",
       "venue_name": "Water Street Music Hall",
@@ -438,6 +490,19 @@
       "ticket_url": "https://www.ticketweb.com/event/big-bs-bday-bash-ft-the-bug-jar-tickets/14446614?theme=bugjar",
       "sold_out": false,
       "first_seen": "2026-11-28"
+    },
+    {
+      "id": "three-heads-roc-2026-12-05-sat-december-5-moving-mountains",
+      "venue_id": "three-heads-roc",
+      "venue_name": "Three Heads Brewing",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-05",
+      "artist": "Sat. December 5 Moving Mountains",
+      "ticket_url": "https://www.facebook.com/events/1678256980554924",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
     },
     {
       "id": "water-street-roc-2026-12-05-krampus-ball-2026",
@@ -562,6 +627,19 @@
       "first_seen": "2026-11-28"
     },
     {
+      "id": "montage-roc-2026-12-07-distant-heavy-hitter-torn-open-katywentm",
+      "venue_id": "montage-roc",
+      "venue_name": "The Montage Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-07",
+      "artist": "Distant, Heavy//Hitter, Torn Open, Katywentmissing, Squelching",
+      "ticket_url": "https://www.rocentevents.com/event/distant-heavy-hitter-torn-open-katywentmissing-squelching/montage-music-hall/rochester-new-york/",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
+    },
+    {
       "id": "iron-smoke-roc-2026-12-08-acoustic-session-dallas-greene",
       "venue_id": "iron-smoke-roc",
       "venue_name": "Iron Smoke Distillery",
@@ -683,6 +761,19 @@
       "first_seen": "2026-11-29"
     },
     {
+      "id": "montage-roc-2026-12-10-trsh-with-adjust-the-sails-dear-maryanne",
+      "venue_id": "montage-roc",
+      "venue_name": "The Montage Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-10",
+      "artist": "TRSH with Adjust The Sails, Dear Maryanne, Dear Cincinnati",
+      "ticket_url": "https://www.rocentevents.com/event/trsh-with-adjust-the-sails-dear-maryanne-dear-cincinnati/montage-music-hall/rochester-new-york/",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
+    },
+    {
       "id": "babeville-buf-2026-12-11-nikki-timothy-chooi-double",
       "venue_id": "babeville-buf",
       "venue_name": "Babeville (Asbury Hall)",
@@ -755,6 +846,32 @@
       "first_seen": "2026-11-29"
     },
     {
+      "id": "montage-roc-2026-12-11-holiday-havok",
+      "venue_id": "montage-roc",
+      "venue_name": "The Montage Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-11",
+      "artist": "HOLIDAY HAVOK",
+      "ticket_url": "https://www.rocentevents.com/event/holiday-havok-2/montage-music-hall/rochester-new-york/",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
+    },
+    {
+      "id": "three-heads-roc-2026-12-11-fri-december-11-farmhouse-welcome-americ",
+      "venue_id": "three-heads-roc",
+      "venue_name": "Three Heads Brewing",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-11",
+      "artist": "Fri. December 11 Farmhouse Welcome: Americana Tribute to Phish",
+      "ticket_url": "https://www.facebook.com/events/1676876007489696",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
+    },
+    {
       "id": "anthology-roc-2026-12-12-11th-annual-kringle-krawl-for-a-cause",
       "venue_id": "anthology-roc",
       "venue_name": "Anthology",
@@ -764,8 +881,7 @@
       "artist": "11th Annual Kringle Krawl For A Cause",
       "ticket_url": "https://www.anthologylive.com/shows/11th-annual-kringle-krawl-for-a-cause-12-dec",
       "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
+      "first_seen": "2026-11-29"
     },
     {
       "id": "babeville-buf-2026-12-12-musicians-of-buffalo-christmas-rocks-con",
@@ -851,6 +967,32 @@
       "ticket_url": "https://www.ticketweb.com/venue/the-bug-jar-rochester-ny/163365",
       "sold_out": false,
       "first_seen": "2026-11-29"
+    },
+    {
+      "id": "montage-roc-2026-12-12-nu-metal-madness",
+      "venue_id": "montage-roc",
+      "venue_name": "The Montage Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-12",
+      "artist": "NU METAL MADNESS",
+      "ticket_url": "https://www.rocentevents.com/event/nu-metal-madness/montage-music-hall/rochester-new-york/",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
+    },
+    {
+      "id": "three-heads-roc-2026-12-12-sat-december-12-the-nasty-flyers",
+      "venue_id": "three-heads-roc",
+      "venue_name": "Three Heads Brewing",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-12",
+      "artist": "Sat. December 12 The Nasty Flyers",
+      "ticket_url": "https://www.facebook.com/events/3654348338061019",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
     },
     {
       "id": "water-street-roc-2026-12-12-9mm-mouthwash-christmas-show-photo-city-",
@@ -1021,8 +1163,7 @@
       "artist": "Joywave presents JOY 2 THE WORLD 2026 (Night 1)",
       "ticket_url": "https://www.anthologylive.com/shows/joywave-presents-joy-2-the-world-2026-night-1-18-dec",
       "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
+      "first_seen": "2026-11-29"
     },
     {
       "id": "iron-works-buf-2026-12-18-the-shakermakers-w-johnny-the-man-kids",
@@ -1047,6 +1188,19 @@
       "ticket_url": "https://www.ticketweb.com/event/pat-tato-the-baked-funk-n-waffles-tickets/14380744?REFID=clientsitewp",
       "sold_out": false,
       "first_seen": "2026-11-28"
+    },
+    {
+      "id": "three-heads-roc-2026-12-18-fri-december-18-a-girl-named-genny",
+      "venue_id": "three-heads-roc",
+      "venue_name": "Three Heads Brewing",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-18",
+      "artist": "Fri. December 18 A Girl Named Genny",
+      "ticket_url": "https://www.facebook.com/events/29322124994139620",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
     },
     {
       "id": "water-street-roc-2026-12-18-1916-rochester-ny",
@@ -1094,8 +1248,7 @@
       "artist": "Joywave presents JOY 2 THE WORLD 2026 (Night 2)",
       "ticket_url": "https://www.anthologylive.com/shows/joywave-presents-joy-2-the-world-2026-night-2-19-dec",
       "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
+      "first_seen": "2026-11-29"
     },
     {
       "id": "iron-works-buf-2026-12-19-driftwood-w-folkfaces",
@@ -1132,6 +1285,32 @@
       "ticket_url": "https://www.eventbrite.com/e/come-back-to-earth-a-live-mac-miller-tribute-photo-city-music-hall-tickets-2003296724430",
       "sold_out": false,
       "first_seen": "2026-11-29"
+    },
+    {
+      "id": "montage-roc-2026-12-19-montage-jingle-jam",
+      "venue_id": "montage-roc",
+      "venue_name": "The Montage Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-19",
+      "artist": "MONTAGE JINGLE JAM",
+      "ticket_url": "https://www.rocentevents.com/event/montage-jingle-jam/montage-music-hall/rochester-new-york/",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
+    },
+    {
+      "id": "three-heads-roc-2026-12-19-sat-december-19-the-reasonable-hour-danc",
+      "venue_id": "three-heads-roc",
+      "venue_name": "Three Heads Brewing",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-19",
+      "artist": "Sat. December 19 The Reasonable Hour Dance Party",
+      "ticket_url": "https://threeheadsbrewing.com/events/",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
     },
     {
       "id": "water-street-roc-2026-12-19-come-back-to-earth-a-live-mac-miller-tri",
@@ -1254,6 +1433,19 @@
       "first_seen": "2026-11-29"
     },
     {
+      "id": "three-heads-roc-2026-12-26-sat-december-26-eric-carlin-s-half-dead",
+      "venue_id": "three-heads-roc",
+      "venue_name": "Three Heads Brewing",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-26",
+      "artist": "Sat. December 26 Eric Carlin’s Half-Dead",
+      "ticket_url": "https://www.facebook.com/events/1122084264126949",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
+    },
+    {
       "id": "water-street-roc-2026-12-26-i-love-r-b-party",
       "venue_id": "water-street-roc",
       "venue_name": "Water Street Music Hall",
@@ -1348,8 +1540,7 @@
       "artist": "NYE at Anthology w/ Giant Panda Guerilla Dub Squad, Double Tiger, Felix Free, Ricochet Red",
       "ticket_url": "https://www.anthologylive.com/shows/nye-at-anthology-w-giant-panda-guerilla-dub-squad-double-tiger-felix-free-ricochet-red-31-dec",
       "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
+      "first_seen": "2026-11-29"
     },
     {
       "id": "iron-works-buf-2026-12-31-se2-silent-disco-presents-nye-silent-dis",
@@ -1386,6 +1577,19 @@
       "ticket_url": "https://www.ticketweb.com/venue/the-bug-jar-rochester-ny/163365",
       "sold_out": false,
       "first_seen": "2026-11-29"
+    },
+    {
+      "id": "three-heads-roc-2026-12-31-thurs-december-31-nye-with-dial-up",
+      "venue_id": "three-heads-roc",
+      "venue_name": "Three Heads Brewing",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2026-12-31",
+      "artist": "Thurs. December 31 NYE with Dial Up",
+      "ticket_url": "https://threeheadsbrewing.com/events/",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
     },
     {
       "id": "iron-works-buf-2027-01-01-smells-like-dave-grohl-90s-new-years-par",
@@ -1432,6 +1636,19 @@
       "date": "2027-01-02",
       "artist": "Black Out Rave - Rochester, NY",
       "ticket_url": "https://www.eventbrite.com/e/black-out-rave-rochester-ny-tickets-2003916069909",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
+    },
+    {
+      "id": "montage-roc-2027-01-02-away-message",
+      "venue_id": "montage-roc",
+      "venue_name": "The Montage Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2027-01-02",
+      "artist": "AWAY MESSAGE",
+      "ticket_url": "https://www.rocentevents.com/event/away-message/montage-music-hall/rochester-new-york/",
       "sold_out": false,
       "first_seen": "2026-11-29",
       "is_new": true
@@ -1558,6 +1775,19 @@
       "first_seen": "2026-11-28"
     },
     {
+      "id": "montage-roc-2027-01-09-montage-live",
+      "venue_id": "montage-roc",
+      "venue_name": "The Montage Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2027-01-09",
+      "artist": "MONTAGE LIVE",
+      "ticket_url": "https://www.rocentevents.com/event/montage-live-4/montage-music-hall/rochester-new-york/",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
+    },
+    {
       "id": "funk-n-waffles-syr-2027-01-11-dead-night-w-salt-city-getaway",
       "venue_id": "funk-n-waffles-syr",
       "venue_name": "Funk 'n Waffles",
@@ -1606,6 +1836,19 @@
       "first_seen": "2026-11-28"
     },
     {
+      "id": "montage-roc-2027-01-15-crossing-out-friends",
+      "venue_id": "montage-roc",
+      "venue_name": "The Montage Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2027-01-15",
+      "artist": "CROSSING OUT & Friends",
+      "ticket_url": "https://www.rocentevents.com/event/crossing-out-friends/montage-music-hall/rochester-new-york/",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
+    },
+    {
       "id": "anthology-roc-2027-01-16-doro-pesch-of-warlock-w-s-g-bad-marriage",
       "venue_id": "anthology-roc",
       "venue_name": "Anthology",
@@ -1615,8 +1858,7 @@
       "artist": "DORO PESCH of Warlock w/s/g Bad Marriage & Grave Sight",
       "ticket_url": "https://www.anthologylive.com/shows/doro-pesch-of-warlock-w-s-g-bad-marriage-grave-sight-16-jan",
       "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
+      "first_seen": "2026-11-29"
     },
     {
       "id": "photo-city-roc-2027-01-16-silent-disco-rochester-ny",
@@ -1627,6 +1869,19 @@
       "date": "2027-01-16",
       "artist": "Silent Disco - Rochester, NY",
       "ticket_url": "https://www.eventbrite.com/e/silent-disco-rochester-ny-tickets-1998919850081",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
+    },
+    {
+      "id": "montage-roc-2027-01-16-blockbusted",
+      "venue_id": "montage-roc",
+      "venue_name": "The Montage Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2027-01-16",
+      "artist": "BLOCKBUSTED",
+      "ticket_url": "https://www.rocentevents.com/event/blockbusted/montage-music-hall/rochester-new-york/",
       "sold_out": false,
       "first_seen": "2026-11-29",
       "is_new": true
@@ -1817,6 +2072,19 @@
       "is_new": true
     },
     {
+      "id": "montage-roc-2027-02-05-silent-disco",
+      "venue_id": "montage-roc",
+      "venue_name": "The Montage Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2027-02-05",
+      "artist": "Silent Disco",
+      "ticket_url": "https://www.rocentevents.com/event/silent-disco-2/montage-music-hall/rochester-new-york/",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
+    },
+    {
       "id": "water-street-roc-2027-02-05-silent-disco-at-montage-music-hall-roche",
       "venue_id": "water-street-roc",
       "venue_name": "Water Street Music Hall",
@@ -1877,6 +2145,19 @@
       "first_seen": "2026-11-28"
     },
     {
+      "id": "montage-roc-2027-02-19-heated-rivalry",
+      "venue_id": "montage-roc",
+      "venue_name": "The Montage Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2027-02-19",
+      "artist": "HEATED RIVALRY",
+      "ticket_url": "https://www.rocentevents.com/event/heated-rivalry/montage-music-hall/rochester-new-york/",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
+    },
+    {
       "id": "iron-works-buf-2027-02-20-twenty6-productions-presents-saxsquatch-",
       "venue_id": "iron-works-buf",
       "venue_name": "Buffalo Iron Works",
@@ -1925,6 +2206,19 @@
       "first_seen": "2026-11-28"
     },
     {
+      "id": "montage-roc-2027-02-27-knb",
+      "venue_id": "montage-roc",
+      "venue_name": "The Montage Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2027-02-27",
+      "artist": "KNB",
+      "ticket_url": "https://www.rocentevents.com/event/knb/montage-music-hall/rochester-new-york/",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
+    },
+    {
       "id": "iron-works-buf-2027-03-06-lazlo-hollyfeld-plays-lcd-soundsystem",
       "venue_id": "iron-works-buf",
       "venue_name": "Buffalo Iron Works",
@@ -1935,6 +2229,19 @@
       "ticket_url": "https://buffaloironworks.com/event/lazlo-hollyfeld-plays-lcd-soundsystem/",
       "sold_out": false,
       "first_seen": "2026-11-28"
+    },
+    {
+      "id": "montage-roc-2027-03-06-nu-metal-festival",
+      "venue_id": "montage-roc",
+      "venue_name": "The Montage Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2027-03-06",
+      "artist": "NU METAL FESTIVAL",
+      "ticket_url": "https://www.rocentevents.com/event/nu-metal-festival/montage-music-hall/rochester-new-york/",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
     },
     {
       "id": "iron-works-buf-2027-03-13-koo-koo",
@@ -2008,8 +2315,7 @@
       "artist": "Danielle Ponder: EVERYTHING HAS CHANGED TOUR Night 1",
       "ticket_url": "https://www.anthologylive.com/shows/danielle-ponder-everything-has-changed-tour-night-1-26-mar",
       "sold_out": false,
-      "first_seen": "2026-11-29",
-      "is_new": true
+      "first_seen": "2026-11-29"
     },
     {
       "id": "anthology-roc-2027-03-27-danielle-ponder-everything-has-changed-t",
@@ -2020,6 +2326,18 @@
       "date": "2027-03-27",
       "artist": "Danielle Ponder: EVERYTHING HAS CHANGED TOUR Night 2",
       "ticket_url": "https://www.anthologylive.com/shows/danielle-ponder-everything-has-changed-tour-night-2-27-mar",
+      "sold_out": false,
+      "first_seen": "2026-11-29"
+    },
+    {
+      "id": "montage-roc-2027-04-02-la-guns",
+      "venue_id": "montage-roc",
+      "venue_name": "The Montage Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2027-04-02",
+      "artist": "LA GUNS",
+      "ticket_url": "https://www.rocentevents.com/event/la-guns/montage-music-hall/rochester-new-york/",
       "sold_out": false,
       "first_seen": "2026-11-29",
       "is_new": true
@@ -2059,6 +2377,19 @@
       "ticket_url": "https://www.ticketweb.com/event/millington-funk-n-waffles-tickets/14416024?REFERRAL_ID=tmfeed?REFID=clientsitewp",
       "sold_out": false,
       "first_seen": "2026-11-28"
+    },
+    {
+      "id": "montage-roc-2027-04-10-dead-again-issues",
+      "venue_id": "montage-roc",
+      "venue_name": "The Montage Music Hall",
+      "city": "Rochester, NY",
+      "region": "ROC",
+      "date": "2027-04-10",
+      "artist": "DEAD AGAIN & ISSUES",
+      "ticket_url": "https://www.rocentevents.com/event/dead-again-issues/montage-music-hall/rochester-new-york/",
+      "sold_out": false,
+      "first_seen": "2026-11-29",
+      "is_new": true
     },
     {
       "id": "water-street-roc-2027-04-20-ty-segall",
