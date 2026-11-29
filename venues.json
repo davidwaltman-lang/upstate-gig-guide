@@ -36,13 +36,15 @@
     "active": true
   },
   {
-    "id": "abilene-roc",
-    "name": "Abilene Bar & Lounge",
+{
+    "id": "montage-roc",
+    "name": "The Montage Music Hall",
     "city": "Rochester, NY",
     "region": "ROC",
-    "calendar_url": "https://abilenebarandlounge.com/events/",
+    "calendar_url": "https://www.rocentevents.com/events/",
     "parser": "generic",
     "active": true
+  },
   },
   {
     "id": "lovin-cup-roc",
