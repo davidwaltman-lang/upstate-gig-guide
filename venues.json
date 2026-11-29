@@ -129,9 +129,12 @@
     "name": "Electric City",
     "city": "Buffalo, NY",
     "region": "BUF",
-    "calendar_url": "https://www.electriccitybuffalo.com/events/",
-    "active": false,
-    "note": "Old domain is parked. Tickets are on AXS, which returns 403 to scripts."
+    "calendar_url": "https://electriccity.com/",
+    "active": true,
+    "note": "Real site is electriccity.com (the old electriccitybuffalo.com is a parked domain). Tickets are sold via PreKindle.",
+    "linkcards": {
+      "link": "a[href*='electriccity.com/events/'], a[href^='/events/']"
+    }
   },
   {
     "id": "funk-n-waffles-syr",
