@@ -149,9 +149,10 @@
     "name": "Center for the Arts of Homer",
     "city": "Homer, NY",
     "region": "HOMER / FINGER LAKES",
-    "calendar_url": "https://www.center4art.org/concerts-events-calendar/",
-    "active": false,
-    "note": "Site drops script connections; tickets are on Tixr, which returns 403."
+    "calendar_url": "https://www.tixr.com/groups/center4art",
+    "active": true,
+    "note": "Reads the public Google Calendar embedded on center4art.org. calendar_url is only the fallback ticket link (Tixr blocks scripts, so it is not scraped).",
+    "calendar_id": "qhtbeh7pccvufcf2bug644igo0@group.calendar.google.com"
   },
   {
     "id": "state-theatre-ithaca",
