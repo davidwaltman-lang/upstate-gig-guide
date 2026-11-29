@@ -350,6 +350,28 @@
       color: #fff;
     }
 
+    /* Expand / Collapse Footer Bar */
+    .expand-btn {
+      width: 100%;
+      background: #e6e1d3;
+      color: #111111;
+      border: none;
+      border-top: 1px solid #c9c4b8;
+      padding: 9px 12px;
+      font-family: 'Space Mono', monospace;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: background 0.12s ease, color 0.12s ease;
+    }
+
+    .expand-btn:hover {
+      background: #111111;
+      color: #f4f1ea;
+    }
+
     .empty-state {
       text-align: center;
       padding: 60px 20px;
@@ -408,6 +430,7 @@
   </div>
 
   <script>
+    const SHOW_LIMIT = 5;
     let allEvents = [];
     let selectedRegion = "ALL";
     let onlyFavorites = false;
@@ -415,6 +438,7 @@
     let onlyNew = false;
     let searchQuery = "";
     let favorites = new Set(JSON.parse(localStorage.getItem("gig_guide_favs") || "[]"));
+    let expandedVenues = new Set();
 
     const DAYS = ["SUN", "MON", "TUE", "WED", "THU", "FRI", "SAT"];
 
@@ -463,6 +487,15 @@
       }
       localStorage.setItem("gig_guide_favs", JSON.stringify([...favorites]));
       updateFavUI();
+      render();
+    }
+
+    function toggleVenueExpand(venueId) {
+      if (expandedVenues.has(venueId)) {
+        expandedVenues.delete(venueId);
+      } else {
+        expandedVenues.add(venueId);
+      }
       render();
     }
 
@@ -519,11 +552,19 @@
         alphaSortKey(a.venue_name).localeCompare(alphaSortKey(b.venue_name))
       );
 
+      // Automatically show all matching rows when searching or using narrow event filters
+      const autoExpandAll = Boolean(searchQuery || onlyNew || onlyWeekend);
+
       const cardsHtml = sortedVenues.map(v => {
         v.shows.sort((a, b) => a.date.localeCompare(b.date));
         const isFav = favorites.has(v.venue_id);
+        const totalShows = v.shows.length;
+        const hasOverflow = !autoExpandAll && totalShows > SHOW_LIMIT;
+        const isExpanded = expandedVenues.has(v.venue_id);
+        const visibleShows = (hasOverflow && !isExpanded) ? v.shows.slice(0, SHOW_LIMIT) : v.shows;
+        const hiddenCount = totalShows - SHOW_LIMIT;
 
-        const rowsHtml = v.shows.map(show => {
+        const rowsHtml = visibleShows.map(show => {
           const { dayName, formatted } = formatDateParts(show.date);
           const newBadge = show.is_new ? `<span class="badge-new">NEW</span>` : "";
           const tixBadge = show.sold_out
@@ -545,6 +586,12 @@
           `;
         }).join("");
 
+        const expandBarHtml = hasOverflow
+          ? `<button class="expand-btn" onclick="toggleVenueExpand('${escapeHtml(v.venue_id)}')">
+               ${isExpanded ? "&#8722; SHOW LESS" : `+ SHOW ${hiddenCount} MORE GIG${hiddenCount === 1 ? "" : "S"}`}
+             </button>`
+          : "";
+
         return `
           <article class="venue-card">
             <div class="venue-header">
@@ -559,6 +606,7 @@
             <div class="shows-list">
               ${rowsHtml}
             </div>
+            ${expandBarHtml}
           </article>
         `;
       }).join("");
