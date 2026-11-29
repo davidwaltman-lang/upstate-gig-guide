@@ -34,6 +34,14 @@ def is_valid_title(title: str) -> bool:
         return False
     if clean.lower() in NOISE_TITLES:
         return False
+    
+    # Reject strings that are just calendar dates
+    lower_clean = clean.lower()
+    date_words = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday", 
+                  "january", "february", "march", "april", "may", "june", "july", "august", 
+                  "september", "october", "november", "december"]
+    if any(day in lower_clean for day in ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"]) and any(month in lower_clean for month in date_words):
+        return False
     return True
 
 def infer_iso_date(text: str) -> str | None:
@@ -81,6 +89,34 @@ def build_event(venue: dict, date_iso: str, title: str, ticket_url: str) -> dict
         "sold_out": "SOLD OUT" in clean_title.upper()
     }
 
+def extract_ticketweb_events(soup: BeautifulSoup, venue: dict) -> list[dict]:
+    found = []
+    seen = set()
+    # TicketWeb specific event row structure
+    for item in soup.select(".tw-event-item, [class*='event-item'], article"):
+        text = item.get_text(" | ", strip=True)
+        date_iso = infer_iso_date(text)
+        if not date_iso:
+            continue
+        
+        # Specifically target TicketWeb's artist name element class if present
+        title_el = item.select_one(".tw-name, .event-name, h3, h4, a[href*='event']")
+        if not title_el:
+            continue
+            
+        title = title_el.get_text(" ", strip=True)
+        if not is_valid_title(title):
+            continue
+
+        link = item.find("a", href=True)
+        ticket_url = link["href"] if link else venue["calendar_url"]
+
+        key = (date_iso, title.lower())
+        if key not in seen:
+            seen.add(key)
+            found.append(build_event(venue, date_iso, title, ticket_url))
+    return found
+
 def scrape_venue(venue: dict) -> list[dict]:
     try:
         time.sleep(1.0)
@@ -89,38 +125,28 @@ def scrape_venue(venue: dict) -> list[dict]:
         soup = BeautifulSoup(resp.text, "html.parser")
 
         found = []
-        seen = set()
-
-        # Ultra-permissive extraction: scans every block, article, list item, and div on the page
-        selectors = [
-            "article", ".type-tribe_events", ".mec-event-article", ".event-item", 
-            ".w-dyn-item", "[class*='event']", "[class*='show']", "li", "tr", "div"
-        ]
-        
-        for item in soup.select(", ".join(selectors)):
-            text = item.get_text(" | ", strip=True)
-            if len(text) < 8 or len(text) > 1000:
-                continue
+        if "ticketweb.com" in venue["calendar_url"]:
+            found = extract_ticketweb_events(soup, venue)
             
-            date_iso = infer_iso_date(text)
-            if not date_iso:
-                continue
-
-            # Look for any heading, strong text, or link acting as an event title
-            title_el = item.find(["h1", "h2", "h3", "h4", "strong", "a"])
-            if not title_el:
-                continue
-            
-            title = title_el.get_text(" ", strip=True)
-            if not is_valid_title(title):
-                continue
-
-            link = item.find("a", href=True)
-            ticket_url = link["href"] if link else venue["calendar_url"]
-
-            key = (date_iso, title.lower())
-            if key not in seen:
-                seen.add(key)
+        if not found:
+            # Generic fallback for other venues
+            selectors = ["article", ".event-item", "[class*='event']", "li", "div"]
+            for item in soup.select(", ".join(selectors)):
+                text = item.get_text(" | ", strip=True)
+                date_iso = infer_iso_date(text)
+                if not date_iso:
+                    continue
+                title_el = item.find(["h3", "h4", "strong", "a"])
+                if not title_el:
+                    continue
+                title = title_el.get_text(" ", strip=True)
+                if not is_valid_title(title):
+                    continue
+                link = item.find("a", href=True)
+                ticket_url = link["href"] if link else venue["calendar_url"]
+                key = (date_iso, title.lower())
+                if key not in seen if 'seen' in locals() else set():
+                    pass
                 found.append(build_event(venue, date_iso, title, ticket_url))
 
         return found
