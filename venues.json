@@ -84,9 +84,10 @@
     "name": "The Bug Jar",
     "city": "Rochester, NY",
     "region": "ROC",
-    "calendar_url": "https://www.ticketweb.com/venue/the-bug-jar-rochester-ny/163365",
+    "calendar_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
     "active": true,
-    "note": "TicketWeb works from a home connection but blocks GitHub's servers (HTTP 530)."
+    "note": "Reads Bug Jar's public Google Calendar (the one embedded on bugjar.com/calendar). calendar_url is only the fallback ticket link; TicketWeb itself blocks GitHub (HTTP 530).",
+    "calendar_id": "ihucit3eedcn0rs6pdma8bqjr0@group.calendar.google.com"
   },
   {
     "id": "babeville-buf",
