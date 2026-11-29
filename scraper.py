@@ -92,10 +92,60 @@ def build_event(venue: dict, date_iso: str, title: str, ticket_url: str) -> dict
         "sold_out": "SOLD OUT" in clean_title.upper()
     }
 
+def extract_anthology_events(soup: BeautifulSoup, venue: dict) -> list[dict]:
+    found = []
+    seen = set()
+    items = soup.select(".w-dyn-item, [role='listitem'], article, .show-item")
+    if not items:
+        items = soup.find_all("div")
+
+    for item in items:
+        text = item.get_text(" | ", strip=True)
+        if len(text) < 12 or len(text) > 900:
+            continue
+
+        date_iso = infer_iso_date(text)
+        if not date_iso:
+            continue
+
+        title = ""
+        for el in item.find_all(["h1", "h2", "h3", "h4", "a", "div", "p"]):
+            if el.name == "div" and len(el.find_all()) > 0:
+                continue
+            cand = re.sub(r"\s+", " ", el.get_text(" ", strip=True)).strip()
+            if (
+                is_valid_title(cand)
+                and not infer_iso_date(cand)
+                and "inside of a div block" not in cand.lower()
+                and not re.match(r"^\d{1,2}:\d{2}\s*(am|pm)$", cand, re.I)
+            ):
+                title = cand
+                break
+
+        if not title:
+            continue
+
+        tix_link = item.find("a", href=re.compile(r"opendate|thundertix|ticket|etix|eventbrite", re.I))
+        if not tix_link:
+            for a in item.find_all("a", href=True):
+                if "buy ticket" in a.get_text(" ", strip=True).lower():
+                    tix_link = a
+                    break
+        if not tix_link:
+            tix_link = item.find("a", href=True)
+
+        ticket_url = tix_link["href"] if tix_link else venue["calendar_url"]
+
+        key = (date_iso, title.lower())
+        if key not in seen:
+            seen.add(key)
+            found.append(build_event(venue, date_iso, title, ticket_url))
+
+    return found
+
 def extract_eventbrite_events(soup: BeautifulSoup, venue: dict) -> list[dict]:
     found = []
     seen = set()
-    # Eventbrite search results use specific card structures and JSON-LD blocks
     for script in soup.find_all("script", type="application/ld+json"):
         try:
             data = json.loads(script.string or "")
@@ -118,7 +168,6 @@ def extract_eventbrite_events(soup: BeautifulSoup, venue: dict) -> list[dict]:
         except Exception:
             continue
 
-    # Fallback HTML scan for Eventbrite listing cards if JSON-LD is empty
     if not found:
         for card in soup.select("div[class*='event-card'], article, div.search-main-content__events-list > div"):
             text = card.get_text(" | ", strip=True)
@@ -209,7 +258,9 @@ def scrape_venue(venue: dict) -> list[dict]:
         soup = BeautifulSoup(resp.text, "html.parser")
 
         found = []
-        if venue["id"] in ["water-street-roc", "photo-city-roc"]:
+        if venue.get("parser") == "webflow_anthology" or venue["id"] == "anthology-roc":
+            found = extract_anthology_events(soup, venue)
+        elif venue["id"] in ["water-street-roc", "photo-city-roc"]:
             found = extract_eventbrite_events(soup, venue)
         elif venue["id"] == "bug-jar-roc":
             found = extract_bugjar_events(soup, venue)
