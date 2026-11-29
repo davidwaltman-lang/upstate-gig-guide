@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T18:54:09.798598",
+  "updated_at": "2026-11-29T18:59:43.529925",
   "events": [
     {
       "venue_id": "funk-n-waffles-syr",
@@ -240,7 +240,7 @@
       "date": "2026-12-04",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -328,7 +328,7 @@
       "date": "2026-12-05",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -614,7 +614,7 @@
       "date": "2026-12-11",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -724,7 +724,7 @@
       "date": "2026-12-12",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -955,7 +955,7 @@
       "date": "2026-12-18",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1021,7 +1021,7 @@
       "date": "2026-12-19",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1142,7 +1142,7 @@
       "date": "2026-12-25",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1285,7 +1285,7 @@
       "date": "2026-12-31",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1406,7 +1406,7 @@
       "date": "2027-01-08",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1637,7 +1637,7 @@
       "date": "2027-01-22",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1648,7 +1648,7 @@
       "date": "2027-01-23",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1659,7 +1659,7 @@
       "date": "2027-01-23",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1725,7 +1725,7 @@
       "date": "2027-01-29",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1791,7 +1791,7 @@
       "date": "2027-02-05",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1923,7 +1923,7 @@
       "date": "2027-02-20",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1978,7 +1978,7 @@
       "date": "2027-02-24",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2352,7 +2352,7 @@
       "date": "2027-04-10",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2396,7 +2396,7 @@
       "date": "2027-04-16",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2407,7 +2407,7 @@
       "date": "2027-04-17",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2473,7 +2473,7 @@
       "date": "2027-05-08",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2550,7 +2550,7 @@
       "date": "2027-06-03",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
