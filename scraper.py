@@ -21,6 +21,7 @@ Test any address: python scrape_events.py --inspect https://example.com/events
 Optional per-venue keys in venues.json:
   "method": "tribe" | "jsonld" | "html" | "css"     (force one source)
   "api_url": "https://.../wp-json/tribe/events/v1/events"
+  "calendar_id": "abc123@group.calendar.google.com"   (public Google Calendar; or "ical_url": "https://.../x.ics")
   "exclude": ["trivia", "open mic"]     (skip titles containing any of these words)
   "css": {"item": ".card", "title": "h3", "date": "time", "link": "a",
           "strip_date": true}     ("title" may be omitted when the item itself is the title)
@@ -36,7 +37,7 @@ import re
 import sys
 from datetime import date, datetime, timedelta
 from datetime import time as dtime
-from urllib.parse import urljoin, urlparse
+from urllib.parse import quote, urljoin, urlparse
 
 import requests
 from bs4 import BeautifulSoup
@@ -298,6 +299,65 @@ def scrape_css(venue, soup, base, today):
     return out
 
 
+def _ics_text(v):
+    return (v.replace("\\n", " ").replace("\\N", " ").replace("\\,", ",")
+             .replace("\\;", ";").replace("\\\\", "\\").strip())
+
+
+def _ics_when(params, value):
+    m = re.match(r"(\d{4})(\d{2})(\d{2})(?:T(\d{2})(\d{2})(\d{2})?)?(Z)?", value.strip())
+    if not m:
+        return None, None
+    y, mo, d, h, mi, _sec, z = m.groups()
+    try:
+        if h is None:
+            return date(int(y), int(mo), int(d)), None      # all-day
+        if z:                                               # UTC -> Eastern
+            local = utc_to_eastern(datetime(int(y), int(mo), int(d), int(h), int(mi)))
+            return local.date(), fmt_time(local.hour, local.minute)
+        return date(int(y), int(mo), int(d)), fmt_time(int(h), int(mi))
+    except ValueError:
+        return None, None
+
+
+def scrape_ical(venue, today):
+    """Public Google Calendar (or any .ics feed). Config: "calendar_id" or "ical_url"."""
+    url = venue.get("ical_url") or (
+        "https://calendar.google.com/calendar/ical/%s/public/basic.ics" % quote(venue["calendar_id"]))
+    text = decode(fetch(url))
+    if "BEGIN:VCALENDAR" not in text:
+        raise ValueError("not an iCal feed (calendar may not be public)")
+    text = re.sub(r"\r?\n[ \t]", "", text)                  # unfold wrapped lines
+    out, repeating = [], 0
+    for block in re.findall(r"BEGIN:VEVENT(.*?)END:VEVENT", text, re.S):
+        props = {}
+        for line in re.split(r"\r?\n", block):
+            if ":" not in line:
+                continue
+            head, _, value = line.partition(":")
+            props.setdefault(head.split(";")[0].upper(), (head, value))
+        if props.get("STATUS", ("", ""))[1].strip().upper() == "CANCELLED":
+            continue
+        if "RRULE" in props:
+            repeating += 1
+            continue
+        if "DTSTART" not in props:
+            continue
+        d, tm = _ics_when(*props["DTSTART"])
+        title = _ics_text(props.get("SUMMARY", ("", ""))[1])
+        link = None
+        if "URL" in props:
+            link = props["URL"][1].strip() or None
+        if not link:
+            desc = _ics_text(props.get("DESCRIPTION", ("", ""))[1])
+            links = re.findall(r"https?://[^\s<>\"'\\]+", desc)
+            link = next((x for x in links if "ticket" in x.lower()), links[0] if links else None)
+        out.append((title, d, tm, link))
+    if repeating:
+        print(f"  [{venue['name']}] ical: skipped {repeating} repeating event series")
+    return out
+
+
 def find_time(text):
     m = (re.search(r"show:?\s*(\d{1,2})(?::(\d{2}))?\s*([ap])\.?m", text, re.I)
          or re.search(r"\b(\d{1,2})(?::(\d{2}))?\s*([ap])\.?m\b", text, re.I))
@@ -385,6 +445,8 @@ def inspect_venue(venue_id, today):
     from collections import Counter
     if venue_id.startswith("http"):  # ad-hoc test of any web address
         v = {"id": "adhoc", "name": "Ad-hoc test", "calendar_url": venue_id, "region": "ROC"}
+        if ".ics" in venue_id:
+            v["ical_url"] = venue_id
         venue_id = "adhoc"
     else:
         venues = json.load(open("venues.json"))
@@ -415,8 +477,10 @@ def inspect_venue(venue_id, today):
 
     cache = {"soup": soup}
     print("\nValid events per method:")
-    for m in ("tribe", "jsonld", "html", "css", "linkcards"):
+    for m in ("tribe", "jsonld", "html", "css", "linkcards", "ical"):
         if m in ("css", "linkcards") and not v.get(m):
+            continue
+        if m == "ical" and not (v.get("ical_url") or v.get("calendar_id")):
             continue
         try:
             evs = validate(run_method(m, v, cache, today), v, today)
@@ -453,6 +517,8 @@ def inspect_venue(venue_id, today):
 
 # ----------------------------------------------------------------- pipeline
 def run_method(method, venue, cache, today):
+    if method == "ical":
+        return scrape_ical(venue, today)
     if method == "tribe":
         return scrape_tribe(venue, today)
     if "soup" not in cache:
@@ -520,6 +586,8 @@ def validate(rows, venue, today):
 def scrape_venue(venue, today):
     if venue.get("method"):
         order = [venue["method"]]
+    elif venue.get("ical_url") or venue.get("calendar_id"):
+        order = ["ical"]
     else:
         order = (["linkcards"] if venue.get("linkcards") else
                  ["css"] if venue.get("css") else ["tribe", "jsonld", "html"])
