@@ -418,7 +418,6 @@
 
     const DAYS = ["SUN", "MON", "TUE", "WED", "THU", "FRI", "SAT"];
 
-    // Front-end guard: rejects titles that are just date strings (e.g., "SATURDAY NOVEMBER 28TH")
     function isDateOnlyTitle(title) {
       if (!title) return true;
       const clean = title.trim().toLowerCase();
@@ -426,7 +425,6 @@
         && clean.length < 32;
     }
 
-    // Normalizes venue name for alphabetical sorting (ignores leading "The ")
     function alphaSortKey(name) {
       return name.replace(/^the\s+/i, "").trim().toLowerCase();
     }
@@ -504,7 +502,6 @@
         return;
       }
 
-      // Group events by venue
       const byVenue = new Map();
       for (const ev of filtered) {
         if (!byVenue.has(ev.venue_id)) {
@@ -518,13 +515,11 @@
         byVenue.get(ev.venue_id).shows.push(ev);
       }
 
-      // STRICT A-Z ALPHABETICAL SORT BY VENUE NAME (LEFT TO RIGHT)
       const sortedVenues = Array.from(byVenue.values()).sort((a, b) =>
         alphaSortKey(a.venue_name).localeCompare(alphaSortKey(b.venue_name))
       );
 
       const cardsHtml = sortedVenues.map(v => {
-        // Ensure shows within each venue are chronological
         v.shows.sort((a, b) => a.date.localeCompare(b.date));
         const isFav = favorites.has(v.venue_id);
 
@@ -571,11 +566,12 @@
       root.innerHTML = `<div class="venue-grid">${cardsHtml}</div>`;
     }
 
-async function loadEvents() {
+    async function loadEvents() {
       const statusEl = document.getElementById("status-text");
       try {
-        // Replace with your actual GitHub Pages URL or absolute path to events.json
-        const res = await fetch(`./events.json?t=${Date.now()}`);        const data = await res.json();
+        const res = await fetch(`./events.json?t=${Date.now()}`);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
         allEvents = data.events || [];
         const updatedDate = data.updated_at ? new Date(data.updated_at).toLocaleDateString() : "TODAY";
         const activeVenueCount = new Set(
@@ -588,3 +584,49 @@ async function loadEvents() {
         console.error(err);
       }
     }
+
+    document.querySelectorAll("#region-filters .btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("#region-filters .btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        selectedRegion = btn.dataset.region;
+        render();
+      });
+    });
+
+    document.getElementById("search-input").addEventListener("input", e => {
+      searchQuery = e.target.value.trim();
+      render();
+    });
+
+    document.getElementById("btn-only-favs").addEventListener("click", () => {
+      onlyFavorites = !onlyFavorites;
+      updateFavUI();
+      render();
+    });
+
+    document.getElementById("fav-filter-btn").addEventListener("click", () => {
+      onlyFavorites = !onlyFavorites;
+      updateFavUI();
+      render();
+    });
+
+    document.getElementById("btn-weekend").addEventListener("click", e => {
+      onlyWeekend = !onlyWeekend;
+      e.target.classList.toggle("active", onlyWeekend);
+      render();
+    });
+
+    document.getElementById("btn-new").addEventListener("click", e => {
+      onlyNew = !onlyNew;
+      e.target.classList.toggle("active", onlyNew);
+      render();
+    });
+
+    document.getElementById("refresh-btn").addEventListener("click", loadEvents);
+
+    updateFavUI();
+    loadEvents();
+  </script>
+</body>
+</html>
