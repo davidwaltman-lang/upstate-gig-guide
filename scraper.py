@@ -35,6 +35,19 @@ def is_valid_title(title: str) -> bool:
     if clean.lower() in NOISE_TITLES:
         return False
     
+    # ULTIMATE SAFEGUARD: If the title itself is just a date format, reject it completely
+    lower = clean.lower()
+    date_patterns = [
+        r"^(monday|tuesday|wednesday|thursday|friday|saturday|sunday)",
+        r"^(january|february|march|april|may|june|july|august|september|october|november|december)",
+        r"^(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)\.?\s+\d{1,2}",
+        r"^\d{1,2}[/\-]\d{1,2}"
+    ]
+    if any(re.search(pat, lower) for pat in date_patterns):
+        return False
+        
+    return True
+    
     # Strictly reject strings that are just calendar dates
     lower_clean = clean.lower()
     date_words = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday", 
