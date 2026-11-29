@@ -503,7 +503,8 @@ def scrape_linkcards(venue, soup, base, today):
         title = pick_title(card)
         if not title:
             continue
-        if card.find("img", alt=re.compile(r"sold\s*out", re.I)):
+        if (card.find("img", alt=re.compile(r"sold\s*out", re.I))
+                or any(re.fullmatch(r"sold[\s-]*out!?", x.strip(), re.I) for x in card.stripped_strings)):
             title += " SOLD OUT"
         out.append((title, parse_text_date(text, today), find_time(text),
                     pick_ticket(card, base, urljoin(base, a["href"]))))
