@@ -16,10 +16,12 @@ first one that yields valid events:
     linkcards options: "stop_at": "Past Events" (ignore links after that heading)
 
 Debug a venue:  python scrape_events.py --inspect <venue-id>
+Test any address: python scrape_events.py --inspect https://example.com/events
 
 Optional per-venue keys in venues.json:
   "method": "tribe" | "jsonld" | "html" | "css"     (force one source)
   "api_url": "https://.../wp-json/tribe/events/v1/events"
+  "exclude": ["trivia", "open mic"]     (skip titles containing any of these words)
   "css": {"item": ".card", "title": "h3", "date": "time", "link": "a",
           "strip_date": true}     ("title" may be omitted when the item itself is the title)
   "page_param": "pno", "max_pages": 4    (also fetch ?pno=2, ?pno=3... for css/linkcards)
@@ -33,6 +35,7 @@ import json
 import re
 import sys
 from datetime import date, datetime, timedelta
+from datetime import time as dtime
 from urllib.parse import urljoin, urlparse
 
 import requests
@@ -56,6 +59,8 @@ BAD_TITLES = {
     "events & tickets", "all events", "view all", "continue reading",
     "read more", "filter events", "search",
 }
+# Substring/regex patterns that mark a listing as not a show.
+EXCLUDE_RE = re.compile(r"\bclosed for\b|\bprivate (?:event|party)\b", re.I)
 
 MONTHS = (r"(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|June?|July?|"
           r"Aug(?:ust)?|Sep(?:t(?:ember)?)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)")
@@ -84,14 +89,36 @@ def fmt_time(h, m):
     return f"{h % 12 or 12}:{m:02d} {'AM' if h < 12 else 'PM'}"
 
 
+UTC_SUFFIX = re.compile(r"T\d{2}:\d{2}(?::\d{2}(?:\.\d+)?)?\s*(?:Z|[+-]00:?00)\s*$", re.I)
+
+
+def _nth_sunday(year, month, n):
+    first = date(year, month, 1)
+    first += timedelta(days=(6 - first.weekday()) % 7)
+    return first + timedelta(weeks=n - 1)
+
+
+def utc_to_eastern(dt):
+    """Naive UTC datetime -> naive US Eastern (handles daylight saving)."""
+    dst_start = datetime.combine(_nth_sunday(dt.year, 3, 2), dtime(7))   # 2am EST
+    dst_end = datetime.combine(_nth_sunday(dt.year, 11, 1), dtime(6))    # 2am EDT
+    return dt - timedelta(hours=4 if dst_start <= dt < dst_end else 5)
+
+
 def parse_wallclock(s):
-    """'2026-12-02T20:00:00-05:00' -> (date, '8:00 PM'). Timezone is ignored on
-    purpose: venue sites publish local wall-clock time."""
-    m = WALLCLOCK.search(s or "")
+    """'2026-12-02T20:00:00-05:00' -> (date, '8:00 PM').
+    Times with an offset or no timezone are taken as local wall-clock time.
+    Times in UTC ('...Z' or '+00:00') are converted to US Eastern, because a
+    7:30 PM show is stored as 00:30 UTC the next day."""
+    s = s or ""
+    m = WALLCLOCK.search(s)
     if not m:
         return None, None
     y, mo, d, h, mi = m.groups()
     try:
+        if h is not None and UTC_SUFFIX.search(s.strip()):
+            local = utc_to_eastern(datetime(int(y), int(mo), int(d), int(h), int(mi)))
+            return local.date(), fmt_time(local.hour, local.minute)
         dt = date(int(y), int(mo), int(d))
     except ValueError:
         return None, None
@@ -356,10 +383,14 @@ def scrape_linkcards(venue, soup, base, today):
 
 def inspect_venue(venue_id, today):
     from collections import Counter
-    venues = json.load(open("venues.json"))
-    v = next((x for x in venues if x.get("id") == venue_id), None)
-    if v is None:
-        sys.exit("Unknown id. Choices: " + ", ".join(x.get("id", "?") for x in venues))
+    if venue_id.startswith("http"):  # ad-hoc test of any web address
+        v = {"id": "adhoc", "name": "Ad-hoc test", "calendar_url": venue_id, "region": "ROC"}
+        venue_id = "adhoc"
+    else:
+        venues = json.load(open("venues.json"))
+        v = next((x for x in venues if x.get("id") == venue_id), None)
+        if v is None:
+            sys.exit("Unknown id. Choices: " + ", ".join(x.get("id", "?") for x in venues))
     url = v["calendar_url"]
     print(f"== {v['name']}  {url}")
     try:
@@ -373,6 +404,10 @@ def inspect_venue(venue_id, today):
         f.write(page)
     vis = len(soup.get_text(" ", strip=True))
     print(f"HTTP {r.status_code}, {len(page):,} chars, saved to {fn}")
+    print("page title:", soup.title.get_text(strip=True) if soup.title else "(none)")
+    redirect = re.search(r"location\.href\s*=\s*[\"']([^\"']+)", page)
+    if redirect:
+        print(f"REDIRECTS to: {redirect.group(1)}   (parked or moved page)")
     print(f"visible text: {vis:,} chars" + ("  <-- very little: probably built by JavaScript" if vis < 1500 else ""))
     n_ld = len(scrape_jsonld(soup, url))
     n_time = len(soup.find_all("time", attrs={"datetime": True}))
@@ -455,7 +490,9 @@ def validate(rows, venue, today):
         title = re.sub(r"[\s\-–:|]*\bsold[\s-]*out\b[\s\-–:|]*", " ", title, flags=re.I).strip()
         if not title or len(title) < 3 or len(title) > MAX_TITLE_LEN:
             continue
-        if title.lower() in BAD_TITLES:
+        if title.lower() in BAD_TITLES or EXCLUDE_RE.search(title):
+            continue
+        if any(x.lower() in title.lower() for x in venue.get("exclude", [])):
             continue
         if d is None or d < today or d > horizon:
             continue
