@@ -3,11 +3,27 @@ import requests
 from bs4 import BeautifulSoup
 from urllib.parse import urljoin
 from datetime import datetime
+import re
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
     "Accept-Language": "en-US,en;q=0.9"
+}
+
+# Strict blacklist of navigation/menu words to ignore completely
+NAV_BLACKLIST = {
+    'home', 'about', 'contact', 'menu', 'privacy', 'terms', 'calendar', 
+    'tickets', 'buy tickets', 'all events', 'skip to main content', 'skip to content', 
+    'close search', 'event calendar', 'season pass', 'private events', 
+    'bookings & rentals', 'venue info', 'products', 'straight bourbon',
+    'special reserve', 'double oaked', 'apple pie', 'maple bacon', 'beers', 
+    'hours & directions', 'facebook', 'instagram', 'email us', 'call us', 
+    'board & staff', 'membership', 'visit ithaca', 'mission, history & restoration',
+    'our crew', 'catering', 'your event', 'order online', 'order now', 'merch',
+    'memberships', 'location & hours', 'sponsorship', 'in the news', 'past artists',
+    'cmac experience', 'opportunities', 'store', 'venues', 'directions', 'mural contest',
+    'list', 'today'
 }
 
 def load_venues():
@@ -17,6 +33,19 @@ def load_venues():
     except Exception as e:
         print(f"[ERROR] Could not load venues.json: {e}")
         return []
+
+def parse_date_from_text(text):
+    # Try to find patterns like "NOVEMBER 27" or "DEC 4" in the string
+    match = re.search(r'(JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC)[A-Z]*\s+\d{1,2}', text, re.IGNORECASE)
+    if match:
+        try:
+            date_str = match.group(0)
+            current_year = datetime.now().year
+            parsed_date = datetime.strptime(f"{date_str} {current_year}", "%B %d %Y" if len(date_str) > 6 else "%b %d %Y")
+            return parsed_date.strftime("%Y-%m-%d")
+        except:
+            pass
+    return datetime.now().strftime("%Y-%m-%d")
 
 def scrape_venue(venue):
     events = []
@@ -36,42 +65,39 @@ def scrape_venue(venue):
         
         soup = BeautifulSoup(response.text, "html.parser")
         seen_titles = set()
-        today_iso = datetime.now().strftime("%Y-%m-%d")
         
-        # Look for anchor tags that point to shows/events or are inside event cards
         for a in soup.find_all('a', href=True):
             text = a.get_text(strip=True)
             href = a['href']
             
-            if not text or len(text) < 4:
+            if not text or len(text) < 5:
                 continue
                 
-            # Filter out UI boilerplate, navigation, and menu junk
-            skip_words = [
-                'home', 'about', 'contact', 'menu', 'privacy', 'terms', 'calendar', 
-                'tickets', 'all events', 'skip to main content', 'skip to content', 
-                'close search', 'event calendar', 'season pass', 'private events', 
-                'bookings & rentals', 'venue info', 'products', 'straight bourbon',
-                'special reserve', 'beers', 'hours & directions', 'facebook', 'instagram', 'email us'
-            ]
-            if text.lower() in skip_words or any(sw in text.lower() for sw in ['products', 'menu', 'booking']):
+            clean_text_lower = text.lower()
+            
+            # Skip if it matches navigation blacklist or is purely a phone number/address snippet
+            if clean_text_lower in NAV_BLACKLIST or any(nav in clean_text_lower for nav in ['http', 'www.', '@', '+ (315)']):
                 continue
                 
-            # Look for event-like paths or meaningful text lengths
-            if any(k in href.lower() for k in ['/event', '/show', '/concert', '/ticket', 'event/', 'shows/']) or len(text) > 8:
-                if text not in seen_titles:
-                    seen_titles.add(text)
-                    event_url = urljoin(url, href)
-                    events.append({
-                        "venue_id": venue_id,
-                        "venue_name": name,
-                        "region": region,
-                        "artist": text,
-                        "date": today_iso,
-                        "ticket_url": event_url,
-                        "is_new": False,
-                        "sold_out": False
-                    })
+            # Skip generic short phrases
+            if len(text.split()) < 2 and not any(char.isdigit() for char in text):
+                continue
+
+            if text not in seen_titles:
+                seen_titles.add(text)
+                event_url = urljoin(url, href)
+                event_date = parse_date_from_text(text)
+                
+                events.append({
+                    "venue_id": venue_id,
+                    "venue_name": name,
+                    "region": region,
+                    "artist": text,
+                    "date": event_date,
+                    "ticket_url": event_url,
+                    "is_new": False,
+                    "sold_out": False
+                })
         
         print(f"[INFO] {name}: Successfully parsed {len(events)} clean events")
         return events
