@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T15:12:20.130726",
+  "updated_at": "2026-11-29T15:44:39.584757",
   "events": [
     {
       "venue_id": "funk-n-waffles-syr",
@@ -75,7 +75,7 @@
       "date": "2026-12-01",
       "time": "7:00 PM",
       "ticket_url": "https://www.center4art.org/uncategorized/open-mic-night/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -196,7 +196,7 @@
       "date": "2026-12-03",
       "time": "8:00 PM",
       "ticket_url": "https://www.tixr.com/groups/center4art/events/livingston-taylor-202391",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -251,7 +251,7 @@
       "date": "2026-12-04",
       "time": "8:00 PM",
       "ticket_url": "https://www.tixr.com/groups/center4art/events/an-evening-with-trevor-hall-210665",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -350,6 +350,17 @@
       "date": "2026-12-05",
       "time": "8:00 PM",
       "ticket_url": "https://www.google.com/url?q=https://www.tixr.com/groups/center4art/events/the-slambovian-circus-of-dreams-182654&amp;sa=D&amp;source=calendar&amp;usd=2&amp;usg=AOvVaw2I5-KB3P5YOMfvD35PJOv3",
+      "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "electric-city-buf",
+      "venue_name": "Electric City",
+      "region": "BUF",
+      "artist": "Morgan Page",
+      "date": "2026-12-05",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.prekindle.com/checkout/id/-2852527949146407849",
       "is_new": true,
       "sold_out": false
     },
@@ -460,7 +471,7 @@
       "date": "2026-12-06",
       "time": "2:00 PM",
       "ticket_url": "https://www.tixr.com/.../christmas-live-in-cny--208252",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -515,7 +526,7 @@
       "date": "2026-12-07",
       "time": "8:00 PM",
       "ticket_url": "https://www.tixr.com/groups/center4art/events/welcome-to-night-vale-musical-guest-al-olender-200767",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -559,6 +570,17 @@
       "date": "2026-12-08",
       "time": "8:00 PM",
       "ticket_url": "https://www.tixr.com/groups/center4art/events/fred-tackett-scott-sharrard-from-little-feat--202751",
+      "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "electric-city-buf",
+      "venue_name": "Electric City",
+      "region": "BUF",
+      "artist": "Kyle Gordon",
+      "date": "2026-12-08",
+      "time": null,
+      "ticket_url": "https://electriccity.com/events/kyle-gordon/",
       "is_new": true,
       "sold_out": false
     },
@@ -647,6 +669,17 @@
       "date": "2026-12-10",
       "time": "8:00 PM",
       "ticket_url": "https://www.tixr.com/groups/center4art/events/sue-foley-ga-20-together-for-the-holidays-196586",
+      "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "electric-city-buf",
+      "venue_name": "Electric City",
+      "region": "BUF",
+      "artist": "Jacques ze Whipper: Circus Kid",
+      "date": "2026-12-10",
+      "time": null,
+      "ticket_url": "https://electriccity.com/events/jacques-ze-whipper-circus-kid/",
       "is_new": true,
       "sold_out": false
     },
@@ -713,7 +746,7 @@
       "date": "2026-12-11",
       "time": "8:00 PM",
       "ticket_url": "https://www.tixr.com/groups/center4art/events/lez-zeppelin-the-song-remains-the-same-50th-anniversary-celebration-195284",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -845,6 +878,17 @@
       "date": "2026-12-12",
       "time": "7:30 PM",
       "ticket_url": "https://tixr.com/e/214823",
+      "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "electric-city-buf",
+      "venue_name": "Electric City",
+      "region": "BUF",
+      "artist": "Bingo Loco Presents: Name That Song",
+      "date": "2026-12-12",
+      "time": null,
+      "ticket_url": "https://electriccity.com/events/bingo-loco-presents-name-that-song-2/",
       "is_new": true,
       "sold_out": false
     },
@@ -955,7 +999,7 @@
       "date": "2026-12-13",
       "time": "8:00 PM",
       "ticket_url": "https://www.tixr.com/groups/center4art/events/mary-fahl-wintersongs-full-band-holiday-show--202612",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1043,7 +1087,7 @@
       "date": "2026-12-15",
       "time": "7:00 PM",
       "ticket_url": "https://www.center4art.org/uncategorized/open-mic-night/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1142,6 +1186,17 @@
       "date": "2026-12-18",
       "time": "8:00 PM",
       "ticket_url": "https://www.tixr.com/groups/center4art/events/driftwood-202388",
+      "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "electric-city-buf",
+      "venue_name": "Electric City",
+      "region": "BUF",
+      "artist": "Zoso: The Ultimate Led Zeppelin Experience",
+      "date": "2026-12-18",
+      "time": null,
+      "ticket_url": "https://www.prekindle.com/checkout/id/-2852527949042877900",
       "is_new": true,
       "sold_out": false
     },
@@ -1648,7 +1703,7 @@
       "date": "2027-01-06",
       "time": "8:00 PM",
       "ticket_url": "https://www.tixr.com/groups/center4art/events/deer-tick-214861",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1835,6 +1890,17 @@
       "date": "2027-01-16",
       "time": "8:00 PM",
       "ticket_url": "https://www.tixr.com/groups/center4art/events/g-love-special-sauce-yeah-it-s-that-easy-30th-anniversary-tour-206529",
+      "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "electric-city-buf",
+      "venue_name": "Electric City",
+      "region": "BUF",
+      "artist": "House Party",
+      "date": "2027-01-16",
+      "time": null,
+      "ticket_url": "https://www.prekindle.com/checkout/id/-2852527948967725882",
       "is_new": true,
       "sold_out": false
     },
@@ -1905,6 +1971,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "electric-city-buf",
+      "venue_name": "Electric City",
+      "region": "BUF",
+      "artist": "Tropidelic",
+      "date": "2027-01-22",
+      "time": null,
+      "ticket_url": "https://www.prekindle.com/checkout/id/-2852527948978976453",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "funk-n-waffles-syr",
       "venue_name": "Funk 'n Waffles",
       "region": "SYR",
@@ -1956,6 +2033,17 @@
       "date": "2027-01-23",
       "time": "8:00 PM",
       "ticket_url": "https://www.tixr.com/groups/center4art/events/donna-the-buffalo-203839",
+      "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "electric-city-buf",
+      "venue_name": "Electric City",
+      "region": "BUF",
+      "artist": "Nirvana Grunge Night with Seven Circle Sunrise",
+      "date": "2027-01-23",
+      "time": null,
+      "ticket_url": "https://www.prekindle.com/checkout/id/-2852527949001942592",
       "is_new": true,
       "sold_out": false
     },
@@ -2026,6 +2114,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "electric-city-buf",
+      "venue_name": "Electric City",
+      "region": "BUF",
+      "artist": "Adam Carolla",
+      "date": "2027-01-28",
+      "time": null,
+      "ticket_url": "https://www.prekindle.com/checkout/id/-2852527948951868858",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "town-ballroom-buf",
       "venue_name": "Town Ballroom",
       "region": "BUF",
@@ -2077,6 +2176,17 @@
       "date": "2027-01-30",
       "time": "8:00 PM",
       "ticket_url": "https://www.tixr.com/groups/center4art/events/larry-campbell-teresa-williams-210282",
+      "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "electric-city-buf",
+      "venue_name": "Electric City",
+      "region": "BUF",
+      "artist": "80’s Day Disco",
+      "date": "2027-01-30",
+      "time": null,
+      "ticket_url": "https://www.prekindle.com/checkout/id/-2852527949130251868",
       "is_new": true,
       "sold_out": false
     },
@@ -2132,7 +2242,7 @@
       "date": "2027-02-03",
       "time": "8:00 PM",
       "ticket_url": "https://www.tixr.com/groups/center4art/events/on-a-winter-s-night-188838",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2187,7 +2297,7 @@
       "date": "2027-02-06",
       "time": "8:00 PM",
       "ticket_url": "https://www.tixr.com/groups/center4art/events/dakhabrakha-211678",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2242,7 +2352,7 @@
       "date": "2027-02-09",
       "time": "8:00 PM",
       "ticket_url": "https://www.tixr.com/groups/center4art/events/lucinda-williams-and-her-band-213487",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2268,6 +2378,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "electric-city-buf",
+      "venue_name": "Electric City",
+      "region": "BUF",
+      "artist": "EFFIN – Heartbeats Tour",
+      "date": "2027-02-12",
+      "time": null,
+      "ticket_url": "https://www.prekindle.com/checkout/id/-2852527948971840698",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "town-ballroom-buf",
       "venue_name": "Town Ballroom",
       "region": "BUF",
@@ -2287,6 +2408,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://www.etix.com/ticket/p/39169796/the-trews-night-1-buffalo-town-ballroom-buffalony?partner_id=100",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "electric-city-buf",
+      "venue_name": "Electric City",
+      "region": "BUF",
+      "artist": "Lil Mo Mozzarella",
+      "date": "2027-02-13",
+      "time": null,
+      "ticket_url": "https://www.prekindle.com/checkout/id/-2852527949025538026",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -2319,7 +2451,7 @@
       "date": "2027-02-16",
       "time": "8:00 PM",
       "ticket_url": "https://www.tixr.com/groups/center4art/events/the-buena-vista-orchestra-212227",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2364,6 +2496,17 @@
       "time": "8:00 PM",
       "ticket_url": "https://buffaloironworks.com/event/twenty6-productions-presents-saxsquatch-at-town-ballroom-night-1/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "electric-city-buf",
+      "venue_name": "Electric City",
+      "region": "BUF",
+      "artist": "Anthony Robustiano",
+      "date": "2027-02-20",
+      "time": null,
+      "ticket_url": "https://www.prekindle.com/checkout/id/-2852527948982209020",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -2433,6 +2576,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "electric-city-buf",
+      "venue_name": "Electric City",
+      "region": "BUF",
+      "artist": "As I Lay Dying",
+      "date": "2027-02-21",
+      "time": null,
+      "ticket_url": "https://www.prekindle.com/checkout/id/-2852527949015280326",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "town-ballroom-buf",
       "venue_name": "Town Ballroom",
       "region": "BUF",
@@ -2477,6 +2631,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "electric-city-buf",
+      "venue_name": "Electric City",
+      "region": "BUF",
+      "artist": "All You Need is John: A Celebration of the Music, Vision & Legacy of John Lennon",
+      "date": "2027-02-23",
+      "time": null,
+      "ticket_url": "https://www.prekindle.com/checkout/id/-2852527948992231115",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "homer-center",
       "venue_name": "Center for the Arts of Homer",
       "region": "HOMER / FINGER LAKES",
@@ -2484,7 +2649,7 @@
       "date": "2027-02-24",
       "time": "8:00 PM",
       "ticket_url": "https://www.tixr.com/groups/center4art/events/clay-aiken-rewind-tour-2027-207302",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2517,7 +2682,7 @@
       "date": "2027-02-26",
       "time": "8:00 PM",
       "ticket_url": "https://www.tixr.com/groups/center4art/events/the-smithereens-205322",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2554,6 +2719,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "electric-city-buf",
+      "venue_name": "Electric City",
+      "region": "BUF",
+      "artist": "Sammy Rae & The Friends – the GET DOWN!",
+      "date": "2027-02-28",
+      "time": null,
+      "ticket_url": "https://www.prekindle.com/checkout/id/-2852527949010207095",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "town-ballroom-buf",
       "venue_name": "Town Ballroom",
       "region": "BUF",
@@ -2576,6 +2752,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "electric-city-buf",
+      "venue_name": "Electric City",
+      "region": "BUF",
+      "artist": "Twin Temple: Doomed Lovers Tour",
+      "date": "2027-03-03",
+      "time": null,
+      "ticket_url": "https://www.prekindle.com/checkout/id/-2852527948998477129",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "homer-center",
       "venue_name": "Center for the Arts of Homer",
       "region": "HOMER / FINGER LAKES",
@@ -2583,7 +2770,7 @@
       "date": "2027-03-05",
       "time": "8:00 PM",
       "ticket_url": "https://www.tixr.com/groups/center4art/events/the-secret-sisters-214851",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2627,7 +2814,7 @@
       "date": "2027-03-07",
       "time": "8:00 PM",
       "ticket_url": "https://www.tixr.com/groups/center4art/events/wishbone-ash-time-was-tour-2027-211685",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2693,7 +2880,7 @@
       "date": "2027-03-10",
       "time": "8:00 PM",
       "ticket_url": "https://www.tixr.com/groups/center4art/events/iron-wine-solo-acoustic-2027-214870",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2726,7 +2913,7 @@
       "date": "2027-03-13",
       "time": "8:00 PM",
       "ticket_url": "https://www.tixr.com/groups/center4art/events/spyro-gyra-211018",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2803,6 +2990,17 @@
       "date": "2027-03-20",
       "time": "8:00 PM",
       "ticket_url": "https://www.tixr.com/groups/center4art/events/the-iguanas-214542",
+      "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "electric-city-buf",
+      "venue_name": "Electric City",
+      "region": "BUF",
+      "artist": "Four Year Strong: Rise or Die Trying 25 Year Anniversary",
+      "date": "2027-03-20",
+      "time": null,
+      "ticket_url": "https://www.prekindle.com/checkout/id/-2852527948971756677",
       "is_new": true,
       "sold_out": false
     },
@@ -2814,7 +3012,7 @@
       "date": "2027-03-22",
       "time": "8:00 PM",
       "ticket_url": "https://www.tixr.com/groups/center4art/events/avi-kaplan-down-the-divine-tour-with-special-guest-jaguar-sun-214675",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2858,7 +3056,7 @@
       "date": "2027-03-25",
       "time": "8:00 PM",
       "ticket_url": "https://www.tixr.com/groups/center4art/events/big-big-train-the-woodcut-other-stories-usa-tour-211951",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2895,6 +3093,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "electric-city-buf",
+      "venue_name": "Electric City",
+      "region": "BUF",
+      "artist": "EDM Day Party",
+      "date": "2027-03-27",
+      "time": null,
+      "ticket_url": "https://www.prekindle.com/checkout/id/-2852527948967670778",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "lovin-cup-roc",
       "venue_name": "Lovin' Cup",
       "region": "ROC",
@@ -2924,7 +3133,7 @@
       "date": "2027-04-02",
       "time": "8:00 PM",
       "ticket_url": "https://www.tixr.com/groups/center4art/events/robert-jon-the-wreck-206016",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2980,6 +3189,17 @@
       "time": "8:00 PM",
       "ticket_url": "https://buffaloironworks.com/event/carbon-leaf-wolves-at-the-door-tour/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "electric-city-buf",
+      "venue_name": "Electric City",
+      "region": "BUF",
+      "artist": "THROWN: UNWANTED NORTH AMERICAN TOUR 2027",
+      "date": "2027-04-08",
+      "time": null,
+      "ticket_url": "https://www.prekindle.com/checkout/id/-2852527948971809532",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -3067,6 +3287,17 @@
       "date": "2027-04-15",
       "time": "8:00 PM",
       "ticket_url": "https://www.tixr.com/groups/center4art/events/sons-of-cream-kofi-baker-malcolm-bruce-rob-johnson-208793",
+      "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "electric-city-buf",
+      "venue_name": "Electric City",
+      "region": "BUF",
+      "artist": "HOL!",
+      "date": "2027-04-16",
+      "time": null,
+      "ticket_url": "https://www.prekindle.com/checkout/id/-2852527948935220074",
       "is_new": true,
       "sold_out": false
     },
@@ -3093,6 +3324,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "electric-city-buf",
+      "venue_name": "Electric City",
+      "region": "BUF",
+      "artist": "Chasing Abbey",
+      "date": "2027-04-18",
+      "time": null,
+      "ticket_url": "https://www.prekindle.com/checkout/id/-2852527949015343026",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "lovin-cup-roc",
       "venue_name": "Lovin' Cup",
       "region": "ROC",
@@ -3101,6 +3343,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://lovincup.com/event/geeks-who-drink-trivia-night-new-starting-time-7pm/2027-04-19/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "electric-city-buf",
+      "venue_name": "Electric City",
+      "region": "BUF",
+      "artist": "Natalie Cuomo",
+      "date": "2027-04-24",
+      "time": null,
+      "ticket_url": "https://www.prekindle.com/checkout/id/-2852527948970795408",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -3188,6 +3441,17 @@
       "date": "2027-05-12",
       "time": "8:00 PM",
       "ticket_url": "https://www.tixr.com/groups/center4art/events/clap-your-hands-say-yeah-211467",
+      "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "electric-city-buf",
+      "venue_name": "Electric City",
+      "region": "BUF",
+      "artist": "RAISE YOUR HANDS: A Bon Jovi Tribute",
+      "date": "2027-05-15",
+      "time": null,
+      "ticket_url": "https://www.prekindle.com/checkout/id/-2852527949172533549",
       "is_new": true,
       "sold_out": false
     },
