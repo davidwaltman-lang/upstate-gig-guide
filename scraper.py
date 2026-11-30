@@ -24,6 +24,8 @@ Optional per-venue keys in venues.json:
   "ticketmaster": {"venue_id": "KovZ...", "classification": "music"}   (needs env TICKETMASTER_API_KEY;
                     find ids with: python scrape_events.py --find-venue "History" CA)
   "calendar_id": "abc123@group.calendar.google.com"   (public Google Calendar; or "ical_url": "https://.../x.ics")
+  "method": "wppage", "wp_page": {"slug": "events-calendar"}   (hand-typed WordPress page read via /wp-json/,
+                    lines like "11.28.26 / Band Name / 5pm-8pm")
   "exclude": ["trivia", "open mic"]     (skip titles containing any of these words)
   "css": {"item": ".card", "title": "h3", "date": "time", "link": "a",
           "strip_date": true}     ("title" may be omitted when the item itself is the title)
@@ -217,6 +219,52 @@ def scrape_tribe(venue, today):
             break
         params["page"] += 1
     return out
+
+
+DOT_DATE = re.compile(r"\b(\d{1,2})[./](\d{1,2})[./](\d{2,4})\b")
+TIME_RANGE = re.compile(r"\b\d{1,2}(?::\d{2})?\s*[ap]\.?m\.?(?:\s*[-\u2013\u2014to]+\s*\d{1,2}(?::\d{2})?\s*[ap]\.?m\.?)?", re.I)
+
+
+def scrape_wppage(venue, today):
+    """Hand-typed event list on a WordPress page, read through the site's REST API
+    (for sites that block the normal page but not /wp-json/). Looks for lines with a
+    date like 11.28.26, then takes the title (and time) from that line or the next ones."""
+    cfg = venue.get("wp_page") or {}
+    p = urlparse(venue["calendar_url"])
+    slug = cfg.get("slug") or p.path.strip("/").split("/")[-1]
+    api = cfg.get("api_url") or f"{p.scheme}://{p.netloc}/wp-json/wp/v2/pages"
+    r = fetch(api, params={"slug": slug})
+    pages = r.json()
+    if not pages:
+        raise ValueError(f"no page with slug {slug!r}")
+    soup = BeautifulSoup(pages[0]["content"]["rendered"], "html.parser")
+    lines = [clean_text(x) for x in soup.get_text("\n").split("\n")]
+    lines = [x for x in lines if x]
+    rows, i = [], 0
+    while i < len(lines):
+        m = DOT_DATE.search(lines[i])
+        if not m:
+            i += 1
+            continue
+        mo, dy, yr = int(m.group(1)), int(m.group(2)), m.group(3)
+        d = _infer(mo, dy, yr, today)
+        rest = (lines[i][:m.start()] + " " + lines[i][m.end():]).strip(" -\u2013\u2014:|,")
+        chunk, j = [rest] if rest else [], i + 1
+        while j < len(lines) and not DOT_DATE.search(lines[j]) and len(chunk) < 3:
+            chunk.append(lines[j])
+            j += 1
+        blob = " ".join(chunk)
+        t = find_time(blob)
+        title = ""
+        for c in chunk:
+            c2 = clean_text(TIME_RANGE.sub("", c)).strip(" -\u2013\u2014:|,")
+            if c2:
+                title = c2
+                break
+        if d and title:
+            rows.append((title, d, t, venue["calendar_url"]))
+        i = j if j > i else i + 1
+    return rows
 
 
 def _jsonld_nodes(soup):
@@ -525,6 +573,15 @@ def inspect_venue(venue_id, today):
             sys.exit("Unknown id. Choices: " + ", ".join(x.get("id", "?") for x in venues))
     url = v["calendar_url"]
     print(f"== {v['name']}  {url}")
+    if v.get("method") == "wppage":
+        try:
+            rows = scrape_wppage(v, today)
+        except Exception as e:
+            sys.exit(f"FETCH FAILED: {type(e).__name__}: {e}")
+        print(f"{len(rows)} rows read from the WordPress API:")
+        for t, d, tm, _ in rows:
+            print(f"  {d}  {tm or '-':9}  {t}")
+        return
     try:
         r = fetch(url)
     except Exception as e:
@@ -593,6 +650,8 @@ def run_method(method, venue, cache, today):
         return scrape_ical(venue, today)
     if method == "tribe":
         return scrape_tribe(venue, today)
+    if method == "wppage":
+        return scrape_wppage(venue, today)
     if "soup" not in cache:
         cache["soup"] = BeautifulSoup(decode(fetch(venue["calendar_url"])), "html.parser")
     soup, base = cache["soup"], venue["calendar_url"]
