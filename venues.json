@@ -158,6 +158,22 @@
     "calendar_id": "qhtbeh7pccvufcf2bug644igo0@group.calendar.google.com"
   },
   {
+    "id": "record-archive-roc",
+    "name": "Record Archive",
+    "city": "Rochester, NY",
+    "region": "ROC",
+    "calendar_url": "https://recordarchive.com/events-calendar/",
+    "active": true,
+    "note": "In-store shows, mostly free. Site blocks scripts, so the page is read through its WordPress API.",
+    "method": "wppage",
+    "wp_page": {
+      "slug": "events-calendar"
+    },
+    "exclude": [
+      "record store day"
+    ]
+  },
+  {
     "id": "state-theatre-ithaca",
     "name": "State Theatre of Ithaca",
     "city": "Ithaca, NY",
