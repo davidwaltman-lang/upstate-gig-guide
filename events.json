@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T15:44:39.584757",
+  "updated_at": "2026-11-29T19:50:12.523254",
   "events": [
     {
       "venue_id": "funk-n-waffles-syr",
@@ -361,7 +361,7 @@
       "date": "2026-12-05",
       "time": "7:00 PM",
       "ticket_url": "https://www.prekindle.com/checkout/id/-2852527949146407849",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -581,7 +581,7 @@
       "date": "2026-12-08",
       "time": null,
       "ticket_url": "https://electriccity.com/events/kyle-gordon/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -680,7 +680,7 @@
       "date": "2026-12-10",
       "time": null,
       "ticket_url": "https://electriccity.com/events/jacques-ze-whipper-circus-kid/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -889,7 +889,7 @@
       "date": "2026-12-12",
       "time": null,
       "ticket_url": "https://electriccity.com/events/bingo-loco-presents-name-that-song-2/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1197,7 +1197,7 @@
       "date": "2026-12-18",
       "time": null,
       "ticket_url": "https://www.prekindle.com/checkout/id/-2852527949042877900",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1901,7 +1901,7 @@
       "date": "2027-01-16",
       "time": null,
       "ticket_url": "https://www.prekindle.com/checkout/id/-2852527948967725882",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1978,7 +1978,7 @@
       "date": "2027-01-22",
       "time": null,
       "ticket_url": "https://www.prekindle.com/checkout/id/-2852527948978976453",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2044,7 +2044,7 @@
       "date": "2027-01-23",
       "time": null,
       "ticket_url": "https://www.prekindle.com/checkout/id/-2852527949001942592",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2121,7 +2121,7 @@
       "date": "2027-01-28",
       "time": null,
       "ticket_url": "https://www.prekindle.com/checkout/id/-2852527948951868858",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2187,7 +2187,7 @@
       "date": "2027-01-30",
       "time": null,
       "ticket_url": "https://www.prekindle.com/checkout/id/-2852527949130251868",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2385,7 +2385,7 @@
       "date": "2027-02-12",
       "time": null,
       "ticket_url": "https://www.prekindle.com/checkout/id/-2852527948971840698",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2418,7 +2418,7 @@
       "date": "2027-02-13",
       "time": null,
       "ticket_url": "https://www.prekindle.com/checkout/id/-2852527949025538026",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2506,7 +2506,7 @@
       "date": "2027-02-20",
       "time": null,
       "ticket_url": "https://www.prekindle.com/checkout/id/-2852527948982209020",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2583,7 +2583,7 @@
       "date": "2027-02-21",
       "time": null,
       "ticket_url": "https://www.prekindle.com/checkout/id/-2852527949015280326",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2638,7 +2638,7 @@
       "date": "2027-02-23",
       "time": null,
       "ticket_url": "https://www.prekindle.com/checkout/id/-2852527948992231115",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2726,7 +2726,7 @@
       "date": "2027-02-28",
       "time": null,
       "ticket_url": "https://www.prekindle.com/checkout/id/-2852527949010207095",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2759,7 +2759,7 @@
       "date": "2027-03-03",
       "time": null,
       "ticket_url": "https://www.prekindle.com/checkout/id/-2852527948998477129",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3001,7 +3001,7 @@
       "date": "2027-03-20",
       "time": null,
       "ticket_url": "https://www.prekindle.com/checkout/id/-2852527948971756677",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3100,7 +3100,7 @@
       "date": "2027-03-27",
       "time": null,
       "ticket_url": "https://www.prekindle.com/checkout/id/-2852527948967670778",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3199,7 +3199,7 @@
       "date": "2027-04-08",
       "time": null,
       "ticket_url": "https://www.prekindle.com/checkout/id/-2852527948971809532",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3298,7 +3298,7 @@
       "date": "2027-04-16",
       "time": null,
       "ticket_url": "https://www.prekindle.com/checkout/id/-2852527948935220074",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3331,7 +3331,7 @@
       "date": "2027-04-18",
       "time": null,
       "ticket_url": "https://www.prekindle.com/checkout/id/-2852527949015343026",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3353,7 +3353,7 @@
       "date": "2027-04-24",
       "time": null,
       "ticket_url": "https://www.prekindle.com/checkout/id/-2852527948970795408",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3452,7 +3452,7 @@
       "date": "2027-05-15",
       "time": null,
       "ticket_url": "https://www.prekindle.com/checkout/id/-2852527949172533549",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
