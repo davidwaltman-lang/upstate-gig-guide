@@ -1,61 +1,6 @@
 {
-  "updated_at": "2026-11-29T19:50:12.523254",
+  "updated_at": "2026-11-30T18:54:55.058701",
   "events": [
-    {
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "region": "SYR",
-      "artist": "Jazz Jam",
-      "date": "2026-11-29",
-      "time": "3:00 PM",
-      "ticket_url": "https://www.ticketweb.com/event/jazz-jam-funk-n-waffles-tickets/14700693?REFID=clientsitewp",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "region": "SYR",
-      "artist": "Open mic hosted by Attamizk & friends",
-      "date": "2026-11-29",
-      "time": "7:00 PM",
-      "ticket_url": "https://www.ticketweb.com/event/open-mic-hosted-by-attamizk-funk-n-waffles-tickets/14734233?REFID=clientsitewp",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "region": "ROC",
-      "artist": "Croon Tunes by Rich Greene: Acoustic",
-      "date": "2026-11-29",
-      "time": "3:30 PM",
-      "ticket_url": "https://ironsmokedistillery.com/event/croon-tuunes-by-rich-greene-acoustic-2/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "lovin-cup-roc",
-      "venue_name": "Lovin' Cup",
-      "region": "ROC",
-      "artist": "Bill Kirchen’s Honky Tonk Holiday Show: presented by Bop Shop Records",
-      "date": "2026-11-29",
-      "time": "7:00 PM",
-      "ticket_url": "https://lovincup.com/event/bill-kirchens-honky-tonk-holiday-show-presented-by-bop-shop-records/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "town-ballroom-buf",
-      "venue_name": "Town Ballroom",
-      "region": "BUF",
-      "artist": "JKYL & HYDE",
-      "date": "2026-11-29",
-      "time": "7:00 PM",
-      "ticket_url": "https://www.etix.com/ticket/p/45716414/jkyl-hyde-buffalo-town-ballroom-buffalony?partner_id=100",
-      "is_new": false,
-      "sold_out": false
-    },
     {
       "venue_id": "funk-n-waffles-syr",
       "venue_name": "Funk 'n Waffles",
@@ -167,6 +112,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "three-heads-roc",
+      "venue_name": "Three Heads Brewing",
+      "region": "ROC",
+      "artist": "Trivia Night",
+      "date": "2026-12-02",
+      "time": null,
+      "ticket_url": "https://www.zeffy.com/en-US/ticketing/trivia-night-227",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "town-ballroom-buf",
       "venue_name": "Town Ballroom",
       "region": "BUF",
@@ -175,7 +131,18 @@
       "time": "7:00 PM",
       "ticket_url": "https://townballroom.com/event/dexter-and-the-moonrocks-2/town-ballroom/buffalo-new-york/",
       "is_new": false,
-      "sold_out": true
+      "sold_out": false
+    },
+    {
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "region": "BUF",
+      "artist": "ON SALE 12/2",
+      "date": "2026-12-02",
+      "time": null,
+      "ticket_url": "https://townballroom.com/event/dexter-and-the-moonrocks-2/town-ballroom/buffalo-new-york/",
+      "is_new": true,
+      "sold_out": false
     },
     {
       "venue_id": "babeville-buf",
@@ -240,17 +207,6 @@
       "date": "2026-12-04",
       "time": "8:00 PM",
       "ticket_url": "https://buffaloironworks.com/event/the-hip-experience-7/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "homer-center",
-      "venue_name": "Center for the Arts of Homer",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "CONCERT: Trevor Hall",
-      "date": "2026-12-04",
-      "time": "8:00 PM",
-      "ticket_url": "https://www.tixr.com/groups/center4art/events/an-evening-with-trevor-hall-210665",
       "is_new": false,
       "sold_out": false
     },
@@ -428,6 +384,17 @@
       "time": null,
       "ticket_url": "https://www.facebook.com/events/1678256980554924",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "three-heads-roc",
+      "venue_name": "Three Heads Brewing",
+      "region": "ROC",
+      "artist": "Santa Ride",
+      "date": "2026-12-05",
+      "time": null,
+      "ticket_url": "https://www.facebook.com/photo/?fbid=30204257812509904&set=gm.1459199346154912",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -626,6 +593,17 @@
       "time": "8:00 PM",
       "ticket_url": "https://lovincup.com/event/an-irish-christmas-with-john-doyle-cathie-ryan-and-mick-mcauley/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "three-heads-roc",
+      "venue_name": "Three Heads Brewing",
+      "region": "ROC",
+      "artist": "The Hollywood Hang",
+      "date": "2026-12-09",
+      "time": null,
+      "ticket_url": "https://threeheadsbrewing.com/events/",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -1663,6 +1641,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "three-heads-roc",
+      "venue_name": "Three Heads Brewing",
+      "region": "ROC",
+      "artist": "Rain City",
+      "date": "2027-01-02",
+      "time": null,
+      "ticket_url": "https://threeheadsbrewing.com/events/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "town-ballroom-buf",
       "venue_name": "Town Ballroom",
       "region": "BUF",
@@ -1751,6 +1740,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "three-heads-roc",
+      "venue_name": "Three Heads Brewing",
+      "region": "ROC",
+      "artist": "Barn Salt",
+      "date": "2027-01-08",
+      "time": null,
+      "ticket_url": "https://threeheadsbrewing.com/events/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "iron-works-buf",
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
@@ -1781,6 +1781,17 @@
       "time": "6:00 PM",
       "ticket_url": "https://www.rocentevents.com/event/montage-live-4/montage-music-hall/rochester-new-york/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "three-heads-roc",
+      "venue_name": "Three Heads Brewing",
+      "region": "ROC",
+      "artist": "Novasonic",
+      "date": "2027-01-09",
+      "time": null,
+      "ticket_url": "https://threeheadsbrewing.com/events/",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -1872,6 +1883,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "three-heads-roc",
+      "venue_name": "Three Heads Brewing",
+      "region": "ROC",
+      "artist": "Judah",
+      "date": "2027-01-15",
+      "time": null,
+      "ticket_url": "https://threeheadsbrewing.com/events/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "anthology-roc",
       "venue_name": "Anthology",
       "region": "ROC",
@@ -1913,6 +1935,28 @@
       "time": "7:00 PM",
       "ticket_url": "https://www.rocentevents.com/event/blockbusted/montage-music-hall/rochester-new-york/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "three-heads-roc",
+      "venue_name": "Three Heads Brewing",
+      "region": "ROC",
+      "artist": "The Honey Smugglers Big Band",
+      "date": "2027-01-16",
+      "time": null,
+      "ticket_url": "https://threeheadsbrewing.com/events/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
+      "venue_id": "homer-center",
+      "venue_name": "Center for the Arts of Homer",
+      "region": "HOMER / FINGER LAKES",
+      "artist": "CONCERT: Trevor Hall",
+      "date": "2027-01-18",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.tixr.com/groups/center4art/events/an-evening-with-trevor-hall-210665",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -2015,6 +2059,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "three-heads-roc",
+      "venue_name": "Three Heads Brewing",
+      "region": "ROC",
+      "artist": "Flying Boxcar",
+      "date": "2027-01-22",
+      "time": null,
+      "ticket_url": "https://threeheadsbrewing.com/events/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "town-ballroom-buf",
       "venue_name": "Town Ballroom",
       "region": "BUF",
@@ -2067,6 +2122,17 @@
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "three-heads-roc",
+      "venue_name": "Three Heads Brewing",
+      "region": "ROC",
+      "artist": "High Pines",
+      "date": "2027-01-23",
+      "time": null,
+      "ticket_url": "https://threeheadsbrewing.com/events/",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -3772,6 +3838,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://lovincup.com/event/geeks-who-drink-trivia-night-new-starting-time-7pm/2027-11-01/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "three-heads-roc",
+      "venue_name": "Three Heads Brewing",
+      "region": "ROC",
+      "artist": "GR!PR",
+      "date": "2027-11-01",
+      "time": null,
+      "ticket_url": "https://threeheadsbrewing.com/events/",
+      "is_new": true,
       "sold_out": false
     },
     {
