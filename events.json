@@ -1,83 +1,6 @@
 {
-  "updated_at": "2026-12-02T03:29:28.144350",
+  "updated_at": "2026-12-03T08:06:42.981022",
   "events": [
-    {
-      "venue_id": "babeville-buf",
-      "venue_name": "Babeville (Asbury Hall)",
-      "region": "BUF",
-      "artist": "The Mid-Week Vibe XLIX",
-      "date": "2026-12-02",
-      "time": null,
-      "ticket_url": "https://tixr.com/e/213888",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "region": "BUF",
-      "artist": "Mihali w/ Stone Throwers",
-      "date": "2026-12-02",
-      "time": "8:00 PM",
-      "ticket_url": "https://buffaloironworks.com/event/mihali/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "region": "ROC",
-      "artist": "Live Band Karaoke – Sing with a live Rockstar Band!",
-      "date": "2026-12-02",
-      "time": "7:30 PM",
-      "ticket_url": "https://ironsmokedistillery.com/event/live-band-karaoke-sing-with-a-live-rockstar-band-5/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "lovin-cup-roc",
-      "venue_name": "Lovin' Cup",
-      "region": "ROC",
-      "artist": "RIT Popular Music Collective Night ft. Avoca, Stand in Place, The Second Places & Fruit of Our Labor",
-      "date": "2026-12-02",
-      "time": "7:00 PM",
-      "ticket_url": "https://lovincup.com/event/rit-popular-music-collective-night-5/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "state-theatre-ithaca",
-      "venue_name": "State Theatre of Ithaca",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "O Christmas Tea: A British Comedy",
-      "date": "2026-12-02",
-      "time": "7:30 PM",
-      "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/o-christmas-tea-a-british-comedy-199844",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "three-heads-roc",
-      "venue_name": "Three Heads Brewing",
-      "region": "ROC",
-      "artist": "Trivia Night",
-      "date": "2026-12-02",
-      "time": null,
-      "ticket_url": "https://www.zeffy.com/en-US/ticketing/trivia-night-227",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "town-ballroom-buf",
-      "venue_name": "Town Ballroom",
-      "region": "BUF",
-      "artist": "Dexter and The Moonrocks",
-      "date": "2026-12-02",
-      "time": "7:00 PM",
-      "ticket_url": "https://townballroom.com/event/dexter-and-the-moonrocks-2/town-ballroom/buffalo-new-york/",
-      "is_new": false,
-      "sold_out": true
-    },
     {
       "venue_id": "babeville-buf",
       "venue_name": "Babeville (Asbury Hall)",
@@ -244,17 +167,6 @@
       "sold_out": false
     },
     {
-      "venue_id": "electric-city-buf",
-      "venue_name": "Electric City",
-      "region": "BUF",
-      "artist": "Morgan Page",
-      "date": "2026-12-05",
-      "time": null,
-      "ticket_url": "https://electriccity.com/events/morgan-page/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
       "venue_id": "funk-n-waffles-syr",
       "venue_name": "Funk 'n Waffles",
       "region": "SYR",
@@ -405,7 +317,7 @@
       "date": "2026-12-06",
       "time": "2:00 PM",
       "ticket_url": "https://ironsmokedistillery.com/event/operation-freedom-ride-pet-adoption-event-barks-bourbon/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -493,7 +405,7 @@
       "date": "2026-12-08",
       "time": "12:30 PM",
       "ticket_url": "https://center4art.org/new-moon-sound-baths/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -527,6 +439,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://lovincup.com/event/open-mic-night-21/2026-12-08/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "iron-works-buf",
+      "venue_name": "Buffalo Iron Works",
+      "region": "BUF",
+      "artist": "ARTIFAKTS Daily Bread After Hours w/ Fenetiks",
+      "date": "2026-12-09",
+      "time": "11:30 PM",
+      "ticket_url": "https://buffaloironworks.com/event/artifakts-daily-bread-after-hours-w-fenetiks/",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -636,7 +559,7 @@
       "date": "2026-12-10",
       "time": "7:30 PM",
       "ticket_url": "https://ironsmokedistillery.com/event/acoustic-nightfall-duo-2/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -867,7 +790,7 @@
       "date": "2026-12-12",
       "time": "12:00 PM",
       "ticket_url": "https://www.eventbrite.com/e/santacon-at-the-cannery-tickets-2004817760891",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1076,7 +999,7 @@
       "date": "2026-12-16",
       "time": "7:30 PM",
       "ticket_url": "https://ironsmokedistillery.com/event/live-band-karaoke-sing-with-a-live-rockstar-band-4/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1098,7 +1021,7 @@
       "date": "2026-12-17",
       "time": "5:30 PM",
       "ticket_url": "https://www.tixr.com/groups/center4art",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1197,7 +1120,7 @@
       "date": "2026-12-18",
       "time": "5:00 PM",
       "ticket_url": "https://ironsmokedistillery.com/event/acoustic-sunset-sessions-the-living-room-sessions/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1208,7 +1131,7 @@
       "date": "2026-12-18",
       "time": "8:30 PM",
       "ticket_url": "https://ironsmokedistillery.com/event/jumbo-shrimp-2/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1289,6 +1212,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "bug-jar-roc",
+      "venue_name": "The Bug Jar",
+      "region": "ROC",
+      "artist": "Exeter w/ TBA",
+      "date": "2026-12-19",
+      "time": null,
+      "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "montage-roc",
       "venue_name": "The Montage Music Hall",
       "region": "ROC",
@@ -1340,7 +1274,7 @@
       "date": "2026-12-20",
       "time": "2:00 PM",
       "ticket_url": "https://www.tixr.com/groups/center4art/events/delaney-brothers-bluegrass-christmas-214455",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1406,7 +1340,7 @@
       "date": "2026-12-21",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1428,7 +1362,7 @@
       "date": "2026-12-22",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1451,6 +1385,17 @@
       "time": "8:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/ky-mcclinton-free-funk-n-waffles-tickets/14393094?REFID=clientsitewp",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "bug-jar-roc",
+      "venue_name": "The Bug Jar",
+      "region": "ROC",
+      "artist": "Calabash w/ TBA",
+      "date": "2026-12-26",
+      "time": null,
+      "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -1714,7 +1659,7 @@
       "date": "2027-01-03",
       "time": null,
       "ticket_url": "https://lovincup.com/event/closed-on-sunday/2027-01-03/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1758,7 +1703,7 @@
       "date": "2027-01-06",
       "time": "12:30 PM",
       "ticket_url": "https://center4art.org/new-moon-sound-baths/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1938,6 +1883,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "FREE SHOW - Sons Of Grunge",
+      "date": "2027-01-15",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/free-show-sons-funk-n-waffles-tickets/15086793?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "montage-roc",
       "venue_name": "The Montage Music Hall",
       "region": "ROC",
@@ -1993,6 +1949,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "DYLAN MICHAEL BAND w/s/g Corey Paige (of Candid)",
+      "date": "2027-01-16",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/dylan-michael-band-wsg-corey-funk-n-waffles-tickets/15086773?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "montage-roc",
       "venue_name": "The Montage Music Hall",
       "region": "ROC",
@@ -2022,7 +1989,7 @@
       "date": "2027-01-17",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2073,11 +2040,11 @@
       "venue_id": "funk-n-waffles-syr",
       "venue_name": "Funk 'n Waffles",
       "region": "SYR",
-      "artist": "THE GRANDSTAND JOCKEYS + PLASTIC SUNFACE + AMERIKAN PRIMITIVE",
+      "artist": "THE GRANDSTAND JOCKEYS + PLASTIC SUNFACE",
       "date": "2027-01-21",
       "time": "8:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/the-grandstand-jockeys-plastic-funk-n-waffles-tickets/15059593?REFID=clientsitewp",
-      "is_new": false,
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -2152,7 +2119,7 @@
       "region": "BUF",
       "artist": "Donna The Buffalo",
       "date": "2027-01-22",
-      "time": "12:00 AM",
+      "time": "7:00 PM",
       "ticket_url": "https://www.etix.com/ticket/p/62925793/an-evening-with-donna-the-buffalo-buffalo-town-ballroom-buffalony?partner_id=100",
       "is_new": false,
       "sold_out": false
@@ -2220,7 +2187,7 @@
       "date": "2027-01-23",
       "time": "8:00 PM",
       "ticket_url": "https://www.etix.com/ticket/p/69337420/gimme-gimme-discothe-ultimate-abba-disco-party-buffalo-town-ballroom-buffalony?partner_id=100",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2419,6 +2386,28 @@
       "time": null,
       "ticket_url": "https://tixr.com/e/203959",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "iron-works-buf",
+      "venue_name": "Buffalo Iron Works",
+      "region": "BUF",
+      "artist": "Songbirds: A Tribute to Fleetwood Mac",
+      "date": "2027-02-05",
+      "time": "8:00 PM",
+      "ticket_url": "https://buffaloironworks.com/event/songbirds-a-tribute-to-fleetwood-mac-5/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
+      "venue_id": "electric-city-buf",
+      "venue_name": "Electric City",
+      "region": "BUF",
+      "artist": "Biscits",
+      "date": "2027-02-05",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.prekindle.com/checkout/id/-2852527948915164391",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -2922,9 +2911,9 @@
       "region": "BUF",
       "artist": "Yoke Lore – Kisses + Fists Tour",
       "date": "2027-03-04",
-      "time": "7:00 PM",
-      "ticket_url": "https://www.prekindle.com/checkout/id/-2852527948922025489",
-      "is_new": true,
+      "time": null,
+      "ticket_url": "https://electriccity.com/events/yoke-lore-kisses-fists-tour/",
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3254,7 +3243,7 @@
       "date": "2027-03-26",
       "time": null,
       "ticket_url": "https://electriccity.com/events/sidequest-takeover-tour/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3342,7 +3331,7 @@
       "date": "2027-04-04",
       "time": null,
       "ticket_url": "https://tixr.com/e/216782",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3375,7 +3364,7 @@
       "date": "2027-04-07",
       "time": "8:00 PM",
       "ticket_url": "https://www.tixr.com/groups/center4art/events/live-dead-brothers-perform-the-music-of-grateful-dead-allman-bros--213000",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3463,7 +3452,7 @@
       "date": "2027-04-11",
       "time": null,
       "ticket_url": "https://tixr.com/e/215334",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3683,7 +3672,7 @@
       "date": "2027-05-18",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3738,7 +3727,7 @@
       "date": "2027-06-05",
       "time": null,
       "ticket_url": "https://electriccity.com/events/eric-dalessandro/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3761,6 +3750,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://lovincup.com/event/geeks-who-drink-trivia-night-new-starting-time-7pm/2027-06-14/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "electric-city-buf",
+      "venue_name": "Electric City",
+      "region": "BUF",
+      "artist": "Joshua Slone",
+      "date": "2027-06-15",
+      "time": null,
+      "ticket_url": "https://www.prekindle.com/checkout/id/-2852527948921865559",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -3797,6 +3797,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "iron-works-buf",
+      "venue_name": "Buffalo Iron Works",
+      "region": "BUF",
+      "artist": "Buffalo Gorefest 2027",
+      "date": "2027-07-10",
+      "time": "12:30 PM",
+      "ticket_url": "https://buffaloironworks.com/event/buffalo-gorefest-2027/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "lovin-cup-roc",
       "venue_name": "Lovin' Cup",
       "region": "ROC",
@@ -3815,7 +3826,7 @@
       "date": "2027-07-16",
       "time": null,
       "ticket_url": "https://www.cmacevents.com/event/mtjoy/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
