@@ -1,50 +1,6 @@
 {
-  "updated_at": "2026-12-03T08:06:42.981022",
+  "updated_at": "2026-12-04T14:35:44.967765",
   "events": [
-    {
-      "venue_id": "babeville-buf",
-      "venue_name": "Babeville (Asbury Hall)",
-      "region": "BUF",
-      "artist": "The Buffalodown: Home for the Holidays, benefiting Compass House",
-      "date": "2026-12-03",
-      "time": null,
-      "ticket_url": "https://tixr.com/e/213262",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "homer-center",
-      "venue_name": "Center for the Arts of Homer",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "CONCERT: Livingston Taylor",
-      "date": "2026-12-03",
-      "time": "8:00 PM",
-      "ticket_url": "https://www.tixr.com/groups/center4art/events/livingston-taylor-202391",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "region": "SYR",
-      "artist": "SU RECORDS presents: ANTHONY MARTINELLI + MARLENE RODRIGUEZ w/s/g Maria Profili",
-      "date": "2026-12-03",
-      "time": "8:00 PM",
-      "ticket_url": "https://www.ticketweb.com/event/su-records-presents-anthony-martinelli-funk-n-waffles-tickets/14418974?REFID=clientsitewp",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "region": "ROC",
-      "artist": "Rusty Nickel",
-      "date": "2026-12-03",
-      "time": "7:30 PM",
-      "ticket_url": "https://ironsmokedistillery.com/event/rusty-nickel/",
-      "is_new": false,
-      "sold_out": false
-    },
     {
       "venue_id": "babeville-buf",
       "venue_name": "Babeville (Asbury Hall)",
@@ -214,11 +170,11 @@
       "venue_id": "bug-jar-roc",
       "venue_name": "The Bug Jar",
       "region": "ROC",
-      "artist": "TBA",
+      "artist": "Murphy's Law / The Goons / Who Decides / Urban Strike",
       "date": "2026-12-05",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": false,
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -415,7 +371,7 @@
       "artist": "Kyle Gordon",
       "date": "2026-12-08",
       "time": null,
-      "ticket_url": "https://www.prekindle.com/checkout/id/-2852527948997469208",
+      "ticket_url": "https://www.prekindle.com/event/81329-kyle-gordon-buffalo/tickets?sc=-2852527948997469208",
       "is_new": false,
       "sold_out": false
     },
@@ -442,6 +398,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "babeville-buf",
+      "venue_name": "Babeville (Asbury Hall)",
+      "region": "BUF",
+      "artist": "Hallwalls Holiday Market",
+      "date": "2026-12-09",
+      "time": null,
+      "ticket_url": "https://www.hallwalls.org/tickets/event6813.html",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "iron-works-buf",
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
@@ -449,7 +416,7 @@
       "date": "2026-12-09",
       "time": "11:30 PM",
       "ticket_url": "https://buffaloironworks.com/event/artifakts-daily-bread-after-hours-w-fenetiks/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -536,7 +503,7 @@
       "artist": "Jacques ze Whipper: Circus Kid",
       "date": "2026-12-10",
       "time": null,
-      "ticket_url": "https://www.prekindle.com/checkout/id/-2852527949083395307",
+      "ticket_url": "https://www.prekindle.com/event/82457-jacques-ze-whipper-circus-kid-buffalo/tickets?sc=-2852527949083395307",
       "is_new": false,
       "sold_out": false
     },
@@ -819,11 +786,11 @@
       "venue_id": "bug-jar-roc",
       "venue_name": "The Bug Jar",
       "region": "ROC",
-      "artist": "EARLY SHOW TBA",
+      "artist": "2pm Desekrator / Anthropic / Saints & Winos / LineSixInsaneMode",
       "date": "2026-12-12",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": false,
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -962,11 +929,11 @@
       "venue_id": "homer-center",
       "venue_name": "Center for the Arts of Homer",
       "region": "HOMER / FINGER LAKES",
-      "artist": "CANCELLED: Open Mic Night!",
+      "artist": "Open Mic Night! (ART GALLERY)",
       "date": "2026-12-15",
       "time": "7:00 PM",
       "ticket_url": "https://www.center4art.org/uncategorized/open-mic-night/",
-      "is_new": false,
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -1017,11 +984,11 @@
       "venue_id": "homer-center",
       "venue_name": "Center for the Arts of Homer",
       "region": "HOMER / FINGER LAKES",
-      "artist": "First Tastes: Into Temptation, by Greg Moller",
+      "artist": "First Tastes: Screwtown - by Greg Moller",
       "date": "2026-12-17",
       "time": "5:30 PM",
-      "ticket_url": "https://www.tixr.com/groups/center4art",
-      "is_new": false,
+      "ticket_url": "https://tixr.com/e/208514",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -1069,6 +1036,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "babeville-buf",
+      "venue_name": "Babeville (Asbury Hall)",
+      "region": "BUF",
+      "artist": "That Comedy Show presents: St. Jacob's Christmas Cabaret",
+      "date": "2026-12-18",
+      "time": null,
+      "ticket_url": "https://tixr.com/e/217374",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "iron-works-buf",
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
@@ -1097,7 +1075,7 @@
       "artist": "Zoso: The Ultimate Led Zeppelin Experience",
       "date": "2026-12-18",
       "time": null,
-      "ticket_url": "https://www.prekindle.com/checkout/id/-2852527949042877900",
+      "ticket_url": "https://www.prekindle.com/event/44789-zoso-the-ultimate-led-zeppelin-experience-buffalo/tickets?sc=-2852527949042877900",
       "is_new": false,
       "sold_out": false
     },
@@ -1219,7 +1197,7 @@
       "date": "2026-12-19",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1311,6 +1289,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "bug-jar-roc",
+      "venue_name": "The Bug Jar",
+      "region": "ROC",
+      "artist": "United Forces ft. Billy Milano w/ Order of the Dead",
+      "date": "2026-12-20",
+      "time": null,
+      "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "funk-n-waffles-syr",
       "venue_name": "Funk 'n Waffles",
       "region": "SYR",
@@ -1395,7 +1384,7 @@
       "date": "2026-12-26",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1509,6 +1498,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "electric-city-buf",
+      "venue_name": "Electric City",
+      "region": "BUF",
+      "artist": "Yung Bleu & Danileigh",
+      "date": "2026-12-31",
+      "time": "9:00 PM",
+      "ticket_url": "https://www.prekindle.com/event/65541-yung-bleu-and-danileigh-buffalo/tickets?sc=-2852527948914468445",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "funk-n-waffles-syr",
       "venue_name": "Funk 'n Waffles",
       "region": "SYR",
@@ -1616,6 +1616,17 @@
       "time": "8:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/t3-wsg-tbd-funk-n-waffles-tickets/14396314?REFID=clientsitewp",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "bug-jar-roc",
+      "venue_name": "The Bug Jar",
+      "region": "ROC",
+      "artist": "FAB GEAR SHOWCASE (ALL AGES 2PM - 7PM, 21+ 8PM-CLOSE)",
+      "date": "2027-01-02",
+      "time": null,
+      "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -1890,7 +1901,7 @@
       "date": "2027-01-15",
       "time": "8:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/free-show-sons-funk-n-waffles-tickets/15086793?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1944,7 +1955,7 @@
       "artist": "House Party",
       "date": "2027-01-16",
       "time": null,
-      "ticket_url": "https://www.prekindle.com/checkout/id/-2852527948967725882",
+      "ticket_url": "https://www.prekindle.com/event/94626-house-party-buffalo/tickets?sc=-2852527948967725882",
       "is_new": false,
       "sold_out": false
     },
@@ -1956,7 +1967,7 @@
       "date": "2027-01-16",
       "time": "8:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/dylan-michael-band-wsg-corey-funk-n-waffles-tickets/15086773?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2044,7 +2055,7 @@
       "date": "2027-01-21",
       "time": "8:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/the-grandstand-jockeys-plastic-funk-n-waffles-tickets/15059593?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2065,7 +2076,7 @@
       "artist": "Tropidelic",
       "date": "2027-01-22",
       "time": null,
-      "ticket_url": "https://www.prekindle.com/checkout/id/-2852527948978976453",
+      "ticket_url": "https://www.prekindle.com/event/99252-tropidelic-buffalo/tickets?sc=-2852527948978976453",
       "is_new": false,
       "sold_out": false
     },
@@ -2142,7 +2153,7 @@
       "artist": "Nirvana Grunge Night with Seven Circle Sunrise",
       "date": "2027-01-23",
       "time": null,
-      "ticket_url": "https://www.prekindle.com/checkout/id/-2852527949001942592",
+      "ticket_url": "https://www.prekindle.com/event/63641-nirvana-grunge-night-with-seven-circle-sunrise-buffalo/tickets?sc=-2852527949001942592",
       "is_new": false,
       "sold_out": false
     },
@@ -2241,7 +2252,7 @@
       "artist": "Adam Carolla",
       "date": "2027-01-28",
       "time": null,
-      "ticket_url": "https://www.prekindle.com/checkout/id/-2852527948951868858",
+      "ticket_url": "https://www.prekindle.com/event/11751-adam-carolla-buffalo/tickets?sc=-2852527948951868858",
       "is_new": false,
       "sold_out": false
     },
@@ -2396,7 +2407,7 @@
       "date": "2027-02-05",
       "time": "8:00 PM",
       "ticket_url": "https://buffaloironworks.com/event/songbirds-a-tribute-to-fleetwood-mac-5/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2405,9 +2416,9 @@
       "region": "BUF",
       "artist": "Biscits",
       "date": "2027-02-05",
-      "time": "7:00 PM",
-      "ticket_url": "https://www.prekindle.com/checkout/id/-2852527948915164391",
-      "is_new": true,
+      "time": null,
+      "ticket_url": "https://electriccity.com/events/biscits/",
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2452,6 +2463,17 @@
       "time": "8:00 PM",
       "ticket_url": "https://www.etix.com/ticket/p/48162764/level-upthe-ritual-tour-buffalo-town-ballroom-buffalony?partner_id=100",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "electric-city-buf",
+      "venue_name": "Electric City",
+      "region": "BUF",
+      "artist": "PRESS PLAY UNPLUGGED LIVE",
+      "date": "2027-02-07",
+      "time": null,
+      "ticket_url": "https://electriccity.com/events/press-play-unplugged-live/",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -2560,7 +2582,7 @@
       "artist": "Lil Mo Mozzarella",
       "date": "2027-02-13",
       "time": null,
-      "ticket_url": "https://www.prekindle.com/checkout/id/-2852527949025538026",
+      "ticket_url": "https://www.prekindle.com/event/91625-lil-mo-mozzarella-buffalo/tickets?sc=-2852527949025538026",
       "is_new": false,
       "sold_out": false
     },
@@ -2648,7 +2670,7 @@
       "artist": "Anthony Robustiano",
       "date": "2027-02-20",
       "time": null,
-      "ticket_url": "https://www.prekindle.com/checkout/id/-2852527948982209020",
+      "ticket_url": "https://www.prekindle.com/event/48558-anthony-robustiano-buffalo/tickets?sc=-2852527948982209020",
       "is_new": false,
       "sold_out": false
     },
@@ -2725,7 +2747,7 @@
       "artist": "As I Lay Dying",
       "date": "2027-02-21",
       "time": null,
-      "ticket_url": "https://www.prekindle.com/checkout/id/-2852527949015280326",
+      "ticket_url": "https://www.prekindle.com/event/86997-as-i-lay-dying-buffalo/tickets?sc=-2852527949015280326",
       "is_new": false,
       "sold_out": false
     },
@@ -2780,7 +2802,7 @@
       "artist": "All You Need is John: A Celebration of the Music, Vision & Legacy of John Lennon",
       "date": "2027-02-23",
       "time": null,
-      "ticket_url": "https://www.prekindle.com/checkout/id/-2852527948992231115",
+      "ticket_url": "https://www.prekindle.com/event/96985-all-you-need-is-john-a-celebration-of-the-music-vision-and-legacy-of-john-lennon-buffalo/tickets?sc=-2852527948992231115",
       "is_new": false,
       "sold_out": false
     },
@@ -2868,7 +2890,7 @@
       "artist": "Sammy Rae & The Friends – the GET DOWN!",
       "date": "2027-02-28",
       "time": null,
-      "ticket_url": "https://www.prekindle.com/checkout/id/-2852527949010207095",
+      "ticket_url": "https://www.prekindle.com/event/38537-sammy-rae-and-the-friends-buffalo/tickets?sc=-2852527949010207095",
       "is_new": false,
       "sold_out": false
     },
@@ -2901,7 +2923,7 @@
       "artist": "Twin Temple: Doomed Lovers Tour",
       "date": "2027-03-03",
       "time": null,
-      "ticket_url": "https://www.prekindle.com/checkout/id/-2852527948998477129",
+      "ticket_url": "https://www.prekindle.com/event/33719-twin-temple-doomed-lovers-tour-buffalo/tickets?sc=-2852527948998477129",
       "is_new": false,
       "sold_out": false
     },
@@ -2986,11 +3008,11 @@
       "venue_id": "babeville-buf",
       "venue_name": "Babeville (Asbury Hall)",
       "region": "BUF",
-      "artist": "Iron & Wine- Solo Acoustic 2027",
+      "artist": "Iron & Wine- Solo Acoustic 2027 with Sam and Louise Sullivan",
       "date": "2027-03-09",
       "time": null,
       "ticket_url": "https://tixr.com/e/214877",
-      "is_new": false,
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -3093,17 +3115,6 @@
       "sold_out": false
     },
     {
-      "venue_id": "state-theatre-ithaca",
-      "venue_name": "State Theatre of Ithaca",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "All Things Equal",
-      "date": "2027-03-16",
-      "time": "7:30 PM",
-      "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/all-things-equal-206660",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
       "venue_id": "babeville-buf",
       "venue_name": "Babeville (Asbury Hall)",
       "region": "BUF",
@@ -3154,7 +3165,7 @@
       "artist": "Four Year Strong: Rise or Die Trying 25 Year Anniversary",
       "date": "2027-03-20",
       "time": null,
-      "ticket_url": "https://www.prekindle.com/checkout/id/-2852527948971756677",
+      "ticket_url": "https://www.prekindle.com/event/31615-four-year-strong-rise-or-die-trying-25-year-anniversary-buffalo/tickets?sc=-2852527948971756677",
       "is_new": false,
       "sold_out": false
     },
@@ -3242,7 +3253,7 @@
       "artist": "SIDEQUEST – TAKEOVER TOUR",
       "date": "2027-03-26",
       "time": null,
-      "ticket_url": "https://electriccity.com/events/sidequest-takeover-tour/",
+      "ticket_url": "https://www.prekindle.com/checkout/id/-2852527948922108286",
       "is_new": false,
       "sold_out": false
     },
@@ -3288,6 +3299,17 @@
       "time": "7:30 PM",
       "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/kenny-wayne-shepherd-band-ledbetter-heights-30th-anniversary-tour-205672",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "iron-works-buf",
+      "venue_name": "Buffalo Iron Works",
+      "region": "BUF",
+      "artist": "Hayden Coffman’s New Bar Tour",
+      "date": "2027-04-02",
+      "time": "8:00 PM",
+      "ticket_url": "https://buffaloironworks.com/event/hayden-coffmans-new-bar-tour/",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -3385,7 +3407,7 @@
       "artist": "THROWN: UNWANTED NORTH AMERICAN TOUR 2027",
       "date": "2027-04-08",
       "time": null,
-      "ticket_url": "https://www.prekindle.com/checkout/id/-2852527948971809532",
+      "ticket_url": "https://www.prekindle.com/event/72665-thrown-buffalo/tickets?sc=-2852527948971809532",
       "is_new": false,
       "sold_out": false
     },
@@ -3528,7 +3550,7 @@
       "artist": "Chasing Abbey",
       "date": "2027-04-18",
       "time": null,
-      "ticket_url": "https://www.prekindle.com/checkout/id/-2852527949015343026",
+      "ticket_url": "https://www.prekindle.com/event/57586-chasing-abbey-buffalo/tickets?sc=-2852527949015343026",
       "is_new": false,
       "sold_out": false
     },
@@ -3550,7 +3572,7 @@
       "artist": "Natalie Cuomo",
       "date": "2027-04-24",
       "time": null,
-      "ticket_url": "https://www.prekindle.com/checkout/id/-2852527948970795408",
+      "ticket_url": "https://www.prekindle.com/event/17597-natalie-cuomo-buffalo/tickets?sc=-2852527948970795408",
       "is_new": false,
       "sold_out": false
     },
@@ -3649,7 +3671,7 @@
       "artist": "RAISE YOUR HANDS: A Bon Jovi Tribute",
       "date": "2027-05-15",
       "time": null,
-      "ticket_url": "https://www.prekindle.com/checkout/id/-2852527949172533549",
+      "ticket_url": "https://www.prekindle.com/event/96531-raise-your-hands-a-bon-jovi-tribute-buffalo/tickets?sc=-2852527949172533549",
       "is_new": false,
       "sold_out": false
     },
@@ -3726,7 +3748,7 @@
       "artist": "Eric D’Alessandro",
       "date": "2027-06-05",
       "time": null,
-      "ticket_url": "https://electriccity.com/events/eric-dalessandro/",
+      "ticket_url": "https://www.prekindle.com/event/49486-eric-dalessandro-buffalo/tickets?sc=-2852527948922081439",
       "is_new": false,
       "sold_out": false
     },
@@ -3759,8 +3781,8 @@
       "artist": "Joshua Slone",
       "date": "2027-06-15",
       "time": null,
-      "ticket_url": "https://www.prekindle.com/checkout/id/-2852527948921865559",
-      "is_new": true,
+      "ticket_url": "https://www.prekindle.com/event/91277-joshua-slone-long-life-living-tour-buffalo/tickets?sc=-2852527948921865559",
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3804,7 +3826,7 @@
       "date": "2027-07-10",
       "time": "12:30 PM",
       "ticket_url": "https://buffaloironworks.com/event/buffalo-gorefest-2027/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
