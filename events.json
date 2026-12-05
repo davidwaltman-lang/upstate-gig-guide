@@ -1,105 +1,6 @@
 {
-  "updated_at": "2026-12-04T14:35:44.967765",
+  "updated_at": "2026-12-05T14:04:50.190920",
   "events": [
-    {
-      "venue_id": "babeville-buf",
-      "venue_name": "Babeville (Asbury Hall)",
-      "region": "BUF",
-      "artist": "Ariella & Nicolaas",
-      "date": "2026-12-04",
-      "time": null,
-      "ticket_url": "https://tixr.com/e/213863",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "region": "BUF",
-      "artist": "The Hip Experience",
-      "date": "2026-12-04",
-      "time": "8:00 PM",
-      "ticket_url": "https://buffaloironworks.com/event/the-hip-experience-7/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "region": "SYR",
-      "artist": "AMBER MARTIN & THE FRUIT STAND + LOVEDAY & THE SOIREE",
-      "date": "2026-12-04",
-      "time": "8:00 PM",
-      "ticket_url": "https://www.ticketweb.com/event/amber-martin-the-fruit-funk-n-waffles-tickets/14370444?REFID=clientsitewp",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "region": "ROC",
-      "artist": "Claudia Hoyser and Candy",
-      "date": "2026-12-04",
-      "time": "8:30 PM",
-      "ticket_url": "https://www.facebook.com/share/1EjNVsPiwW/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "lovin-cup-roc",
-      "venue_name": "Lovin' Cup",
-      "region": "ROC",
-      "artist": "“Same Holiday Show, Different Title!”",
-      "date": "2026-12-04",
-      "time": "8:00 PM",
-      "ticket_url": "https://lovincup.com/event/same-holiday-show-different-title/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "bug-jar-roc",
-      "venue_name": "The Bug Jar",
-      "region": "ROC",
-      "artist": "FUZZROD & LEUS ZEUS: Hillside Toy Donation Event!",
-      "date": "2026-12-04",
-      "time": null,
-      "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "montage-roc",
-      "venue_name": "The Montage Music Hall",
-      "region": "ROC",
-      "artist": "Bit Brigade Performs “The Legend Of Zelda” + “Castlevania” + “Tetris” LIVE",
-      "date": "2026-12-04",
-      "time": "8:00 PM",
-      "ticket_url": "https://www.rocentevents.com/event/bit-brigade-performs-the-legend-of-zelda-castlevania-tetris-live/montage-music-hall/rochester-new-york/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "three-heads-roc",
-      "venue_name": "Three Heads Brewing",
-      "region": "ROC",
-      "artist": "Left-Handed 2nd Baseman",
-      "date": "2026-12-04",
-      "time": null,
-      "ticket_url": "https://www.facebook.com/events/1669957174664858",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "town-ballroom-buf",
-      "venue_name": "Town Ballroom",
-      "region": "BUF",
-      "artist": "Aqueous [Night 1]",
-      "date": "2026-12-04",
-      "time": "7:00 PM",
-      "ticket_url": "https://www.etix.com/ticket/p/62062124/aqueous-night-1-buffalo-town-ballroom-buffalony?partner_id=100",
-      "is_new": false,
-      "sold_out": false
-    },
     {
       "venue_id": "iron-works-buf",
       "venue_name": "Buffalo Iron Works",
@@ -174,7 +75,7 @@
       "date": "2026-12-05",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -405,7 +306,7 @@
       "date": "2026-12-09",
       "time": null,
       "ticket_url": "https://www.hallwalls.org/tickets/event6813.html",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -790,7 +691,7 @@
       "date": "2026-12-12",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -933,7 +834,7 @@
       "date": "2026-12-15",
       "time": "7:00 PM",
       "ticket_url": "https://www.center4art.org/uncategorized/open-mic-night/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -988,7 +889,7 @@
       "date": "2026-12-17",
       "time": "5:30 PM",
       "ticket_url": "https://tixr.com/e/208514",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1043,7 +944,7 @@
       "date": "2026-12-18",
       "time": null,
       "ticket_url": "https://tixr.com/e/217374",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1296,7 +1197,7 @@
       "date": "2026-12-20",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1380,11 +1281,11 @@
       "venue_id": "bug-jar-roc",
       "venue_name": "The Bug Jar",
       "region": "ROC",
-      "artist": "Calabash w/ TBA",
+      "artist": "The Devils Pension / Eyespy / tba",
       "date": "2026-12-26",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": false,
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -1505,7 +1406,7 @@
       "date": "2026-12-31",
       "time": "9:00 PM",
       "ticket_url": "https://www.prekindle.com/event/65541-yung-bleu-and-danileigh-buffalo/tickets?sc=-2852527948914468445",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1626,7 +1527,7 @@
       "date": "2027-01-02",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1795,6 +1696,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "bug-jar-roc",
+      "venue_name": "The Bug Jar",
+      "region": "ROC",
+      "artist": "Tba",
+      "date": "2027-01-09",
+      "time": null,
+      "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "montage-roc",
       "venue_name": "The Montage Music Hall",
       "region": "ROC",
@@ -1927,6 +1839,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "region": "BUF",
+      "artist": "Larry Love Vinyl Throwdown",
+      "date": "2027-01-15",
+      "time": "6:00 PM",
+      "ticket_url": "https://www.etix.com/ticket/p/68918582/larry-love-vinyl-throwdown-buffalo-town-ballroom-buffalony?partner_id=100",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "anthology-roc",
       "venue_name": "Anthology",
       "region": "ROC",
@@ -1968,6 +1891,17 @@
       "time": "8:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/dylan-michael-band-wsg-corey-funk-n-waffles-tickets/15086773?REFID=clientsitewp",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "bug-jar-roc",
+      "venue_name": "The Bug Jar",
+      "region": "ROC",
+      "artist": "Tba",
+      "date": "2027-01-16",
+      "time": null,
+      "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -2034,6 +1968,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://lovincup.com/event/geeks-who-drink-trivia-night-new-starting-time-7pm/2027-01-18/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "bug-jar-roc",
+      "venue_name": "The Bug Jar",
+      "region": "ROC",
+      "artist": "Tba",
+      "date": "2027-01-19",
+      "time": null,
+      "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -2473,7 +2418,7 @@
       "date": "2027-02-07",
       "time": null,
       "ticket_url": "https://electriccity.com/events/press-play-unplugged-live/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3012,7 +2957,7 @@
       "date": "2027-03-09",
       "time": null,
       "ticket_url": "https://tixr.com/e/214877",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3170,6 +3115,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "montage-roc",
+      "venue_name": "The Montage Music Hall",
+      "region": "ROC",
+      "artist": "VERSUS ME",
+      "date": "2027-03-20",
+      "time": "6:00 PM",
+      "ticket_url": "https://www.rocentevents.com/event/versus-me/montage-music-hall/rochester-new-york/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "homer-center",
       "venue_name": "Center for the Arts of Homer",
       "region": "HOMER / FINGER LAKES",
@@ -3309,7 +3265,7 @@
       "date": "2027-04-02",
       "time": "8:00 PM",
       "ticket_url": "https://buffaloironworks.com/event/hayden-coffmans-new-bar-tour/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3475,6 +3431,17 @@
       "time": null,
       "ticket_url": "https://tixr.com/e/215334",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "babeville-buf",
+      "venue_name": "Babeville (Asbury Hall)",
+      "region": "BUF",
+      "artist": "The Felice Brothers",
+      "date": "2027-04-12",
+      "time": null,
+      "ticket_url": "https://tixr.com/e/216189",
+      "is_new": true,
       "sold_out": false
     },
     {
