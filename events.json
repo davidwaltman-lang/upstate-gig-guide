@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T11:40:34.112355",
+  "updated_at": "2026-12-06T11:46:59.522914",
   "events": [
     {
       "venue_id": "babeville-buf",
@@ -189,6 +189,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "record-archive-roc",
+      "venue_name": "Record Archive",
+      "region": "ROC",
+      "artist": "Metal Meltdown: Kryst ()",
+      "date": "2026-12-08",
+      "time": "5:00 PM",
+      "ticket_url": "https://recordarchive.com/events-calendar/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "babeville-buf",
       "venue_name": "Babeville (Asbury Hall)",
       "region": "BUF",
@@ -230,6 +241,17 @@
       "time": "8:00 PM",
       "ticket_url": "https://lovincup.com/event/an-irish-christmas-with-john-doyle-cathie-ryan-and-mick-mcauley/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "record-archive-roc",
+      "venue_name": "Record Archive",
+      "region": "ROC",
+      "artist": "Bill Schmitt & The Blues Masters ()",
+      "date": "2026-12-09",
+      "time": "6:00 PM",
+      "ticket_url": "https://recordarchive.com/events-calendar/",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -406,6 +428,17 @@
       "time": "7:30 PM",
       "ticket_url": "https://lovincup.com/event/an-evening-with-chris-beard/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "record-archive-roc",
+      "venue_name": "Record Archive",
+      "region": "ROC",
+      "artist": "Nate Coffey",
+      "date": "2026-12-11",
+      "time": "5:00 PM",
+      "ticket_url": "https://recordarchive.com/events-calendar/",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -750,6 +783,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "record-archive-roc",
+      "venue_name": "Record Archive",
+      "region": "ROC",
+      "artist": "Tragic Tuesday With Modele ()",
+      "date": "2026-12-15",
+      "time": "5:00 PM",
+      "ticket_url": "https://recordarchive.com/events-calendar/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "iron-smoke-roc",
       "venue_name": "Iron Smoke Distillery",
       "region": "ROC",
@@ -758,6 +802,17 @@
       "time": "7:30 PM",
       "ticket_url": "https://ironsmokedistillery.com/event/live-band-karaoke-sing-with-a-live-rockstar-band-4/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "record-archive-roc",
+      "venue_name": "Record Archive",
+      "region": "ROC",
+      "artist": "Infrared Radiation Orchestra",
+      "date": "2026-12-16",
+      "time": "6:00 PM",
+      "ticket_url": "https://recordarchive.com/events-calendar/",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -802,6 +857,17 @@
       "time": "8:00 PM",
       "ticket_url": "https://lovincup.com/event/salsa-night-hosted-by-dj-salsero-holiday-special/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "record-archive-roc",
+      "venue_name": "Record Archive",
+      "region": "ROC",
+      "artist": "Son House Blues Night",
+      "date": "2026-12-17",
+      "time": "6:00 PM",
+      "ticket_url": "https://recordarchive.com/events-calendar/",
+      "is_new": true,
       "sold_out": false
     },
     {
