@@ -259,7 +259,9 @@ def scrape_wppage(venue, today):
         t = find_time(blob)
         title = ""
         for c in chunk:
-            c2 = clean_text(TIME_RANGE.sub("", c)).strip(" -\u2013\u2014:|,")
+            c2 = TIME_RANGE.sub("", c)
+            c2 = re.sub(r"[(\[]\s*[)\]]", "", c2)          # leftover "()" after the time is removed
+            c2 = clean_text(c2).strip(" -\u2013\u2014:|,@")
             if c2:
                 title = c2
                 break
