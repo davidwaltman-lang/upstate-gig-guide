@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T11:50:05.944056",
+  "updated_at": "2026-12-06T13:32:58.788065",
   "events": [
     {
       "venue_id": "babeville-buf",
@@ -123,6 +123,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "sportsmens-buf",
+      "venue_name": "Sportsmen's Tavern",
+      "region": "BUF",
+      "artist": "Bill Kirchen’s Honky Tonk Holiday Show!",
+      "date": "2026-12-07",
+      "time": null,
+      "ticket_url": "https://sportsmensbuffalo.com/single/bill-kirchens-honky-tonk-holiday-show-sportsmens/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "montage-roc",
       "venue_name": "The Montage Music Hall",
       "region": "ROC",
@@ -196,7 +207,7 @@
       "date": "2026-12-08",
       "time": "5:00 PM",
       "ticket_url": "https://recordarchive.com/events-calendar/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -251,7 +262,7 @@
       "date": "2026-12-09",
       "time": "6:00 PM",
       "ticket_url": "https://recordarchive.com/events-calendar/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -354,6 +365,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "sportsmens-buf",
+      "venue_name": "Sportsmen's Tavern",
+      "region": "BUF",
+      "artist": "Maggies Wake",
+      "date": "2026-12-10",
+      "time": null,
+      "ticket_url": "https://sportsmensbuffalo.com/single/maggies-wake-sportsmens/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "montage-roc",
       "venue_name": "The Montage Music Hall",
       "region": "ROC",
@@ -439,6 +461,28 @@
       "time": "5:00 PM",
       "ticket_url": "https://recordarchive.com/events-calendar/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "sportsmens-buf",
+      "venue_name": "Sportsmen's Tavern",
+      "region": "BUF",
+      "artist": "Old Time Rock n Roll Tribute to The Music of Bob Seger",
+      "date": "2026-12-11",
+      "time": null,
+      "ticket_url": "https://sportsmensbuffalo.com/single/old-time-rock-n-roll-tribute-to-the-music-of-bob-seger-the-cave/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
+      "venue_id": "sportsmens-buf",
+      "venue_name": "Sportsmen's Tavern",
+      "region": "BUF",
+      "artist": "Sue Foley/ GA-20 Together for the Holidays",
+      "date": "2026-12-11",
+      "time": null,
+      "ticket_url": "https://sportsmensbuffalo.com/single/sue-foley-ga-20-together-for-the-holidays-sportsmens/",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -593,6 +637,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://lovincup.com/event/the-sound-committee-holiday-show/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "sportsmens-buf",
+      "venue_name": "Sportsmen's Tavern",
+      "region": "BUF",
+      "artist": "Silent Legacy The Music of Melissa Etheridge",
+      "date": "2026-12-12",
+      "time": null,
+      "ticket_url": "https://sportsmensbuffalo.com/single/silent-legacy-the-music-of-melissa-etheridge-the-cave/",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -790,7 +845,7 @@
       "date": "2026-12-15",
       "time": "5:00 PM",
       "ticket_url": "https://recordarchive.com/events-calendar/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1047,6 +1102,28 @@
       "sold_out": false
     },
     {
+      "venue_id": "sportsmens-buf",
+      "venue_name": "Sportsmen's Tavern",
+      "region": "BUF",
+      "artist": "Gypsy Queen",
+      "date": "2026-12-19",
+      "time": null,
+      "ticket_url": "https://sportsmensbuffalo.com/single/gypsy-queen-the-cave/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
+      "venue_id": "sportsmens-buf",
+      "venue_name": "Sportsmen's Tavern",
+      "region": "BUF",
+      "artist": "Tom Hambridge Out Front",
+      "date": "2026-12-19",
+      "time": null,
+      "ticket_url": "https://sportsmensbuffalo.com/single/tom-hambridge-out-front-sportsmens/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "bug-jar-roc",
       "venue_name": "The Bug Jar",
       "region": "ROC",
@@ -1143,6 +1220,17 @@
       "time": null,
       "ticket_url": "https://lovincup.com/event/closed-on-sunday/2026-12-20/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "sportsmens-buf",
+      "venue_name": "Sportsmen's Tavern",
+      "region": "BUF",
+      "artist": "A GROSH Funky Christmas",
+      "date": "2026-12-20",
+      "time": null,
+      "ticket_url": "https://sportsmensbuffalo.com/single/a-grosh-funky-christmas-sportsmens/",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -1476,6 +1564,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "sportsmens-buf",
+      "venue_name": "Sportsmen's Tavern",
+      "region": "BUF",
+      "artist": "The Tragically Trip",
+      "date": "2027-01-02",
+      "time": null,
+      "ticket_url": "https://sportsmensbuffalo.com/single/the-tragically-trip-sportsmens/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "bug-jar-roc",
       "venue_name": "The Bug Jar",
       "region": "ROC",
@@ -1649,6 +1748,17 @@
       "time": "8:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/the-war-lovers-the-funk-n-waffles-tickets/15073723?REFID=clientsitewp",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "sportsmens-buf",
+      "venue_name": "Sportsmen's Tavern",
+      "region": "BUF",
+      "artist": "Albert Lee",
+      "date": "2027-01-09",
+      "time": null,
+      "ticket_url": "https://sportsmensbuffalo.com/single/albert-lee-sportsmens-2/",
+      "is_new": true,
       "sold_out": false
     },
     {
