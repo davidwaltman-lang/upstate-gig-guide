@@ -1,116 +1,6 @@
 {
-  "updated_at": "2026-12-05T14:04:50.190920",
+  "updated_at": "2026-12-06T11:39:18.528692",
   "events": [
-    {
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "region": "BUF",
-      "artist": "Tom From Myspace – 2000s Night w/ Dad Vibes",
-      "date": "2026-12-05",
-      "time": "8:00 PM",
-      "ticket_url": "https://buffaloironworks.com/event/tom-from-myspace-2000s-night-w-dad-vibes/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "homer-center",
-      "venue_name": "Center for the Arts of Homer",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "CONCERT: Slambovian Circus of Dreams",
-      "date": "2026-12-05",
-      "time": "8:00 PM",
-      "ticket_url": "https://www.google.com/url?q=https://www.tixr.com/groups/center4art/events/the-slambovian-circus-of-dreams-182654&amp;sa=D&amp;source=calendar&amp;usd=2&amp;usg=AOvVaw2I5-KB3P5YOMfvD35PJOv3",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "region": "SYR",
-      "artist": "Annie In The Water + Fungkshui",
-      "date": "2026-12-05",
-      "time": "8:00 PM",
-      "ticket_url": "https://www.ticketweb.com/event/annie-in-the-water-funk-n-waffles-tickets/14280024?REFID=clientsitewp",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "region": "ROC",
-      "artist": "ROC ACADEMY",
-      "date": "2026-12-05",
-      "time": "1:30 PM",
-      "ticket_url": "https://ironsmokedistillery.com/event/roc-academy-week-2/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "lovin-cup-roc",
-      "venue_name": "Lovin' Cup",
-      "region": "ROC",
-      "artist": "“Same Holiday Show, Different Title!”",
-      "date": "2026-12-05",
-      "time": "4:00 PM",
-      "ticket_url": "https://lovincup.com/event/same-holiday-show-different-title-2/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "state-theatre-ithaca",
-      "venue_name": "State Theatre of Ithaca",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "Christmas With the Celts",
-      "date": "2026-12-05",
-      "time": "7:30 PM",
-      "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/christmas-with-the-celts-203755",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "bug-jar-roc",
-      "venue_name": "The Bug Jar",
-      "region": "ROC",
-      "artist": "Murphy's Law / The Goons / Who Decides / Urban Strike",
-      "date": "2026-12-05",
-      "time": null,
-      "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "three-heads-roc",
-      "venue_name": "Three Heads Brewing",
-      "region": "ROC",
-      "artist": "Moving Mountains",
-      "date": "2026-12-05",
-      "time": null,
-      "ticket_url": "https://www.facebook.com/events/1678256980554924",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "three-heads-roc",
-      "venue_name": "Three Heads Brewing",
-      "region": "ROC",
-      "artist": "Santa Ride",
-      "date": "2026-12-05",
-      "time": null,
-      "ticket_url": "https://www.facebook.com/photo/?fbid=30204257812509904&set=gm.1459199346154912",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "town-ballroom-buf",
-      "venue_name": "Town Ballroom",
-      "region": "BUF",
-      "artist": "Aqueous [Night 2]",
-      "date": "2026-12-05",
-      "time": "7:00 PM",
-      "ticket_url": "https://townballroom.com/event/aqueous-night-2/town-ballroom/buffalo-new-york/",
-      "is_new": false,
-      "sold_out": true
-    },
     {
       "venue_id": "babeville-buf",
       "venue_name": "Babeville (Asbury Hall)",
@@ -1285,7 +1175,7 @@
       "date": "2026-12-26",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1703,7 +1593,7 @@
       "date": "2027-01-09",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1846,7 +1736,7 @@
       "date": "2027-01-15",
       "time": "6:00 PM",
       "ticket_url": "https://www.etix.com/ticket/p/68918582/larry-love-vinyl-throwdown-buffalo-town-ballroom-buffalony?partner_id=100",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1901,7 +1791,7 @@
       "date": "2027-01-16",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1978,7 +1868,7 @@
       "date": "2027-01-19",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3122,7 +3012,7 @@
       "date": "2027-03-20",
       "time": "6:00 PM",
       "ticket_url": "https://www.rocentevents.com/event/versus-me/montage-music-hall/rochester-new-york/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3441,7 +3331,7 @@
       "date": "2027-04-12",
       "time": null,
       "ticket_url": "https://tixr.com/e/216189",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -4124,6 +4014,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://lovincup.com/event/geeks-who-drink-trivia-night-new-starting-time-7pm/2028-01-03/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "lovin-cup-roc",
+      "venue_name": "Lovin' Cup",
+      "region": "ROC",
+      "artist": "“GEEKS WHO DRINK” TRIVIA NIGHT",
+      "date": "2028-01-10",
+      "time": "7:00 PM",
+      "ticket_url": "https://lovincup.com/event/geeks-who-drink-trivia-night-new-starting-time-7pm/2028-01-10/",
+      "is_new": true,
       "sold_out": false
     }
   ]
