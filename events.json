@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T11:39:18.528692",
+  "updated_at": "2026-12-06T11:40:34.112355",
   "events": [
     {
       "venue_id": "babeville-buf",
@@ -4024,7 +4024,7 @@
       "date": "2028-01-10",
       "time": "7:00 PM",
       "ticket_url": "https://lovincup.com/event/geeks-who-drink-trivia-night-new-starting-time-7pm/2028-01-10/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     }
   ]
