@@ -233,7 +233,9 @@ def scrape_wppage(venue, today):
     p = urlparse(venue["calendar_url"])
     slug = cfg.get("slug") or p.path.strip("/").split("/")[-1]
     api = cfg.get("api_url") or f"{p.scheme}://{p.netloc}/wp-json/wp/v2/pages"
-    r = fetch(api, params={"slug": slug})
+    # Some firewalls reject the full browser-style headers; a bare UA is what worked in testing.
+    r = requests.get(api, params={"slug": slug}, headers={"User-Agent": "Mozilla/5.0"}, timeout=TIMEOUT)
+    r.raise_for_status()
     pages = r.json()
     if not pages:
         raise ValueError(f"no page with slug {slug!r}")
