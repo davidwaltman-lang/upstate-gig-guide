@@ -26,6 +26,7 @@ Optional per-venue keys in venues.json:
   "calendar_id": "abc123@group.calendar.google.com"   (public Google Calendar; or "ical_url": "https://.../x.ics")
   "method": "wppage", "wp_page": {"slug": "events-calendar"}   (hand-typed WordPress page read via /wp-json/,
                     lines like "11.28.26 / Band Name / 5pm-8pm")
+  "strip_suffix": [" \u2013 Sportsmens"]   (remove this ending from every title)
   "exclude": ["trivia", "open mic"]     (skip titles containing any of these words)
   "css": {"item": ".card", "title": "h3", "date": "time", "link": "a",
           "strip_date": true}     ("title" may be omitted when the item itself is the title)
@@ -687,6 +688,9 @@ def validate(rows, venue, today):
     out, seen = [], {}
     for title, d, tm, url in rows:
         title = clean_text(title)
+        for suf in venue.get("strip_suffix", []):      # e.g. " – Sportsmens" on every title
+            if title.lower().endswith(suf.lower()):
+                title = title[:-len(suf)].strip(" -\u2013\u2014:|")
         sold_out = bool(re.search(r"\bsold[\s-]*out\b", title, re.I))
         title = re.sub(r"[\s\-–:|]*\bsold[\s-]*out\b[\s\-–:|]*", " ", title, flags=re.I).strip()
         if not title or len(title) < 3 or len(title) > MAX_TITLE_LEN:
