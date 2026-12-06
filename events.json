@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T11:46:59.522914",
+  "updated_at": "2026-12-06T11:50:05.944056",
   "events": [
     {
       "venue_id": "babeville-buf",
@@ -192,7 +192,7 @@
       "venue_id": "record-archive-roc",
       "venue_name": "Record Archive",
       "region": "ROC",
-      "artist": "Metal Meltdown: Kryst ()",
+      "artist": "Metal Meltdown: Kryst",
       "date": "2026-12-08",
       "time": "5:00 PM",
       "ticket_url": "https://recordarchive.com/events-calendar/",
@@ -247,7 +247,7 @@
       "venue_id": "record-archive-roc",
       "venue_name": "Record Archive",
       "region": "ROC",
-      "artist": "Bill Schmitt & The Blues Masters ()",
+      "artist": "Bill Schmitt & The Blues Masters",
       "date": "2026-12-09",
       "time": "6:00 PM",
       "ticket_url": "https://recordarchive.com/events-calendar/",
@@ -438,7 +438,7 @@
       "date": "2026-12-11",
       "time": "5:00 PM",
       "ticket_url": "https://recordarchive.com/events-calendar/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -786,7 +786,7 @@
       "venue_id": "record-archive-roc",
       "venue_name": "Record Archive",
       "region": "ROC",
-      "artist": "Tragic Tuesday With Modele ()",
+      "artist": "Tragic Tuesday With Modele",
       "date": "2026-12-15",
       "time": "5:00 PM",
       "ticket_url": "https://recordarchive.com/events-calendar/",
@@ -812,7 +812,7 @@
       "date": "2026-12-16",
       "time": "6:00 PM",
       "ticket_url": "https://recordarchive.com/events-calendar/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -867,7 +867,7 @@
       "date": "2026-12-17",
       "time": "6:00 PM",
       "ticket_url": "https://recordarchive.com/events-calendar/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
