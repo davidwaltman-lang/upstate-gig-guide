@@ -125,6 +125,22 @@
     "active": true
   },
   {
+    "id": "sportsmens-buf",
+    "name": "Sportsmen's Tavern",
+    "city": "Buffalo, NY",
+    "region": "BUF",
+    "calendar_url": "https://www.sportsmenstavern.com/",
+    "active": true,
+    "note": "Found by the generic 'html' method (dates in <time> tags). Titles end with ' – Sportsmens', stripped by strip_suffix.",
+    "method": "html",
+    "strip_suffix": [
+      "– Sportsmens",
+      "- Sportsmens",
+      "– The Cave",
+      "- The Cave"
+    ]
+  },
+  {
     "id": "electric-city-buf",
     "name": "Electric City",
     "city": "Buffalo, NY",
