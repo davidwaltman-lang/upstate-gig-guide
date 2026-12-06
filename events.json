@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T13:32:58.788065",
+  "updated_at": "2026-12-06T14:02:23.584419",
   "events": [
     {
       "venue_id": "babeville-buf",
@@ -130,7 +130,7 @@
       "date": "2026-12-07",
       "time": null,
       "ticket_url": "https://sportsmensbuffalo.com/single/bill-kirchens-honky-tonk-holiday-show-sportsmens/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -372,7 +372,7 @@
       "date": "2026-12-10",
       "time": null,
       "ticket_url": "https://sportsmensbuffalo.com/single/maggies-wake-sportsmens/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -471,7 +471,7 @@
       "date": "2026-12-11",
       "time": null,
       "ticket_url": "https://sportsmensbuffalo.com/single/old-time-rock-n-roll-tribute-to-the-music-of-bob-seger-the-cave/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -482,7 +482,7 @@
       "date": "2026-12-11",
       "time": null,
       "ticket_url": "https://sportsmensbuffalo.com/single/sue-foley-ga-20-together-for-the-holidays-sportsmens/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -647,7 +647,7 @@
       "date": "2026-12-12",
       "time": null,
       "ticket_url": "https://sportsmensbuffalo.com/single/silent-legacy-the-music-of-melissa-etheridge-the-cave/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1109,7 +1109,7 @@
       "date": "2026-12-19",
       "time": null,
       "ticket_url": "https://sportsmensbuffalo.com/single/gypsy-queen-the-cave/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1120,7 +1120,7 @@
       "date": "2026-12-19",
       "time": null,
       "ticket_url": "https://sportsmensbuffalo.com/single/tom-hambridge-out-front-sportsmens/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1230,7 +1230,7 @@
       "date": "2026-12-20",
       "time": null,
       "ticket_url": "https://sportsmensbuffalo.com/single/a-grosh-funky-christmas-sportsmens/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1571,7 +1571,7 @@
       "date": "2027-01-02",
       "time": null,
       "ticket_url": "https://sportsmensbuffalo.com/single/the-tragically-trip-sportsmens/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1758,7 +1758,7 @@
       "date": "2027-01-09",
       "time": null,
       "ticket_url": "https://sportsmensbuffalo.com/single/albert-lee-sportsmens-2/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
