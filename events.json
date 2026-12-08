@@ -1,59 +1,15 @@
 {
-  "updated_at": "2026-12-07T19:18:59.731720",
+  "updated_at": "2026-12-08T17:12:40.480005",
   "events": [
     {
       "venue_id": "homer-center",
       "venue_name": "Center for the Arts of Homer",
       "region": "HOMER / FINGER LAKES",
-      "artist": "CONCERT: Welcome to Nightvale: - Murder Night in Blood Forest",
-      "date": "2026-12-07",
-      "time": "8:00 PM",
-      "ticket_url": "https://www.tixr.com/groups/center4art/events/welcome-to-night-vale-musical-guest-al-olender-200767",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "region": "SYR",
-      "artist": "'DEAD NIGHT w/ Grateful Upstate Toodeloo",
-      "date": "2026-12-07",
-      "time": "7:30 PM",
-      "ticket_url": "https://www.ticketweb.com/event/dead-night-w-grateful-upstate-funk-n-waffles-tickets/14409024?REFID=clientsitewp",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "lovin-cup-roc",
-      "venue_name": "Lovin' Cup",
-      "region": "ROC",
-      "artist": "“GEEKS WHO DRINK” TRIVIA NIGHT",
-      "date": "2026-12-07",
-      "time": "7:00 PM",
-      "ticket_url": "https://lovincup.com/event/geeks-who-drink-trivia-night-new-starting-time-7pm/2026-12-07/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "sportsmens-buf",
-      "venue_name": "Sportsmen's Tavern",
-      "region": "BUF",
-      "artist": "Bill Kirchen’s Honky Tonk Holiday Show!",
-      "date": "2026-12-07",
-      "time": null,
-      "ticket_url": "https://sportsmensbuffalo.com/single/bill-kirchens-honky-tonk-holiday-show-sportsmens/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "montage-roc",
-      "venue_name": "The Montage Music Hall",
-      "region": "ROC",
-      "artist": "Distant, Heavy//Hitter, Torn Open, Katywentmissing, Squelching",
-      "date": "2026-12-07",
-      "time": "7:00 PM",
-      "ticket_url": "https://www.rocentevents.com/event/distant-heavy-hitter-torn-open-katywentmissing-squelching/montage-music-hall/rochester-new-york/",
-      "is_new": false,
+      "artist": "CANCELED: Moon Bath: Returning The Light",
+      "date": "2026-12-08",
+      "time": "12:30 PM",
+      "ticket_url": "https://center4art.org/new-moon-sound-baths/",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -64,17 +20,6 @@
       "date": "2026-12-08",
       "time": "8:00 PM",
       "ticket_url": "https://www.tixr.com/groups/center4art/events/fred-tackett-scott-sharrard-from-little-feat--202751",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "homer-center",
-      "venue_name": "Center for the Arts of Homer",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "Moon Bath: Returning The Light",
-      "date": "2026-12-08",
-      "time": "12:30 PM",
-      "ticket_url": "https://center4art.org/new-moon-sound-baths/",
       "is_new": false,
       "sold_out": false
     },
@@ -130,7 +75,7 @@
       "date": "2026-12-08",
       "time": null,
       "ticket_url": "https://threeheadsbrewing.com/events/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -208,6 +153,17 @@
       "time": "8:00 PM",
       "ticket_url": "https://www.etix.com/ticket/p/70472928/daily-breadvanishing-point-tour-buffalo-town-ballroom-buffalony?partner_id=100",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "region": "BUF",
+      "artist": "PRE SALE STARTS 12/9",
+      "date": "2026-12-09",
+      "time": null,
+      "ticket_url": "https://townballroom.com/event/guster-2/town-ballroom/buffalo-new-york/",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -505,17 +461,6 @@
       "time": "7:30 PM",
       "ticket_url": "https://tixr.com/e/214823",
       "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "electric-city-buf",
-      "venue_name": "Electric City",
-      "region": "BUF",
-      "artist": "Bingo Loco Presents: Name That Song – Christmas Special",
-      "date": "2026-12-12",
-      "time": "5:00 PM",
-      "ticket_url": "https://www.prekindle.com/checkout/id/-2852852648663954460",
-      "is_new": true,
       "sold_out": false
     },
     {
@@ -1014,6 +959,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "iron-smoke-roc",
+      "venue_name": "Iron Smoke Distillery",
+      "region": "ROC",
+      "artist": "State Line",
+      "date": "2026-12-19",
+      "time": "8:30 PM",
+      "ticket_url": "https://ironsmokedistillery.com/event/state-line-3/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "lovin-cup-roc",
       "venue_name": "Lovin' Cup",
       "region": "ROC",
@@ -1252,7 +1208,7 @@
       "date": "2026-12-26",
       "time": "8:30 PM",
       "ticket_url": "https://ironsmokedistillery.com/event/novasonic/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1355,6 +1311,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "iron-smoke-roc",
+      "venue_name": "Iron Smoke Distillery",
+      "region": "ROC",
+      "artist": "Acoustic Session: Marye Lobb",
+      "date": "2026-12-30",
+      "time": "7:30 PM",
+      "ticket_url": "https://ironsmokedistillery.com/event/acoustic-session-marye-lobb/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "anthology-roc",
       "venue_name": "Anthology",
       "region": "ROC",
@@ -1382,8 +1349,8 @@
       "region": "BUF",
       "artist": "Yung Bleu & Danileigh",
       "date": "2026-12-31",
-      "time": null,
-      "ticket_url": "https://electriccity.com/events/yung-bleu-danileigh/",
+      "time": "9:00 PM",
+      "ticket_url": "https://www.prekindle.com/event/65541-yung-bleu-and-danileigh-buffalo/tickets?sc=-2852527948914468445",
       "is_new": false,
       "sold_out": false
     },
@@ -1553,6 +1520,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "OPEN MIC NIGHT w/ Emanuel Washington",
+      "date": "2027-01-03",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097613?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "lovin-cup-roc",
       "venue_name": "Lovin' Cup",
       "region": "ROC",
@@ -1615,7 +1593,7 @@
       "date": "2027-01-07",
       "time": null,
       "ticket_url": "https://www.facebook.com/events/1508342907844521",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1737,6 +1715,17 @@
       "time": null,
       "ticket_url": "https://www.facebook.com/events/1879612017507642",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "OPEN MIC NIGHT w/ Emanuel Washington",
+      "date": "2027-01-10",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15098003?REFID=clientsitewp",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -1938,6 +1927,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "OPEN MIC NIGHT w/ Emanuel Washington",
+      "date": "2027-01-17",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097673?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "bug-jar-roc",
       "venue_name": "The Bug Jar",
       "region": "ROC",
@@ -1982,6 +1982,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "sportsmens-buf",
+      "venue_name": "Sportsmen's Tavern",
+      "region": "BUF",
+      "artist": "Messer Chups! & Nicky Diamonds",
+      "date": "2027-01-19",
+      "time": null,
+      "ticket_url": "https://sportsmensbuffalo.com/single/messer-chups-nicky-diamonds-sportsmens/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "bug-jar-roc",
       "venue_name": "The Bug Jar",
       "region": "ROC",
@@ -2007,11 +2018,11 @@
       "venue_id": "funk-n-waffles-syr",
       "venue_name": "Funk 'n Waffles",
       "region": "SYR",
-      "artist": "THE GRANDSTAND JOCKEYS + PLASTIC SUNFACE",
+      "artist": "THE GRANDSTAND JOCKEYS + PLASTIC SUNFACE + MK ULTRA SONICS",
       "date": "2027-01-21",
       "time": "8:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/the-grandstand-jockeys-plastic-funk-n-waffles-tickets/15059593?REFID=clientsitewp",
-      "is_new": false,
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -2161,6 +2172,17 @@
       "venue_id": "funk-n-waffles-syr",
       "venue_name": "Funk 'n Waffles",
       "region": "SYR",
+      "artist": "OPEN MIC NIGHT w/ Emanuel Washington",
+      "date": "2027-01-24",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097663?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
       "artist": "'DEAD NIGHT w/ The Bog Brothers",
       "date": "2027-01-25",
       "time": "7:30 PM",
@@ -2246,6 +2268,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "STEPHEN BABCOCK w/s/g Foxrow Trio + Brian Thomas",
+      "date": "2027-01-29",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/stephen-babcock-wsg-foxrow-trio-funk-n-waffles-tickets/15095893?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "bug-jar-roc",
       "venue_name": "The Bug Jar",
       "region": "ROC",
@@ -2298,6 +2331,17 @@
       "time": null,
       "ticket_url": "https://babevillebuffalo.com/events/tommy-emmanuel-cgp-w-special-guest-jack-schneider/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "OPEN MIC NIGHT w/ Emanuel Washington",
+      "date": "2027-01-31",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097873?REFID=clientsitewp",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -2400,6 +2444,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "iron-works-buf",
+      "venue_name": "Buffalo Iron Works",
+      "region": "BUF",
+      "artist": "Photo City Presents: BB Dang & Appetite For Voltage",
+      "date": "2027-02-06",
+      "time": "8:00 PM",
+      "ticket_url": "https://buffaloironworks.com/event/photo-city-presents-bb-dang-appetite-for-voltage/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "homer-center",
       "venue_name": "Center for the Arts of Homer",
       "region": "HOMER / FINGER LAKES",
@@ -2418,7 +2473,7 @@
       "date": "2027-02-06",
       "time": null,
       "ticket_url": "https://electriccity.com/events/dj-meredith-marks-you-can-dance-tour/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2439,8 +2494,19 @@
       "artist": "PRESS PLAY UNPLUGGED LIVE",
       "date": "2027-02-07",
       "time": null,
-      "ticket_url": "https://www.prekindle.com/event/57858-press-play-unplugged-live-buffalo/tickets?sc=-2852527948912380081",
+      "ticket_url": "https://electriccity.com/events/press-play-unplugged-live/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "OPEN MIC NIGHT w/ Emanuel Washington",
+      "date": "2027-02-07",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15098103?REFID=clientsitewp",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -2562,6 +2628,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://www.etix.com/ticket/p/53158929/the-trews-night-2-buffalo-town-ballroom-buffalony?partner_id=100",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "OPEN MIC NIGHT w/ Emanuel Washington",
+      "date": "2027-02-14",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097853?REFID=clientsitewp",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -2719,6 +2796,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "OPEN MIC NIGHT w/ Emanuel Washington",
+      "date": "2027-02-21",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097623?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "town-ballroom-buf",
       "venue_name": "Town Ballroom",
       "region": "BUF",
@@ -2862,6 +2950,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "OPEN MIC NIGHT w/ Emanuel Washington",
+      "date": "2027-02-28",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097653?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "town-ballroom-buf",
       "venue_name": "Town Ballroom",
       "region": "BUF",
@@ -2881,6 +2980,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://lovincup.com/event/geeks-who-drink-trivia-night-new-starting-time-7pm/2027-03-01/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "region": "BUF",
+      "artist": "GUSTER",
+      "date": "2027-03-01",
+      "time": "7:00 PM",
+      "ticket_url": "https://townballroom.com/event/guster-2/town-ballroom/buffalo-new-york/",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -2961,6 +3071,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "OPEN MIC NIGHT w/ Emanuel Washington",
+      "date": "2027-03-07",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097683?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "lovin-cup-roc",
       "venue_name": "Lovin' Cup",
       "region": "ROC",
@@ -3016,6 +3137,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "iron-works-buf",
+      "venue_name": "Buffalo Iron Works",
+      "region": "BUF",
+      "artist": "Haggis X-1",
+      "date": "2027-03-10",
+      "time": "8:00 PM",
+      "ticket_url": "https://buffaloironworks.com/event/haggis-x-1-2/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "homer-center",
       "venue_name": "Center for the Arts of Homer",
       "region": "HOMER / FINGER LAKES",
@@ -3057,6 +3189,17 @@
       "time": "8:00 PM",
       "ticket_url": "https://www.tixr.com/groups/center4art/events/spyro-gyra-211018",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "OPEN MIC NIGHT w/ Emanuel Washington",
+      "date": "2027-03-14",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097973?REFID=clientsitewp",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -3145,6 +3288,17 @@
       "time": "6:00 PM",
       "ticket_url": "https://www.rocentevents.com/event/versus-me/montage-music-hall/rochester-new-york/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "OPEN MIC NIGHT w/ Emanuel Washington",
+      "date": "2027-03-21",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097743?REFID=clientsitewp",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -3258,6 +3412,28 @@
       "sold_out": false
     },
     {
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "region": "BUF",
+      "artist": "Ninth Key",
+      "date": "2027-03-27",
+      "time": "6:30 PM",
+      "ticket_url": "https://www.etix.com/ticket/p/59547582/ninth-key-buffalo-town-ballroom-buffalony?partner_id=100",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "OPEN MIC NIGHT w/ Emanuel Washington",
+      "date": "2027-03-28",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097753?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "lovin-cup-roc",
       "venue_name": "Lovin' Cup",
       "region": "ROC",
@@ -3335,6 +3511,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "OPEN MIC NIGHT w/ Emanuel Washington",
+      "date": "2027-04-04",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097633?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "lovin-cup-roc",
       "venue_name": "Lovin' Cup",
       "region": "ROC",
@@ -3408,7 +3595,7 @@
       "date": "2027-04-09",
       "time": null,
       "ticket_url": "https://tixr.com/e/217357",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3464,6 +3651,17 @@
       "time": null,
       "ticket_url": "https://tixr.com/e/215334",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "OPEN MIC NIGHT w/ Emanuel Washington",
+      "date": "2027-04-11",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15098043?REFID=clientsitewp",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -3555,6 +3753,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "OPEN MIC NIGHT w/ Emanuel Washington",
+      "date": "2027-04-18",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097823?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "lovin-cup-roc",
       "venue_name": "Lovin' Cup",
       "region": "ROC",
@@ -3574,6 +3783,17 @@
       "time": null,
       "ticket_url": "https://www.prekindle.com/event/17597-natalie-cuomo-buffalo/tickets?sc=-2852527948970795408",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "OPEN MIC NIGHT w/ Emanuel Washington",
+      "date": "2027-04-25",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097693?REFID=clientsitewp",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -3610,6 +3830,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "OPEN MIC NIGHT w/ Emanuel Washington",
+      "date": "2027-05-02",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097703?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "lovin-cup-roc",
       "venue_name": "Lovin' Cup",
       "region": "ROC",
@@ -3621,6 +3852,28 @@
       "sold_out": false
     },
     {
+      "venue_id": "babeville-buf",
+      "venue_name": "Babeville (Asbury Hall)",
+      "region": "BUF",
+      "artist": "Lyle Lovett and his Small Large Band",
+      "date": "2027-05-06",
+      "time": null,
+      "ticket_url": "https://tixr.com/e/217367",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
+      "venue_id": "state-theatre-ithaca",
+      "venue_name": "State Theatre of Ithaca",
+      "region": "HOMER / FINGER LAKES",
+      "artist": "Lyle Lovett and his Small Large Band",
+      "date": "2027-05-07",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/lyle-lovett-and-his-small-large-band-217227",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "bug-jar-roc",
       "venue_name": "The Bug Jar",
       "region": "ROC",
@@ -3629,6 +3882,17 @@
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "OPEN MIC NIGHT w/ Emanuel Washington",
+      "date": "2027-05-09",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097883?REFID=clientsitewp",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -3676,6 +3940,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "OPEN MIC NIGHT w/ Emanuel Washington",
+      "date": "2027-05-16",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097713?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "lovin-cup-roc",
       "venue_name": "Lovin' Cup",
       "region": "ROC",
@@ -3709,6 +3984,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "OPEN MIC NIGHT w/ Emanuel Washington",
+      "date": "2027-05-23",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15098033?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "lovin-cup-roc",
       "venue_name": "Lovin' Cup",
       "region": "ROC",
@@ -3717,6 +4003,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://lovincup.com/event/geeks-who-drink-trivia-night-new-starting-time-7pm/2027-05-24/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "OPEN MIC NIGHT w/ Emanuel Washington",
+      "date": "2027-05-30",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15098063?REFID=clientsitewp",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -3753,6 +4050,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "OPEN MIC NIGHT w/ Emanuel Washington",
+      "date": "2027-06-06",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097903?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "lovin-cup-roc",
       "venue_name": "Lovin' Cup",
       "region": "ROC",
@@ -3761,6 +4069,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://lovincup.com/event/geeks-who-drink-trivia-night-new-starting-time-7pm/2027-06-07/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "OPEN MIC NIGHT w/ Emanuel Washington",
+      "date": "2027-06-13",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097723?REFID=clientsitewp",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -3786,6 +4105,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "OPEN MIC NIGHT w/ Emanuel Washington",
+      "date": "2027-06-20",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097953?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "lovin-cup-roc",
       "venue_name": "Lovin' Cup",
       "region": "ROC",
@@ -3797,6 +4127,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "OPEN MIC NIGHT w/ Emanuel Washington",
+      "date": "2027-06-27",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097733?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "lovin-cup-roc",
       "venue_name": "Lovin' Cup",
       "region": "ROC",
@@ -3805,6 +4146,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://lovincup.com/event/geeks-who-drink-trivia-night-new-starting-time-7pm/2027-06-28/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "OPEN MIC NIGHT w/ Emanuel Washington",
+      "date": "2027-07-04",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097993?REFID=clientsitewp",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -3827,6 +4179,17 @@
       "time": "12:30 PM",
       "ticket_url": "https://buffaloironworks.com/event/buffalo-gorefest-2027/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "OPEN MIC NIGHT w/ Emanuel Washington",
+      "date": "2027-07-11",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097793?REFID=clientsitewp",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -3863,6 +4226,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "OPEN MIC NIGHT w/ Emanuel Washington",
+      "date": "2027-07-18",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097813?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "lovin-cup-roc",
       "venue_name": "Lovin' Cup",
       "region": "ROC",
@@ -3871,6 +4245,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://lovincup.com/event/geeks-who-drink-trivia-night-new-starting-time-7pm/2027-07-19/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "OPEN MIC NIGHT w/ Emanuel Washington",
+      "date": "2027-07-25",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15098083?REFID=clientsitewp",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -3896,6 +4281,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "OPEN MIC NIGHT w/ Emanuel Washington",
+      "date": "2027-08-01",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15098113?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "lovin-cup-roc",
       "venue_name": "Lovin' Cup",
       "region": "ROC",
@@ -3904,6 +4300,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://lovincup.com/event/geeks-who-drink-trivia-night-new-starting-time-7pm/2027-08-02/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "OPEN MIC NIGHT w/ Emanuel Washington",
+      "date": "2027-08-08",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097783?REFID=clientsitewp",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -3918,6 +4325,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "OPEN MIC NIGHT w/ Emanuel Washington",
+      "date": "2027-08-15",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097923?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "lovin-cup-roc",
       "venue_name": "Lovin' Cup",
       "region": "ROC",
@@ -3926,6 +4344,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://lovincup.com/event/geeks-who-drink-trivia-night-new-starting-time-7pm/2027-08-16/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "OPEN MIC NIGHT w/ Emanuel Washington",
+      "date": "2027-08-22",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15098013?REFID=clientsitewp",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -3940,6 +4369,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "OPEN MIC NIGHT w/ Emanuel Washington",
+      "date": "2027-08-29",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097833?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "lovin-cup-roc",
       "venue_name": "Lovin' Cup",
       "region": "ROC",
@@ -3948,6 +4388,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://lovincup.com/event/geeks-who-drink-trivia-night-new-starting-time-7pm/2027-08-30/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "OPEN MIC NIGHT w/ Emanuel Washington",
+      "date": "2027-09-05",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097983?REFID=clientsitewp",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -3962,6 +4413,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "OPEN MIC NIGHT w/ Emanuel Washington",
+      "date": "2027-09-12",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097763?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "lovin-cup-roc",
       "venue_name": "Lovin' Cup",
       "region": "ROC",
@@ -3970,6 +4432,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://lovincup.com/event/geeks-who-drink-trivia-night-new-starting-time-7pm/2027-09-13/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "OPEN MIC NIGHT w/ Emanuel Washington",
+      "date": "2027-09-19",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097843?REFID=clientsitewp",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -3984,6 +4457,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "OPEN MIC NIGHT w/ Emanuel Washington",
+      "date": "2027-09-26",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097803?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "lovin-cup-roc",
       "venue_name": "Lovin' Cup",
       "region": "ROC",
@@ -3992,6 +4476,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://lovincup.com/event/geeks-who-drink-trivia-night-new-starting-time-7pm/2027-09-27/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "OPEN MIC NIGHT w/ Emanuel Washington",
+      "date": "2027-10-03",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15098093?REFID=clientsitewp",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -4006,6 +4501,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "OPEN MIC NIGHT w/ Emanuel Washington",
+      "date": "2027-10-10",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097643?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "lovin-cup-roc",
       "venue_name": "Lovin' Cup",
       "region": "ROC",
@@ -4014,6 +4520,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://lovincup.com/event/geeks-who-drink-trivia-night-new-starting-time-7pm/2027-10-11/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "OPEN MIC NIGHT w/ Emanuel Washington",
+      "date": "2027-10-17",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097773?REFID=clientsitewp",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -4028,6 +4545,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "OPEN MIC NIGHT w/ Emanuel Washington",
+      "date": "2027-10-24",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097943?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "lovin-cup-roc",
       "venue_name": "Lovin' Cup",
       "region": "ROC",
@@ -4036,6 +4564,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://lovincup.com/event/geeks-who-drink-trivia-night-new-starting-time-7pm/2027-10-25/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "OPEN MIC NIGHT w/ Emanuel Washington",
+      "date": "2027-10-31",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097913?REFID=clientsitewp",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -4050,6 +4589,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "OPEN MIC NIGHT w/ Emanuel Washington",
+      "date": "2027-11-07",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097963?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "lovin-cup-roc",
       "venue_name": "Lovin' Cup",
       "region": "ROC",
@@ -4058,6 +4608,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://lovincup.com/event/geeks-who-drink-trivia-night-new-starting-time-7pm/2027-11-08/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "OPEN MIC NIGHT w/ Emanuel Washington",
+      "date": "2027-11-14",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15098023?REFID=clientsitewp",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -4072,6 +4633,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "OPEN MIC NIGHT w/ Emanuel Washington",
+      "date": "2027-11-21",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15098123?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "lovin-cup-roc",
       "venue_name": "Lovin' Cup",
       "region": "ROC",
@@ -4080,6 +4652,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://lovincup.com/event/geeks-who-drink-trivia-night-new-starting-time-7pm/2027-11-22/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "OPEN MIC NIGHT w/ Emanuel Washington",
+      "date": "2027-11-28",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097863?REFID=clientsitewp",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -4094,6 +4677,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "OPEN MIC NIGHT w/ Emanuel Washington",
+      "date": "2027-12-05",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15098073?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "lovin-cup-roc",
       "venue_name": "Lovin' Cup",
       "region": "ROC",
@@ -4102,6 +4696,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://lovincup.com/event/geeks-who-drink-trivia-night-new-starting-time-7pm/2027-12-06/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "OPEN MIC NIGHT w/ Emanuel Washington",
+      "date": "2027-12-12",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097933?REFID=clientsitewp",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -4116,6 +4721,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "OPEN MIC NIGHT w/ Emanuel Washington",
+      "date": "2027-12-19",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097893?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "lovin-cup-roc",
       "venue_name": "Lovin' Cup",
       "region": "ROC",
@@ -4124,6 +4740,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://lovincup.com/event/geeks-who-drink-trivia-night-new-starting-time-7pm/2027-12-20/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "OPEN MIC NIGHT w/ Emanuel Washington",
+      "date": "2027-12-26",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15098053?REFID=clientsitewp",
+      "is_new": true,
       "sold_out": false
     },
     {
