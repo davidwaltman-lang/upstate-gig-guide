@@ -1,94 +1,6 @@
 {
-  "updated_at": "2026-12-06T14:02:23.584419",
+  "updated_at": "2026-12-07T19:18:59.731720",
   "events": [
-    {
-      "venue_id": "babeville-buf",
-      "venue_name": "Babeville (Asbury Hall)",
-      "region": "BUF",
-      "artist": "Junior Jerry Jam Holiday Market Shakedown Street with Big Martha",
-      "date": "2026-12-06",
-      "time": null,
-      "ticket_url": "https://tixr.com/e/215114",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "region": "BUF",
-      "artist": "Santas of Swig",
-      "date": "2026-12-06",
-      "time": "1:00 PM",
-      "ticket_url": "https://buffaloironworks.com/event/santas-of-swig-2/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "homer-center",
-      "venue_name": "Center for the Arts of Homer",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "Christmas Live in CNY!",
-      "date": "2026-12-06",
-      "time": "2:00 PM",
-      "ticket_url": "https://www.tixr.com/.../christmas-live-in-cny--208252",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "region": "SYR",
-      "artist": "Jazz Jam",
-      "date": "2026-12-06",
-      "time": "3:00 PM",
-      "ticket_url": "https://www.ticketweb.com/event/jazz-jam-funk-n-waffles-tickets/14700663?REFID=clientsitewp",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "region": "SYR",
-      "artist": "Open mic hosted by Attamizk & friends",
-      "date": "2026-12-06",
-      "time": "7:00 PM",
-      "ticket_url": "https://www.ticketweb.com/event/open-mic-hosted-by-attamizk-funk-n-waffles-tickets/14734333?REFID=clientsitewp",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "region": "ROC",
-      "artist": "Operation Freedom Ride – Pet Adoption Event",
-      "date": "2026-12-06",
-      "time": "2:00 PM",
-      "ticket_url": "https://ironsmokedistillery.com/event/operation-freedom-ride-pet-adoption-event-barks-bourbon/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "lovin-cup-roc",
-      "venue_name": "Lovin' Cup",
-      "region": "ROC",
-      "artist": "“Same Holiday Show, Different Title!”",
-      "date": "2026-12-06",
-      "time": "12:00 PM",
-      "ticket_url": "https://lovincup.com/event/same-holiday-show-different-title-3/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "state-theatre-ithaca",
-      "venue_name": "State Theatre of Ithaca",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "Béla Fleck: My Bluegrass Heart",
-      "date": "2026-12-06",
-      "time": "7:30 PM",
-      "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/b-la-fleck-my-bluegrass-heart-195289",
-      "is_new": false,
-      "sold_out": false
-    },
     {
       "venue_id": "homer-center",
       "venue_name": "Center for the Arts of Homer",
@@ -208,6 +120,17 @@
       "time": "5:00 PM",
       "ticket_url": "https://recordarchive.com/events-calendar/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "three-heads-roc",
+      "venue_name": "Three Heads Brewing",
+      "region": "ROC",
+      "artist": "Puzzle Pint",
+      "date": "2026-12-08",
+      "time": null,
+      "ticket_url": "https://threeheadsbrewing.com/events/",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -348,7 +271,7 @@
       "region": "ROC",
       "artist": "Acoustic: Nightfall Duo",
       "date": "2026-12-10",
-      "time": "7:30 PM",
+      "time": "6:30 PM",
       "ticket_url": "https://ironsmokedistillery.com/event/acoustic-nightfall-duo-2/",
       "is_new": false,
       "sold_out": false
@@ -588,11 +511,11 @@
       "venue_id": "electric-city-buf",
       "venue_name": "Electric City",
       "region": "BUF",
-      "artist": "Bingo Loco Presents: Name That Song",
+      "artist": "Bingo Loco Presents: Name That Song – Christmas Special",
       "date": "2026-12-12",
-      "time": null,
+      "time": "5:00 PM",
       "ticket_url": "https://www.prekindle.com/checkout/id/-2852852648663954460",
-      "is_new": false,
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -1152,7 +1075,7 @@
       "artist": "The Reasonable Hour Dance Party",
       "date": "2026-12-19",
       "time": null,
-      "ticket_url": "https://threeheadsbrewing.com/events/",
+      "ticket_url": "https://www.facebook.com/events/1783198592745852",
       "is_new": false,
       "sold_out": false
     },
@@ -1322,6 +1245,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "iron-smoke-roc",
+      "venue_name": "Iron Smoke Distillery",
+      "region": "ROC",
+      "artist": "NOVASONIC",
+      "date": "2026-12-26",
+      "time": "8:30 PM",
+      "ticket_url": "https://ironsmokedistillery.com/event/novasonic/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "bug-jar-roc",
       "venue_name": "The Bug Jar",
       "region": "ROC",
@@ -1448,8 +1382,8 @@
       "region": "BUF",
       "artist": "Yung Bleu & Danileigh",
       "date": "2026-12-31",
-      "time": "9:00 PM",
-      "ticket_url": "https://www.prekindle.com/event/65541-yung-bleu-and-danileigh-buffalo/tickets?sc=-2852527948914468445",
+      "time": null,
+      "ticket_url": "https://electriccity.com/events/yung-bleu-danileigh/",
       "is_new": false,
       "sold_out": false
     },
@@ -1603,7 +1537,7 @@
       "artist": "Rain City",
       "date": "2027-01-02",
       "time": null,
-      "ticket_url": "https://threeheadsbrewing.com/events/",
+      "ticket_url": "https://www.facebook.com/events/3119355748404008",
       "is_new": false,
       "sold_out": false
     },
@@ -1674,6 +1608,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "three-heads-roc",
+      "venue_name": "Three Heads Brewing",
+      "region": "ROC",
+      "artist": "Singer Songwriter Night",
+      "date": "2027-01-07",
+      "time": null,
+      "ticket_url": "https://www.facebook.com/events/1508342907844521",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "babeville-buf",
       "venue_name": "Babeville (Asbury Hall)",
       "region": "BUF",
@@ -1724,7 +1669,7 @@
       "artist": "Barn Salt",
       "date": "2027-01-08",
       "time": null,
-      "ticket_url": "https://threeheadsbrewing.com/events/",
+      "ticket_url": "https://www.facebook.com/events/1453044213159382",
       "is_new": false,
       "sold_out": false
     },
@@ -1790,7 +1735,7 @@
       "artist": "Novasonic",
       "date": "2027-01-09",
       "time": null,
-      "ticket_url": "https://threeheadsbrewing.com/events/",
+      "ticket_url": "https://www.facebook.com/events/1879612017507642",
       "is_new": false,
       "sold_out": false
     },
@@ -1900,7 +1845,7 @@
       "artist": "Judah",
       "date": "2027-01-15",
       "time": null,
-      "ticket_url": "https://threeheadsbrewing.com/events/",
+      "ticket_url": "https://www.facebook.com/events/1140346525582316",
       "is_new": false,
       "sold_out": false
     },
@@ -1988,7 +1933,7 @@
       "artist": "The Honey Smugglers Big Band",
       "date": "2027-01-16",
       "time": null,
-      "ticket_url": "https://threeheadsbrewing.com/events/",
+      "ticket_url": "https://www.facebook.com/events/1878798750215893",
       "is_new": false,
       "sold_out": false
     },
@@ -2131,7 +2076,7 @@
       "artist": "Flying Boxcar",
       "date": "2027-01-22",
       "time": null,
-      "ticket_url": "https://threeheadsbrewing.com/events/",
+      "ticket_url": "https://www.facebook.com/events/1431747012281699",
       "is_new": false,
       "sold_out": false
     },
@@ -2197,7 +2142,7 @@
       "artist": "High Pines",
       "date": "2027-01-23",
       "time": null,
-      "ticket_url": "https://threeheadsbrewing.com/events/",
+      "ticket_url": "https://www.facebook.com/events/1096754363385089",
       "is_new": false,
       "sold_out": false
     },
@@ -2466,6 +2411,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "electric-city-buf",
+      "venue_name": "Electric City",
+      "region": "BUF",
+      "artist": "DJ Meredith marks YOU.CAN.DANCE Tour",
+      "date": "2027-02-06",
+      "time": null,
+      "ticket_url": "https://electriccity.com/events/dj-meredith-marks-you-can-dance-tour/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "town-ballroom-buf",
       "venue_name": "Town Ballroom",
       "region": "BUF",
@@ -2483,7 +2439,7 @@
       "artist": "PRESS PLAY UNPLUGGED LIVE",
       "date": "2027-02-07",
       "time": null,
-      "ticket_url": "https://electriccity.com/events/press-play-unplugged-live/",
+      "ticket_url": "https://www.prekindle.com/event/57858-press-play-unplugged-live-buffalo/tickets?sc=-2852527948912380081",
       "is_new": false,
       "sold_out": false
     },
@@ -2780,7 +2736,7 @@
       "artist": "CHVRCHES: Live 2027",
       "date": "2027-02-22",
       "time": null,
-      "ticket_url": "https://tixr.com/e/206947",
+      "ticket_url": "https://babevillebuffalo.com/events/chvrches-live-2027/",
       "is_new": false,
       "sold_out": false
     },
@@ -2945,7 +2901,7 @@
       "artist": "Yoke Lore – Kisses + Fists Tour",
       "date": "2027-03-04",
       "time": null,
-      "ticket_url": "https://electriccity.com/events/yoke-lore-kisses-fists-tour/",
+      "ticket_url": "https://www.prekindle.com/event/24189-yoke-lore-kisses-and-fists-tour-buffalo/tickets?sc=-2852527948922025489",
       "is_new": false,
       "sold_out": false
     },
@@ -3442,6 +3398,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://www.etix.com/ticket/p/45435415/an-evening-with-lotus-buffalo-town-ballroom-buffalony?partner_id=100",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "babeville-buf",
+      "venue_name": "Babeville (Asbury Hall)",
+      "region": "BUF",
+      "artist": "Knifeplay w/ The Infinity Ring",
+      "date": "2027-04-09",
+      "time": null,
+      "ticket_url": "https://tixr.com/e/217357",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -4079,17 +4046,6 @@
       "date": "2027-11-01",
       "time": "7:00 PM",
       "ticket_url": "https://lovincup.com/event/geeks-who-drink-trivia-night-new-starting-time-7pm/2027-11-01/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "three-heads-roc",
-      "venue_name": "Three Heads Brewing",
-      "region": "ROC",
-      "artist": "GR!PR",
-      "date": "2027-11-01",
-      "time": null,
-      "ticket_url": "https://threeheadsbrewing.com/events/",
       "is_new": false,
       "sold_out": false
     },
