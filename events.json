@@ -1,94 +1,6 @@
 {
-  "updated_at": "2026-12-08T17:12:40.480005",
+  "updated_at": "2026-12-09T20:16:48.381344",
   "events": [
-    {
-      "venue_id": "homer-center",
-      "venue_name": "Center for the Arts of Homer",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "CANCELED: Moon Bath: Returning The Light",
-      "date": "2026-12-08",
-      "time": "12:30 PM",
-      "ticket_url": "https://center4art.org/new-moon-sound-baths/",
-      "is_new": true,
-      "sold_out": false
-    },
-    {
-      "venue_id": "homer-center",
-      "venue_name": "Center for the Arts of Homer",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "CONCERT: Fred Tackett and Scott Sharrard of Little Feat",
-      "date": "2026-12-08",
-      "time": "8:00 PM",
-      "ticket_url": "https://www.tixr.com/groups/center4art/events/fred-tackett-scott-sharrard-from-little-feat--202751",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "electric-city-buf",
-      "venue_name": "Electric City",
-      "region": "BUF",
-      "artist": "Kyle Gordon",
-      "date": "2026-12-08",
-      "time": null,
-      "ticket_url": "https://www.prekindle.com/event/81329-kyle-gordon-buffalo/tickets?sc=-2852527948997469208",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "region": "ROC",
-      "artist": "Acoustic Session: Dallas Greene",
-      "date": "2026-12-08",
-      "time": "6:30 PM",
-      "ticket_url": "https://ironsmokedistillery.com/event/acoustic-session-dallas-greene/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "lovin-cup-roc",
-      "venue_name": "Lovin' Cup",
-      "region": "ROC",
-      "artist": "OPEN MIC NIGHT",
-      "date": "2026-12-08",
-      "time": "7:00 PM",
-      "ticket_url": "https://lovincup.com/event/open-mic-night-21/2026-12-08/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "record-archive-roc",
-      "venue_name": "Record Archive",
-      "region": "ROC",
-      "artist": "Metal Meltdown: Kryst",
-      "date": "2026-12-08",
-      "time": "5:00 PM",
-      "ticket_url": "https://recordarchive.com/events-calendar/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "three-heads-roc",
-      "venue_name": "Three Heads Brewing",
-      "region": "ROC",
-      "artist": "Puzzle Pint",
-      "date": "2026-12-08",
-      "time": null,
-      "ticket_url": "https://threeheadsbrewing.com/events/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "babeville-buf",
-      "venue_name": "Babeville (Asbury Hall)",
-      "region": "BUF",
-      "artist": "Hallwalls Holiday Market",
-      "date": "2026-12-09",
-      "time": null,
-      "ticket_url": "https://www.hallwalls.org/tickets/event6813.html",
-      "is_new": false,
-      "sold_out": false
-    },
     {
       "venue_id": "iron-works-buf",
       "venue_name": "Buffalo Iron Works",
@@ -134,6 +46,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "sportsmens-buf",
+      "venue_name": "Sportsmen's Tavern",
+      "region": "BUF",
+      "artist": "Caribbean Winter Break Too Yacht to Handle & Ignite",
+      "date": "2026-12-09",
+      "time": null,
+      "ticket_url": "https://sportsmensbuffalo.com/single/caribbean-winter-break-too-yacht-to-handle-ignite-sportsmens/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "three-heads-roc",
       "venue_name": "Three Heads Brewing",
       "region": "ROC",
@@ -153,17 +76,6 @@
       "time": "8:00 PM",
       "ticket_url": "https://www.etix.com/ticket/p/70472928/daily-breadvanishing-point-tour-buffalo-town-ballroom-buffalony?partner_id=100",
       "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "town-ballroom-buf",
-      "venue_name": "Town Ballroom",
-      "region": "BUF",
-      "artist": "PRE SALE STARTS 12/9",
-      "date": "2026-12-09",
-      "time": null,
-      "ticket_url": "https://townballroom.com/event/guster-2/town-ballroom/buffalo-new-york/",
-      "is_new": true,
       "sold_out": false
     },
     {
@@ -263,6 +175,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://www.rocentevents.com/event/trsh-with-adjust-the-sails-dear-maryanne-dear-cincinnati/montage-music-hall/rochester-new-york/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "region": "BUF",
+      "artist": "PRE SALE ENDS 12/10",
+      "date": "2026-12-10",
+      "time": null,
+      "ticket_url": "https://townballroom.com/event/guster-2/town-ballroom/buffalo-new-york/",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -406,6 +329,17 @@
       "time": null,
       "ticket_url": "https://www.facebook.com/events/1676876007489696",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "region": "BUF",
+      "artist": "ON SALE 12/11",
+      "date": "2026-12-11",
+      "time": null,
+      "ticket_url": "https://townballroom.com/event/i-love-rb-party-the-ultimate-rb-party-experience-2/town-ballroom/buffalo-new-york/",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -966,7 +900,7 @@
       "date": "2026-12-19",
       "time": "8:30 PM",
       "ticket_url": "https://ironsmokedistillery.com/event/state-line-3/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1212,6 +1146,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "sportsmens-buf",
+      "venue_name": "Sportsmen's Tavern",
+      "region": "BUF",
+      "artist": "The Outta Hand Band Holiday Jam",
+      "date": "2026-12-26",
+      "time": null,
+      "ticket_url": "https://sportsmensbuffalo.com/single/the-outta-hand-band-holiday-jam-the-cave/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "bug-jar-roc",
       "venue_name": "The Bug Jar",
       "region": "ROC",
@@ -1318,7 +1263,7 @@
       "date": "2026-12-30",
       "time": "7:30 PM",
       "ticket_url": "https://ironsmokedistillery.com/event/acoustic-session-marye-lobb/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1527,7 +1472,7 @@
       "date": "2027-01-03",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097613?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1674,17 +1619,6 @@
       "sold_out": false
     },
     {
-      "venue_id": "sportsmens-buf",
-      "venue_name": "Sportsmen's Tavern",
-      "region": "BUF",
-      "artist": "Albert Lee",
-      "date": "2027-01-09",
-      "time": null,
-      "ticket_url": "https://sportsmensbuffalo.com/single/albert-lee-sportsmens-2/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
       "venue_id": "bug-jar-roc",
       "venue_name": "The Bug Jar",
       "region": "ROC",
@@ -1725,7 +1659,7 @@
       "date": "2027-01-10",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15098003?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1934,7 +1868,7 @@
       "date": "2027-01-17",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097673?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1982,17 +1916,6 @@
       "sold_out": false
     },
     {
-      "venue_id": "sportsmens-buf",
-      "venue_name": "Sportsmen's Tavern",
-      "region": "BUF",
-      "artist": "Messer Chups! & Nicky Diamonds",
-      "date": "2027-01-19",
-      "time": null,
-      "ticket_url": "https://sportsmensbuffalo.com/single/messer-chups-nicky-diamonds-sportsmens/",
-      "is_new": true,
-      "sold_out": false
-    },
-    {
       "venue_id": "bug-jar-roc",
       "venue_name": "The Bug Jar",
       "region": "ROC",
@@ -2022,7 +1945,7 @@
       "date": "2027-01-21",
       "time": "8:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/the-grandstand-jockeys-plastic-funk-n-waffles-tickets/15059593?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2147,6 +2070,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "montage-roc",
+      "venue_name": "The Montage Music Hall",
+      "region": "ROC",
+      "artist": "Peter Ryan Band & Friends",
+      "date": "2027-01-23",
+      "time": "6:00 PM",
+      "ticket_url": "https://www.rocentevents.com/event/peter-ryan-band-friends/montage-music-hall/rochester-new-york/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "three-heads-roc",
       "venue_name": "Three Heads Brewing",
       "region": "ROC",
@@ -2176,7 +2110,7 @@
       "date": "2027-01-24",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097663?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2271,10 +2205,10 @@
       "venue_id": "funk-n-waffles-syr",
       "venue_name": "Funk 'n Waffles",
       "region": "SYR",
-      "artist": "STEPHEN BABCOCK w/s/g Foxrow Trio + Brian Thomas",
+      "artist": "STEPHEN BABCOCK w/s/g Foxrow + Brian Thomas",
       "date": "2027-01-29",
       "time": "8:00 PM",
-      "ticket_url": "https://www.ticketweb.com/event/stephen-babcock-wsg-foxrow-trio-funk-n-waffles-tickets/15095893?REFID=clientsitewp",
+      "ticket_url": "https://www.ticketweb.com/event/stephen-babcock-wsg-foxrow-funk-n-waffles-tickets/15095893?REFID=clientsitewp",
       "is_new": true,
       "sold_out": false
     },
@@ -2287,6 +2221,17 @@
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "iron-works-buf",
+      "venue_name": "Buffalo Iron Works",
+      "region": "BUF",
+      "artist": "DNGR Presents: PHEEL, KUHLIN, Mantis Sound, Coffey, Kimonofox, Karbn Matr",
+      "date": "2027-01-30",
+      "time": "8:00 PM",
+      "ticket_url": "https://buffaloironworks.com/event/dngr-presents-pheel-kuhlin-mantis-sound-coffey-kimonofox-karbn-matr/",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -2341,7 +2286,7 @@
       "date": "2027-01-31",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097873?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2417,7 +2362,7 @@
       "artist": "Biscits",
       "date": "2027-02-05",
       "time": null,
-      "ticket_url": "https://electriccity.com/events/biscits/",
+      "ticket_url": "https://www.prekindle.com/event/63445-biscits-buffalo/tickets?sc=-2852527948915164391",
       "is_new": false,
       "sold_out": false
     },
@@ -2451,7 +2396,7 @@
       "date": "2027-02-06",
       "time": "8:00 PM",
       "ticket_url": "https://buffaloironworks.com/event/photo-city-presents-bb-dang-appetite-for-voltage/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2506,7 +2451,7 @@
       "date": "2027-02-07",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15098103?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2638,7 +2583,7 @@
       "date": "2027-02-14",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097853?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2694,6 +2639,17 @@
       "time": "8:00 PM",
       "ticket_url": "https://www.rocentevents.com/event/heated-rivalry/montage-music-hall/rochester-new-york/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "babeville-buf",
+      "venue_name": "Babeville (Asbury Hall)",
+      "region": "BUF",
+      "artist": "An Evening with Tom Rush, Accompanied by Brendan Cleary",
+      "date": "2027-02-20",
+      "time": null,
+      "ticket_url": "https://tixr.com/e/217784",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -2803,7 +2759,7 @@
       "date": "2027-02-21",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097623?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2895,6 +2851,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "iron-works-buf",
+      "venue_name": "Buffalo Iron Works",
+      "region": "BUF",
+      "artist": "Weird Phishes",
+      "date": "2027-02-26",
+      "time": "8:00 PM",
+      "ticket_url": "https://buffaloironworks.com/event/weird-phishes-2/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "homer-center",
       "venue_name": "Center for the Arts of Homer",
       "region": "HOMER / FINGER LAKES",
@@ -2957,7 +2924,7 @@
       "date": "2027-02-28",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097653?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2990,7 +2957,7 @@
       "date": "2027-03-01",
       "time": "7:00 PM",
       "ticket_url": "https://townballroom.com/event/guster-2/town-ballroom/buffalo-new-york/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3049,6 +3016,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "region": "BUF",
+      "artist": "I Love R&B Party: The Ultimate R&B Party Experience",
+      "date": "2027-03-06",
+      "time": "8:00 PM",
+      "ticket_url": "https://townballroom.com/event/i-love-rb-party-the-ultimate-rb-party-experience-2/town-ballroom/buffalo-new-york/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "babeville-buf",
       "venue_name": "Babeville (Asbury Hall)",
       "region": "BUF",
@@ -3078,6 +3056,17 @@
       "date": "2027-03-07",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097683?REFID=clientsitewp",
+      "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "montage-roc",
+      "venue_name": "The Montage Music Hall",
+      "region": "ROC",
+      "artist": "GOLDEN: A K-Pop Kids Party!",
+      "date": "2027-03-07",
+      "time": "11:30 AM",
+      "ticket_url": "https://www.rocentevents.com/event/golden-a-k-pop-kids-party/montage-music-hall/rochester-new-york/",
       "is_new": true,
       "sold_out": false
     },
@@ -3144,7 +3133,7 @@
       "date": "2027-03-10",
       "time": "8:00 PM",
       "ticket_url": "https://buffaloironworks.com/event/haggis-x-1-2/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3199,7 +3188,7 @@
       "date": "2027-03-14",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097973?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3298,7 +3287,7 @@
       "date": "2027-03-21",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097743?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3419,7 +3408,7 @@
       "date": "2027-03-27",
       "time": "6:30 PM",
       "ticket_url": "https://www.etix.com/ticket/p/59547582/ninth-key-buffalo-town-ballroom-buffalony?partner_id=100",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3430,7 +3419,7 @@
       "date": "2027-03-28",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097753?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3518,7 +3507,7 @@
       "date": "2027-04-04",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097633?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3661,7 +3650,7 @@
       "date": "2027-04-11",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15098043?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3760,7 +3749,7 @@
       "date": "2027-04-18",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097823?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3793,7 +3782,7 @@
       "date": "2027-04-25",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097693?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3830,6 +3819,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "electric-city-buf",
+      "venue_name": "Electric City",
+      "region": "BUF",
+      "artist": "INFEKT: Port Zero Tour 2027",
+      "date": "2027-04-30",
+      "time": null,
+      "ticket_url": "https://electriccity.com/events/infekt-port-zero-tour-2027/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "funk-n-waffles-syr",
       "venue_name": "Funk 'n Waffles",
       "region": "SYR",
@@ -3837,7 +3837,7 @@
       "date": "2027-05-02",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097703?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3859,7 +3859,7 @@
       "date": "2027-05-06",
       "time": null,
       "ticket_url": "https://tixr.com/e/217367",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3870,7 +3870,7 @@
       "date": "2027-05-07",
       "time": "8:00 PM",
       "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/lyle-lovett-and-his-small-large-band-217227",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3892,7 +3892,7 @@
       "date": "2027-05-09",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097883?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3947,7 +3947,7 @@
       "date": "2027-05-16",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097713?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3991,7 +3991,7 @@
       "date": "2027-05-23",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15098033?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -4013,7 +4013,7 @@
       "date": "2027-05-30",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15098063?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -4057,7 +4057,7 @@
       "date": "2027-06-06",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097903?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -4079,7 +4079,7 @@
       "date": "2027-06-13",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097723?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -4112,7 +4112,7 @@
       "date": "2027-06-20",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097953?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -4134,7 +4134,7 @@
       "date": "2027-06-27",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097733?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -4156,7 +4156,7 @@
       "date": "2027-07-04",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097993?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -4189,7 +4189,7 @@
       "date": "2027-07-11",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097793?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -4233,7 +4233,7 @@
       "date": "2027-07-18",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097813?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -4255,7 +4255,7 @@
       "date": "2027-07-25",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15098083?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -4288,7 +4288,7 @@
       "date": "2027-08-01",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15098113?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -4310,7 +4310,7 @@
       "date": "2027-08-08",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097783?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -4332,7 +4332,7 @@
       "date": "2027-08-15",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097923?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -4354,7 +4354,7 @@
       "date": "2027-08-22",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15098013?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -4376,7 +4376,7 @@
       "date": "2027-08-29",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097833?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -4398,7 +4398,7 @@
       "date": "2027-09-05",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097983?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -4420,7 +4420,7 @@
       "date": "2027-09-12",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097763?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -4442,7 +4442,7 @@
       "date": "2027-09-19",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097843?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -4464,7 +4464,7 @@
       "date": "2027-09-26",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097803?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -4486,7 +4486,7 @@
       "date": "2027-10-03",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15098093?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -4508,7 +4508,7 @@
       "date": "2027-10-10",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097643?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -4530,7 +4530,7 @@
       "date": "2027-10-17",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097773?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -4552,7 +4552,7 @@
       "date": "2027-10-24",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097943?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -4574,7 +4574,7 @@
       "date": "2027-10-31",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097913?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -4596,7 +4596,7 @@
       "date": "2027-11-07",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097963?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -4618,7 +4618,7 @@
       "date": "2027-11-14",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15098023?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -4640,7 +4640,7 @@
       "date": "2027-11-21",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15098123?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -4662,7 +4662,7 @@
       "date": "2027-11-28",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097863?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -4684,7 +4684,7 @@
       "date": "2027-12-05",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15098073?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -4706,7 +4706,7 @@
       "date": "2027-12-12",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097933?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -4728,7 +4728,7 @@
       "date": "2027-12-19",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097893?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -4750,7 +4750,7 @@
       "date": "2027-12-26",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15098053?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
