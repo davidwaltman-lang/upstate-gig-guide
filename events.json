@@ -1,138 +1,6 @@
 {
-  "updated_at": "2026-12-11T22:57:14.298602",
+  "updated_at": "2026-12-12T21:34:32.917879",
   "events": [
-    {
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "region": "BUF",
-      "artist": "Letter to Elise w/ TJ Zindle & The Sure Things and Adelaide",
-      "date": "2026-12-11",
-      "time": "7:00 PM",
-      "ticket_url": "https://buffaloironworks.com/event/letter-to-elise-w-tj-zindle-the-sure-things-and-adelaide/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "homer-center",
-      "venue_name": "Center for the Arts of Homer",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "CONCERT: Lez Zeppelin: The Song Remains The Same - 50th Anniversary Celebration",
-      "date": "2026-12-11",
-      "time": "8:00 PM",
-      "ticket_url": "https://www.tixr.com/groups/center4art/events/lez-zeppelin-the-song-remains-the-same-50th-anniversary-celebration-195284",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "region": "SYR",
-      "artist": "THE NASTY FLYERS • A TRIBUTE TO PHISH",
-      "date": "2026-12-11",
-      "time": "8:00 PM",
-      "ticket_url": "https://www.ticketweb.com/event/the-nasty-flyers-a-funk-n-waffles-tickets/14370644?REFID=clientsitewp",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "region": "ROC",
-      "artist": "Dial Up",
-      "date": "2026-12-11",
-      "time": "8:30 PM",
-      "ticket_url": "https://ironsmokedistillery.com/event/dial-upp/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "lovin-cup-roc",
-      "venue_name": "Lovin' Cup",
-      "region": "ROC",
-      "artist": "An Evening with Chris Beard",
-      "date": "2026-12-11",
-      "time": "7:30 PM",
-      "ticket_url": "https://lovincup.com/event/an-evening-with-chris-beard/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "record-archive-roc",
-      "venue_name": "Record Archive",
-      "region": "ROC",
-      "artist": "Nate Coffey",
-      "date": "2026-12-11",
-      "time": "5:00 PM",
-      "ticket_url": "https://recordarchive.com/events-calendar/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "sportsmens-buf",
-      "venue_name": "Sportsmen's Tavern",
-      "region": "BUF",
-      "artist": "Old Time Rock n Roll Tribute to The Music of Bob Seger",
-      "date": "2026-12-11",
-      "time": null,
-      "ticket_url": "https://sportsmensbuffalo.com/single/old-time-rock-n-roll-tribute-to-the-music-of-bob-seger-the-cave/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "sportsmens-buf",
-      "venue_name": "Sportsmen's Tavern",
-      "region": "BUF",
-      "artist": "Sue Foley/ GA-20 Together for the Holidays",
-      "date": "2026-12-11",
-      "time": null,
-      "ticket_url": "https://sportsmensbuffalo.com/single/sue-foley-ga-20-together-for-the-holidays-sportsmens/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "bug-jar-roc",
-      "venue_name": "The Bug Jar",
-      "region": "ROC",
-      "artist": "TWO NIGHTS of CARPOOL",
-      "date": "2026-12-11",
-      "time": null,
-      "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "montage-roc",
-      "venue_name": "The Montage Music Hall",
-      "region": "ROC",
-      "artist": "HOLIDAY HAVOK",
-      "date": "2026-12-11",
-      "time": "6:00 PM",
-      "ticket_url": "https://www.rocentevents.com/event/holiday-havok-2/montage-music-hall/rochester-new-york/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "three-heads-roc",
-      "venue_name": "Three Heads Brewing",
-      "region": "ROC",
-      "artist": "Farmhouse Welcome: Americana Tribute to Phish",
-      "date": "2026-12-11",
-      "time": null,
-      "ticket_url": "https://www.facebook.com/events/1676876007489696",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "town-ballroom-buf",
-      "venue_name": "Town Ballroom",
-      "region": "BUF",
-      "artist": "Willie Nile and His Band",
-      "date": "2026-12-11",
-      "time": "7:00 PM",
-      "ticket_url": "https://www.etix.com/ticket/p/48688520/willie-nile-and-his-band-buffalo-town-ballroom-buffalony?partner_id=100",
-      "is_new": false,
-      "sold_out": false
-    },
     {
       "venue_id": "anthology-roc",
       "venue_name": "Anthology",
@@ -229,17 +97,6 @@
       "date": "2026-12-12",
       "time": null,
       "ticket_url": "https://sportsmensbuffalo.com/single/silent-legacy-the-music-of-melissa-etheridge-the-cave/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "state-theatre-ithaca",
-      "venue_name": "State Theatre of Ithaca",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "Ithaca Ballet Presents: The Nutcracker (Saturday 3:00)",
-      "date": "2026-12-12",
-      "time": "3:00 PM",
-      "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/ithaca-ballet-presents-the-nutcracker-saturday-3-00--210652",
       "is_new": false,
       "sold_out": false
     },
@@ -493,7 +350,7 @@
       "date": "2026-12-17",
       "time": "7:00 PM",
       "ticket_url": "https://fb.me/e/36SMWB6A5",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -516,6 +373,17 @@
       "time": "6:00 PM",
       "ticket_url": "https://recordarchive.com/events-calendar/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "sportsmens-buf",
+      "venue_name": "Sportsmen's Tavern",
+      "region": "BUF",
+      "artist": "SAMF Holiday Party 2026 w/ John Lombardo, Mary Ramsey, & Joe Rozler wsg. Elena Izquierdo & The Weissmans",
+      "date": "2026-12-17",
+      "time": null,
+      "ticket_url": "https://sportsmensbuffalo.com/single/samf-holiday-party-2026-w-john-lombardo-mary-ramsey-joe-rozler-wsg-elena-izquierdo-the-weissmans-the-cave/",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -691,7 +559,7 @@
       "date": "2026-12-19",
       "time": "3:30 PM",
       "ticket_url": "https://ironsmokedistillery.com/event/acoustic-session-ethos-2/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -900,7 +768,7 @@
       "date": "2026-12-22",
       "time": "6:30 PM",
       "ticket_url": "https://ironsmokedistillery.com/event/acoustic-session-dave-turner/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -944,7 +812,7 @@
       "date": "2026-12-23",
       "time": "7:30 PM",
       "ticket_url": "https://ironsmokedistillery.com/event/belly-dancing-5/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -955,7 +823,7 @@
       "date": "2026-12-23",
       "time": null,
       "ticket_url": "https://threeheadsbrewing.com/events/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -966,7 +834,7 @@
       "date": "2026-12-24",
       "time": "1:30 PM",
       "ticket_url": "https://ironsmokedistillery.com/event/christmas-eve-acoustic-session-gary-rose/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -999,7 +867,7 @@
       "date": "2026-12-26",
       "time": "3:30 PM",
       "ticket_url": "https://ironsmokedistillery.com/event/north-of-forty/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1065,7 +933,7 @@
       "date": "2026-12-27",
       "time": null,
       "ticket_url": "https://tixr.com/e/218452",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1098,7 +966,7 @@
       "date": "2026-12-27",
       "time": "2:00 PM",
       "ticket_url": "https://ironsmokedistillery.com/event/cousins-maine-lobster-at-iron-smoke-distillery/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1135,6 +1003,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "record-archive-roc",
+      "venue_name": "Record Archive",
+      "region": "ROC",
+      "artist": "The Sound Committee",
+      "date": "2026-12-28",
+      "time": "4:00 PM",
+      "ticket_url": "https://recordarchive.com/events-calendar/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "iron-smoke-roc",
       "venue_name": "Iron Smoke Distillery",
       "region": "ROC",
@@ -1142,7 +1021,7 @@
       "date": "2026-12-29",
       "time": "6:30 PM",
       "ticket_url": "https://ironsmokedistillery.com/event/acoustic-adam-henne/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1432,6 +1311,28 @@
       "sold_out": false
     },
     {
+      "venue_id": "record-archive-roc",
+      "venue_name": "Record Archive",
+      "region": "ROC",
+      "artist": "Fornieri Brothers",
+      "date": "2027-01-06",
+      "time": "6:00 PM",
+      "ticket_url": "https://recordarchive.com/events-calendar/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "JAMORA w/s/g Jake Lozo Band",
+      "date": "2027-01-07",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/jamora-wsg-jake-lozo-band-funk-n-waffles-tickets/15110753?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "three-heads-roc",
       "venue_name": "Three Heads Brewing",
       "region": "ROC",
@@ -1473,6 +1374,17 @@
       "time": "8:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/the-faux-paws-funk-n-waffles-tickets/15059583?REFID=clientsitewp",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "sportsmens-buf",
+      "venue_name": "Sportsmen's Tavern",
+      "region": "BUF",
+      "artist": "Ten Cent Howl & Country Honk",
+      "date": "2027-01-08",
+      "time": null,
+      "ticket_url": "https://sportsmensbuffalo.com/single/ten-cent-howl-country-honk-sportsmens/",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -1616,6 +1528,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/albert-lee-wsg-the-cryers-funk-n-waffles-tickets/14409134?REFID=clientsitewp",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "record-archive-roc",
+      "venue_name": "Record Archive",
+      "region": "ROC",
+      "artist": "Gates of Paradox",
+      "date": "2027-01-12",
+      "time": "5:00 PM",
+      "ticket_url": "https://recordarchive.com/events-calendar/",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -2132,7 +2055,7 @@
       "date": "2027-01-29",
       "time": "8:00 PM",
       "ticket_url": "https://www.prekindle.com/event/78453-queens-of-hip-hop-buffalo/tickets?sc=-2852527948904231719",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2726,7 +2649,7 @@
       "date": "2027-02-21",
       "time": "8:00 PM",
       "ticket_url": "https://buffaloironworks.com/event/twenty6-productions-presents-saxsquatch-at-town-ballroom-night-2/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2891,7 +2814,7 @@
       "date": "2027-02-27",
       "time": null,
       "ticket_url": "https://electriccity.com/events/southern-soul-in-the-city/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2913,7 +2836,7 @@
       "date": "2027-02-27",
       "time": "7:00 PM",
       "ticket_url": "https://www.etix.com/ticket/p/70693331/the-smiths-etcdisintegration-the-killing-moon-buffalo-town-ballroom-buffalony?partner_id=100",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3276,7 +3199,7 @@
       "date": "2027-03-19",
       "time": "8:00 PM",
       "ticket_url": "https://buffaloironworks.com/event/doom-gong/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3837,7 +3760,7 @@
       "date": "2027-04-27",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -4079,7 +4002,7 @@
       "date": "2027-06-03",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
