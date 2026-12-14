@@ -1,149 +1,6 @@
 {
-  "updated_at": "2026-12-12T21:34:32.917879",
+  "updated_at": "2026-12-13T21:20:09.233270",
   "events": [
-    {
-      "venue_id": "anthology-roc",
-      "venue_name": "Anthology",
-      "region": "ROC",
-      "artist": "11th Annual Kringle Krawl For A Cause",
-      "date": "2026-12-12",
-      "time": "12:30 PM",
-      "ticket_url": "https://www.anthologylive.com/shows/11th-annual-kringle-krawl-for-a-cause-12-dec",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "babeville-buf",
-      "venue_name": "Babeville (Asbury Hall)",
-      "region": "BUF",
-      "artist": "Musicians of Buffalo: Christmas Rocks Concert",
-      "date": "2026-12-12",
-      "time": null,
-      "ticket_url": "https://tixr.com/e/208179",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "region": "BUF",
-      "artist": "Project X-Mas",
-      "date": "2026-12-12",
-      "time": "7:00 PM",
-      "ticket_url": "https://buffaloironworks.com/event/project-x-mas/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "homer-center",
-      "venue_name": "Center for the Arts of Homer",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "The 7th Annual Village Jingle - Presented by Jo March",
-      "date": "2026-12-12",
-      "time": "7:30 PM",
-      "ticket_url": "https://tixr.com/e/214823",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "region": "SYR",
-      "artist": "DEAD MAN'S WALTZ - Triple Tribute To The Dead, Allmans & The Band",
-      "date": "2026-12-12",
-      "time": "8:00 PM",
-      "ticket_url": "https://www.ticketweb.com/event/dead-mans-waltz-funk-n-waffles-tickets/14327904?REFID=clientsitewp",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "region": "ROC",
-      "artist": "BB DANG",
-      "date": "2026-12-12",
-      "time": "8:30 PM",
-      "ticket_url": "https://ironsmokedistillery.com/event/bb-dang-3/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "region": "ROC",
-      "artist": "Santacon at the Cannery",
-      "date": "2026-12-12",
-      "time": "12:00 PM",
-      "ticket_url": "https://www.eventbrite.com/e/santacon-at-the-cannery-tickets-2004817760891",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "lovin-cup-roc",
-      "venue_name": "Lovin' Cup",
-      "region": "ROC",
-      "artist": "The Sound Committee – Holiday Show!",
-      "date": "2026-12-12",
-      "time": "7:00 PM",
-      "ticket_url": "https://lovincup.com/event/the-sound-committee-holiday-show/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "sportsmens-buf",
-      "venue_name": "Sportsmen's Tavern",
-      "region": "BUF",
-      "artist": "Silent Legacy The Music of Melissa Etheridge",
-      "date": "2026-12-12",
-      "time": null,
-      "ticket_url": "https://sportsmensbuffalo.com/single/silent-legacy-the-music-of-melissa-etheridge-the-cave/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "bug-jar-roc",
-      "venue_name": "The Bug Jar",
-      "region": "ROC",
-      "artist": "2pm Desekrator / Anthropic / Saints & Winos / LineSixInsaneMode",
-      "date": "2026-12-12",
-      "time": null,
-      "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "montage-roc",
-      "venue_name": "The Montage Music Hall",
-      "region": "ROC",
-      "artist": "NU METAL MADNESS",
-      "date": "2026-12-12",
-      "time": "6:00 PM",
-      "ticket_url": "https://www.rocentevents.com/event/nu-metal-madness/montage-music-hall/rochester-new-york/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "three-heads-roc",
-      "venue_name": "Three Heads Brewing",
-      "region": "ROC",
-      "artist": "The Nasty Flyers",
-      "date": "2026-12-12",
-      "time": null,
-      "ticket_url": "https://www.facebook.com/events/3654348338061019",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "town-ballroom-buf",
-      "venue_name": "Town Ballroom",
-      "region": "BUF",
-      "artist": "Strummerville 25: A Tribute to Joe Strummer and The Clash",
-      "date": "2026-12-12",
-      "time": "6:30 PM",
-      "ticket_url": "https://www.etix.com/ticket/p/52169813/strummerville-25a-tribute-to-joe-strummer-and-the-clash-buffalo-town-ballroom-buffalony?partner_id=100",
-      "is_new": false,
-      "sold_out": false
-    },
     {
       "venue_id": "iron-works-buf",
       "venue_name": "Buffalo Iron Works",
@@ -207,17 +64,6 @@
       "date": "2026-12-13",
       "time": null,
       "ticket_url": "https://lovincup.com/event/closed-on-sunday/2026-12-13/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "state-theatre-ithaca",
-      "venue_name": "State Theatre of Ithaca",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "Ithaca Ballet Presents: The Nutcracker (Sunday 3:00)",
-      "date": "2026-12-13",
-      "time": "3:00 PM",
-      "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/ithaca-ballet-presents-the-nutcracker-sunday-3-00--210653",
       "is_new": false,
       "sold_out": false
     },
@@ -383,7 +229,7 @@
       "date": "2026-12-17",
       "time": null,
       "ticket_url": "https://sportsmensbuffalo.com/single/samf-holiday-party-2026-w-john-lombardo-mary-ramsey-joe-rozler-wsg-elena-izquierdo-the-weissmans-the-cave/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1010,7 +856,7 @@
       "date": "2026-12-28",
       "time": "4:00 PM",
       "ticket_url": "https://recordarchive.com/events-calendar/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1289,6 +1135,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "iron-smoke-roc",
+      "venue_name": "Iron Smoke Distillery",
+      "region": "ROC",
+      "artist": "Monthly Smartphone Music Trivia",
+      "date": "2027-01-05",
+      "time": "7:00 PM",
+      "ticket_url": "https://ironsmokedistillery.com/event/monthly-smartphone-music-trivia-3/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "homer-center",
       "venue_name": "Center for the Arts of Homer",
       "region": "HOMER / FINGER LAKES",
@@ -1311,6 +1168,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "iron-smoke-roc",
+      "venue_name": "Iron Smoke Distillery",
+      "region": "ROC",
+      "artist": "Live Band Karaoke – Sing with a live Rockstar Band!",
+      "date": "2027-01-06",
+      "time": "7:30 PM",
+      "ticket_url": "https://ironsmokedistillery.com/event/live-band-karaoke-sing-with-a-live-rockstar-band-5/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "record-archive-roc",
       "venue_name": "Record Archive",
       "region": "ROC",
@@ -1318,7 +1186,7 @@
       "date": "2027-01-06",
       "time": "6:00 PM",
       "ticket_url": "https://recordarchive.com/events-calendar/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1329,7 +1197,7 @@
       "date": "2027-01-07",
       "time": "8:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/jamora-wsg-jake-lozo-band-funk-n-waffles-tickets/15110753?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1384,7 +1252,7 @@
       "date": "2027-01-08",
       "time": null,
       "ticket_url": "https://sportsmensbuffalo.com/single/ten-cent-howl-country-honk-sportsmens/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1538,7 +1406,7 @@
       "date": "2027-01-12",
       "time": "5:00 PM",
       "ticket_url": "https://recordarchive.com/events-calendar/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2543,6 +2411,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "sportsmens-buf",
+      "venue_name": "Sportsmen's Tavern",
+      "region": "BUF",
+      "artist": "Lydia Loveless",
+      "date": "2027-02-19",
+      "time": null,
+      "ticket_url": "https://sportsmensbuffalo.com/single/lydia-loveless-the-cave/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "montage-roc",
       "venue_name": "The Montage Music Hall",
       "region": "ROC",
@@ -2692,7 +2571,7 @@
       "artist": "CHVRCHES: Live 2027 !",
       "date": "2027-02-22",
       "time": null,
-      "ticket_url": "https://tixr.com/e/206947",
+      "ticket_url": "https://babevillebuffalo.com/events/chvrches-live-2027/",
       "is_new": false,
       "sold_out": true
     },
@@ -3797,6 +3676,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "montage-roc",
+      "venue_name": "The Montage Music Hall",
+      "region": "ROC",
+      "artist": "JAY WEBB",
+      "date": "2027-05-01",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.rocentevents.com/event/jay-webb/montage-music-hall/rochester-new-york/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "funk-n-waffles-syr",
       "venue_name": "Funk 'n Waffles",
       "region": "SYR",
@@ -4751,6 +4641,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://lovincup.com/event/geeks-who-drink-trivia-night-new-starting-time-7pm/2028-01-10/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "lovin-cup-roc",
+      "venue_name": "Lovin' Cup",
+      "region": "ROC",
+      "artist": "“GEEKS WHO DRINK” TRIVIA NIGHT",
+      "date": "2028-01-17",
+      "time": "7:00 PM",
+      "ticket_url": "https://lovincup.com/event/geeks-who-drink-trivia-night-new-starting-time-7pm/2028-01-17/",
+      "is_new": true,
       "sold_out": false
     }
   ]
