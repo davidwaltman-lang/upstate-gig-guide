@@ -1,94 +1,6 @@
 {
-  "updated_at": "2026-12-13T21:20:09.233270",
+  "updated_at": "2026-12-15T03:17:15.029683",
   "events": [
-    {
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "region": "BUF",
-      "artist": "Give Her a Fighting Chance Benefit – Help Mary John Fight Wilson’s Disease",
-      "date": "2026-12-13",
-      "time": "12:00 PM",
-      "ticket_url": "https://buffaloironworks.com/event/give-her-a-fighting-chance-benefit-help-mary-john-fight-wilsons-disease/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "homer-center",
-      "venue_name": "Center for the Arts of Homer",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "CONCERT: Mary Fahl - Wintersongs - Full Band Holiday Show!",
-      "date": "2026-12-13",
-      "time": "8:00 PM",
-      "ticket_url": "https://www.tixr.com/groups/center4art/events/mary-fahl-wintersongs-full-band-holiday-show--202612",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "region": "SYR",
-      "artist": "Jazz Jam",
-      "date": "2026-12-13",
-      "time": "3:00 PM",
-      "ticket_url": "https://www.ticketweb.com/event/jazz-jam-funk-n-waffles-tickets/14700473?REFID=clientsitewp",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "region": "SYR",
-      "artist": "POSSESSED BY PAUL JAMES + COLEMAN WILLIAMS",
-      "date": "2026-12-13",
-      "time": "7:00 PM",
-      "ticket_url": "https://www.ticketweb.com/event/possessed-by-paul-james-funk-n-waffles-tickets/14327894?REFID=clientsitewp",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "region": "ROC",
-      "artist": "Acoustic Sunset Sessions: Griffin Wiegel",
-      "date": "2026-12-13",
-      "time": "3:30 PM",
-      "ticket_url": "https://ironsmokedistillery.com/event/acoustic-session-griffin-wiegell/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "lovin-cup-roc",
-      "venue_name": "Lovin' Cup",
-      "region": "ROC",
-      "artist": "CLOSED ON SUNDAY",
-      "date": "2026-12-13",
-      "time": null,
-      "ticket_url": "https://lovincup.com/event/closed-on-sunday/2026-12-13/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "region": "SYR",
-      "artist": "'DEAD NIGHT w/ Half Past Dead",
-      "date": "2026-12-14",
-      "time": "7:30 PM",
-      "ticket_url": "https://www.ticketweb.com/event/dead-night-w-half-past-funk-n-waffles-tickets/14409034?REFID=clientsitewp",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "lovin-cup-roc",
-      "venue_name": "Lovin' Cup",
-      "region": "ROC",
-      "artist": "“GEEKS WHO DRINK” TRIVIA NIGHT",
-      "date": "2026-12-14",
-      "time": "7:00 PM",
-      "ticket_url": "https://lovincup.com/event/geeks-who-drink-trivia-night-new-starting-time-7pm/2026-12-14/",
-      "is_new": false,
-      "sold_out": false
-    },
     {
       "venue_id": "homer-center",
       "venue_name": "Center for the Arts of Homer",
@@ -456,11 +368,11 @@
       "venue_id": "bug-jar-roc",
       "venue_name": "The Bug Jar",
       "region": "ROC",
-      "artist": "Exeter w/ TBA",
+      "artist": "PHYSICAL MEDIA NIGHT: iPod Edition (DJ SET) 8pm - 10pm: NO COVER -- JOYWAVE AFTERPARTY 10PM - LATE, $10 (21+ ALL NIGHT)",
       "date": "2026-12-19",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": false,
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -1142,7 +1054,7 @@
       "date": "2027-01-05",
       "time": "7:00 PM",
       "ticket_url": "https://ironsmokedistillery.com/event/monthly-smartphone-music-trivia-3/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1175,7 +1087,7 @@
       "date": "2027-01-06",
       "time": "7:30 PM",
       "ticket_url": "https://ironsmokedistillery.com/event/live-band-karaoke-sing-with-a-live-rockstar-band-5/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1237,11 +1149,11 @@
       "venue_id": "funk-n-waffles-syr",
       "venue_name": "Funk 'n Waffles",
       "region": "SYR",
-      "artist": "THE FAUX PAWS",
+      "artist": "THE FAUX PAWS w/s/g Jessica Brown",
       "date": "2027-01-08",
       "time": "8:00 PM",
-      "ticket_url": "https://www.ticketweb.com/event/the-faux-paws-funk-n-waffles-tickets/15059583?REFID=clientsitewp",
-      "is_new": false,
+      "ticket_url": "https://www.ticketweb.com/event/the-faux-paws-wsg-jessica-funk-n-waffles-tickets/15059583?REFID=clientsitewp",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -1297,6 +1209,17 @@
       "time": "8:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/the-war-lovers-the-funk-n-waffles-tickets/15073723?REFID=clientsitewp",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "iron-smoke-roc",
+      "venue_name": "Iron Smoke Distillery",
+      "region": "ROC",
+      "artist": "TRYST",
+      "date": "2027-01-09",
+      "time": "8:30 PM",
+      "ticket_url": "https://ironsmokedistillery.com/event/tryst-3-3/",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -1894,6 +1817,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "anthology-roc",
+      "venue_name": "Anthology",
+      "region": "ROC",
+      "artist": "2010s Rave: Rochester",
+      "date": "2027-01-29",
+      "time": "9:00 PM",
+      "ticket_url": "https://www.anthologylive.com/shows/2010s-rave-rochester-29-jan",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "babeville-buf",
       "venue_name": "Babeville (Asbury Hall)",
       "region": "BUF",
@@ -2175,7 +2109,7 @@
       "artist": "DJ Meredith marks YOU.CAN.DANCE Tour",
       "date": "2027-02-06",
       "time": null,
-      "ticket_url": "https://electriccity.com/events/dj-meredith-marks-you-can-dance-tour/",
+      "ticket_url": "https://www.prekindle.com/event/89246-meredith-marks-buffalo/tickets?sc=-2852527948911516563",
       "is_new": false,
       "sold_out": false
     },
@@ -2265,6 +2199,17 @@
       "time": "8:00 PM",
       "ticket_url": "https://www.tixr.com/groups/center4art/events/lucinda-williams-and-her-band-213487",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "EMAN & THE FUNK SERVICE ft. Chris \"Hollywood\" English & Friends",
+      "date": "2027-02-11",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/eman-the-funk-service-funk-n-waffles-tickets/15112403?REFID=clientsitewp",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -2418,29 +2363,29 @@
       "date": "2027-02-19",
       "time": null,
       "ticket_url": "https://sportsmensbuffalo.com/single/lydia-loveless-the-cave/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
       "venue_id": "montage-roc",
       "venue_name": "The Montage Music Hall",
       "region": "ROC",
-      "artist": "HEATED RIVALRY",
+      "artist": "HEATED DANCE PARTY-The Ultimate Rivalry Night",
       "date": "2027-02-19",
       "time": "8:00 PM",
-      "ticket_url": "https://www.rocentevents.com/event/heated-rivalry/montage-music-hall/rochester-new-york/",
-      "is_new": false,
+      "ticket_url": "https://www.rocentevents.com/event/heated-dance-party-the-ultimate-rivalry-night/montage-music-hall/rochester-new-york/",
+      "is_new": true,
       "sold_out": false
     },
     {
       "venue_id": "babeville-buf",
       "venue_name": "Babeville (Asbury Hall)",
       "region": "BUF",
-      "artist": "An Evening with Tom Rush, Accompanied by Brendan Cleary",
+      "artist": "An Evening w. Tom Rush Accompanied by Brendan Cleary",
       "date": "2027-02-20",
       "time": null,
       "ticket_url": "https://babevillebuffalo.com/events/an-evening-with-tom-rush-accompanied-by-brendan-cleary/",
-      "is_new": false,
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -3533,6 +3478,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "iron-works-buf",
+      "venue_name": "Buffalo Iron Works",
+      "region": "BUF",
+      "artist": "The Hip Experience",
+      "date": "2027-04-16",
+      "time": "8:00 PM",
+      "ticket_url": "https://buffaloironworks.com/event/the-hip-experience-8/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "electric-city-buf",
       "venue_name": "Electric City",
       "region": "BUF",
@@ -3671,7 +3627,7 @@
       "artist": "INFEKT: Port Zero Tour 2027",
       "date": "2027-04-30",
       "time": null,
-      "ticket_url": "https://www.prekindle.com/checkout/id/-2852527948907994308",
+      "ticket_url": "https://electriccity.com/events/infekt-port-zero-tour-2027/",
       "is_new": false,
       "sold_out": false
     },
@@ -3683,7 +3639,7 @@
       "date": "2027-05-01",
       "time": "7:00 PM",
       "ticket_url": "https://www.rocentevents.com/event/jay-webb/montage-music-hall/rochester-new-york/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -4651,7 +4607,7 @@
       "date": "2028-01-17",
       "time": "7:00 PM",
       "ticket_url": "https://lovincup.com/event/geeks-who-drink-trivia-night-new-starting-time-7pm/2028-01-17/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     }
   ]
