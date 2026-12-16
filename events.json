@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T03:17:15.029683",
+  "updated_at": "2026-12-15T23:56:04.869297",
   "events": [
     {
       "venue_id": "homer-center",
@@ -153,6 +153,28 @@
       "time": "7:30 PM",
       "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/gillian-welch-david-rawlings-play-grateful-dead-acoustic-reckoning-206643",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "region": "BUF",
+      "artist": "PRE SALE ENDS 12/17",
+      "date": "2026-12-17",
+      "time": null,
+      "ticket_url": "https://townballroom.com/event/august-burns-red-season-of-surrender-tour/town-ballroom/buffalo-new-york/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "region": "BUF",
+      "artist": "PRE SALE STARTS 12/17",
+      "date": "2026-12-17",
+      "time": null,
+      "ticket_url": "https://townballroom.com/event/ravenscoon-sanctuary-tour/town-ballroom/buffalo-new-york/",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -372,7 +394,7 @@
       "date": "2026-12-19",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -511,11 +533,11 @@
       "venue_id": "bug-jar-roc",
       "venue_name": "The Bug Jar",
       "region": "ROC",
-      "artist": "BUG JAR UNPLUGGED ft. Ignatius Mariano / Ali Lou / Delaney West /",
+      "artist": "BUG JAR UNPLUGGED ft. Ignatius Marino / Ali Lou / Delaney West /",
       "date": "2026-12-21",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": false,
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -757,17 +779,6 @@
       "date": "2026-12-28",
       "time": "7:00 PM",
       "ticket_url": "https://lovincup.com/event/geeks-who-drink-trivia-night-new-starting-time-7pm/2026-12-28/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "record-archive-roc",
-      "venue_name": "Record Archive",
-      "region": "ROC",
-      "artist": "The Sound Committee",
-      "date": "2026-12-28",
-      "time": "4:00 PM",
-      "ticket_url": "https://recordarchive.com/events-calendar/",
       "is_new": false,
       "sold_out": false
     },
@@ -1058,6 +1069,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "babeville-buf",
+      "venue_name": "Babeville (Asbury Hall)",
+      "region": "BUF",
+      "artist": "The Mid-Week Vibe part L",
+      "date": "2027-01-06",
+      "time": null,
+      "ticket_url": "https://tixr.com/e/219052",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "homer-center",
       "venue_name": "Center for the Arts of Homer",
       "region": "HOMER / FINGER LAKES",
@@ -1087,17 +1109,6 @@
       "date": "2027-01-06",
       "time": "7:30 PM",
       "ticket_url": "https://ironsmokedistillery.com/event/live-band-karaoke-sing-with-a-live-rockstar-band-5/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "record-archive-roc",
-      "venue_name": "Record Archive",
-      "region": "ROC",
-      "artist": "Fornieri Brothers",
-      "date": "2027-01-06",
-      "time": "6:00 PM",
-      "ticket_url": "https://recordarchive.com/events-calendar/",
       "is_new": false,
       "sold_out": false
     },
@@ -1153,7 +1164,7 @@
       "date": "2027-01-08",
       "time": "8:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/the-faux-paws-wsg-jessica-funk-n-waffles-tickets/15059583?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1219,7 +1230,7 @@
       "date": "2027-01-09",
       "time": "8:30 PM",
       "ticket_url": "https://ironsmokedistillery.com/event/tryst-3-3/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1237,11 +1248,11 @@
       "venue_id": "bug-jar-roc",
       "venue_name": "The Bug Jar",
       "region": "ROC",
-      "artist": "Tba",
+      "artist": "8pm: Stephen Babcock, Delaney West, and Ahren Henby (full bands)",
       "date": "2027-01-09",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": false,
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -1318,17 +1329,6 @@
       "date": "2027-01-12",
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/albert-lee-wsg-the-cryers-funk-n-waffles-tickets/14409134?REFID=clientsitewp",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "record-archive-roc",
-      "venue_name": "Record Archive",
-      "region": "ROC",
-      "artist": "Gates of Paradox",
-      "date": "2027-01-12",
-      "time": "5:00 PM",
-      "ticket_url": "https://recordarchive.com/events-calendar/",
       "is_new": false,
       "sold_out": false
     },
@@ -1641,6 +1641,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "montage-roc",
+      "venue_name": "The Montage Music Hall",
+      "region": "ROC",
+      "artist": "Peter Ryan Band & Friends",
+      "date": "2027-01-22",
+      "time": "6:00 PM",
+      "ticket_url": "https://www.rocentevents.com/event/peter-ryan-band-friends/montage-music-hall/rochester-new-york/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "three-heads-roc",
       "venue_name": "Three Heads Brewing",
       "region": "ROC",
@@ -1703,17 +1714,6 @@
       "date": "2027-01-23",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "montage-roc",
-      "venue_name": "The Montage Music Hall",
-      "region": "ROC",
-      "artist": "Peter Ryan Band & Friends",
-      "date": "2027-01-23",
-      "time": "6:00 PM",
-      "ticket_url": "https://www.rocentevents.com/event/peter-ryan-band-friends/montage-music-hall/rochester-new-york/",
       "is_new": false,
       "sold_out": false
     },
@@ -1806,6 +1806,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "MAYBE SUNDAY + ALLEN FELLOWS PROJECT",
+      "date": "2027-01-28",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/maybe-sunday-allen-fellows-funk-n-waffles-tickets/15118643?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "town-ballroom-buf",
       "venue_name": "Town Ballroom",
       "region": "BUF",
@@ -1824,7 +1835,7 @@
       "date": "2027-01-29",
       "time": "9:00 PM",
       "ticket_url": "https://www.anthologylive.com/shows/2010s-rave-rochester-29-jan",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2209,7 +2220,7 @@
       "date": "2027-02-11",
       "time": "8:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/eman-the-funk-service-funk-n-waffles-tickets/15112403?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2243,6 +2254,17 @@
       "time": null,
       "ticket_url": "https://www.prekindle.com/checkout/id/-2852527948971840698",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "montage-roc",
+      "venue_name": "The Montage Music Hall",
+      "region": "ROC",
+      "artist": "THE MIDNIGHT DEVILS",
+      "date": "2027-02-12",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.rocentevents.com/event/the-midnight-devils/montage-music-hall/rochester-new-york/",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -2374,7 +2396,7 @@
       "date": "2027-02-19",
       "time": "8:00 PM",
       "ticket_url": "https://www.rocentevents.com/event/heated-dance-party-the-ultimate-rivalry-night/montage-music-hall/rochester-new-york/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2385,7 +2407,7 @@
       "date": "2027-02-20",
       "time": null,
       "ticket_url": "https://babevillebuffalo.com/events/an-evening-with-tom-rush-accompanied-by-brendan-cleary/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2763,6 +2785,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "electric-city-buf",
+      "venue_name": "Electric City",
+      "region": "BUF",
+      "artist": "Electric Feels: Indie Rock + Electronic Dance Party",
+      "date": "2027-03-05",
+      "time": null,
+      "ticket_url": "https://electriccity.com/events/electric-feels-indie-rock-electronic-dance-party/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "iron-works-buf",
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
@@ -2980,6 +3013,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://lovincup.com/event/geeks-who-drink-trivia-night-new-starting-time-7pm/2027-03-15/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "state-theatre-ithaca",
+      "venue_name": "State Theatre of Ithaca",
+      "region": "HOMER / FINGER LAKES",
+      "artist": "Mr. Brock of Modest Mouse",
+      "date": "2027-03-15",
+      "time": "7:30 PM",
+      "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/mr-brock-of-modest-mouse-218288",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -3485,7 +3529,7 @@
       "date": "2027-04-16",
       "time": "8:00 PM",
       "ticket_url": "https://buffaloironworks.com/event/the-hip-experience-8/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3555,6 +3599,28 @@
       "sold_out": false
     },
     {
+      "venue_id": "babeville-buf",
+      "venue_name": "Babeville (Asbury Hall)",
+      "region": "BUF",
+      "artist": "Sotto Voce & Avanti Orchestra present Bizet's 'Carmen'",
+      "date": "2027-04-23",
+      "time": null,
+      "ticket_url": "https://tixr.com/e/217990",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "region": "BUF",
+      "artist": "RAVENSCOON: Sanctuary Tour",
+      "date": "2027-04-23",
+      "time": "8:00 PM",
+      "ticket_url": "https://townballroom.com/event/ravenscoon-sanctuary-tour/town-ballroom/buffalo-new-york/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "electric-city-buf",
       "venue_name": "Electric City",
       "region": "BUF",
@@ -3563,6 +3629,28 @@
       "time": null,
       "ticket_url": "https://www.prekindle.com/event/17597-natalie-cuomo-buffalo/tickets?sc=-2852527948970795408",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "bug-jar-roc",
+      "venue_name": "The Bug Jar",
+      "region": "ROC",
+      "artist": "Tba",
+      "date": "2027-04-24",
+      "time": null,
+      "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
+      "venue_id": "babeville-buf",
+      "venue_name": "Babeville (Asbury Hall)",
+      "region": "BUF",
+      "artist": "Sotto Voce & Avanti Orchestra present Bizet's 'Carmen'",
+      "date": "2027-04-25",
+      "time": null,
+      "ticket_url": "https://tixr.com/e/217992",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -3627,7 +3715,7 @@
       "artist": "INFEKT: Port Zero Tour 2027",
       "date": "2027-04-30",
       "time": null,
-      "ticket_url": "https://electriccity.com/events/infekt-port-zero-tour-2027/",
+      "ticket_url": "https://www.prekindle.com/checkout/id/-2852527948907994308",
       "is_new": false,
       "sold_out": false
     },
@@ -3665,6 +3753,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "bug-jar-roc",
+      "venue_name": "The Bug Jar",
+      "region": "ROC",
+      "artist": "Tba",
+      "date": "2027-05-03",
+      "time": null,
+      "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "babeville-buf",
       "venue_name": "Babeville (Asbury Hall)",
       "region": "BUF",
@@ -3673,6 +3772,17 @@
       "time": null,
       "ticket_url": "https://tixr.com/e/217367",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "region": "BUF",
+      "artist": "August Burns Red: Season of Surrender Tour",
+      "date": "2027-05-06",
+      "time": "6:00 PM",
+      "ticket_url": "https://townballroom.com/event/august-burns-red-season-of-surrender-tour/town-ballroom/buffalo-new-york/",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -3739,6 +3849,17 @@
       "time": "8:00 PM",
       "ticket_url": "https://www.tixr.com/groups/center4art/events/clap-your-hands-say-yeah-211467",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "bug-jar-roc",
+      "venue_name": "The Bug Jar",
+      "region": "ROC",
+      "artist": "Tba",
+      "date": "2027-05-12",
+      "time": null,
+      "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
+      "is_new": true,
       "sold_out": false
     },
     {
