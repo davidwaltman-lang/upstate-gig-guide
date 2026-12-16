@@ -1,50 +1,6 @@
 {
-  "updated_at": "2026-12-15T23:56:04.869297",
+  "updated_at": "2026-12-16T15:09:23.526304",
   "events": [
-    {
-      "venue_id": "homer-center",
-      "venue_name": "Center for the Arts of Homer",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "Open Mic Night! (ART GALLERY)",
-      "date": "2026-12-15",
-      "time": "7:00 PM",
-      "ticket_url": "https://www.center4art.org/uncategorized/open-mic-night/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "region": "ROC",
-      "artist": "Silver Arrow Band",
-      "date": "2026-12-15",
-      "time": "7:30 PM",
-      "ticket_url": "https://ironsmokedistillery.com/event/silver-arrow-band/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "lovin-cup-roc",
-      "venue_name": "Lovin' Cup",
-      "region": "ROC",
-      "artist": "OPEN MIC NIGHT",
-      "date": "2026-12-15",
-      "time": "7:00 PM",
-      "ticket_url": "https://lovincup.com/event/open-mic-night-21/2026-12-15/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "record-archive-roc",
-      "venue_name": "Record Archive",
-      "region": "ROC",
-      "artist": "Tragic Tuesday With Modele",
-      "date": "2026-12-15",
-      "time": "5:00 PM",
-      "ticket_url": "https://recordarchive.com/events-calendar/",
-      "is_new": false,
-      "sold_out": false
-    },
     {
       "venue_id": "iron-smoke-roc",
       "venue_name": "Iron Smoke Distillery",
@@ -76,7 +32,7 @@
       "time": "8:00 PM",
       "ticket_url": "https://buffaloironworks.com/event/ripe/",
       "is_new": false,
-      "sold_out": false
+      "sold_out": true
     },
     {
       "venue_id": "homer-center",
@@ -163,7 +119,7 @@
       "date": "2026-12-17",
       "time": null,
       "ticket_url": "https://townballroom.com/event/august-burns-red-season-of-surrender-tour/town-ballroom/buffalo-new-york/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -174,7 +130,7 @@
       "date": "2026-12-17",
       "time": null,
       "ticket_url": "https://townballroom.com/event/ravenscoon-sanctuary-tour/town-ballroom/buffalo-new-york/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -537,7 +493,7 @@
       "date": "2026-12-21",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -780,6 +736,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://lovincup.com/event/geeks-who-drink-trivia-night-new-starting-time-7pm/2026-12-28/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "record-archive-roc",
+      "venue_name": "Record Archive",
+      "region": "ROC",
+      "artist": "The Sound Committee",
+      "date": "2026-12-28",
+      "time": "4:00 PM",
+      "ticket_url": "https://recordarchive.com/events-calendar/",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -1076,7 +1043,7 @@
       "date": "2027-01-06",
       "time": null,
       "ticket_url": "https://tixr.com/e/219052",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1110,6 +1077,17 @@
       "time": "7:30 PM",
       "ticket_url": "https://ironsmokedistillery.com/event/live-band-karaoke-sing-with-a-live-rockstar-band-5/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "record-archive-roc",
+      "venue_name": "Record Archive",
+      "region": "ROC",
+      "artist": "Fornieri Brothers",
+      "date": "2027-01-06",
+      "time": "6:00 PM",
+      "ticket_url": "https://recordarchive.com/events-calendar/",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -1252,7 +1230,7 @@
       "date": "2027-01-09",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1330,6 +1308,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/albert-lee-wsg-the-cryers-funk-n-waffles-tickets/14409134?REFID=clientsitewp",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "record-archive-roc",
+      "venue_name": "Record Archive",
+      "region": "ROC",
+      "artist": "Gates of Paradox",
+      "date": "2027-01-12",
+      "time": "5:00 PM",
+      "ticket_url": "https://recordarchive.com/events-calendar/",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -1648,7 +1637,7 @@
       "date": "2027-01-22",
       "time": "6:00 PM",
       "ticket_url": "https://www.rocentevents.com/event/peter-ryan-band-friends/montage-music-hall/rochester-new-york/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1813,7 +1802,7 @@
       "date": "2027-01-28",
       "time": "8:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/maybe-sunday-allen-fellows-funk-n-waffles-tickets/15118643?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2264,7 +2253,7 @@
       "date": "2027-02-12",
       "time": "7:00 PM",
       "ticket_url": "https://www.rocentevents.com/event/the-midnight-devils/montage-music-hall/rochester-new-york/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2792,7 +2781,7 @@
       "date": "2027-03-05",
       "time": null,
       "ticket_url": "https://electriccity.com/events/electric-feels-indie-rock-electronic-dance-party/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3023,7 +3012,7 @@
       "date": "2027-03-15",
       "time": "7:30 PM",
       "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/mr-brock-of-modest-mouse-218288",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3068,6 +3057,17 @@
       "time": "8:00 PM",
       "ticket_url": "https://buffaloironworks.com/event/doom-gong/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "KANIKA MOORE BAND + WOLPH",
+      "date": "2027-03-19",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/kanika-moore-band-wolph-funk-n-waffles-tickets/15118663?REFID=clientsitewp",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -3412,6 +3412,28 @@
       "sold_out": false
     },
     {
+      "venue_id": "iron-works-buf",
+      "venue_name": "Buffalo Iron Works",
+      "region": "BUF",
+      "artist": "Squeaky Feet",
+      "date": "2027-04-09",
+      "time": "8:00 PM",
+      "ticket_url": "https://buffaloironworks.com/event/squeaky-feet/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
+      "venue_id": "iron-works-buf",
+      "venue_name": "Buffalo Iron Works",
+      "region": "BUF",
+      "artist": "HEATED RIVALRAVE – SEASON 2",
+      "date": "2027-04-10",
+      "time": "9:00 PM",
+      "ticket_url": "https://buffaloironworks.com/event/heated-rivalrave-season-2/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "funk-n-waffles-syr",
       "venue_name": "Funk 'n Waffles",
       "region": "SYR",
@@ -3606,7 +3628,7 @@
       "date": "2027-04-23",
       "time": null,
       "ticket_url": "https://tixr.com/e/217990",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3617,7 +3639,7 @@
       "date": "2027-04-23",
       "time": "8:00 PM",
       "ticket_url": "https://townballroom.com/event/ravenscoon-sanctuary-tour/town-ballroom/buffalo-new-york/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3639,7 +3661,7 @@
       "date": "2027-04-24",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3650,7 +3672,7 @@
       "date": "2027-04-25",
       "time": null,
       "ticket_url": "https://tixr.com/e/217992",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3760,7 +3782,7 @@
       "date": "2027-05-03",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3782,7 +3804,7 @@
       "date": "2027-05-06",
       "time": "6:00 PM",
       "ticket_url": "https://townballroom.com/event/august-burns-red-season-of-surrender-tour/town-ballroom/buffalo-new-york/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3859,7 +3881,7 @@
       "date": "2027-05-12",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3915,6 +3937,17 @@
       "time": null,
       "ticket_url": "https://tixr.com/e/206938",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "iron-works-buf",
+      "venue_name": "Buffalo Iron Works",
+      "region": "BUF",
+      "artist": "Dizgo w/ Space Junk",
+      "date": "2027-05-22",
+      "time": "8:00 PM",
+      "ticket_url": "https://buffaloironworks.com/event/dizgo-w-space-junk/",
+      "is_new": true,
       "sold_out": false
     },
     {
