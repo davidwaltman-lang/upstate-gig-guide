@@ -1,28 +1,6 @@
 {
-  "updated_at": "2026-12-16T15:09:23.526304",
+  "updated_at": "2026-12-17T12:03:22.814695",
   "events": [
-    {
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "region": "ROC",
-      "artist": "Live Band Karaoke – Sing with a live Rockstar Band!",
-      "date": "2026-12-16",
-      "time": "7:30 PM",
-      "ticket_url": "https://ironsmokedistillery.com/event/live-band-karaoke-sing-with-a-live-rockstar-band-4/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "record-archive-roc",
-      "venue_name": "Record Archive",
-      "region": "ROC",
-      "artist": "Infrared Radiation Orchestra",
-      "date": "2026-12-16",
-      "time": "6:00 PM",
-      "ticket_url": "https://recordarchive.com/events-calendar/",
-      "is_new": false,
-      "sold_out": false
-    },
     {
       "venue_id": "iron-works-buf",
       "venue_name": "Buffalo Iron Works",
@@ -112,28 +90,6 @@
       "sold_out": false
     },
     {
-      "venue_id": "town-ballroom-buf",
-      "venue_name": "Town Ballroom",
-      "region": "BUF",
-      "artist": "PRE SALE ENDS 12/17",
-      "date": "2026-12-17",
-      "time": null,
-      "ticket_url": "https://townballroom.com/event/august-burns-red-season-of-surrender-tour/town-ballroom/buffalo-new-york/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "town-ballroom-buf",
-      "venue_name": "Town Ballroom",
-      "region": "BUF",
-      "artist": "PRE SALE STARTS 12/17",
-      "date": "2026-12-17",
-      "time": null,
-      "ticket_url": "https://townballroom.com/event/ravenscoon-sanctuary-tour/town-ballroom/buffalo-new-york/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
       "venue_id": "anthology-roc",
       "venue_name": "Anthology",
       "region": "ROC",
@@ -184,7 +140,7 @@
       "artist": "Zoso: The Ultimate Led Zeppelin Experience",
       "date": "2026-12-18",
       "time": null,
-      "ticket_url": "https://www.prekindle.com/event/44789-zoso-the-ultimate-led-zeppelin-experience-buffalo/tickets?sc=-2852527949042877900",
+      "ticket_url": "https://electriccity.com/events/zoso-the-ultimate-led-zeppelin-experience/",
       "is_new": false,
       "sold_out": false
     },
@@ -346,11 +302,11 @@
       "venue_id": "bug-jar-roc",
       "venue_name": "The Bug Jar",
       "region": "ROC",
-      "artist": "PHYSICAL MEDIA NIGHT: iPod Edition (DJ SET) 8pm - 10pm: NO COVER -- JOYWAVE AFTERPARTY 10PM - LATE, $10 (21+ ALL NIGHT)",
+      "artist": "PHYSICAL MEDIA NIGHT: iPod Edition (DJ SET) 8pm - 10pm: NO COVER --- JOYWAVE AFTERPARTY 10PM - LATE, $10 (21+ ALL NIGHT)",
       "date": "2026-12-19",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": false,
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -746,7 +702,7 @@
       "date": "2026-12-28",
       "time": "4:00 PM",
       "ticket_url": "https://recordarchive.com/events-calendar/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1087,7 +1043,7 @@
       "date": "2027-01-06",
       "time": "6:00 PM",
       "ticket_url": "https://recordarchive.com/events-calendar/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1318,7 +1274,7 @@
       "date": "2027-01-12",
       "time": "5:00 PM",
       "ticket_url": "https://recordarchive.com/events-calendar/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1966,7 +1922,7 @@
       "artist": "Devastation Dance Recital",
       "date": "2027-01-31",
       "time": null,
-      "ticket_url": "https://electriccity.com/events/devastation-dance-recital/",
+      "ticket_url": "https://www.prekindle.com/event/28773-devastation-dance-recital-buffalo/tickets?sc=-2852527948904176023",
       "is_new": false,
       "sold_out": false
     },
@@ -1996,11 +1952,11 @@
       "venue_id": "state-theatre-ithaca",
       "venue_name": "State Theatre of Ithaca",
       "region": "HOMER / FINGER LAKES",
-      "artist": "Ani DiFranco",
+      "artist": "Ani DiFranco w/ Special Guest Sweet Petunia",
       "date": "2027-02-02",
       "time": "7:30 PM",
-      "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/ani-difranco-213510",
-      "is_new": false,
+      "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/ani-difranco-w-special-guest-sweet-petunia-213510",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -2972,6 +2928,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "montage-roc",
+      "venue_name": "The Montage Music Hall",
+      "region": "ROC",
+      "artist": "VENTANA / DEADLY APPLES",
+      "date": "2027-03-13",
+      "time": "6:00 PM",
+      "ticket_url": "https://www.rocentevents.com/event/ventana-deadly-apples/montage-music-hall/rochester-new-york/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "funk-n-waffles-syr",
       "venue_name": "Funk 'n Waffles",
       "region": "SYR",
@@ -3067,7 +3034,7 @@
       "date": "2027-03-19",
       "time": "8:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/kanika-moore-band-wolph-funk-n-waffles-tickets/15118663?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3419,7 +3386,7 @@
       "date": "2027-04-09",
       "time": "8:00 PM",
       "ticket_url": "https://buffaloironworks.com/event/squeaky-feet/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3430,7 +3397,7 @@
       "date": "2027-04-10",
       "time": "9:00 PM",
       "ticket_url": "https://buffaloironworks.com/event/heated-rivalrave-season-2/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3947,7 +3914,7 @@
       "date": "2027-05-22",
       "time": "8:00 PM",
       "ticket_url": "https://buffaloironworks.com/event/dizgo-w-space-junk/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
