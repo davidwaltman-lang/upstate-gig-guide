@@ -1,94 +1,6 @@
 {
-  "updated_at": "2026-12-17T12:03:22.814695",
+  "updated_at": "2026-12-18T11:36:57.771751",
   "events": [
-    {
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "region": "BUF",
-      "artist": "Ripe w/ The Sideways",
-      "date": "2026-12-17",
-      "time": "8:00 PM",
-      "ticket_url": "https://buffaloironworks.com/event/ripe/",
-      "is_new": false,
-      "sold_out": true
-    },
-    {
-      "venue_id": "homer-center",
-      "venue_name": "Center for the Arts of Homer",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "First Tastes: Screwtown - by Greg Moller",
-      "date": "2026-12-17",
-      "time": "5:30 PM",
-      "ticket_url": "https://tixr.com/e/208514",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "region": "SYR",
-      "artist": "FREE SHOW - Colin Aberdeen",
-      "date": "2026-12-17",
-      "time": "8:00 PM",
-      "ticket_url": "https://www.ticketweb.com/event/free-show-colin-funk-n-waffles-tickets/14437824?REFID=clientsitewp",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "region": "ROC",
-      "artist": "Iron Smoke: Wreck the Halls Holiday Party",
-      "date": "2026-12-17",
-      "time": "7:00 PM",
-      "ticket_url": "https://fb.me/e/36SMWB6A5",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "lovin-cup-roc",
-      "venue_name": "Lovin' Cup",
-      "region": "ROC",
-      "artist": "Salsa Night hosted by DJ Salsero: Holiday Special!",
-      "date": "2026-12-17",
-      "time": "8:00 PM",
-      "ticket_url": "https://lovincup.com/event/salsa-night-hosted-by-dj-salsero-holiday-special/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "record-archive-roc",
-      "venue_name": "Record Archive",
-      "region": "ROC",
-      "artist": "Son House Blues Night",
-      "date": "2026-12-17",
-      "time": "6:00 PM",
-      "ticket_url": "https://recordarchive.com/events-calendar/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "sportsmens-buf",
-      "venue_name": "Sportsmen's Tavern",
-      "region": "BUF",
-      "artist": "SAMF Holiday Party 2026 w/ John Lombardo, Mary Ramsey, & Joe Rozler wsg. Elena Izquierdo & The Weissmans",
-      "date": "2026-12-17",
-      "time": null,
-      "ticket_url": "https://sportsmensbuffalo.com/single/samf-holiday-party-2026-w-john-lombardo-mary-ramsey-joe-rozler-wsg-elena-izquierdo-the-weissmans-the-cave/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "state-theatre-ithaca",
-      "venue_name": "State Theatre of Ithaca",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "Gillian Welch & David Rawlings Play Grateful Dead Acoustic Reckoning",
-      "date": "2026-12-17",
-      "time": "7:30 PM",
-      "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/gillian-welch-david-rawlings-play-grateful-dead-acoustic-reckoning-206643",
-      "is_new": false,
-      "sold_out": false
-    },
     {
       "venue_id": "anthology-roc",
       "venue_name": "Anthology",
@@ -271,7 +183,7 @@
       "region": "ROC",
       "artist": "ROC STAR ACADEMY: Holiday Concert!",
       "date": "2026-12-19",
-      "time": "1:00 PM",
+      "time": "3:00 PM",
       "ticket_url": "https://lovincup.com/event/roc-star-academy-holiday-concert/",
       "is_new": false,
       "sold_out": false
@@ -306,7 +218,7 @@
       "date": "2026-12-19",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -767,7 +679,7 @@
       "artist": "Yung Bleu & Danileigh",
       "date": "2026-12-31",
       "time": null,
-      "ticket_url": "https://www.prekindle.com/event/65541-yung-bleu-and-danileigh-buffalo/tickets?sc=-2852527948914468445",
+      "ticket_url": "https://electriccity.com/events/yung-bleu-danileigh/",
       "is_new": false,
       "sold_out": false
     },
@@ -1641,6 +1553,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "VIBE 315 presents: GHOST TOWN Series VOL. 3",
+      "date": "2027-01-23",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/vibe-315-presents-ghost-town-funk-n-waffles-tickets/15125353?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "bug-jar-roc",
       "venue_name": "The Bug Jar",
       "region": "ROC",
@@ -1811,7 +1734,7 @@
       "region": "BUF",
       "artist": "S16 Presents: Queens of Hip Hop",
       "date": "2027-01-29",
-      "time": "8:00 PM",
+      "time": null,
       "ticket_url": "https://www.prekindle.com/event/78453-queens-of-hip-hop-buffalo/tickets?sc=-2852527948904231719",
       "is_new": false,
       "sold_out": false
@@ -1847,6 +1770,28 @@
       "time": "8:00 PM",
       "ticket_url": "https://www.rocentevents.com/event/emo-night-brooklyn-2/montage-music-hall/rochester-new-york/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "anthology-roc",
+      "venue_name": "Anthology",
+      "region": "ROC",
+      "artist": "Bingo Loco (EARLY SHOW) – The Wildest Bingo Party in Rochester!",
+      "date": "2027-01-30",
+      "time": "6:00 PM",
+      "ticket_url": "https://www.anthologylive.com/shows/bingo-loco-early-show-the-wildest-bingo-party-in-rochester-30-jan",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
+      "venue_id": "anthology-roc",
+      "venue_name": "Anthology",
+      "region": "ROC",
+      "artist": "Bingo Loco (LATE SHOW) – The Wildest Bingo Party in Rochester!",
+      "date": "2027-01-30",
+      "time": "10:00 PM",
+      "ticket_url": "https://www.anthologylive.com/shows/bingo-loco-late-show-the-wildest-bingo-party-in-rochester-30-jan",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -1956,7 +1901,7 @@
       "date": "2027-02-02",
       "time": "7:30 PM",
       "ticket_url": "https://www.tixr.com/groups/stateofithaca/events/ani-difranco-w-special-guest-sweet-petunia-213510",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1996,11 +1941,11 @@
       "venue_id": "iron-works-buf",
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
-      "artist": "Songbirds: A Tribute to Fleetwood Mac",
+      "artist": "Songbirds: A Tribute to Fleetwood Mac — Rumours Tour Live",
       "date": "2027-02-05",
       "time": "8:00 PM",
       "ticket_url": "https://buffaloironworks.com/event/songbirds-a-tribute-to-fleetwood-mac-5/",
-      "is_new": false,
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -2603,8 +2548,8 @@
       "region": "BUF",
       "artist": "Southern Soul in the City",
       "date": "2027-02-27",
-      "time": null,
-      "ticket_url": "https://electriccity.com/events/southern-soul-in-the-city/",
+      "time": "6:00 PM",
+      "ticket_url": "https://www.prekindle.com/event/62211-southern-soul-in-the-city-buffalo/tickets?sc=-2852527948904159481",
       "is_new": false,
       "sold_out": false
     },
@@ -2909,6 +2854,17 @@
       "venue_id": "iron-works-buf",
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
+      "artist": "The Travelin’ McCourys",
+      "date": "2027-03-12",
+      "time": "8:00 PM",
+      "ticket_url": "https://buffaloironworks.com/event/the-travelin-mccourys-3/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
+      "venue_id": "iron-works-buf",
+      "venue_name": "Buffalo Iron Works",
+      "region": "BUF",
       "artist": "Koo Koo",
       "date": "2027-03-13",
       "time": "12:00 PM",
@@ -2928,6 +2884,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "sportsmens-buf",
+      "venue_name": "Sportsmen's Tavern",
+      "region": "BUF",
+      "artist": "Reuben’s Painted Mandolin",
+      "date": "2027-03-13",
+      "time": null,
+      "ticket_url": "https://sportsmensbuffalo.com/single/reubens-painted-mandolin-sportsmens/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "montage-roc",
       "venue_name": "The Montage Music Hall",
       "region": "ROC",
@@ -2935,7 +2902,7 @@
       "date": "2027-03-13",
       "time": "6:00 PM",
       "ticket_url": "https://www.rocentevents.com/event/ventana-deadly-apples/montage-music-hall/rochester-new-york/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3134,6 +3101,17 @@
       "time": "8:00 PM",
       "ticket_url": "https://www.tixr.com/groups/center4art/events/big-big-train-the-woodcut-other-stories-usa-tour-211951",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "town-ballroom-buf",
+      "venue_name": "Town Ballroom",
+      "region": "BUF",
+      "artist": "ANGELMAKER: Dissentient Anniversary Tour",
+      "date": "2027-03-25",
+      "time": "6:00 PM",
+      "ticket_url": "https://www.etix.com/ticket/p/34762685/angelmakerdissentient-anniversary-tour-buffalo-town-ballroom-buffalony?partner_id=100",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -3605,7 +3583,7 @@
       "artist": "RAVENSCOON: Sanctuary Tour",
       "date": "2027-04-23",
       "time": "8:00 PM",
-      "ticket_url": "https://townballroom.com/event/ravenscoon-sanctuary-tour/town-ballroom/buffalo-new-york/",
+      "ticket_url": "https://www.etix.com/ticket/p/69388527/ravenscoonsanctuary-tour-buffalo-town-ballroom-buffalony?partner_id=100",
       "is_new": false,
       "sold_out": false
     },
@@ -3770,7 +3748,7 @@
       "artist": "August Burns Red: Season of Surrender Tour",
       "date": "2027-05-06",
       "time": "6:00 PM",
-      "ticket_url": "https://townballroom.com/event/august-burns-red-season-of-surrender-tour/town-ballroom/buffalo-new-york/",
+      "ticket_url": "https://www.etix.com/ticket/p/60604783/august-burns-redseason-of-surrender-tour-buffalo-town-ballroom-buffalony?partner_id=100",
       "is_new": false,
       "sold_out": false
     },
