@@ -1,127 +1,6 @@
 {
-  "updated_at": "2026-12-18T11:36:57.771751",
+  "updated_at": "2026-12-19T10:40:57.455175",
   "events": [
-    {
-      "venue_id": "anthology-roc",
-      "venue_name": "Anthology",
-      "region": "ROC",
-      "artist": "Joywave presents JOY 2 THE WORLD 2026 (Night 1)",
-      "date": "2026-12-18",
-      "time": "8:00 PM",
-      "ticket_url": "https://www.anthologylive.com/shows/joywave-presents-joy-2-the-world-2026-night-1-18-dec",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "babeville-buf",
-      "venue_name": "Babeville (Asbury Hall)",
-      "region": "BUF",
-      "artist": "That Comedy Show presents: St. Jacob's Christmas Cabaret",
-      "date": "2026-12-18",
-      "time": null,
-      "ticket_url": "https://tixr.com/e/217374",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "region": "BUF",
-      "artist": "The Shakermakers w/ Johnny & the Man Kids",
-      "date": "2026-12-18",
-      "time": "8:00 PM",
-      "ticket_url": "https://buffaloironworks.com/event/the-shakermakers-w-johnny-the-man-kids/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "homer-center",
-      "venue_name": "Center for the Arts of Homer",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "CONCERT: Driftwood",
-      "date": "2026-12-18",
-      "time": "8:00 PM",
-      "ticket_url": "https://www.tixr.com/groups/center4art/events/driftwood-202388",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "electric-city-buf",
-      "venue_name": "Electric City",
-      "region": "BUF",
-      "artist": "Zoso: The Ultimate Led Zeppelin Experience",
-      "date": "2026-12-18",
-      "time": null,
-      "ticket_url": "https://electriccity.com/events/zoso-the-ultimate-led-zeppelin-experience/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "region": "SYR",
-      "artist": "PAT TATO & THE BAKED POTATOES + PART TIME GENIUS + HIGH PINES",
-      "date": "2026-12-18",
-      "time": "8:00 PM",
-      "ticket_url": "https://www.ticketweb.com/event/pat-tato-the-baked-funk-n-waffles-tickets/14380744?REFID=clientsitewp",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "region": "ROC",
-      "artist": "Acoustic Sunset Sessions: Living Room Sessions",
-      "date": "2026-12-18",
-      "time": "5:00 PM",
-      "ticket_url": "https://ironsmokedistillery.com/event/acoustic-sunset-sessions-the-living-room-sessions/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "region": "ROC",
-      "artist": "Jumbo Shrimp",
-      "date": "2026-12-18",
-      "time": "8:30 PM",
-      "ticket_url": "https://ironsmokedistillery.com/event/jumbo-shrimp-2/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "lovin-cup-roc",
-      "venue_name": "Lovin' Cup",
-      "region": "ROC",
-      "artist": "Sarah De Vallière and Friends Holiday Hootenanny Volume III",
-      "date": "2026-12-18",
-      "time": "7:30 PM",
-      "ticket_url": "https://lovincup.com/event/sarah-de-valliere-and-friends-holiday-hootenanny-volume-iii/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "bug-jar-roc",
-      "venue_name": "The Bug Jar",
-      "region": "ROC",
-      "artist": "FIVE DOLLAR FRIDAY: Tenderfoot / All Our Friends / Painless Painless",
-      "date": "2026-12-18",
-      "time": null,
-      "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "three-heads-roc",
-      "venue_name": "Three Heads Brewing",
-      "region": "ROC",
-      "artist": "A Girl Named Genny",
-      "date": "2026-12-18",
-      "time": null,
-      "ticket_url": "https://www.facebook.com/events/29322124994139620",
-      "is_new": false,
-      "sold_out": false
-    },
     {
       "venue_id": "anthology-roc",
       "venue_name": "Anthology",
@@ -1278,6 +1157,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "babeville-buf",
+      "venue_name": "Babeville (Asbury Hall)",
+      "region": "BUF",
+      "artist": "Bird Soup Late Night Vol. 9",
+      "date": "2027-01-16",
+      "time": null,
+      "ticket_url": "https://tixr.com/e/219501",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "homer-center",
       "venue_name": "Center for the Arts of Homer",
       "region": "HOMER / FINGER LAKES",
@@ -1295,7 +1185,7 @@
       "artist": "House Party",
       "date": "2027-01-16",
       "time": null,
-      "ticket_url": "https://www.prekindle.com/event/94626-house-party-buffalo/tickets?sc=-2852527948967725882",
+      "ticket_url": "https://electriccity.com/events/house-party/",
       "is_new": false,
       "sold_out": false
     },
@@ -1460,7 +1350,7 @@
       "artist": "Tropidelic",
       "date": "2027-01-22",
       "time": null,
-      "ticket_url": "https://www.prekindle.com/event/99252-tropidelic-buffalo/tickets?sc=-2852527948978976453",
+      "ticket_url": "https://electriccity.com/events/tropidelic/",
       "is_new": false,
       "sold_out": false
     },
@@ -1560,7 +1450,7 @@
       "date": "2027-01-23",
       "time": "8:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/vibe-315-presents-ghost-town-funk-n-waffles-tickets/15125353?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1780,7 +1670,7 @@
       "date": "2027-01-30",
       "time": "6:00 PM",
       "ticket_url": "https://www.anthologylive.com/shows/bingo-loco-early-show-the-wildest-bingo-party-in-rochester-30-jan",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1791,7 +1681,7 @@
       "date": "2027-01-30",
       "time": "10:00 PM",
       "ticket_url": "https://www.anthologylive.com/shows/bingo-loco-late-show-the-wildest-bingo-party-in-rochester-30-jan",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1945,7 +1835,7 @@
       "date": "2027-02-05",
       "time": "8:00 PM",
       "ticket_url": "https://buffaloironworks.com/event/songbirds-a-tribute-to-fleetwood-mac-5/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2548,7 +2438,7 @@
       "region": "BUF",
       "artist": "Southern Soul in the City",
       "date": "2027-02-27",
-      "time": "6:00 PM",
+      "time": null,
       "ticket_url": "https://www.prekindle.com/event/62211-southern-soul-in-the-city-buffalo/tickets?sc=-2852527948904159481",
       "is_new": false,
       "sold_out": false
@@ -2680,8 +2570,8 @@
       "region": "BUF",
       "artist": "Electric Feels: Indie Rock + Electronic Dance Party",
       "date": "2027-03-05",
-      "time": null,
-      "ticket_url": "https://electriccity.com/events/electric-feels-indie-rock-electronic-dance-party/",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.prekindle.com/event/16355-electric-feels-indie-rock-and-electronic-dance-party-buffalo/tickets?sc=-2852527948899532046",
       "is_new": false,
       "sold_out": false
     },
@@ -2858,7 +2748,7 @@
       "date": "2027-03-12",
       "time": "8:00 PM",
       "ticket_url": "https://buffaloironworks.com/event/the-travelin-mccourys-3/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2891,7 +2781,7 @@
       "date": "2027-03-13",
       "time": null,
       "ticket_url": "https://sportsmensbuffalo.com/single/reubens-painted-mandolin-sportsmens/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3111,7 +3001,7 @@
       "date": "2027-03-25",
       "time": "6:00 PM",
       "ticket_url": "https://www.etix.com/ticket/p/34762685/angelmakerdissentient-anniversary-tour-buffalo-town-ballroom-buffalony?partner_id=100",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3417,7 +3307,7 @@
       "region": "ROC",
       "artist": "DEAD AGAIN & ISSUES",
       "date": "2027-04-10",
-      "time": "6:00 PM",
+      "time": "7:00 PM",
       "ticket_url": "https://www.rocentevents.com/event/dead-again-issues/montage-music-hall/rochester-new-york/",
       "is_new": false,
       "sold_out": false
