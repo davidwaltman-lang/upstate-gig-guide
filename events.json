@@ -1,127 +1,6 @@
 {
-  "updated_at": "2026-12-19T10:40:57.455175",
+  "updated_at": "2026-12-20T10:56:46.709980",
   "events": [
-    {
-      "venue_id": "anthology-roc",
-      "venue_name": "Anthology",
-      "region": "ROC",
-      "artist": "Joywave presents JOY 2 THE WORLD 2026 (Night 2)",
-      "date": "2026-12-19",
-      "time": "8:00 PM",
-      "ticket_url": "https://www.anthologylive.com/shows/joywave-presents-joy-2-the-world-2026-night-2-19-dec",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "region": "BUF",
-      "artist": "Driftwood w/ Folkfaces",
-      "date": "2026-12-19",
-      "time": "8:00 PM",
-      "ticket_url": "https://buffaloironworks.com/event/driftwood-3/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "region": "SYR",
-      "artist": "Stars Over Everest",
-      "date": "2026-12-19",
-      "time": "7:00 PM",
-      "ticket_url": "https://www.ticketweb.com/event/stars-over-everest-funk-n-waffles-tickets/14402044?REFERRAL_ID=tmfeed?REFID=clientsitewp",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "region": "ROC",
-      "artist": "Acoustic Session: Ethos",
-      "date": "2026-12-19",
-      "time": "3:30 PM",
-      "ticket_url": "https://ironsmokedistillery.com/event/acoustic-session-ethos-2/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "region": "ROC",
-      "artist": "State Line",
-      "date": "2026-12-19",
-      "time": "8:30 PM",
-      "ticket_url": "https://ironsmokedistillery.com/event/state-line-3/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "lovin-cup-roc",
-      "venue_name": "Lovin' Cup",
-      "region": "ROC",
-      "artist": "ROC STAR ACADEMY: Holiday Concert!",
-      "date": "2026-12-19",
-      "time": "3:00 PM",
-      "ticket_url": "https://lovincup.com/event/roc-star-academy-holiday-concert/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "sportsmens-buf",
-      "venue_name": "Sportsmen's Tavern",
-      "region": "BUF",
-      "artist": "Gypsy Queen",
-      "date": "2026-12-19",
-      "time": null,
-      "ticket_url": "https://sportsmensbuffalo.com/single/gypsy-queen-the-cave/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "sportsmens-buf",
-      "venue_name": "Sportsmen's Tavern",
-      "region": "BUF",
-      "artist": "Tom Hambridge Out Front",
-      "date": "2026-12-19",
-      "time": null,
-      "ticket_url": "https://sportsmensbuffalo.com/single/tom-hambridge-out-front-sportsmens/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "bug-jar-roc",
-      "venue_name": "The Bug Jar",
-      "region": "ROC",
-      "artist": "PHYSICAL MEDIA NIGHT: iPod Edition (DJ SET) 8pm - 10pm: NO COVER --- JOYWAVE AFTERPARTY 10PM - LATE, $10 (21+ ALL NIGHT)",
-      "date": "2026-12-19",
-      "time": null,
-      "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "montage-roc",
-      "venue_name": "The Montage Music Hall",
-      "region": "ROC",
-      "artist": "MONTAGE JINGLE JAM",
-      "date": "2026-12-19",
-      "time": "6:00 PM",
-      "ticket_url": "https://www.rocentevents.com/event/montage-jingle-jam/montage-music-hall/rochester-new-york/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "three-heads-roc",
-      "venue_name": "Three Heads Brewing",
-      "region": "ROC",
-      "artist": "The Reasonable Hour Dance Party",
-      "date": "2026-12-19",
-      "time": null,
-      "ticket_url": "https://www.facebook.com/events/1783198592745852",
-      "is_new": false,
-      "sold_out": false
-    },
     {
       "venue_id": "babeville-buf",
       "venue_name": "Babeville (Asbury Hall)",
@@ -1164,7 +1043,7 @@
       "date": "2027-01-16",
       "time": null,
       "ticket_url": "https://tixr.com/e/219501",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3445,6 +3324,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "sportsmens-buf",
+      "venue_name": "Sportsmen's Tavern",
+      "region": "BUF",
+      "artist": "Danielle Nicole",
+      "date": "2027-04-18",
+      "time": null,
+      "ticket_url": "https://sportsmensbuffalo.com/single/danielle-nicole-sportsmens/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "lovin-cup-roc",
       "venue_name": "Lovin' Cup",
       "region": "ROC",
@@ -3453,6 +3343,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://lovincup.com/event/geeks-who-drink-trivia-night-new-starting-time-7pm/2027-04-19/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "sportsmens-buf",
+      "venue_name": "Sportsmen's Tavern",
+      "region": "BUF",
+      "artist": "James McMurtry and the Martial Law Review wsg/ BettySoo",
+      "date": "2027-04-21",
+      "time": null,
+      "ticket_url": "https://sportsmensbuffalo.com/single/james-mcmurtry-and-the-martial-law-review-wsg-bettysoo-sportsmens/",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -4597,6 +4498,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://lovincup.com/event/geeks-who-drink-trivia-night-new-starting-time-7pm/2028-01-17/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "lovin-cup-roc",
+      "venue_name": "Lovin' Cup",
+      "region": "ROC",
+      "artist": "“GEEKS WHO DRINK” TRIVIA NIGHT",
+      "date": "2028-01-24",
+      "time": "7:00 PM",
+      "ticket_url": "https://lovincup.com/event/geeks-who-drink-trivia-night-new-starting-time-7pm/2028-01-24/",
+      "is_new": true,
       "sold_out": false
     }
   ]
