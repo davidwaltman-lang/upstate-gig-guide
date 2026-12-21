@@ -1,94 +1,6 @@
 {
-  "updated_at": "2026-12-20T10:56:46.709980",
+  "updated_at": "2026-12-21T15:03:21.792531",
   "events": [
-    {
-      "venue_id": "babeville-buf",
-      "venue_name": "Babeville (Asbury Hall)",
-      "region": "BUF",
-      "artist": "American Football with She's Green",
-      "date": "2026-12-20",
-      "time": null,
-      "ticket_url": "https://tixr.com/e/192447",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-works-buf",
-      "venue_name": "Buffalo Iron Works",
-      "region": "BUF",
-      "artist": "Photo City Presents: End Of The World Party 2026 – Feat: Until I Wake",
-      "date": "2026-12-20",
-      "time": "5:00 PM",
-      "ticket_url": "https://buffaloironworks.com/event/photo-city-presents-end-of-the-world-party-2026-feat-until-i-wake/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "homer-center",
-      "venue_name": "Center for the Arts of Homer",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "CONCERT: Delaney Brothers Bluegrass Christmas",
-      "date": "2026-12-20",
-      "time": "2:00 PM",
-      "ticket_url": "https://www.tixr.com/groups/center4art/events/delaney-brothers-bluegrass-christmas-214455",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "region": "SYR",
-      "artist": "Jazz Jam",
-      "date": "2026-12-20",
-      "time": "3:00 PM",
-      "ticket_url": "https://www.ticketweb.com/event/jazz-jam-funk-n-waffles-tickets/14700643?REFID=clientsitewp",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "region": "SYR",
-      "artist": "Open mic hosted by Attamizk & friends",
-      "date": "2026-12-20",
-      "time": "7:00 PM",
-      "ticket_url": "https://www.ticketweb.com/event/open-mic-hosted-by-attamizk-funk-n-waffles-tickets/14734083?REFID=clientsitewp",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "lovin-cup-roc",
-      "venue_name": "Lovin' Cup",
-      "region": "ROC",
-      "artist": "CLOSED ON SUNDAY",
-      "date": "2026-12-20",
-      "time": null,
-      "ticket_url": "https://lovincup.com/event/closed-on-sunday/2026-12-20/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "sportsmens-buf",
-      "venue_name": "Sportsmen's Tavern",
-      "region": "BUF",
-      "artist": "A GROSH Funky Christmas",
-      "date": "2026-12-20",
-      "time": null,
-      "ticket_url": "https://sportsmensbuffalo.com/single/a-grosh-funky-christmas-sportsmens/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "bug-jar-roc",
-      "venue_name": "The Bug Jar",
-      "region": "ROC",
-      "artist": "United Forces ft. Billy Milano w/ Order of the Dead",
-      "date": "2026-12-20",
-      "time": null,
-      "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": false,
-      "sold_out": false
-    },
     {
       "venue_id": "funk-n-waffles-syr",
       "venue_name": "Funk 'n Waffles",
@@ -662,6 +574,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "lovin-cup-roc",
+      "venue_name": "Lovin' Cup",
+      "region": "ROC",
+      "artist": "OPEN MIC NIGHT",
+      "date": "2027-01-05",
+      "time": "7:00 PM",
+      "ticket_url": "https://lovincup.com/event/open-mic-night-21/2027-01-05/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "babeville-buf",
       "venue_name": "Babeville (Asbury Hall)",
       "region": "BUF",
@@ -717,6 +640,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "three-heads-roc",
+      "venue_name": "Three Heads Brewing",
+      "region": "ROC",
+      "artist": "The Hollywood Hang",
+      "date": "2027-01-06",
+      "time": null,
+      "ticket_url": "https://threeheadsbrewing.com/events/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "funk-n-waffles-syr",
       "venue_name": "Funk 'n Waffles",
       "region": "SYR",
@@ -769,6 +703,17 @@
       "time": "8:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/the-faux-paws-wsg-jessica-funk-n-waffles-tickets/15059583?REFID=clientsitewp",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "lovin-cup-roc",
+      "venue_name": "Lovin' Cup",
+      "region": "ROC",
+      "artist": "Rad",
+      "date": "2027-01-08",
+      "time": "7:00 PM",
+      "ticket_url": "https://lovincup.com/event/rad/",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -835,6 +780,17 @@
       "time": "8:30 PM",
       "ticket_url": "https://ironsmokedistillery.com/event/tryst-3-3/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "lovin-cup-roc",
+      "venue_name": "Lovin' Cup",
+      "region": "ROC",
+      "artist": "Shine",
+      "date": "2027-01-09",
+      "time": "8:00 PM",
+      "ticket_url": "https://lovincup.com/event/shine/",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -937,6 +893,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "lovin-cup-roc",
+      "venue_name": "Lovin' Cup",
+      "region": "ROC",
+      "artist": "OPEN MIC NIGHT",
+      "date": "2027-01-12",
+      "time": "7:00 PM",
+      "ticket_url": "https://lovincup.com/event/open-mic-night-21/2027-01-12/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "record-archive-roc",
       "venue_name": "Record Archive",
       "region": "ROC",
@@ -967,6 +934,17 @@
       "time": "8:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/jon-spencer-funk-n-waffles-tickets/14344344?REFERRAL_ID=tmfeed?REFID=clientsitewp",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "lovin-cup-roc",
+      "venue_name": "Lovin' Cup",
+      "region": "ROC",
+      "artist": "The Uptown Groove",
+      "date": "2027-01-14",
+      "time": "7:00 PM",
+      "ticket_url": "https://lovincup.com/event/the-uptown-groove/",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -1124,6 +1102,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "lovin-cup-roc",
+      "venue_name": "Lovin' Cup",
+      "region": "ROC",
+      "artist": "CLOSED ON SUNDAY",
+      "date": "2027-01-17",
+      "time": null,
+      "ticket_url": "https://lovincup.com/event/closed-on-sunday/2027-01-17/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "bug-jar-roc",
       "venue_name": "The Bug Jar",
       "region": "ROC",
@@ -1168,6 +1157,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "lovin-cup-roc",
+      "venue_name": "Lovin' Cup",
+      "region": "ROC",
+      "artist": "OPEN MIC NIGHT",
+      "date": "2027-01-19",
+      "time": "7:00 PM",
+      "ticket_url": "https://lovincup.com/event/open-mic-night-21/2027-01-19/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "sportsmens-buf",
       "venue_name": "Sportsmen's Tavern",
       "region": "BUF",
@@ -1187,6 +1187,17 @@
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "three-heads-roc",
+      "venue_name": "Three Heads Brewing",
+      "region": "ROC",
+      "artist": "The Hollywood Hang",
+      "date": "2027-01-20",
+      "time": null,
+      "ticket_url": "https://threeheadsbrewing.com/events/",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -1355,6 +1366,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "montage-roc",
+      "venue_name": "The Montage Music Hall",
+      "region": "ROC",
+      "artist": "NEXT LEVEL – ARTIST SHOWCASE",
+      "date": "2027-01-23",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.rocentevents.com/event/next-level-artist-showcase/montage-music-hall/rochester-new-york/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "three-heads-roc",
       "venue_name": "Three Heads Brewing",
       "region": "ROC",
@@ -1385,6 +1407,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097663?REFID=clientsitewp",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "lovin-cup-roc",
+      "venue_name": "Lovin' Cup",
+      "region": "ROC",
+      "artist": "CLOSED ON SUNDAY",
+      "date": "2027-01-24",
+      "time": null,
+      "ticket_url": "https://lovincup.com/event/closed-on-sunday/2027-01-24/",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -1421,6 +1454,28 @@
       "sold_out": false
     },
     {
+      "venue_id": "lovin-cup-roc",
+      "venue_name": "Lovin' Cup",
+      "region": "ROC",
+      "artist": "OPEN MIC NIGHT",
+      "date": "2027-01-26",
+      "time": "7:00 PM",
+      "ticket_url": "https://lovincup.com/event/open-mic-night-21/2027-01-26/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
+      "venue_id": "three-heads-roc",
+      "venue_name": "Three Heads Brewing",
+      "region": "ROC",
+      "artist": "Into the Now",
+      "date": "2027-01-27",
+      "time": null,
+      "ticket_url": "https://threeheadsbrewing.com/events/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "town-ballroom-buf",
       "venue_name": "Town Ballroom",
       "region": "BUF",
@@ -1451,6 +1506,17 @@
       "time": "8:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/maybe-sunday-allen-fellows-funk-n-waffles-tickets/15118643?REFID=clientsitewp",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "three-heads-roc",
+      "venue_name": "Three Heads Brewing",
+      "region": "ROC",
+      "artist": "Into the Now",
+      "date": "2027-01-28",
+      "time": null,
+      "ticket_url": "https://threeheadsbrewing.com/events/",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -1542,6 +1608,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "three-heads-roc",
+      "venue_name": "Three Heads Brewing",
+      "region": "ROC",
+      "artist": "Into the Now",
+      "date": "2027-01-29",
+      "time": null,
+      "ticket_url": "https://threeheadsbrewing.com/events/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "anthology-roc",
       "venue_name": "Anthology",
       "region": "ROC",
@@ -1619,6 +1696,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "three-heads-roc",
+      "venue_name": "Three Heads Brewing",
+      "region": "ROC",
+      "artist": "Into the Now",
+      "date": "2027-01-30",
+      "time": null,
+      "ticket_url": "https://threeheadsbrewing.com/events/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "babeville-buf",
       "venue_name": "Babeville (Asbury Hall)",
       "region": "BUF",
@@ -1655,6 +1743,17 @@
       "venue_id": "lovin-cup-roc",
       "venue_name": "Lovin' Cup",
       "region": "ROC",
+      "artist": "CLOSED ON SUNDAY",
+      "date": "2027-01-31",
+      "time": null,
+      "ticket_url": "https://lovincup.com/event/closed-on-sunday/2027-01-31/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
+      "venue_id": "lovin-cup-roc",
+      "venue_name": "Lovin' Cup",
+      "region": "ROC",
       "artist": "“GEEKS WHO DRINK” TRIVIA NIGHT",
       "date": "2027-02-01",
       "time": "7:00 PM",
@@ -1682,6 +1781,17 @@
       "time": "8:00 PM",
       "ticket_url": "https://www.tixr.com/groups/center4art/events/on-a-winter-s-night-188838",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "three-heads-roc",
+      "venue_name": "Three Heads Brewing",
+      "region": "ROC",
+      "artist": "The Hollywood Hang",
+      "date": "2027-02-03",
+      "time": null,
+      "ticket_url": "https://threeheadsbrewing.com/events/",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -1751,6 +1861,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "three-heads-roc",
+      "venue_name": "Three Heads Brewing",
+      "region": "ROC",
+      "artist": "Something Else",
+      "date": "2027-02-05",
+      "time": null,
+      "ticket_url": "https://www.facebook.com/events/4641006942837918",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "iron-works-buf",
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
@@ -1792,6 +1913,17 @@
       "time": "8:00 PM",
       "ticket_url": "https://www.rocentevents.com/event/love-in-the-club/montage-music-hall/rochester-new-york/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "three-heads-roc",
+      "venue_name": "Three Heads Brewing",
+      "region": "ROC",
+      "artist": "The Uptown Groove",
+      "date": "2027-02-06",
+      "time": null,
+      "ticket_url": "https://www.facebook.com/events/1803567874069615",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -1927,6 +2059,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "three-heads-roc",
+      "venue_name": "Three Heads Brewing",
+      "region": "ROC",
+      "artist": "Old Friends",
+      "date": "2027-02-12",
+      "time": null,
+      "ticket_url": "https://www.facebook.com/events/1595411255741529",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "town-ballroom-buf",
       "venue_name": "Town Ballroom",
       "region": "BUF",
@@ -1957,6 +2100,17 @@
       "time": null,
       "ticket_url": "https://www.prekindle.com/event/91625-lil-mo-mozzarella-buffalo/tickets?sc=-2852527949025538026",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "three-heads-roc",
+      "venue_name": "Three Heads Brewing",
+      "region": "ROC",
+      "artist": "Hello City",
+      "date": "2027-02-13",
+      "time": null,
+      "ticket_url": "https://www.facebook.com/events/1159088700434506",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -2015,6 +2169,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "three-heads-roc",
+      "venue_name": "Three Heads Brewing",
+      "region": "ROC",
+      "artist": "The Hollywood Hang",
+      "date": "2027-02-17",
+      "time": null,
+      "ticket_url": "https://threeheadsbrewing.com/events/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "iron-works-buf",
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
@@ -2056,6 +2221,17 @@
       "time": "8:00 PM",
       "ticket_url": "https://www.rocentevents.com/event/heated-dance-party-the-ultimate-rivalry-night/montage-music-hall/rochester-new-york/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "three-heads-roc",
+      "venue_name": "Three Heads Brewing",
+      "region": "ROC",
+      "artist": "Night Zero",
+      "date": "2027-02-19",
+      "time": null,
+      "ticket_url": "https://www.facebook.com/events/2607077709813988",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -2122,6 +2298,17 @@
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "three-heads-roc",
+      "venue_name": "Three Heads Brewing",
+      "region": "ROC",
+      "artist": "The John Payton Project",
+      "date": "2027-02-20",
+      "time": null,
+      "ticket_url": "https://www.facebook.com/events/1660320981776392",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -2287,6 +2474,28 @@
       "time": "8:00 PM",
       "ticket_url": "https://www.tixr.com/groups/center4art/events/the-smithereens-205322",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "DEADWOOD: Driftwood plays the Grateful Dead",
+      "date": "2027-02-26",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/deadwood-driftwood-plays-the-grateful-funk-n-waffles-tickets/15136443?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
+      "venue_id": "three-heads-roc",
+      "venue_name": "Three Heads Brewing",
+      "region": "ROC",
+      "artist": "Cruel Summer Adult Night (21+)",
+      "date": "2027-02-26",
+      "time": null,
+      "ticket_url": "https://www.facebook.com/events/2244304456459697",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -2549,7 +2758,7 @@
       "artist": "Iron & Wine- Solo Acoustic 2027 with Sam and Louise Sullivan",
       "date": "2027-03-09",
       "time": null,
-      "ticket_url": "https://tixr.com/e/214877",
+      "ticket_url": "https://babevillebuffalo.com/events/iron-wine-solo/",
       "is_new": false,
       "sold_out": false
     },
@@ -3331,7 +3540,7 @@
       "date": "2027-04-18",
       "time": null,
       "ticket_url": "https://sportsmensbuffalo.com/single/danielle-nicole-sportsmens/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3353,7 +3562,7 @@
       "date": "2027-04-21",
       "time": null,
       "ticket_url": "https://sportsmensbuffalo.com/single/james-mcmurtry-and-the-martial-law-review-wsg-bettysoo-sportsmens/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -4508,7 +4717,7 @@
       "date": "2028-01-24",
       "time": "7:00 PM",
       "ticket_url": "https://lovincup.com/event/geeks-who-drink-trivia-night-new-starting-time-7pm/2028-01-24/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     }
   ]
