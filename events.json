@@ -1,39 +1,6 @@
 {
-  "updated_at": "2026-12-21T15:03:21.792531",
+  "updated_at": "2026-12-22T12:50:29.694163",
   "events": [
-    {
-      "venue_id": "funk-n-waffles-syr",
-      "venue_name": "Funk 'n Waffles",
-      "region": "SYR",
-      "artist": "'DEAD NIGHT w/ Lady in Red",
-      "date": "2026-12-21",
-      "time": "7:30 PM",
-      "ticket_url": "https://www.ticketweb.com/event/dead-night-w-lady-in-funk-n-waffles-tickets/14409054?REFID=clientsitewp",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "lovin-cup-roc",
-      "venue_name": "Lovin' Cup",
-      "region": "ROC",
-      "artist": "“GEEKS WHO DRINK” TRIVIA NIGHT",
-      "date": "2026-12-21",
-      "time": "7:00 PM",
-      "ticket_url": "https://lovincup.com/event/geeks-who-drink-trivia-night-new-starting-time-7pm/2026-12-21/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "bug-jar-roc",
-      "venue_name": "The Bug Jar",
-      "region": "ROC",
-      "artist": "BUG JAR UNPLUGGED ft. Ignatius Marino / Ali Lou / Delaney West /",
-      "date": "2026-12-21",
-      "time": null,
-      "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": false,
-      "sold_out": false
-    },
     {
       "venue_id": "iron-smoke-roc",
       "venue_name": "Iron Smoke Distillery",
@@ -348,8 +315,8 @@
       "region": "BUF",
       "artist": "Yung Bleu & Danileigh",
       "date": "2026-12-31",
-      "time": null,
-      "ticket_url": "https://electriccity.com/events/yung-bleu-danileigh/",
+      "time": "9:00 PM",
+      "ticket_url": "https://www.prekindle.com/event/65541-yung-bleu-and-danileigh-buffalo/tickets?sc=-2852527948914468445",
       "is_new": false,
       "sold_out": false
     },
@@ -581,7 +548,7 @@
       "date": "2027-01-05",
       "time": "7:00 PM",
       "ticket_url": "https://lovincup.com/event/open-mic-night-21/2027-01-05/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -647,7 +614,7 @@
       "date": "2027-01-06",
       "time": null,
       "ticket_url": "https://threeheadsbrewing.com/events/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -713,7 +680,7 @@
       "date": "2027-01-08",
       "time": "7:00 PM",
       "ticket_url": "https://lovincup.com/event/rad/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -790,7 +757,7 @@
       "date": "2027-01-09",
       "time": "8:00 PM",
       "ticket_url": "https://lovincup.com/event/shine/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -900,7 +867,7 @@
       "date": "2027-01-12",
       "time": "7:00 PM",
       "ticket_url": "https://lovincup.com/event/open-mic-night-21/2027-01-12/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -918,12 +885,12 @@
       "venue_id": "babeville-buf",
       "venue_name": "Babeville (Asbury Hall)",
       "region": "BUF",
-      "artist": "Bobby Rush & His Band",
+      "artist": "Bobby Rush & His Band * *",
       "date": "2027-01-13",
       "time": null,
       "ticket_url": "https://tixr.com/e/216005",
-      "is_new": false,
-      "sold_out": false
+      "is_new": true,
+      "sold_out": true
     },
     {
       "venue_id": "funk-n-waffles-syr",
@@ -944,7 +911,7 @@
       "date": "2027-01-14",
       "time": "7:00 PM",
       "ticket_url": "https://lovincup.com/event/the-uptown-groove/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -967,6 +934,17 @@
       "time": "8:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/free-show-sons-funk-n-waffles-tickets/15086793?REFID=clientsitewp",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "lovin-cup-roc",
+      "venue_name": "Lovin' Cup",
+      "region": "ROC",
+      "artist": "Dave Knaudt",
+      "date": "2027-01-15",
+      "time": "7:00 PM",
+      "ticket_url": "https://lovincup.com/event/dave-knaudt/",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -1109,7 +1087,7 @@
       "date": "2027-01-17",
       "time": null,
       "ticket_url": "https://lovincup.com/event/closed-on-sunday/2027-01-17/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1164,7 +1142,7 @@
       "date": "2027-01-19",
       "time": "7:00 PM",
       "ticket_url": "https://lovincup.com/event/open-mic-night-21/2027-01-19/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1197,7 +1175,7 @@
       "date": "2027-01-20",
       "time": null,
       "ticket_url": "https://threeheadsbrewing.com/events/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1223,15 +1201,26 @@
       "sold_out": false
     },
     {
+      "venue_id": "lovin-cup-roc",
+      "venue_name": "Lovin' Cup",
+      "region": "ROC",
+      "artist": "Soul City Sessions",
+      "date": "2027-01-21",
+      "time": "8:00 PM",
+      "ticket_url": "https://lovincup.com/event/soul-city-sessions/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "babeville-buf",
       "venue_name": "Babeville (Asbury Hall)",
       "region": "BUF",
-      "artist": "The Strictly Hip: January Residency Night 3",
+      "artist": "The Strictly Hip: January Residency Night 3 * *",
       "date": "2027-01-22",
       "time": null,
       "ticket_url": "https://tixr.com/e/216170",
-      "is_new": false,
-      "sold_out": false
+      "is_new": true,
+      "sold_out": true
     },
     {
       "venue_id": "electric-city-buf",
@@ -1253,6 +1242,17 @@
       "time": "8:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/big-deep-ft-jordan-fairless-funk-n-waffles-tickets/15073203?REFID=clientsitewp",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "lovin-cup-roc",
+      "venue_name": "Lovin' Cup",
+      "region": "ROC",
+      "artist": "Ryan Sutherland",
+      "date": "2027-01-22",
+      "time": "7:00 PM",
+      "ticket_url": "https://lovincup.com/event/ryan-sutherland-3/",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -1328,7 +1328,7 @@
       "artist": "Nirvana Grunge Night with Seven Circle Sunrise",
       "date": "2027-01-23",
       "time": null,
-      "ticket_url": "https://www.prekindle.com/event/63641-nirvana-grunge-night-with-seven-circle-sunrise-buffalo/tickets?sc=-2852527949001942592",
+      "ticket_url": "https://electriccity.com/events/nirvana-grunge-night-with-seven-circle-sunrise/",
       "is_new": false,
       "sold_out": false
     },
@@ -1373,7 +1373,7 @@
       "date": "2027-01-23",
       "time": "7:00 PM",
       "ticket_url": "https://www.rocentevents.com/event/next-level-artist-showcase/montage-music-hall/rochester-new-york/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1417,7 +1417,7 @@
       "date": "2027-01-24",
       "time": null,
       "ticket_url": "https://lovincup.com/event/closed-on-sunday/2027-01-24/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1461,6 +1461,17 @@
       "date": "2027-01-26",
       "time": "7:00 PM",
       "ticket_url": "https://lovincup.com/event/open-mic-night-21/2027-01-26/",
+      "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "lovin-cup-roc",
+      "venue_name": "Lovin' Cup",
+      "region": "ROC",
+      "artist": "RIT Popular Music Collective Night",
+      "date": "2027-01-27",
+      "time": "7:00 PM",
+      "ticket_url": "https://lovincup.com/event/rit-popular-music-collective-night-6/",
       "is_new": true,
       "sold_out": false
     },
@@ -1472,7 +1483,7 @@
       "date": "2027-01-27",
       "time": null,
       "ticket_url": "https://threeheadsbrewing.com/events/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1509,6 +1520,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "lovin-cup-roc",
+      "venue_name": "Lovin' Cup",
+      "region": "ROC",
+      "artist": "Salsa Night hosted by DJ Pabony",
+      "date": "2027-01-28",
+      "time": "8:00 PM",
+      "ticket_url": "https://lovincup.com/event/salsa-night-hosted-by-dj-pabony/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "three-heads-roc",
       "venue_name": "Three Heads Brewing",
       "region": "ROC",
@@ -1516,7 +1538,7 @@
       "date": "2027-01-28",
       "time": null,
       "ticket_url": "https://threeheadsbrewing.com/events/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1615,7 +1637,7 @@
       "date": "2027-01-29",
       "time": null,
       "ticket_url": "https://threeheadsbrewing.com/events/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1703,7 +1725,7 @@
       "date": "2027-01-30",
       "time": null,
       "ticket_url": "https://threeheadsbrewing.com/events/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1747,7 +1769,7 @@
       "date": "2027-01-31",
       "time": null,
       "ticket_url": "https://lovincup.com/event/closed-on-sunday/2027-01-31/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1791,7 +1813,7 @@
       "date": "2027-02-03",
       "time": null,
       "ticket_url": "https://threeheadsbrewing.com/events/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1868,7 +1890,7 @@
       "date": "2027-02-05",
       "time": null,
       "ticket_url": "https://www.facebook.com/events/4641006942837918",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1923,7 +1945,7 @@
       "date": "2027-02-06",
       "time": null,
       "ticket_url": "https://www.facebook.com/events/1803567874069615",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2066,7 +2088,7 @@
       "date": "2027-02-12",
       "time": null,
       "ticket_url": "https://www.facebook.com/events/1595411255741529",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2110,7 +2132,7 @@
       "date": "2027-02-13",
       "time": null,
       "ticket_url": "https://www.facebook.com/events/1159088700434506",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2176,7 +2198,7 @@
       "date": "2027-02-17",
       "time": null,
       "ticket_url": "https://threeheadsbrewing.com/events/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2231,7 +2253,7 @@
       "date": "2027-02-19",
       "time": null,
       "ticket_url": "https://www.facebook.com/events/2607077709813988",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2308,7 +2330,7 @@
       "date": "2027-02-20",
       "time": null,
       "ticket_url": "https://www.facebook.com/events/1660320981776392",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2381,11 +2403,11 @@
       "venue_id": "babeville-buf",
       "venue_name": "Babeville (Asbury Hall)",
       "region": "BUF",
-      "artist": "CHVRCHES: Live 2027 !",
+      "artist": "CHVRCHES: Live 2027 * *",
       "date": "2027-02-22",
       "time": null,
       "ticket_url": "https://babevillebuffalo.com/events/chvrches-live-2027/",
-      "is_new": false,
+      "is_new": true,
       "sold_out": true
     },
     {
@@ -2484,7 +2506,7 @@
       "date": "2027-02-26",
       "time": "8:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/deadwood-driftwood-plays-the-grateful-funk-n-waffles-tickets/15136443?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2495,7 +2517,7 @@
       "date": "2027-02-26",
       "time": null,
       "ticket_url": "https://www.facebook.com/events/2244304456459697",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2658,7 +2680,7 @@
       "region": "BUF",
       "artist": "Electric Feels: Indie Rock + Electronic Dance Party",
       "date": "2027-03-05",
-      "time": "8:00 PM",
+      "time": null,
       "ticket_url": "https://www.prekindle.com/event/16355-electric-feels-indie-rock-and-electronic-dance-party-buffalo/tickets?sc=-2852527948899532046",
       "is_new": false,
       "sold_out": false
@@ -2755,12 +2777,12 @@
       "venue_id": "babeville-buf",
       "venue_name": "Babeville (Asbury Hall)",
       "region": "BUF",
-      "artist": "Iron & Wine- Solo Acoustic 2027 with Sam and Louise Sullivan",
+      "artist": "Iron & Wine- Solo Acoustic 2027 with Sam and Louise Sullivan * *",
       "date": "2027-03-09",
       "time": null,
       "ticket_url": "https://babevillebuffalo.com/events/iron-wine-solo/",
-      "is_new": false,
-      "sold_out": false
+      "is_new": true,
+      "sold_out": true
     },
     {
       "venue_id": "lovin-cup-roc",
@@ -2791,7 +2813,7 @@
       "artist": "Buffalo Chamber Players - Rites of Spring",
       "date": "2027-03-10",
       "time": null,
-      "ticket_url": "https://tixr.com/e/206936",
+      "ticket_url": "https://babevillebuffalo.com/events/buffalo-chamber-players-rites-of-spring/",
       "is_new": false,
       "sold_out": false
     },
@@ -2980,6 +3002,17 @@
       "time": "8:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/kanika-moore-band-wolph-funk-n-waffles-tickets/15118663?REFID=clientsitewp",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "iron-works-buf",
+      "venue_name": "Buffalo Iron Works",
+      "region": "BUF",
+      "artist": "Deadwood: Driftwood plays the Grateful Dead",
+      "date": "2027-03-20",
+      "time": "8:00 PM",
+      "ticket_url": "https://buffaloironworks.com/event/deadwood-driftwood-plays-the-grateful-dead/",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -3511,6 +3544,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "montage-roc",
+      "venue_name": "The Montage Music Hall",
+      "region": "ROC",
+      "artist": "AMONG THE OUTCAST",
+      "date": "2027-04-17",
+      "time": "6:00 PM",
+      "ticket_url": "https://www.rocentevents.com/event/among-the-outcast/montage-music-hall/rochester-new-york/",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "electric-city-buf",
       "venue_name": "Electric City",
       "region": "BUF",
@@ -3651,6 +3695,17 @@
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "iron-works-buf",
+      "venue_name": "Buffalo Iron Works",
+      "region": "BUF",
+      "artist": "Kyle Smith",
+      "date": "2027-04-29",
+      "time": "8:00 PM",
+      "ticket_url": "https://buffaloironworks.com/event/kyle-smith/",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -3827,6 +3882,17 @@
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "iron-works-buf",
+      "venue_name": "Buffalo Iron Works",
+      "region": "BUF",
+      "artist": "Anime Night® feat. Shadow Realm",
+      "date": "2027-05-14",
+      "time": "7:00 PM",
+      "ticket_url": "https://buffaloironworks.com/event/anime-night-feat-shadow-realm/",
+      "is_new": true,
       "sold_out": false
     },
     {
