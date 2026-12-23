@@ -1,39 +1,6 @@
 {
-  "updated_at": "2026-12-22T12:50:29.694163",
+  "updated_at": "2026-12-23T12:43:35.349832",
   "events": [
-    {
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "region": "ROC",
-      "artist": "Acoustic Session: Dave Turner",
-      "date": "2026-12-22",
-      "time": "6:30 PM",
-      "ticket_url": "https://ironsmokedistillery.com/event/acoustic-session-dave-turner/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "lovin-cup-roc",
-      "venue_name": "Lovin' Cup",
-      "region": "ROC",
-      "artist": "OPEN MIC NIGHT",
-      "date": "2026-12-22",
-      "time": "7:00 PM",
-      "ticket_url": "https://lovincup.com/event/open-mic-night-21/2026-12-22/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "bug-jar-roc",
-      "venue_name": "The Bug Jar",
-      "region": "ROC",
-      "artist": "Pop-Up Trivia w/ IAN + WAYO DJ DANCE PARTY",
-      "date": "2026-12-22",
-      "time": null,
-      "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": false,
-      "sold_out": false
-    },
     {
       "venue_id": "homer-center",
       "venue_name": "Center for the Arts of Homer",
@@ -889,7 +856,7 @@
       "date": "2027-01-13",
       "time": null,
       "ticket_url": "https://tixr.com/e/216005",
-      "is_new": true,
+      "is_new": false,
       "sold_out": true
     },
     {
@@ -944,6 +911,17 @@
       "date": "2027-01-15",
       "time": "7:00 PM",
       "ticket_url": "https://lovincup.com/event/dave-knaudt/",
+      "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "bug-jar-roc",
+      "venue_name": "The Bug Jar",
+      "region": "ROC",
+      "artist": "EMO NIGHT: Cut Me Up Genny - DJ Edition",
+      "date": "2027-01-15",
+      "time": null,
+      "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
       "is_new": true,
       "sold_out": false
     },
@@ -1208,7 +1186,7 @@
       "date": "2027-01-21",
       "time": "8:00 PM",
       "ticket_url": "https://lovincup.com/event/soul-city-sessions/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1219,7 +1197,7 @@
       "date": "2027-01-22",
       "time": null,
       "ticket_url": "https://tixr.com/e/216170",
-      "is_new": true,
+      "is_new": false,
       "sold_out": true
     },
     {
@@ -1252,7 +1230,7 @@
       "date": "2027-01-22",
       "time": "7:00 PM",
       "ticket_url": "https://lovincup.com/event/ryan-sutherland-3/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1443,6 +1421,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "bug-jar-roc",
+      "venue_name": "The Bug Jar",
+      "region": "ROC",
+      "artist": "BUGJAR UNPLUGGED",
+      "date": "2027-01-25",
+      "time": null,
+      "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "iron-works-buf",
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
@@ -1465,6 +1454,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "bug-jar-roc",
+      "venue_name": "The Bug Jar",
+      "region": "ROC",
+      "artist": "TRIVIA",
+      "date": "2027-01-26",
+      "time": null,
+      "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "lovin-cup-roc",
       "venue_name": "Lovin' Cup",
       "region": "ROC",
@@ -1472,7 +1472,7 @@
       "date": "2027-01-27",
       "time": "7:00 PM",
       "ticket_url": "https://lovincup.com/event/rit-popular-music-collective-night-6/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1527,7 +1527,7 @@
       "date": "2027-01-28",
       "time": "8:00 PM",
       "ticket_url": "https://lovincup.com/event/salsa-night-hosted-by-dj-pabony/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1773,6 +1773,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "bug-jar-roc",
+      "venue_name": "The Bug Jar",
+      "region": "ROC",
+      "artist": "ACADEMY ORDER + GOTH NIGHT",
+      "date": "2027-01-31",
+      "time": null,
+      "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "lovin-cup-roc",
       "venue_name": "Lovin' Cup",
       "region": "ROC",
@@ -1990,6 +2001,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/that-1-guy-funk-n-waffles-tickets/14413494?REFID=clientsitewp",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "bug-jar-roc",
+      "venue_name": "The Bug Jar",
+      "region": "ROC",
+      "artist": "tba",
+      "date": "2027-02-07",
+      "time": null,
+      "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -2407,7 +2429,7 @@
       "date": "2027-02-22",
       "time": null,
       "ticket_url": "https://babevillebuffalo.com/events/chvrches-live-2027/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": true
     },
     {
@@ -2752,6 +2774,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "bug-jar-roc",
+      "venue_name": "The Bug Jar",
+      "region": "ROC",
+      "artist": "tba",
+      "date": "2027-03-07",
+      "time": null,
+      "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "montage-roc",
       "venue_name": "The Montage Music Hall",
       "region": "ROC",
@@ -2781,7 +2814,7 @@
       "date": "2027-03-09",
       "time": null,
       "ticket_url": "https://babevillebuffalo.com/events/iron-wine-solo/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": true
     },
     {
@@ -2928,6 +2961,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "bug-jar-roc",
+      "venue_name": "The Bug Jar",
+      "region": "ROC",
+      "artist": "tba",
+      "date": "2027-03-14",
+      "time": null,
+      "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "lovin-cup-roc",
       "venue_name": "Lovin' Cup",
       "region": "ROC",
@@ -3005,6 +3049,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "bug-jar-roc",
+      "venue_name": "The Bug Jar",
+      "region": "ROC",
+      "artist": "tba",
+      "date": "2027-03-19",
+      "time": null,
+      "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "iron-works-buf",
       "venue_name": "Buffalo Iron Works",
       "region": "BUF",
@@ -3012,7 +3067,7 @@
       "date": "2027-03-20",
       "time": "8:00 PM",
       "ticket_url": "https://buffaloironworks.com/event/deadwood-driftwood-plays-the-grateful-dead/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3035,6 +3090,17 @@
       "time": null,
       "ticket_url": "https://www.prekindle.com/event/31615-four-year-strong-rise-or-die-trying-25-year-anniversary-buffalo/tickets?sc=-2852527948971756677",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "bug-jar-roc",
+      "venue_name": "The Bug Jar",
+      "region": "ROC",
+      "artist": "tba",
+      "date": "2027-03-20",
+      "time": null,
+      "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -3288,6 +3354,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097633?REFID=clientsitewp",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "bug-jar-roc",
+      "venue_name": "The Bug Jar",
+      "region": "ROC",
+      "artist": "tba",
+      "date": "2027-04-04",
+      "time": null,
+      "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -3551,7 +3628,7 @@
       "date": "2027-04-17",
       "time": "6:00 PM",
       "ticket_url": "https://www.rocentevents.com/event/among-the-outcast/montage-music-hall/rochester-new-york/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3705,7 +3782,7 @@
       "date": "2027-04-29",
       "time": "8:00 PM",
       "ticket_url": "https://buffaloironworks.com/event/kyle-smith/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3841,6 +3918,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "bug-jar-roc",
+      "venue_name": "The Bug Jar",
+      "region": "ROC",
+      "artist": "tba",
+      "date": "2027-05-09",
+      "time": null,
+      "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "lovin-cup-roc",
       "venue_name": "Lovin' Cup",
       "region": "ROC",
@@ -3892,7 +3980,7 @@
       "date": "2027-05-14",
       "time": "7:00 PM",
       "ticket_url": "https://buffaloironworks.com/event/anime-night-feat-shadow-realm/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
