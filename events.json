@@ -1,39 +1,6 @@
 {
-  "updated_at": "2026-12-23T12:43:35.349832",
+  "updated_at": "2026-12-24T12:32:41.351156",
   "events": [
-    {
-      "venue_id": "homer-center",
-      "venue_name": "Center for the Arts of Homer",
-      "region": "HOMER / FINGER LAKES",
-      "artist": "CENTER OFFICES CLOSED",
-      "date": "2026-12-23",
-      "time": null,
-      "ticket_url": "https://www.tixr.com/groups/center4art",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "region": "ROC",
-      "artist": "Belly Dancing: Holiday Show",
-      "date": "2026-12-23",
-      "time": "7:30 PM",
-      "ticket_url": "https://ironsmokedistillery.com/event/belly-dancing-5/",
-      "is_new": false,
-      "sold_out": false
-    },
-    {
-      "venue_id": "three-heads-roc",
-      "venue_name": "Three Heads Brewing",
-      "region": "ROC",
-      "artist": "The Hollywood Hang",
-      "date": "2026-12-23",
-      "time": null,
-      "ticket_url": "https://threeheadsbrewing.com/events/",
-      "is_new": false,
-      "sold_out": false
-    },
     {
       "venue_id": "iron-smoke-roc",
       "venue_name": "Iron Smoke Distillery",
@@ -219,6 +186,17 @@
       "time": "4:00 PM",
       "ticket_url": "https://recordarchive.com/events-calendar/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "homer-center",
+      "venue_name": "Center for the Arts of Homer",
+      "region": "HOMER / FINGER LAKES",
+      "artist": "Cancelled: Open Mic Night!",
+      "date": "2026-12-29",
+      "time": "7:00 PM",
+      "ticket_url": "https://www.center4art.org/uncategorized/open-mic-night/",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -922,7 +900,7 @@
       "date": "2027-01-15",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1428,7 +1406,7 @@
       "date": "2027-01-25",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1461,7 +1439,7 @@
       "date": "2027-01-26",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1780,7 +1758,7 @@
       "date": "2027-01-31",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -1938,6 +1916,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "BARROOM PHILOSOPHERS w/s/g Stevie G",
+      "date": "2027-02-06",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/barroom-philosophers-wsg-stevie-g-funk-n-waffles-tickets/15140613?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "montage-roc",
       "venue_name": "The Montage Music Hall",
       "region": "ROC",
@@ -2011,7 +2000,7 @@
       "date": "2027-02-07",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2092,6 +2081,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "NEW PLANETS w/s/g The New Service",
+      "date": "2027-02-12",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/new-planets-wsg-the-new-funk-n-waffles-tickets/15138563?REFID=clientsitewp",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "montage-roc",
       "venue_name": "The Montage Music Hall",
       "region": "ROC",
@@ -2144,6 +2144,17 @@
       "time": null,
       "ticket_url": "https://www.prekindle.com/event/91625-lil-mo-mozzarella-buffalo/tickets?sc=-2852527949025538026",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "2ND ANNUAL ACR HEALTH BENEFIT w/ PROJECT OUTLOUD: KJ and LOLO LIVE",
+      "date": "2027-02-13",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/2nd-annual-acr-health-benefit-funk-n-waffles-tickets/15140623?REFID=clientsitewp",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -2243,6 +2254,17 @@
       "time": "8:00 PM",
       "ticket_url": "https://buffaloironworks.com/event/capyac-the-gum-tour/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "funk-n-waffles-syr",
+      "venue_name": "Funk 'n Waffles",
+      "region": "SYR",
+      "artist": "FREE SHOW - Hydrogen",
+      "date": "2027-02-19",
+      "time": "8:00 PM",
+      "ticket_url": "https://www.ticketweb.com/event/free-show-hydrogen-funk-n-waffles-tickets/15140603?REFID=clientsitewp",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -2781,7 +2803,7 @@
       "date": "2027-03-07",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2968,7 +2990,7 @@
       "date": "2027-03-14",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3056,7 +3078,7 @@
       "date": "2027-03-19",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3100,7 +3122,7 @@
       "date": "2027-03-20",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3364,7 +3386,7 @@
       "date": "2027-04-04",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -3925,7 +3947,7 @@
       "date": "2027-05-09",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
