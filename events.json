@@ -1,17 +1,6 @@
 {
-  "updated_at": "2026-12-24T12:32:41.351156",
+  "updated_at": "2026-12-25T12:29:06.715410",
   "events": [
-    {
-      "venue_id": "iron-smoke-roc",
-      "venue_name": "Iron Smoke Distillery",
-      "region": "ROC",
-      "artist": "Christmas Eve Acoustic Session: Gary Rose",
-      "date": "2026-12-24",
-      "time": "1:30 PM",
-      "ticket_url": "https://ironsmokedistillery.com/event/christmas-eve-acoustic-session-gary-rose/",
-      "is_new": false,
-      "sold_out": false
-    },
     {
       "venue_id": "bug-jar-roc",
       "venue_name": "The Bug Jar",
@@ -196,7 +185,7 @@
       "date": "2026-12-29",
       "time": "7:00 PM",
       "ticket_url": "https://www.center4art.org/uncategorized/open-mic-night/",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -643,11 +632,11 @@
       "venue_id": "bug-jar-roc",
       "venue_name": "The Bug Jar",
       "region": "ROC",
-      "artist": "tba",
+      "artist": "FIVE DOLLAR FRIDAY ft: Little Liar / Sipul / Star Feeder / Handsy Grandma",
       "date": "2027-01-08",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": false,
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -714,6 +703,17 @@
       "time": null,
       "ticket_url": "https://sportsmensbuffalo.com/single/albert-lee-sportsmens-2/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "bug-jar-roc",
+      "venue_name": "The Bug Jar",
+      "region": "ROC",
+      "artist": "2PM: YETI FEST ft: Urakka / On the Ropes / Liquid Damage / Line6insanemode",
+      "date": "2027-01-09",
+      "time": null,
+      "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -896,11 +896,11 @@
       "venue_id": "bug-jar-roc",
       "venue_name": "The Bug Jar",
       "region": "ROC",
-      "artist": "EMO NIGHT: Cut Me Up Genny - DJ Edition",
+      "artist": "FIVE DOLLAR FRIDAY ft: Calabash",
       "date": "2027-01-15",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": false,
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -1050,11 +1050,11 @@
       "venue_id": "bug-jar-roc",
       "venue_name": "The Bug Jar",
       "region": "ROC",
-      "artist": "Tba",
+      "artist": "YY1KXY + Year Twins + Calicuzns + Tabby",
       "date": "2027-01-17",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": false,
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -1116,11 +1116,11 @@
       "venue_id": "bug-jar-roc",
       "venue_name": "The Bug Jar",
       "region": "ROC",
-      "artist": "Tba",
+      "artist": "Swampfoot w/ tba",
       "date": "2027-01-19",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": false,
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -1696,6 +1696,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "bug-jar-roc",
+      "venue_name": "The Bug Jar",
+      "region": "ROC",
+      "artist": "CUT ME UP GENNY (DJ EDITION)",
+      "date": "2027-01-30",
+      "time": null,
+      "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "three-heads-roc",
       "venue_name": "Three Heads Brewing",
       "region": "ROC",
@@ -1923,7 +1934,7 @@
       "date": "2027-02-06",
       "time": "8:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/barroom-philosophers-wsg-stevie-g-funk-n-waffles-tickets/15140613?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2088,7 +2099,7 @@
       "date": "2027-02-12",
       "time": "8:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/new-planets-wsg-the-new-funk-n-waffles-tickets/15138563?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2136,6 +2147,17 @@
       "sold_out": false
     },
     {
+      "venue_id": "anthology-roc",
+      "venue_name": "Anthology",
+      "region": "ROC",
+      "artist": "SLOW JAMZ “A Love Story” Pt. II",
+      "date": "2027-02-13",
+      "time": "6:00 PM",
+      "ticket_url": "https://www.anthologylive.com/shows/slow-jamz-a-love-story-pt-ii-13-feb",
+      "is_new": true,
+      "sold_out": false
+    },
+    {
       "venue_id": "electric-city-buf",
       "venue_name": "Electric City",
       "region": "BUF",
@@ -2154,7 +2176,7 @@
       "date": "2027-02-13",
       "time": "8:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/2nd-annual-acr-health-benefit-funk-n-waffles-tickets/15140623?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2188,6 +2210,17 @@
       "time": "7:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/open-mic-night-w-emanuel-funk-n-waffles-tickets/15097853?REFID=clientsitewp",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "bug-jar-roc",
+      "venue_name": "The Bug Jar",
+      "region": "ROC",
+      "artist": "tba",
+      "date": "2027-02-14",
+      "time": null,
+      "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -2264,7 +2297,7 @@
       "date": "2027-02-19",
       "time": "8:00 PM",
       "ticket_url": "https://www.ticketweb.com/event/free-show-hydrogen-funk-n-waffles-tickets/15140603?REFID=clientsitewp",
-      "is_new": true,
+      "is_new": false,
       "sold_out": false
     },
     {
@@ -2276,6 +2309,17 @@
       "time": null,
       "ticket_url": "https://sportsmensbuffalo.com/single/lydia-loveless-the-cave/",
       "is_new": false,
+      "sold_out": false
+    },
+    {
+      "venue_id": "bug-jar-roc",
+      "venue_name": "The Bug Jar",
+      "region": "ROC",
+      "artist": "Tba",
+      "date": "2027-02-19",
+      "time": null,
+      "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
+      "is_new": true,
       "sold_out": false
     },
     {
@@ -2359,11 +2403,11 @@
       "venue_id": "bug-jar-roc",
       "venue_name": "The Bug Jar",
       "region": "ROC",
-      "artist": "tba",
+      "artist": "Concrete / Dawg Pound / Selias / Heard No More",
       "date": "2027-02-20",
       "time": null,
       "ticket_url": "https://www.ticketweb.com/events/org/216803?pl=bugjar",
-      "is_new": false,
+      "is_new": true,
       "sold_out": false
     },
     {
